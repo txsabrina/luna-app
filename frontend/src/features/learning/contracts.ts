@@ -92,12 +92,16 @@ function isStep(value: unknown): value is Step {
     default: return false;
   }
 }
+export const foolLessonId = 'fool-first-step';
+export const foolContentVersion = 4;
+export const foolStepCount = 20;
+
 export function isLesson(value: unknown): value is Lesson {
-  return object(value) && value.id === 'fool-first-step'
+  return object(value) && value.id === foolLessonId
       && typeof value.contentVersion === 'number' && Number.isInteger(value.contentVersion)
-    && value.contentVersion === 4 && typeof value.title === 'string'
+    && value.contentVersion === foolContentVersion && typeof value.title === 'string'
     && value.status === 'AVAILABLE' && strings(value.objectives)
-    && Array.isArray(value.steps) && value.steps.length === 20 && value.steps.every(isStep)
+    && Array.isArray(value.steps) && value.steps.length === foolStepCount && value.steps.every(isStep)
     && new Set(value.steps.map(step => step.id)).size === value.steps.length
     && Array.isArray(value.paths) && value.paths.length === 4
     && value.paths.every(path => object(path) && typeof path.id === 'string' && typeof path.title === 'string'

@@ -5,6 +5,7 @@ import type { Lesson, Observation } from './contracts';
 import { SingleChoiceStep } from './SingleChoiceStep';
 import { ClassificationStep } from './ClassificationStep';
 import { StudyStep } from './StudyStep';
+import { readStudyProgress, resolveStudyProgress, writeStudyProgress } from './studyProgress';
 
 function ObservationStep({ step, onNext, active }: { step: Observation; onNext: () => void; active: boolean }) {
   const [selected, setSelected] = useState('');
@@ -26,36 +27,91 @@ function ObservationStep({ step, onNext, active }: { step: Observation; onNext: 
 }
 
 export function LessonPlayer({ lesson }: { lesson: Lesson }) {
-  const [stepId, setStepId] = useState(lesson.steps[0].id);
-  const [complete, setComplete] = useState(false);
+  const firstStepId = lesson.steps[0].id;
+  const [initialProgress] = useState(readStudyProgress);
+  const [progress, setProgress] = useState(() => {
+    const restored = resolveStudyProgress(lesson, initialProgress);
+    return restored.ending === 'completed' ? { ...restored, stepId: firstStepId } : restored;
+  });
+  const [saveEnabled, setSaveEnabled] = useState(true);
+  const [hasSavedProgress, setHasSavedProgress] = useState(initialProgress !== null);
+  const [storageNotice, setStorageNotice] = useState('');
+  const [showEnding, setShowEnding] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const heading = useRef<HTMLHeadingElement>(null);
+  const restartDialog = useRef<HTMLDialogElement>(null);
+  const restartButton = useRef<HTMLButtonElement>(null);
+  const cancelRestartButton = useRef<HTMLButtonElement>(null);
+  const restartTitle = useId();
+  const restartDescription = useId();
   const mapId = useId();
   const [mapOpen, setMapOpen] = useState(false);
   const [navigationRequest, setNavigationRequest] = useState(0);
-  const [traversed, setTraversed] = useState<Set<string>>(() => new Set());
+  const { stepId } = progress;
   const index = lesson.steps.findIndex(step => step.id === stepId);
   const step = lesson.steps[index];
   const pathIndex = lesson.paths.findIndex(path => path.stepIds.includes(stepId));
   const path = lesson.paths[pathIndex];
   const nextPath = path.stepIds.at(-1) === stepId ? lesson.paths[pathIndex + 1] : undefined;
   const continueLabel = nextPath ? `Continuar para ${nextPath.title}` : undefined;
-    useEffect(() => {
+  useEffect(() => {
+    if (!saveEnabled) return;
+    const saved = writeStudyProgress(progress);
+    // Write after the new step renders; report the storage result outside this effect.
+    let current = true;
+    queueMicrotask(() => {
+      if (!current) return;
+      if (saved) setHasSavedProgress(true);
+      setStorageNotice(saved
+        ? 'Seu progresso fica salvo neste navegador, neste endereço do app.'
+        : 'Não foi possível salvar o progresso neste navegador.');
+    });
+    return () => { current = false; };
+  }, [progress, saveEnabled]);
+
+  useEffect(() => {
     // Only explicit navigation moves focus, including a repeat selection of the same step.
     if (navigationRequest === 0) return;
     heading.current?.focus({ preventScroll: true });
     heading.current?.scrollIntoView({ behavior: 'instant', block: 'start' });
   }, [navigationRequest]);
-  function navigate(id: string, showCompletion = false) {
-    setStepId(id);
-    setComplete(showCompletion);
+  function showStep(ending = false) {
+    setShowEnding(ending);
     setMapOpen(false);
     setNavigationRequest(previous => previous + 1);
   }
-  function move(direction: number) {
-    if (direction > 0) setTraversed(previous => new Set([...previous, stepId]));
+  function navigate(id: string) {
+    if (id !== stepId) {
+      setProgress({ ...progress, stepId: id });
+      setSaveEnabled(true);
+    }
+    showStep();
+  }
+  function move(direction: -1 | 1) {
     const next = lesson.steps[index + direction];
-    if (next) navigate(next.id);
-    else if (direction > 0) navigate(stepId, true);
+    if (direction < 0) {
+      if (next) navigate(next.id);
+      return;
+    }
+
+    const traversed = [...new Set([...progress.traversed, stepId])];
+    const ending = next ? progress.ending : traversed.length === lesson.steps.length ? 'completed' : 'partial';
+    setProgress({ ...progress, stepId: next?.id ?? stepId, traversed, ending });
+    setSaveEnabled(true);
+    showStep(!next);
+  }
+  function restart() {
+    restartDialog.current?.close();
+    if (!writeStudyProgress(null)) {
+      setStorageNotice('Não foi possível apagar o progresso salvo neste navegador.');
+      return;
+    }
+    setSaveEnabled(false);
+    setHasSavedProgress(false);
+    setStorageNotice('');
+    setProgress(resolveStudyProgress(lesson, null));
+    setAttempt(previous => previous + 1);
+    showStep();
   }
   return <article className="lesson-surface">
     <p className="lesson-badge">Aula disponível · {lesson.steps.length} etapas</p>
@@ -74,30 +130,29 @@ export function LessonPlayer({ lesson }: { lesson: Lesson }) {
       <h2>Caminho {pathIndex + 1} — {path.title}</h2>
       <ol className="lesson-progress">{lesson.steps.map((item, position) =>
         path.stepIds.includes(item.id) && <li key={item.id}
-          aria-current={!complete && item.id === stepId ? 'step' : undefined}>
+          aria-current={!showEnding && item.id === stepId ? 'step' : undefined}>
           <button
             type="button"
             className="lesson-step-button"
-            aria-current={!complete && item.id === stepId ? 'step' : undefined}
+            aria-current={!showEnding && item.id === stepId ? 'step' : undefined}
                         onClick={() => navigate(item.id)}
           >
             <span aria-hidden="true">
               {String(position + 1).padStart(2, '0')}
             </span>{' '}
             {item.title}
-            {!complete && item.id === stepId && <span className="lesson-current-label">Etapa atual</span>}
+            {!showEnding && item.id === stepId && <span className="lesson-current-label">Etapa atual</span>}
 
           </button>
         </li>)}</ol>
           </nav>)}
     </div>
-    <h2 className="lesson-content-title" ref={heading} tabIndex={-1}>{complete ? 'Encerramento da aula' : step.title}</h2>
-    {complete ? <section>
-      <p>{lesson.steps.every(item => traversed.has(item.id)) ? 'Você percorreu os quatro caminhos de O Louco.' : 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.'}</p>
-      <p>Este registro vale apenas para esta sessão. Retomada e progresso salvo ainda não estão disponíveis.</p>
+    <h2 className="lesson-content-title" ref={heading} tabIndex={-1}>{showEnding ? 'Encerramento da aula' : step.title}</h2>
+    {showEnding ? <section>
+      <p>{progress.ending === 'completed' ? 'Você percorreu os quatro caminhos de O Louco.' : 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.'}</p>
       <div className="lesson-actions">
         <button type="button" onClick={() => navigate(lesson.steps.at(-1)!.id)}>Voltar à ficha</button>
-        <button type="button" onClick={() => { setTraversed(new Set()); navigate(lesson.steps[0].id); }}>Revisitar a aula</button>
+        <button type="button" onClick={() => navigate(firstStepId)}>Revisitar a aula</button>
         <a href="/modules/major-arcana">Voltar ao módulo</a>
       </div>
     </section> : <>
@@ -106,7 +161,7 @@ export function LessonPlayer({ lesson }: { lesson: Lesson }) {
         {step.paragraphs?.map((text, index) => <p key={index}>{text}</p>)}
         {step.type === 'classification' && step.note && <p>{step.note}</p>}
       </div>}
-      {lesson.steps.map(item => <div key={item.id} hidden={item.id !== stepId}>
+      {lesson.steps.map(item => <div key={`${attempt}-${item.id}`} hidden={item.id !== stepId}>
         {item.type === 'observation' && <ObservationStep step={item} active={item.id === stepId} onNext={() => move(1)} />}
         {item.type === 'single-choice' && <SingleChoiceStep step={item} lessonId={lesson.id}
           active={item.id === stepId} version={lesson.contentVersion} onNext={() => move(1)} continueLabel={item.id === stepId ? continueLabel : undefined} />}
@@ -114,7 +169,7 @@ export function LessonPlayer({ lesson }: { lesson: Lesson }) {
           active={item.id === stepId} version={lesson.contentVersion} onNext={() => move(1)} />}
         {item.type === 'study' && <StudyStep step={item} active={item.id === stepId} onNext={() => move(1)} continueLabel={item.id === stepId ? continueLabel : undefined} />}
       </div>)}
-      <div key={step.id} className="lesson-reading">
+      <div key={`${attempt}-${step.id}`} className="lesson-reading">
         {step.type === 'explanation' && <>
           {step.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
           <button type="button" onClick={() => move(1)}>{step.cta}</button>
@@ -136,6 +191,24 @@ export function LessonPlayer({ lesson }: { lesson: Lesson }) {
         <a href="/modules/major-arcana">Pausar e voltar ao módulo</a>
       </div>
     </>}
+    {hasSavedProgress && <div className="lesson-actions">
+      <button className="lesson-restart" ref={restartButton} type="button" onClick={() => {
+        restartDialog.current?.showModal();
+        cancelRestartButton.current?.focus();
+      }}>
+        Recomeçar do início
+      </button>
+    </div>}
+    <dialog className="lesson-restart-dialog" ref={restartDialog} aria-labelledby={restartTitle} aria-describedby={restartDescription}
+      onClose={() => restartButton.current?.focus()}>
+      <h2 id={restartTitle}>Recomeçar O Louco?</h2>
+      <p id={restartDescription}>Isso apaga o progresso salvo desta aula neste navegador.</p>
+      <div className="lesson-actions">
+        <button ref={cancelRestartButton} type="button" onClick={() => restartDialog.current?.close()}>Cancelar</button>
+        <button type="button" onClick={restart}>Recomeçar do início</button>
+      </div>
+    </dialog>
+    <p className="study-session-note" aria-live="polite" hidden={!storageNotice}>{storageNotice}</p>
     <details className="lesson-editorial"><summary>Sobre a carta e esta aula</summary>
       <p><strong>Imagem:</strong> Baralho autoral do Luna, inspirado no Waite–Smith.</p>
       <p>Observar descreve a imagem. Abertura, começo e espontaneidade são o recorte interpretativo desta aula, não um significado universal, diagnóstico ou previsão.</p>

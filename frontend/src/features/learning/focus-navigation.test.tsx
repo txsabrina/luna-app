@@ -4,6 +4,7 @@ import { act, cleanup, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { LessonPlayer } from './LessonPlayer';
 import type { Lesson } from './contracts';
+import { writeStudyProgress } from './studyProgress';
 import lessonDocument from '../../../../backend/src/main/resources/content/tarot/fool-first-step.v1.json';
 
 const lesson = lessonDocument.lesson as Lesson;
@@ -17,6 +18,7 @@ beforeEach(() => {
 afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
+  writeStudyProgress(null);
   if (originalScroll) Object.defineProperty(HTMLElement.prototype, 'scrollIntoView', originalScroll);
   else Reflect.deleteProperty(HTMLElement.prototype, 'scrollIntoView');
 });

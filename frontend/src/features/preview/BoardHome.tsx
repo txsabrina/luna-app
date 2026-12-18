@@ -1,3 +1,8 @@
+import { useEffect, useState } from 'react';
+import { request } from '../learning/api';
+import { foolContentVersion, foolStepCount, isLesson } from '../learning/contracts';
+import type { Lesson } from '../learning/contracts';
+import { readStudyProgress, resolveStudyProgress, watchStudyProgress } from '../learning/studyProgress';
 import { CatalogCardImage } from './CatalogCardImage';
 import { PreviewImage } from './PreviewElements';
 import { catalogCards } from './cards';
@@ -24,6 +29,30 @@ function Star({ small = false }: { small?: boolean }) {
 const fool = catalogCards.find(card => card.id === 'major-00-fool')!;
 
 export function BoardHome() {
+  const [saved, setSaved] = useState(readStudyProgress);
+  const [lesson, setLesson] = useState<Lesson>();
+  useEffect(() => watchStudyProgress(() => setSaved(readStudyProgress())), []);
+
+  const hasProgress = saved !== null;
+  useEffect(() => {
+    if (!hasProgress) return;
+    const controller = new AbortController();
+    void request(remotePreview.href, isLesson, controller.signal).then(data => {
+      if (!controller.signal.aborted) setLesson(data);
+    }).catch(() => { /* The home and its study link work without the optional detail. */ });
+    return () => controller.abort();
+  }, [hasProgress]);
+
+  const completed = saved?.ending === 'completed' && (lesson
+    ? resolveStudyProgress(lesson, saved).ending === 'completed'
+    : saved.contentVersion === foolContentVersion && saved.traversed.length === foolStepCount);
+  const activityTitle = completed ? 'Revisitar O Louco' : hasProgress ? 'Retomar O Louco' : remotePreview.title;
+  let position: string | undefined;
+  if (!completed && lesson && saved?.contentVersion === lesson.contentVersion) {
+    const index = lesson.steps.findIndex(step => step.id === saved.stepId);
+    const path = lesson.paths.find(path => path.stepIds.includes(saved.stepId));
+    if (index >= 0 && path) position = `Etapa ${index + 1} de ${lesson.steps.length} · ${path.title}`;
+  }
   return <div className="board-home">
     <div className="bh-app">
       <a className="bh-skip" href="#home-content">Ir para o conteúdo</a>
@@ -45,9 +74,11 @@ export function BoardHome() {
         </section>
 
         <section className="bh-activity" aria-label="Aula de O Louco">
-          <a className="bh-activity-link" href={remotePreview.href} aria-labelledby="home-activity-title" aria-describedby="home-api-note">
+          <a className="bh-activity-link" href={remotePreview.href} aria-labelledby="home-activity-title"
+            aria-describedby={position ? 'home-activity-position home-api-note' : 'home-api-note'}>
             <div className="bh-fool"><CatalogCardImage card={fool} decorative sizes="48px" /></div>
-            <div><span className="bh-activity-title" id="home-activity-title">Conhecer O Louco</span>
+            <div><span className="bh-activity-title" id="home-activity-title">{activityTitle}</span>
+              {position && <p className="bh-api-note" id="home-activity-position">{position}</p>}
               <span className="bh-badge">Aula disponível</span>
             </div>
           </a>

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, render, screen, waitFor, within } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { LearningPage } from './LearningPage';
 import { LessonPlayer } from './LessonPlayer';
@@ -7,6 +7,7 @@ import { SingleChoiceStep } from './SingleChoiceStep';
 import { CardViewer } from '../../components/CardViewer/CardViewer';
 import App from '../../App';
 import { isLesson } from './contracts';
+import { writeStudyProgress } from './studyProgress';
 import lessonDocument from '../../../../backend/src/main/resources/content/tarot/fool-first-step.v1.json';
 import type { Lesson, SingleChoice } from './contracts';
 
@@ -43,7 +44,7 @@ beforeEach(() => {
   vi.stubGlobal('HTMLElement', HTMLElement);
   Object.defineProperty(HTMLElement.prototype, 'scrollIntoView', { configurable: true, value: vi.fn() });
 });
-afterEach(() => { cleanup(); vi.unstubAllGlobals(); window.history.replaceState({}, '', '/'); });
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); writeStudyProgress(null); window.history.replaceState({}, '', '/'); });
 
 describe('Shell de estudo aprovado', () => {
   it('apresenta loading e retorno ao módulo no shell marfim sem navegação global', () => {
@@ -227,10 +228,10 @@ describe('Caminho da prévia', () => {
     // Scope exploration queries to the current reading, excluding the mounted inactive activities.
     for (let i = 0; i < 4; i++) {
       const reading = within(container.querySelector<HTMLElement>('.lesson-surface > .lesson-reading')!);
-      await userEvent.click(reading.getByRole('button', { name: 'Continuar investigando' }));
+      fireEvent.click(reading.getByRole('button', { name: 'Continuar investigando' }));
     }
     expect(screen.getByRole('button', { name: 'Conferir' })).toHaveProperty('disabled', true);
-    for (const radio of screen.getAllByRole('radio', { name: 'Observação' })) await userEvent.click(radio);
+    for (const radio of screen.getAllByRole('radio', { name: 'Observação' })) fireEvent.click(radio);
     await userEvent.click(screen.getByRole('button', { name: 'Conferir' }));
     await userEvent.click(await screen.findByRole('button', { name: 'Continuar' }));
     await userEvent.click(screen.getByRole('radio', { name: 'Rosa + trouxa.' }));
@@ -241,7 +242,7 @@ describe('Caminho da prévia', () => {
     await userEvent.click(document.querySelectorAll<HTMLButtonElement>('.lesson-step-button')[19]);
     await userEvent.click(screen.getByRole('button', { name: 'Encerrar a aula' }));
     expect(screen.getByText('Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.')).toBeTruthy();
-    expect(screen.getByText(/Retomada e progresso salvo ainda não estão disponíveis/)).toBeTruthy();
+    expect(screen.getByText('Seu progresso fica salvo neste navegador, neste endereço do app.')).toBeTruthy();
     await waitFor(() => expect(fetch).toHaveBeenCalledTimes(3));
     expect(screen.getByRole('link', { name: 'Voltar ao módulo' }).getAttribute('href'))
       .toBe('/modules/major-arcana');
