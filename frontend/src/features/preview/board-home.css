@@ -33,6 +33,7 @@
 .board-home .bh-greeting h1 { position: relative; padding: 14px 16px; border-radius: 22px; background: #e9dfd3; font: 400 18px/1.3 var(--font-body); }
 .bh-greeting h1::before { content: ''; position: absolute; top: 50%; left: -10px; border-width: 9px 12px 9px 0; border-style: solid; border-color: transparent #e9dfd3 transparent transparent; }
 .bh-activity-link { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; gap: 12px; padding: 8px; border-radius: 14px; background: #c5afe1; box-shadow: 0 3px 7px #392a4924; }
+.board-home .bh-review-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px; padding: 4px 12px; border: 1px solid #ded4c8; border-radius: 10px; font-size: 14px; }
 .bh-fool { display: grid; place-items: center; min-height: 80px; padding: 4px; border-radius: 10px; background: #49344e; }
 .board-home .bh-fool .lp-card-image { width: 100%; aspect-ratio: auto; min-height: 76px; margin: 0; }
 .board-home .bh-fool img { display: block; width: auto; height: 76px; max-width: 100%; object-fit: contain; }

@@ -49,6 +49,7 @@
 .study-shell .lesson-feedback ul { padding-left: 20px; }
 .study-shell .lesson-feedback li + li { margin-top: 16px; }
 .study-shell .lesson-actions { gap: 8px; margin-top: 20px; }
+.study-shell .lesson-surface .review-final-actions > button { background: var(--lp-gold); border-color: #997541; font-weight: 600; }
 .study-shell .lesson-surface .lesson-restart { background: transparent; border-color: var(--lp-border); font-weight: 400; }
 .study-shell .lesson-restart-dialog { width: min(90vw, 420px); padding: 16px; border: 1px solid var(--lp-border); border-radius: var(--content-radius); background: var(--lp-ivory); color: var(--lp-plum); }
 .study-shell .lesson-restart-dialog::backdrop { background: #20152fcc; }

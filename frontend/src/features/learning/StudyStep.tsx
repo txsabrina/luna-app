@@ -2,13 +2,8 @@ import { useState } from 'react';
 import { CardViewer } from '../../components/CardViewer/CardViewer';
 import type { Study } from './contracts';
 
-/** Unassessed study: revealing, rotating or opening support is always optional. */
-export function StudyStep({ step, active, onNext, continueLabel }: {
-  step: Study; active: boolean; onNext: () => void; continueLabel?: string;
-}) {
-  const [revealed, setRevealed] = useState(false);
-  const [inverted, setInverted] = useState(false);
-  return <div className="lesson-reading">
+export function StudyReading({ step }: { step: Study }) {
+  return <>
     {step.paragraphs.map((text, index) => <p className="study-text" key={index}>{text}</p>)}
     {step.blocks.map(block => block.collapsible ? <details className="study-support" key={block.label}>
       <summary>{block.label}</summary>
@@ -17,6 +12,17 @@ export function StudyStep({ step, active, onNext, continueLabel }: {
       <h3>{block.label}</h3>
       {block.paragraphs.map((text, index) => <p className="study-text" key={index}>{text}</p>)}
     </section>)}
+  </>;
+}
+
+/** Unassessed study: revealing, rotating or opening support is always optional. */
+export function StudyStep({ step, active, onNext, continueLabel }: {
+  step: Study; active: boolean; onNext: () => void; continueLabel?: string;
+}) {
+  const [revealed, setRevealed] = useState(false);
+  const [inverted, setInverted] = useState(false);
+  return <div className="lesson-reading">
+    <StudyReading step={step} />
     {step.cardMode === 'reveal' && !revealed && <button type="button" onClick={() => setRevealed(true)}>Revelar a carta</button>}
     {active && step.cardMode !== 'none' && (step.cardMode !== 'reveal' || revealed)
       && <CardViewer cardId="major-00-fool" alt={step.imageAlt!} inverted={inverted} />}

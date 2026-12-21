@@ -9,7 +9,7 @@ import './learning.css';
 type State = { kind: 'loading' } | { kind: 'error'; message: string }
   | { kind: 'lesson'; lesson: Lesson } | { kind: 'navigation'; navigation: Navigation };
 
-export function LearningPage({ path }: { path: string }) {
+export function LearningPage({ path, onReview }: { path: string; onReview?: (lesson: Lesson) => void }) {
   const [state, setState] = useState<State>({ kind: 'loading' });
   const [retry, setRetry] = useState(0);
   const [, section, id] = path.split('/');
@@ -70,7 +70,7 @@ export function LearningPage({ path }: { path: string }) {
           <p>{remotePreview.description}</p>
         </li>)}</ul>
       </article>}
-      {state.kind === 'lesson' && <LessonPlayer key={`${state.lesson.id}-${state.lesson.contentVersion}`} lesson={state.lesson} />}
+      {state.kind === 'lesson' && <LessonPlayer key={`${state.lesson.id}-${state.lesson.contentVersion}`} lesson={state.lesson} onReview={onReview} />}
     </>}
   </section>;
 }

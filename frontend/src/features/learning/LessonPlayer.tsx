@@ -26,7 +26,7 @@ function ObservationStep({ step, onNext, active }: { step: Observation; onNext: 
   </>;
 }
 
-export function LessonPlayer({ lesson }: { lesson: Lesson }) {
+export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: (lesson: Lesson) => void }) {
   const firstStepId = lesson.steps[0].id;
   const [initialProgress] = useState(readStudyProgress);
   const [progress, setProgress] = useState(() => {
@@ -153,6 +153,7 @@ export function LessonPlayer({ lesson }: { lesson: Lesson }) {
       <div className="lesson-actions">
         <button type="button" onClick={() => navigate(lesson.steps.at(-1)!.id)}>Voltar à ficha</button>
         <button type="button" onClick={() => navigate(firstStepId)}>Revisitar a aula</button>
+        {progress.ending === 'completed' && onReview && <button type="button" onClick={() => onReview(lesson)}>Revisar O Louco</button>}
         <a href="/modules/major-arcana">Voltar ao módulo</a>
       </div>
     </section> : <>

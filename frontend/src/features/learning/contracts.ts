@@ -93,6 +93,8 @@ function isStep(value: unknown): value is Step {
   }
 }
 export const foolLessonId = 'fool-first-step';
+export const foolLessonPath = `/lessons/${foolLessonId}`;
+export const foolReviewPath = `${foolLessonPath}/review`;
 export const foolContentVersion = 4;
 export const foolStepCount = 20;
 

@@ -1,6 +1,9 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 import { LearningPage } from './features/learning/LearningPage';
+import { FoolReview } from './features/learning/FoolReview';
+import { foolLessonPath, foolReviewPath } from './features/learning/contracts';
+import type { Lesson } from './features/learning/contracts';
 import { PreviewPage, type PreviewPath } from './features/preview/PreviewPage';
 
 import { ContentShell } from './components/ContentShell/ContentShell';
@@ -57,7 +60,17 @@ export default function App() {
   const [attempt, setAttempt] = useState(0);
   const [quiet, setQuiet] = useState(false);
   const [portraitAvailable, setPortraitAvailable] = useState(true);
-  const path = window.location.pathname.replace(/\/$/, '') || '/';
+  const [path, setPath] = useState(() => window.location.pathname.replace(/\/$/, '') || '/');
+  const [reviewLesson, setReviewLesson] = useState<Lesson>();
+  useEffect(() => {
+    function updatePath() {
+      const current = window.location.pathname.replace(/\/$/, '') || '/';
+      if (current !== foolReviewPath) setReviewLesson(undefined);
+      setPath(current);
+    }
+    window.addEventListener('popstate', updatePath);
+    return () => window.removeEventListener('popstate', updatePath);
+  }, []);
   const showCatalog = path === '/';
 
   useEffect(() => {
@@ -107,14 +120,24 @@ export default function App() {
     return <PreviewPage path={path as PreviewPath} />;
   }
 
-  if (path === '/lessons/fool-first-step') {
-    return <ContentShell study><div className={quiet ? 'quiet' : ''}>
-      <LearningPage path={path} />
-      <details className="study-preferences"><summary>Preferências da aula</summary>
-        <label className="content-motion"><input type="checkbox" checked={quiet} onChange={event => setQuiet(event.target.checked)} />
-          <span>Modo tranquilo: sem animações<small>{quiet ? 'Ativado nesta sessão' : 'Desativado · respeita a preferência do dispositivo'}</small></span>
-        </label>
-      </details>
+  if (path === foolLessonPath || path === foolReviewPath) {
+    const reviewing = path === foolReviewPath;
+    function openReview(lesson: Lesson) {
+      window.history.pushState(null, '', foolReviewPath);
+      setReviewLesson(lesson);
+      setPath(foolReviewPath);
+    }
+    // Keep the player mounted for browser Back from the in-session review.
+    return <ContentShell study review={reviewing}><div className={quiet ? 'quiet' : ''}>
+      {(!reviewing || reviewLesson) && <div hidden={reviewing}>
+        <LearningPage path={foolLessonPath} onReview={openReview} />
+        <details className="study-preferences"><summary>Preferências da aula</summary>
+          <label className="content-motion"><input type="checkbox" checked={quiet} onChange={event => setQuiet(event.target.checked)} />
+            <span>Modo tranquilo: sem animações<small>{quiet ? 'Ativado nesta sessão' : 'Desativado · respeita a preferência do dispositivo'}</small></span>
+          </label>
+        </details>
+      </div>}
+      {reviewing && <FoolReview sessionLesson={reviewLesson} />}
     </div></ContentShell>;
   }
 

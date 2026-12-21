@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { request } from '../learning/api';
-import { foolContentVersion, foolStepCount, isLesson } from '../learning/contracts';
+import { foolContentVersion, foolReviewPath, foolStepCount, isLesson } from '../learning/contracts';
 import type { Lesson } from '../learning/contracts';
 import { readStudyProgress, resolveStudyProgress, watchStudyProgress } from '../learning/studyProgress';
 import { CatalogCardImage } from './CatalogCardImage';
@@ -82,6 +82,7 @@ export function BoardHome() {
               <span className="bh-badge">Aula disponível</span>
             </div>
           </a>
+          {completed && lesson && <a className="bh-review-link" href={foolReviewPath}>Revisar O Louco</a>}
           <p className="bh-api-note" id="home-api-note">{remotePreview.apiNotice}</p>
         </section>
 
