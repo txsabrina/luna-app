@@ -36,7 +36,11 @@ public class LessonContent {
             Map.entry("temperance-adjusting-the-mix", new Metadata(1, 15, "major-14-temperance")),
             Map.entry("devil-benefits-and-costs", new Metadata(1, 15, "major-15-devil")),
             Map.entry("tower-what-the-rupture-revealed", new Metadata(1, 15, "major-16-tower")),
-            Map.entry("star-caring-for-hope", new Metadata(1, 15, "major-17-star")));
+            Map.entry("star-caring-for-hope", new Metadata(1, 15, "major-17-star")),
+            Map.entry("moon-walking-through-uncertainty", new Metadata(1, 15, "major-18-moon")),
+            Map.entry("sun-sharing-clarity", new Metadata(1, 15, "major-19-sun")),
+            Map.entry("judgement-reconsidering-without-condemnation", new Metadata(1, 15, "major-20-judgement")),
+            Map.entry("world-closing-without-perfection", new Metadata(1, 15, "major-21-world")));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {

@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "judgement-reconsidering-without-condemnation",
+    "contentVersion": 1,
+    "title": "O Julgamento: rever sem condenar",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir reavaliação, condenação da pessoa e resposta escolhida.",
+      "Identificar o que mudou desde uma avaliação anterior.",
+      "Decidir o que revisar e o que preservar, sem inverter o veredito por reflexo.",
+      "Ler um chamado como possibilidade de resposta, não como ordem ou sentença."
+    ],
+    "steps": [
+      {
+        "id": "01-a-primeira-avaliacao-nao-precisa-ser-a-ultima",
+        "title": "A primeira avaliação não precisa ser a última",
+        "type": "study",
+        "paragraphs": [
+          "O Julgamento pode ajudar a pensar no que acontece quando algo é ouvido de novo ou visto junto de informação que antes faltava. Reavaliar não é apagar o que aconteceu. É perguntar se a avaliação antiga ainda serve para o que temos diante de nós.",
+          "Imagine um texto que parecia ruim como conclusão, mas funcionava como abertura. Mudou o texto, mudou sua função ou mudou aquilo que você percebeu nele?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode mudar de ideia sobre um rascunho sem convocar um tribunal para julgar a pessoa que o escreveu. Mesmo se for você."
+        }
+      },
+      {
+        "id": "02-quem-reage-a-que",
+        "title": "Quem reage a quê?",
+        "type": "study",
+        "paragraphs": [
+          "Procure direções de gesto, olhar ou postura. Descreva uma relação entre duas figuras ou, se não estiverem claras, entre a parte superior e o primeiro plano da imagem."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘As figuras levantam os braços’ descreve um gesto, se ele estiver visível. ‘Elas obedecem porque se sentem culpadas’ acrescenta motivo e sentimento que o gesto não explica."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-20-judgement",
+        "imageAlt": "O Julgamento, baralho autoral do Luna. Uma figura alada toca uma trombeta acima de pessoas que erguem os braços."
+      },
+      {
+        "id": "03-rever-condenar-ou-responder",
+        "title": "Rever, condenar ou responder?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo volta a ler a primeira versão de uma cena. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "ao-perceber-para-que-serve-o-primeiro-paragrafo-mudei-minha-avaliacao-da-abertura",
+            "label": "Ao perceber para que serve o primeiro parágrafo, mudei minha avaliação da abertura."
+          },
+          {
+            "id": "a-primeira-versao-falhou-isso-prova-que-a-autora-nao-serve-para-escrever",
+            "label": "A primeira versão falhou; isso prova que a autora não serve para escrever."
+          },
+          {
+            "id": "com-o-novo-entendimento-decidi-testar-a-abertura-numa-leitura-em-voz-alta",
+            "label": "Com o novo entendimento, decidi testar a abertura numa leitura em voz alta."
+          }
+        ],
+        "categories": [
+          {
+            "id": "reavaliacao",
+            "label": "Reavaliação"
+          },
+          {
+            "id": "condenacao-da-pessoa",
+            "label": "Condenação da pessoa"
+          },
+          {
+            "id": "resposta-escolhida",
+            "label": "Resposta escolhida"
+          }
+        ]
+      },
+      {
+        "id": "04-justica-e-julgamento-o-que-esta-em-exame",
+        "title": "Justiça e Julgamento: o que está em exame?",
+        "type": "study",
+        "paragraphs": [
+          "A primeira versão de uma cena era longa demais para uma leitura de cinco minutos. Depois ela foi revisada e passou a caber no tempo."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Justiça",
+            "paragraphs": [
+              "A versão foi medida pelo mesmo critério aplicado às outras? Qual versão está sendo considerada?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Julgamento",
+            "paragraphs": [
+              "Que avaliação da cena já não vale depois da revisão? O que fazemos agora com a versão que pode ser lida?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "As duas leituras podem levar a reconsiderar uma decisão. Aqui, uma enfatiza como o critério foi aplicado; a outra, o que muda quando voltamos a examinar o trabalho."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-trombeta-chama-a-atencao-nao-escolhe-a-resposta",
+        "title": "A trombeta chama a atenção, não escolhe a resposta",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica Waite–Smith, uma figura alada toca uma trombeta. O motivo visual remete ao Juízo Final cristão. Nesta aula, usamos a cena para pensar em chamado e resposta, não para emitir sentença moral ou religiosa sobre ninguém.",
+          "Na carta do Luna, encontre um elemento que conduza sua atenção a outro ou escolha o detalhe que mais se destaca. Imagine receber um convite inesperado: que diferença há entre prestar atenção ao convite e estar obrigada a aceitá-lo?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-20-judgement",
+        "imageAlt": "O Julgamento, baralho autoral do Luna. Uma figura alada toca uma trombeta acima de pessoas que erguem os braços."
+      },
+      {
+        "id": "06-um-gesto-de-resposta-nao-revela-toda-a-escolha",
+        "title": "Um gesto de resposta não revela toda a escolha",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, figuras se erguem de formas que lembram túmulos. O motivo pertence à iconografia da cena; não é previsão de morte, ressurreição literal ou prova de merecimento.",
+          "Duas pessoas ouvem a mesma proposta. Uma pede tempo para pensar. A outra pede mais detalhes antes de decidir.",
+          "As duas prestaram atenção. Precisam dar a mesma resposta?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Não. Voltar-se para algo não obriga a assumir o mesmo compromisso. As duas respostas podem reconhecer o convite e respeitar condições diferentes de escolha."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-que-a-primeira-avaliacao-deixou-de-fora",
+        "title": "O que a primeira avaliação deixou de fora?",
+        "type": "study",
+        "paragraphs": [
+          "Você saiu de uma oficina achando que ninguém conseguiu praticar. Depois, viu os trabalhos de pessoas que seguiram as instruções sem pedir ajuda.",
+          "Diga o que precisa mudar na avaliação. Diga também o que os novos trabalhos não apagam."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reavaliação",
+            "paragraphs": [
+              "Já não posso dizer que ninguém conseguiu. Alguns trabalhos mostram que a instrução foi utilizável. Isso não apaga a dúvida de quem travou. A nova avaliação precisa comportar os dois fatos."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-rever-a-avaliacao-sem-inverter-o-veredito",
+        "title": "Rever a avaliação sem inverter o veredito",
+        "paragraphs": [
+          "Você descartou um esboço porque ele não resolvia o final de uma história. Uma leitora mostra que, usado como começo, ele apresenta bem o conflito. A história ainda não tem final."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta incorpora o que a leitora mostrou?",
+        "options": [
+          {
+            "id": "manter-o-descarte-a-historia-ainda-nao-esta-inteira",
+            "label": "Manter o descarte: a história ainda não está inteira."
+          },
+          {
+            "id": "aprovar-o-esboco-como-historia-pronta-ja-que-o-conflito-aparece",
+            "label": "Aprovar o esboço como história pronta, já que o conflito aparece."
+          },
+          {
+            "id": "reavaliar-o-esboco-como-abertura-e-testar-se-ele-cumpre-essa-funcao-sem-trata-lo-como-historia-terminada",
+            "label": "Reavaliar o esboço como abertura e testar se ele cumpre essa função, sem tratá-lo como história terminada."
+          }
+        ]
+      },
+      {
+        "id": "09-recuperar-uma-parte-nao-reabre-tudo",
+        "title": "Recuperar uma parte não reabre tudo",
+        "type": "study",
+        "paragraphs": [
+          "Um projeto coletivo foi encerrado. Ao rever o acervo, o grupo descobre que uma cena descartada funcionaria como uma leitura independente.",
+          "Diga que parte vale considerar de novo e qual decisão antiga não precisa ser desfeita por causa disso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "Posso reavaliar a cena para um formato curto, verificando com as autoras se querem usá-la. Isso não reabre automaticamente o projeto inteiro nem restaura a divisão antiga de tarefas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-chamado-ainda-admite-nao",
+        "title": "Um chamado ainda admite “não”",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Convite que posso considerar",
+            "paragraphs": [
+              "‘Me convidaram para ensinar a técnica. Quero saber o que esperam e se consigo assumir esse formato.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Missão que não posso recusar",
+            "paragraphs": [
+              "‘Se recebi o convite, tenho de aceitar; era para ser.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual fala permite examinar o que a situação pede sem transformar o convite em ordem?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma resposta pode ser aceitar, negociar, adiar ou recusar. A carta não decide no lugar de quem recebeu o convite."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-antes-eu-avaliava-agora-eu-vi",
+        "title": "Antes eu avaliava; agora eu vi",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma cena fictícia que passou por revisão. Complete: ‘Antes eu avaliava… Agora observei… Por isso mudo… Ainda mantenho…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Antes eu avaliava a cena como difícil de acompanhar. Agora, com a fala de abertura, sei por que a personagem entrou. Mudo a avaliação sobre a entrada. Mantenho a observação de que o final ainda precisa de uma ligação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-tirar-o-veredito-da-identidade",
+        "title": "Tirar o veredito da identidade",
+        "type": "study",
+        "paragraphs": [
+          "Esta é sua chance de provar que você não é incapaz.",
+          "Uma participante refez uma apresentação. Na primeira vez, o exemplo veio antes de a turma entender a ideia principal.",
+          "Reescreva para avaliar o que mudou na apresentação, sem transformar o novo resultado em julgamento da pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "Podemos avaliar esta versão pelo que a primeira não conseguiu mostrar: a ligação entre a ideia e o exemplo. Depois da abertura, pergunte à turma o que ela espera que o exemplo demonstre."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-sinal-e-uma-resposta-possivel",
+        "title": "Lembre o sinal e uma resposta possível",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica do chamado e uma das figuras que reagem. Pense numa coisa que a imagem mostra e em outra que não pode confirmar sobre a escolha delas."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o gesto, a direção ou a relação que aparece nesta arte. Um sinal chama atenção; uma postura sugere reação. Nenhuma das duas informa sozinha se a resposta foi aceita ou escolhida."
+        ],
+        "cardId": "major-20-judgement",
+        "imageAlt": "O Julgamento, baralho autoral do Luna. Uma figura alada toca uma trombeta acima de pessoas que erguem os braços."
+      },
+      {
+        "id": "14-rever-preservar-responder",
+        "title": "Rever, preservar, responder",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo deixou de usar um exercício porque achou que era confuso. Depois, uma participante demonstrou o primeiro passo antes da explicação, e algumas pessoas conseguiram começar. A segunda parte ainda não foi testada.",
+          "Escolha uma pista visual e complete: ‘Antes avaliamos… Agora sabemos… Vamos rever… Ainda preservamos… A resposta proporcional é…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reavaliação possível",
+            "paragraphs": [
+              "A trombeta clássica me lembra de voltar a prestar atenção. Achávamos o exercício inteiro inviável. Agora vimos que a abertura funciona com demonstração. Revemos o descarte da primeira parte e mantemos a dúvida sobre a segunda. A resposta é testar uma rodada curta, não anunciar que todo o exercício está resolvido."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-20-judgement",
+        "imageAlt": "O Julgamento, baralho autoral do Luna. Uma figura alada toca uma trombeta acima de pessoas que erguem os braços."
+      },
+      {
+        "id": "15-ficha-do-julgamento",
+        "title": "Ficha do Julgamento",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reexaminar uma avaliação e escolher como responder ao que mudou."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Rever com responsabilidade sem transformar um resultado em sentença sobre a pessoa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Trombeta e figura alada: sinal ou chamado. Figuras que se erguem: uma resposta em cena, não uma escolha que podemos presumir."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que não tínhamos visto? Qual avaliação muda? O que ainda vale? Que resposta cabe agora?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta revela sua missão obrigatória” e “Este resultado prova quem você é.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Olhar de novo não exige condenar quem olhou da primeira vez."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-a-primeira-avaliacao-nao-precisa-ser-a-ultima",
+          "02-quem-reage-a-que",
+          "03-rever-condenar-ou-responder",
+          "04-justica-e-julgamento-o-que-esta-em-exame"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-trombeta-chama-a-atencao-nao-escolhe-a-resposta",
+          "06-um-gesto-de-resposta-nao-revela-toda-a-escolha",
+          "07-o-que-a-primeira-avaliacao-deixou-de-fora",
+          "08-rever-a-avaliacao-sem-inverter-o-veredito"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-recuperar-uma-parte-nao-reabre-tudo",
+          "10-um-chamado-ainda-admite-nao",
+          "11-antes-eu-avaliava-agora-eu-vi",
+          "12-tirar-o-veredito-da-identidade"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-sinal-e-uma-resposta-possivel",
+          "14-rever-preservar-responder",
+          "15-ficha-do-julgamento"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou rever uma avaliação sem apagar o que aconteceu nem condenar a pessoa avaliada.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-rever-condenar-ou-responder": {
+      "items": {
+        "ao-perceber-para-que-serve-o-primeiro-paragrafo-mudei-minha-avaliacao-da-abertura": {
+          "expectedCategoryId": "reavaliacao",
+          "feedback": {
+            "reavaliacao": "A frase atualiza uma leitura da obra. Não precisa descrever uma ação posterior.",
+            "condenacao-da-pessoa": "A frase atualiza uma leitura da obra. Não precisa descrever uma ação posterior.",
+            "resposta-escolhida": "A frase atualiza uma leitura da obra. Não precisa descrever uma ação posterior."
+          }
+        },
+        "a-primeira-versao-falhou-isso-prova-que-a-autora-nao-serve-para-escrever": {
+          "expectedCategoryId": "condenacao-da-pessoa",
+          "feedback": {
+            "reavaliacao": "O resultado de um trabalho foi transformado num veredito sobre quem o fez.",
+            "condenacao-da-pessoa": "O resultado de um trabalho foi transformado num veredito sobre quem o fez.",
+            "resposta-escolhida": "O resultado de um trabalho foi transformado num veredito sobre quem o fez."
+          }
+        },
+        "com-o-novo-entendimento-decidi-testar-a-abertura-numa-leitura-em-voz-alta": {
+          "expectedCategoryId": "resposta-escolhida",
+          "feedback": {
+            "reavaliacao": "A frase apresenta o que a pessoa decidiu fazer diante da nova leitura.",
+            "condenacao-da-pessoa": "A frase apresenta o que a pessoa decidiu fazer diante da nova leitura.",
+            "resposta-escolhida": "A frase apresenta o que a pessoa decidiu fazer diante da nova leitura."
+          }
+        }
+      }
+    },
+    "08-rever-a-avaliacao-sem-inverter-o-veredito": {
+      "expectedOptionId": "reavaliar-o-esboco-como-abertura-e-testar-se-ele-cumpre-essa-funcao-sem-trata-lo-como-historia-terminada",
+      "feedback": {
+        "manter-o-descarte-a-historia-ainda-nao-esta-inteira": "Você preserva uma avaliação de obra completa sem examinar a informação nova sobre a abertura.",
+        "aprovar-o-esboco-como-historia-pronta-ja-que-o-conflito-aparece": "O começo funcionar não prova que o texto inteiro esteja pronto. Isso troca um veredito total por outro.",
+        "reavaliar-o-esboco-como-abertura-e-testar-se-ele-cumpre-essa-funcao-sem-trata-lo-como-historia-terminada": "Você diz o que mudou na avaliação e preserva o que continua incompleto."
+      }
+    }
+  }
+}

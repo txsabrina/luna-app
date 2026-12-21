@@ -1,0 +1,487 @@
+{
+  "lesson": {
+    "id": "sun-sharing-clarity",
+    "contentVersion": 1,
+    "title": "O Sol: clareza que pode ser compartilhada",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir clareza de certeza total e de otimismo obrigatório.",
+      "Usar a imagem para pensar o que ficou visível e para quem.",
+      "Transformar uma explicação vaga em uma demonstração que alguém possa usar.",
+      "Reconhecer compreensão sem confundi-la com aprovação ou entusiasmo."
+    ],
+    "steps": [
+      {
+        "id": "01-quando-finalmente-da-para-mostrar",
+        "title": "Quando finalmente dá para mostrar",
+        "type": "study",
+        "paragraphs": [
+          "O Sol pode falar da alegria de ver algo ficar claro e conseguir compartilhá-lo. Clareza não é retirar toda dúvida. É tornar uma parte reconhecível o bastante para que outra pessoa possa acompanhá-la, experimentá-la ou perguntar por ela.",
+          "Pense numa explicação que ficou melhor depois de um exemplo. O que o exemplo tornou visível que a explicação anterior não mostrava?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se você consegue apontar onde a ideia apareceu, já temos mais do que ‘agora ficou ótimo’."
+        }
+      },
+      {
+        "id": "02-a-luz-faz-aparecer-nao-faz-concordar",
+        "title": "A luz faz aparecer; não faz concordar",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma região iluminada e algo que ganha destaque. Se o contraste de luz não chamar sua atenção, use tamanho ou posição. Diga o que a composição torna fácil localizar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘Meu olhar chega primeiro à figura no centro’ descreve sua experiência com a composição. ‘Todo mundo vai gostar da figura’ não é uma consequência da visibilidade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-19-sun",
+        "imageAlt": "O Sol, baralho autoral do Luna. Uma criança com uma bandeira vermelha monta um cavalo branco sob o sol, diante de girassóis."
+      },
+      {
+        "id": "03-clareza-relato-ou-promessa",
+        "title": "Clareza, relato ou promessa?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma oficina terminou. Classifique o que cada frase faz ao contar como ela correu.",
+        "items": [
+          {
+            "id": "depois-do-exemplo-a-turma-conseguiu-separar-os-materiais-necessarios-para-o-primeiro-gesto",
+            "label": "Depois do exemplo, a turma conseguiu separar os materiais necessários para o primeiro gesto."
+          },
+          {
+            "id": "eu-gostei-de-ver-o-exercicio-funcionar",
+            "label": "Eu gostei de ver o exercício funcionar."
+          },
+          {
+            "id": "nao-vamos-mencionar-duvidas-porque-hoje-foi-um-dia-bom",
+            "label": "Não vamos mencionar dúvidas porque hoje foi um dia bom."
+          },
+          {
+            "id": "com-esse-exemplo-qualquer-turma-vai-entender-de-primeira",
+            "label": "Com esse exemplo, qualquer turma vai entender de primeira."
+          }
+        ],
+        "categories": [
+          {
+            "id": "clareza-verificavel",
+            "label": "Clareza verificável"
+          },
+          {
+            "id": "relato-pessoal",
+            "label": "Relato pessoal"
+          },
+          {
+            "id": "positividade-forcada",
+            "label": "Positividade forçada"
+          },
+          {
+            "id": "promessa-sem-apoio",
+            "label": "Promessa sem apoio"
+          }
+        ]
+      },
+      {
+        "id": "04-da-lua-ao-sol-sem-apagar-o-que-falta",
+        "title": "Da Lua ao Sol, sem apagar o que falta",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas liam de forma diferente uma instrução para dobrar papel. Você mostrou a dobra e elas conseguiram começar, mas ainda ficaram em dúvida sobre o lado que fica para fora."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Lua",
+            "paragraphs": [
+              "Em que trecho a instrução admitia mais de uma leitura? O que ainda não conseguimos distinguir?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Sol",
+            "paragraphs": [
+              "O que a demonstração tornou reconhecível? Como sabemos que as pessoas conseguiram começar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma parte pode ficar clara sem que toda a tarefa se resolva ao mesmo tempo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-sol-tambem-ilumina-o-erro",
+        "title": "O sol também ilumina o erro",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, o disco solar domina o alto da imagem. Uma leitura possível é a visibilidade que permite reconhecer o que antes passava despercebido. Nem sempre o que aparece é algo que gostaríamos de encontrar.",
+          "Escolha um detalhe que ficou mais fácil de perceber ao ampliar a carta do Luna. Depois imagine que uma boa iluminação revelou um erro numa montagem. Por que descobrir o erro pode ser um ganho de clareza, mesmo sem melhorar a montagem imediatamente?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-19-sun",
+        "imageAlt": "O Sol, baralho autoral do Luna. Uma criança com uma bandeira vermelha monta um cavalo branco sob o sol, diante de girassóis."
+      },
+      {
+        "id": "06-mostrar-um-gesto-sem-explicar-demais",
+        "title": "Mostrar um gesto sem explicar demais",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, uma criança aparece sobre um cavalo. A imagem pode evocar franqueza, espontaneidade ou o prazer de aparecer sem tanta preparação. Não é previsão de filhos nem prova de ingenuidade.",
+          "Você quer mostrar a alguém como fez um recorte na colagem. Pode demonstrar o gesto ou narrar toda a história do trabalho.",
+          "Se o objetivo é que a pessoa repita o recorte, o que vale mostrar primeiro?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Mostre onde o papel é segurado e em que direção você dobra. A história do trabalho pode interessar depois, mas não deve esconder o gesto de que a pessoa precisa agora."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-abertura-com-contorno",
+        "title": "Abertura com contorno",
+        "type": "study",
+        "paragraphs": [
+          "Girassóis e um muro fazem parte da composição clássica. Podemos usar a convivência entre abertura e contorno para pensar em compartilhar o necessário sem expor tudo.",
+          "Você quer ensinar como organizou uma leitura usando um caderno que também tem anotações pessoais.",
+          "Diga o que precisa tornar visível para ensinar o método e que parte do caderno pode continuar privada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Posso mostrar uma página de exemplo com três seções: pista, associação e pergunta. Não preciso mostrar as outras anotações para que o método possa ser repetido."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-tornaria-o-gesto-claro",
+        "title": "O que tornaria o gesto claro?",
+        "paragraphs": [
+          "Você ensina uma dobra nova. As pessoas conseguem repetir o nome da técnica, mas ainda não sabem como posicionar o papel."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta torna a explicação verificável?",
+        "options": [
+          {
+            "id": "mostrar-como-posicionar-o-papel-e-pedir-que-facam-a-primeira-dobra-deixando-espaco-para-duvida",
+            "label": "Mostrar como posicionar o papel e pedir que façam a primeira dobra, deixando espaço para dúvida."
+          },
+          {
+            "id": "nomear-a-tecnica-com-mais-precisao-e-perguntar-se-ficou-facil",
+            "label": "Nomear a técnica com mais precisão e perguntar se ficou fácil."
+          },
+          {
+            "id": "ensinar-tres-variacoes-da-dobra-para-que-cada-pessoa-escolha",
+            "label": "Ensinar três variações da dobra para que cada pessoa escolha."
+          }
+        ]
+      },
+      {
+        "id": "09-celebrar-sem-pedir-unanimidade",
+        "title": "Celebrar sem pedir unanimidade",
+        "type": "study",
+        "paragraphs": [
+          "No encontro de leitura, o exemplo ajudou as pessoas a começar. Uma participante ainda achou confusa a última instrução.",
+          "Nomeie o que funcionou e o que merece ajuste, sem tratar o comentário como negação de todo o encontro."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma síntese",
+            "paragraphs": [
+              "O exemplo ajudou a começar: as pessoas conseguiram separar pista de associação. A instrução final ainda precisa ficar mais clara. Podemos celebrar a primeira parte e trabalhar na segunda."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-trocar-um-adjetivo-por-algo-demonstravel",
+        "title": "Trocar um adjetivo por algo demonstrável",
+        "type": "study",
+        "paragraphs": [
+          "A explicação precisa ficar mais clara.",
+          "Escolha uma ação que outra pessoa deveria conseguir fazer depois de ouvir a explicação. Transforme o adjetivo ‘clara’ num critério que você pode conferir."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um critério",
+            "paragraphs": [
+              "Depois de ouvir o exemplo, a pessoa consegue indicar o que é observável na imagem e o que é associação. Posso pedir uma descrição e uma interpretação, sem dar as duas prontas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-compreender-nao-e-concordar",
+        "title": "Compreender não é concordar",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Entendi sua proposta",
+            "paragraphs": [
+              "‘Consigo explicar a ordem das atividades, mas prefiro começar por outra.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Gostei da ideia",
+            "paragraphs": [
+              "‘Parece interessante, mas ainda não sei o que faço primeiro.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual fala mostra melhor o que a pessoa entendeu? O que você precisa esclarecer em cada caso?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma explicação pode ser compreendida e contestada. Um elogio também pode chegar antes da compreensão."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-o-final-feliz-garantido",
+        "title": "Reformular o final feliz garantido",
+        "type": "study",
+        "paragraphs": [
+          "O Sol garante que o projeto vai terminar bem.",
+          "Uma pessoa conseguiu explicar seu projeto com um exemplo que antes não tinha. Ainda não sabe como o público vai recebê-lo.",
+          "Reescreva dizendo o que agora pode ser visto ou testado. Deixe em aberto o que a demonstração não controla."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "O Sol pode destacar que a ideia tomou uma forma que outras pessoas conseguem examinar. Você pode mostrar o exemplo e ouvir o que entenderam. O exemplo não garante aprovação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-a-luz-permite-ver",
+        "title": "Lembre o que a luz permite ver",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre um detalhe da cena clássica além do sol. Pense no que conseguiria descrever para alguém que não está vendo a imagem."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Escolha o detalhe que você lembrou, se ele aparecer, ou use outro. Experimente uma descrição que outra pessoa possa conferir. Se ainda depender de ‘bonito’, ‘positivo’ ou ‘óbvio’, acrescente posição, contraste ou um gesto visível."
+        ],
+        "cardId": "major-19-sun",
+        "imageAlt": "O Sol, baralho autoral do Luna. Uma criança com uma bandeira vermelha monta um cavalo branco sob o sol, diante de girassóis."
+      },
+      {
+        "id": "14-mostre-e-descubra-o-que-chegou",
+        "title": "Mostre e descubra o que chegou",
+        "type": "study",
+        "paragraphs": [
+          "Você quer ensinar alguém a distinguir descrição de interpretação numa carta. Sua instrução atual é: ‘É só olhar com atenção’.",
+          "Escolha uma pista visual e complete: ‘Vou mostrar… Depois a pessoa vai tentar… Vou reconhecer compreensão se… O que ainda não posso concluir é…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma demonstração possível",
+            "paragraphs": [
+              "A luz da cena clássica me lembra de colocar a diferença à vista. Mostro duas frases: ‘Há uma figura no centro’ e ‘O centro pode sugerir importância’. Peço que a pessoa faça o mesmo com outro detalhe. Reconheço a compreensão se ela distinguir posição e associação. Isso não diz se ela prefere a minha interpretação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-19-sun",
+        "imageAlt": "O Sol, baralho autoral do Luna. Uma criança com uma bandeira vermelha monta um cavalo branco sob o sol, diante de girassóis."
+      },
+      {
+        "id": "15-ficha-do-sol",
+        "title": "Ficha do Sol",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Tornar algo visível, compreensível e compartilhável."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Reconhecer alegria e clareza sem exigir positividade, concordância ou exposição total."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Disco solar: visibilidade. Criança e cavalo: franqueza, movimento ou espontaneidade como leituras possíveis. Girassóis e muro: abertura que convive com contorno."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que ficou claro? Para quem? Como posso mostrar? O que essa demonstração ainda não comprova?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "O Sol garante felicidade, sucesso ou aprovação."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma coisa que você consegue mostrar vale mais que um ‘todo mundo entendeu’ dito no escuro."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-quando-finalmente-da-para-mostrar",
+          "02-a-luz-faz-aparecer-nao-faz-concordar",
+          "03-clareza-relato-ou-promessa",
+          "04-da-lua-ao-sol-sem-apagar-o-que-falta"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-sol-tambem-ilumina-o-erro",
+          "06-mostrar-um-gesto-sem-explicar-demais",
+          "07-abertura-com-contorno",
+          "08-o-que-tornaria-o-gesto-claro"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-celebrar-sem-pedir-unanimidade",
+          "10-trocar-um-adjetivo-por-algo-demonstravel",
+          "11-compreender-nao-e-concordar",
+          "12-reformular-o-final-feliz-garantido"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-a-luz-permite-ver",
+          "14-mostre-e-descubra-o-que-chegou",
+          "15-ficha-do-sol"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou tornar uma ideia visível e conferir o que outra pessoa conseguiu fazer com ela.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-clareza-relato-ou-promessa": {
+      "items": {
+        "depois-do-exemplo-a-turma-conseguiu-separar-os-materiais-necessarios-para-o-primeiro-gesto": {
+          "expectedCategoryId": "clareza-verificavel",
+          "feedback": {
+            "clareza-verificavel": "Há uma ação que mostra o que as pessoas conseguiram usar da explicação.",
+            "relato-pessoal": "Há uma ação que mostra o que as pessoas conseguiram usar da explicação.",
+            "positividade-forcada": "Há uma ação que mostra o que as pessoas conseguiram usar da explicação.",
+            "promessa-sem-apoio": "Há uma ação que mostra o que as pessoas conseguiram usar da explicação."
+          }
+        },
+        "eu-gostei-de-ver-o-exercicio-funcionar": {
+          "expectedCategoryId": "relato-pessoal",
+          "feedback": {
+            "clareza-verificavel": "A alegria é válida como experiência de quem fala, sem representar o grupo inteiro.",
+            "relato-pessoal": "A alegria é válida como experiência de quem fala, sem representar o grupo inteiro.",
+            "positividade-forcada": "A alegria é válida como experiência de quem fala, sem representar o grupo inteiro.",
+            "promessa-sem-apoio": "A alegria é válida como experiência de quem fala, sem representar o grupo inteiro."
+          }
+        },
+        "nao-vamos-mencionar-duvidas-porque-hoje-foi-um-dia-bom": {
+          "expectedCategoryId": "positividade-forcada",
+          "feedback": {
+            "clareza-verificavel": "A frase usa um resultado positivo para tirar espaço de informações relevantes.",
+            "relato-pessoal": "A frase usa um resultado positivo para tirar espaço de informações relevantes.",
+            "positividade-forcada": "A frase usa um resultado positivo para tirar espaço de informações relevantes.",
+            "promessa-sem-apoio": "A frase usa um resultado positivo para tirar espaço de informações relevantes."
+          }
+        },
+        "com-esse-exemplo-qualquer-turma-vai-entender-de-primeira": {
+          "expectedCategoryId": "promessa-sem-apoio",
+          "feedback": {
+            "clareza-verificavel": "Uma experiência bem-sucedida não garante o que acontecerá em todo outro grupo.",
+            "relato-pessoal": "Uma experiência bem-sucedida não garante o que acontecerá em todo outro grupo.",
+            "positividade-forcada": "Uma experiência bem-sucedida não garante o que acontecerá em todo outro grupo.",
+            "promessa-sem-apoio": "Uma experiência bem-sucedida não garante o que acontecerá em todo outro grupo."
+          }
+        }
+      }
+    },
+    "08-o-que-tornaria-o-gesto-claro": {
+      "expectedOptionId": "mostrar-como-posicionar-o-papel-e-pedir-que-facam-a-primeira-dobra-deixando-espaco-para-duvida",
+      "feedback": {
+        "mostrar-como-posicionar-o-papel-e-pedir-que-facam-a-primeira-dobra-deixando-espaco-para-duvida": "O gesto pode ser visto e tentado. A tentativa mostra se a informação chegou antes de passar ao próximo passo.",
+        "nomear-a-tecnica-com-mais-precisao-e-perguntar-se-ficou-facil": "O nome pode ser útil, mas ouvir ‘ficou fácil’ não mostra se as pessoas sabem como posicionar o papel.",
+        "ensinar-tres-variacoes-da-dobra-para-que-cada-pessoa-escolha": "As variações podem enriquecer a prática depois. Agora aumentam as opções sem esclarecer a primeira ação."
+      }
+    }
+  }
+}
