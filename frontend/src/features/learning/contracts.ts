@@ -111,6 +111,10 @@ const lessonCatalog = {
   'major-03-empress': { id: 'empress-conditions-for-growth', version: 1, steps: 15 },
   'major-04-emperor': { id: 'emperor-purpose-of-structure', version: 1, steps: 15 },
   'major-05-hierophant': { id: 'hierophant-learning-from-tradition', version: 1, steps: 15 },
+  'major-06-lovers': { id: 'lovers-choosing-what-matters', version: 1, steps: 15 },
+  'major-07-chariot': { id: 'chariot-keeping-direction', version: 1, steps: 15 },
+  'major-08-strength': { id: 'strength-measured-firmness', version: 1, steps: 15 },
+  'major-09-hermit': { id: 'hermit-light-for-the-next-step', version: 1, steps: 15 },
 };
 export type StudyCardId = keyof typeof lessonCatalog;
 const studyCards = Object.keys(lessonCatalog) as StudyCardId[];

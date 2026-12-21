@@ -24,7 +24,11 @@ public class LessonContent {
             "high-priestess-before-the-silence", new Metadata(1, 15, "major-02-high-priestess"),
             "empress-conditions-for-growth", new Metadata(1, 15, "major-03-empress"),
             "emperor-purpose-of-structure", new Metadata(1, 15, "major-04-emperor"),
-            "hierophant-learning-from-tradition", new Metadata(1, 15, "major-05-hierophant"));
+            "hierophant-learning-from-tradition", new Metadata(1, 15, "major-05-hierophant"),
+            "lovers-choosing-what-matters", new Metadata(1, 15, "major-06-lovers"),
+            "chariot-keeping-direction", new Metadata(1, 15, "major-07-chariot"),
+            "strength-measured-firmness", new Metadata(1, 15, "major-08-strength"),
+            "hermit-light-for-the-next-step", new Metadata(1, 15, "major-09-hermit"));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {

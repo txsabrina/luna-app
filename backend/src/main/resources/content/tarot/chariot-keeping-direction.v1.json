@@ -1,0 +1,471 @@
+{
+  "lesson": {
+    "id": "chariot-keeping-direction",
+    "contentVersion": 1,
+    "title": "O Carro: manter direção sem forçar o caminho",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir direção, velocidade e volume de trabalho.",
+      "Ler forças divergentes sem eleger automaticamente uma como inimiga.",
+      "Coordenar um percurso sem confundir condução com controle total.",
+      "Definir um sinal observável para corrigir a rota."
+    ],
+    "steps": [
+      {
+        "id": "01-andar-depressa-nao-define-o-rumo",
+        "title": "Andar depressa não define o rumo",
+        "type": "study",
+        "paragraphs": [
+          "O Carro pode ajudar a distinguir movimento de avanço. Reescrever dez frases é movimento. Se a tarefa é tornar claro o conflito da cena, avançar é fazer o leitor perceber esse conflito. Uma direção muda o que passa a contar como progresso.",
+          "Pense numa tarefa em que fazer mais coisas não significa ficar mais perto do objetivo."
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Antes de acelerar, vale descobrir se a gente escolheu a estrada."
+        }
+      },
+      {
+        "id": "02-um-carro-pode-estar-parado",
+        "title": "Um carro pode estar parado",
+        "type": "study",
+        "paragraphs": [
+          "Procure uma pista de orientação: algo que aponte, esteja voltado para um lado ou ocupe a frente da cena. Se não houver veículo visível, escolha outra relação entre frente e fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver a diferença",
+            "paragraphs": [
+              "‘As figuras estão à frente do veículo’ descreve uma posição. ‘O veículo corre’ é outra afirmação. Uma imagem pode comunicar direção ou prontidão sem mostrar deslocamento."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-07-chariot",
+        "imageAlt": "O Carro, baralho autoral do Luna. Figura de armadura sobre um carro, com duas esfinges à frente e uma cidade ao fundo."
+      },
+      {
+        "id": "03-rumo-impulso-ou-ajuste",
+        "title": "Rumo, impulso ou ajuste?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Classifique a função de cada frase no preparo de uma leitura pública.",
+        "items": [
+          {
+            "id": "quero-concluir-uma-historia-que-caiba-no-tempo-do-encontro",
+            "label": "Quero concluir uma história que caiba no tempo do encontro."
+          },
+          {
+            "id": "escrevi-varias-paginas-porque-tive-ideias-novas",
+            "label": "Escrevi várias páginas porque tive ideias novas."
+          },
+          {
+            "id": "reduzi-duas-cenas-para-que-o-final-pudesse-ser-lido-sem-pressa",
+            "label": "Reduzi duas cenas para que o final pudesse ser lido sem pressa."
+          }
+        ],
+        "categories": [
+          {
+            "id": "rumo",
+            "label": "Rumo"
+          },
+          {
+            "id": "impulso",
+            "label": "Impulso"
+          },
+          {
+            "id": "ajuste",
+            "label": "Ajuste"
+          }
+        ]
+      },
+      {
+        "id": "04-escolher-e-diferente-de-conduzir",
+        "title": "Escolher é diferente de conduzir",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas aceitaram preparar uma cena curta. Uma quer experimentar novas falas; a outra quer garantir tempo para ensaiar."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta dos Enamorados",
+            "paragraphs": [
+              "Que compromisso as duas aceitaram? O que gostariam de preservar nele?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta do Carro",
+            "paragraphs": [
+              "Como separar tempo de experimentar e tempo de ensaiar, mantendo a cena pronta para a apresentação?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A escolha definiu o que elas querem fazer juntas. A condução organiza o trabalho depois dessa escolha."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-duas-esfinges-duas-funcoes",
+        "title": "Duas esfinges, duas funções",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, uma esfinge escura e uma clara estão à frente do carro. O contraste pode evocar forças com exigências diferentes. Não é preciso classificá-las como bem e mal.",
+          "Escolha um par visível na arte do Luna. Se não houver um contraste claro, use dois elementos em posições diferentes. Associe o par a duas forças úteis, como rapidez e cuidado. O que cada uma oferece ao percurso? O que se perderia sem ela?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-07-chariot",
+        "imageAlt": "O Carro, baralho autoral do Luna. Figura de armadura sobre um carro, com duas esfinges à frente e uma cidade ao fundo."
+      },
+      {
+        "id": "06-conduzir-nao-exige-puxar-cada-passo",
+        "title": "Conduzir não exige puxar cada passo",
+        "type": "study",
+        "paragraphs": [
+          "Na composição clássica, não aparecem rédeas evidentes ligando a figura às esfinges. Isso não estabelece como elas seriam conduzidas. Como leitura, a ausência ajuda a perguntar se coordenação precisa sempre de controle direto.",
+          "Quem trabalha numa montagem sabe executar a tarefa, mas não sabe qual parte do conjunto é mais urgente.",
+          "O que ajuda mais: uma ordem para cada gesto ou um acordo sobre o que precisa estar pronto primeiro?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Quando a habilidade já existe e falta prioridade, explicitar a sequência ajuda mais do que controlar cada gesto. Em outro cenário, uma demonstração detalhada pode ser exatamente o que falta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-que-a-cidade-deixa-no-percurso",
+        "title": "O que a cidade deixa no percurso?",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, construções aparecem atrás do carro. Uma leitura possível é reconhecer um ponto de partida: avançar não elimina tudo o que veio antes.",
+          "Imagine que seu grupo mudou o formato de uma oficina. Escolha uma coisa que vale levar da experiência anterior e outra que não precisa acompanhar o novo percurso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Levo a instrução que ajudou as pessoas a começar. Deixo a montagem que ocupava metade do tempo. Não preciso manter o formato todo para aproveitar o que funcionou."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-velocidade-ou-direcao",
+        "title": "Velocidade ou direção?",
+        "paragraphs": [
+          "Um grupo quer apresentar uma cena clara. As falas estão sendo polidas rapidamente, mas quem lê ainda não identifica o conflito."
+        ],
+        "type": "single-choice",
+        "question": "Qual ajuste dá direção ao trabalho agora?",
+        "options": [
+          {
+            "id": "polir-apenas-as-falas-mais-curtas-para-produzir-mais-revisoes",
+            "label": "Polir apenas as falas mais curtas para produzir mais revisões."
+          },
+          {
+            "id": "dividir-igualmente-todas-as-falas-entre-as-pessoas",
+            "label": "Dividir igualmente todas as falas entre as pessoas."
+          },
+          {
+            "id": "definir-o-que-o-leitor-precisa-entender-sobre-o-conflito-e-revisar-primeiro-as-falas-que-mostram-isso",
+            "label": "Definir o que o leitor precisa entender sobre o conflito e revisar primeiro as falas que mostram isso."
+          }
+        ]
+      },
+      {
+        "id": "09-duas-forcas-podem-trabalhar-juntas",
+        "title": "Duas forças podem trabalhar juntas",
+        "type": "study",
+        "paragraphs": [
+          "Num ensaio, o grupo quer experimentar e também precisa terminar no horário.",
+          "Reserve um trecho para experimentar e defina um momento para decidir o que fica. Explique por que isso não é sacrificar uma força para obedecer à outra."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um arranjo",
+            "paragraphs": [
+              "Testamos duas entradas no início. Depois escolhemos uma e ensaiamos a sequência até o fim. A curiosidade produz opções; o prazo orienta quando parar de multiplicá-las."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-sinal-de-que-o-caminho-serve",
+        "title": "Um sinal de que o caminho serve",
+        "type": "study",
+        "paragraphs": [
+          "Você quer montar uma exposição que apresente o tema sem depender de uma explicação sua ao lado das obras.",
+          "Complete: ‘Estamos no rumo se uma pessoa conseguir…’. Escolha algo que ela possa fazer ou dizer, não só uma impressão sua."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um sinal",
+            "paragraphs": [
+              "‘Depois de ver as três primeiras obras, a pessoa consegue dizer que tema as aproxima.’ Se isso não aparecer, vale rever a ordem antes de acrescentar peças."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-persistir-no-objetivo-nao-no-trajeto",
+        "title": "Persistir no objetivo, não no trajeto",
+        "type": "study",
+        "paragraphs": [
+          "A cena foi ensaiada para um palco largo. No lugar da apresentação, os movimentos não cabem."
+        ],
+        "blocks": [
+          {
+            "label": "Insistir no percurso",
+            "paragraphs": [
+              "Repetir o deslocamento original, mesmo quando ele atrapalha a cena."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Preservar a direção",
+            "paragraphs": [
+              "Manter claro quem entra, quem reage e quando, usando um deslocamento menor ou outra posição."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Identifique o que não pode ser perdido e o que é apenas uma forma de chegar lá."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-diminuir-tambem-pode-ser-conduzir",
+        "title": "Diminuir também pode ser conduzir",
+        "paragraphs": [
+          "Durante uma oficina, parte do grupo não conseguiu iniciar o exercício. Você quer que todos experimentem a técnica, mas o cronograma previa passar para uma segunda atividade."
+        ],
+        "type": "single-choice",
+        "question": "Qual mudança mantém o objetivo da oficina?",
+        "options": [
+          {
+            "id": "manter-as-duas-atividades-no-tempo-previsto-e-voltar-as-duvidas-no-fim",
+            "label": "Manter as duas atividades no tempo previsto e voltar às dúvidas no fim."
+          },
+          {
+            "id": "demonstrar-o-primeiro-gesto-e-reduzir-a-segunda-atividade-para-dar-tempo-de-tentar",
+            "label": "Demonstrar o primeiro gesto e reduzir a segunda atividade para dar tempo de tentar."
+          },
+          {
+            "id": "trocar-o-exercicio-por-uma-conversa-sobre-o-material",
+            "label": "Trocar o exercício por uma conversa sobre o material."
+          }
+        ]
+      },
+      {
+        "id": "13-lembre-o-que-puxa-em-direcoes-diferentes",
+        "title": "Lembre o que puxa em direções diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Lembre o que aparece à frente do carro na versão clássica. Associe a dupla a duas exigências úteis de uma mesma tarefa."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a posição dos elementos nesta arte. Não procure nela os nomes que você inventou: ‘rapidez’ e ‘cuidado’, por exemplo, são associações. O que a imagem oferece é uma relação que ajuda a pensar como coordená-las."
+        ],
+        "cardId": "major-07-chariot",
+        "imageAlt": "O Carro, baralho autoral do Luna. Figura de armadura sobre um carro, com duas esfinges à frente e uma cidade ao fundo."
+      },
+      {
+        "id": "14-rumo-forcas-e-sinal-de-correcao",
+        "title": "Rumo, forças e sinal de correção",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo tem um encontro para finalizar uma leitura pública. Ainda quer explorar vozes diferentes para os personagens.",
+          "Use uma pista visual e complete: ‘O rumo é… As duas forças são… Para coordená-las, vamos… Se notarmos…, ajustaremos…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "As esfinges clássicas me lembram de duas forças no mesmo percurso: experimentar vozes e preparar uma leitura no tempo disponível. Testamos duas vozes no começo; depois lemos a cena inteira. Se a leitura ainda ultrapassar o tempo, reduzimos as falas secundárias antes de adicionar outra versão."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-07-chariot",
+        "imageAlt": "O Carro, baralho autoral do Luna. Figura de armadura sobre um carro, com duas esfinges à frente e uma cidade ao fundo."
+      },
+      {
+        "id": "15-ficha-do-carro",
+        "title": "Ficha do Carro",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Coordenar forças para avançar numa direção escolhida."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Manter o rumo sem usar pressa ou controle como único recurso."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Veículo e condutor: direção e coordenação. Esfinges contrastantes: forças que podem ter funções diferentes. Cidade ao fundo: um ponto de partida que ainda informa o percurso."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que conta como avanço? O que precisa ser coordenado? Que sinal pede uma mudança de rota?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "O Carro garante vitória; basta acelerar ou insistir."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma curva bem feita não é falta de determinação."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-andar-depressa-nao-define-o-rumo",
+          "02-um-carro-pode-estar-parado",
+          "03-rumo-impulso-ou-ajuste",
+          "04-escolher-e-diferente-de-conduzir"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-duas-esfinges-duas-funcoes",
+          "06-conduzir-nao-exige-puxar-cada-passo",
+          "07-o-que-a-cidade-deixa-no-percurso",
+          "08-velocidade-ou-direcao"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-duas-forcas-podem-trabalhar-juntas",
+          "10-um-sinal-de-que-o-caminho-serve",
+          "11-persistir-no-objetivo-nao-no-trajeto",
+          "12-diminuir-tambem-pode-ser-conduzir"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-puxa-em-direcoes-diferentes",
+          "14-rumo-forcas-e-sinal-de-correcao",
+          "15-ficha-do-carro"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou manter um rumo, coordenar forças diferentes e mudar o trajeto quando ele deixou de servir.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-rumo-impulso-ou-ajuste": {
+      "items": {
+        "quero-concluir-uma-historia-que-caiba-no-tempo-do-encontro": {
+          "expectedCategoryId": "rumo",
+          "feedback": {
+            "rumo": "Define aonde o trabalho precisa chegar.",
+            "impulso": "Define aonde o trabalho precisa chegar.",
+            "ajuste": "Define aonde o trabalho precisa chegar."
+          }
+        },
+        "escrevi-varias-paginas-porque-tive-ideias-novas": {
+          "expectedCategoryId": "impulso",
+          "feedback": {
+            "rumo": "Há energia para trabalhar, mas a quantidade de páginas não diz se a história já cabe no encontro.",
+            "impulso": "Há energia para trabalhar, mas a quantidade de páginas não diz se a história já cabe no encontro.",
+            "ajuste": "Há energia para trabalhar, mas a quantidade de páginas não diz se a história já cabe no encontro."
+          }
+        },
+        "reduzi-duas-cenas-para-que-o-final-pudesse-ser-lido-sem-pressa": {
+          "expectedCategoryId": "ajuste",
+          "feedback": {
+            "rumo": "Você mudou o modo de chegar e usou o objetivo para decidir o que preservar.",
+            "impulso": "Você mudou o modo de chegar e usou o objetivo para decidir o que preservar.",
+            "ajuste": "Você mudou o modo de chegar e usou o objetivo para decidir o que preservar."
+          }
+        }
+      }
+    },
+    "08-velocidade-ou-direcao": {
+      "expectedOptionId": "definir-o-que-o-leitor-precisa-entender-sobre-o-conflito-e-revisar-primeiro-as-falas-que-mostram-isso",
+      "feedback": {
+        "polir-apenas-as-falas-mais-curtas-para-produzir-mais-revisoes": "Pode aumentar a quantidade de texto revisado, mas ainda não define o que precisa ficar claro para o leitor.",
+        "dividir-igualmente-todas-as-falas-entre-as-pessoas": "Distribuir trabalho pode ser útil, mas a dificuldade descrita é de foco, não de divisão de tarefas.",
+        "definir-o-que-o-leitor-precisa-entender-sobre-o-conflito-e-revisar-primeiro-as-falas-que-mostram-isso": "O objetivo vira um critério para escolher onde trabalhar; o acabamento pode vir depois."
+      }
+    },
+    "12-diminuir-tambem-pode-ser-conduzir": {
+      "expectedOptionId": "demonstrar-o-primeiro-gesto-e-reduzir-a-segunda-atividade-para-dar-tempo-de-tentar",
+      "feedback": {
+        "manter-as-duas-atividades-no-tempo-previsto-e-voltar-as-duvidas-no-fim": "Preserva o cronograma, mas deixa gente sem a base de que precisa para experimentar.",
+        "demonstrar-o-primeiro-gesto-e-reduzir-a-segunda-atividade-para-dar-tempo-de-tentar": "Você diminui a velocidade de passagem e recupera as condições para chegar ao objetivo.",
+        "trocar-o-exercicio-por-uma-conversa-sobre-o-material": "Pode criar uma boa conversa, mas abandona a tentativa prática antes de testar um ajuste que a preserve."
+      }
+    }
+  }
+}
