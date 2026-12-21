@@ -6,10 +6,14 @@ import { LessonPlayer } from './LessonPlayer';
 import type { Lesson } from './contracts';
 import { readStudyProgress, resolveStudyProgress, writeStudyProgress } from './studyProgress';
 import lessonDocument from '../../../../backend/src/main/resources/content/tarot/fool-first-step.v1.json';
+import magicianDocument from '../../../../backend/src/main/resources/content/tarot/magician-intention-to-action.v1.json';
+import moonDocument from '../../../../backend/src/main/resources/content/tarot/moon-walking-through-uncertainty.v1.json';
 
 const lesson = lessonDocument.lesson as Lesson;
 const href = '/lessons/fool-first-step';
 const progressKey = `luna:study-progress:${lesson.id}`;
+const magician = magicianDocument.lesson as Lesson;
+const moon = moonDocument.lesson as Lesson;
 
 function clickButton(name: string) {
   fireEvent.click(screen.getByRole('button', { name }));
@@ -37,6 +41,8 @@ afterEach(() => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
   writeStudyProgress(null);
+  writeStudyProgress(null, magician.id);
+  writeStudyProgress(null, moon.id);
   localStorage.removeItem('unrelated-luna-data');
 });
 
@@ -180,4 +186,42 @@ it('preserva a posição e informa a falha quando o navegador impede a limpeza',
   expect(screen.getByText('Não foi possível apagar o progresso salvo neste navegador.')).toBeTruthy();
   expect(screen.getByText('Etapa 6 de 20 · Investigar')).toBeTruthy();
   expect(readStudyProgress()).toEqual(saved);
+});
+
+it('isola duas aulas, preserva a conclusão na revisita e cancela a avaliação ao reiniciar só uma delas', () => {
+  seedProgress(5);
+  const foolRecord = localStorage.getItem(progressKey);
+  const completed = { ...resolveStudyProgress(magician, null), ending: 'completed' as const,
+    traversed: magician.steps.map(step => step.id) };
+  writeStudyProgress(completed);
+  const revisit = render(<LessonPlayer lesson={magician} />);
+  expect(screen.getByText('Etapa 1 de 16 · Conhecer')).toBeTruthy();
+  clickButton('Olhar a carta');
+  expect(readStudyProgress(magician.id)).toMatchObject({ ending: 'completed', stepId: magician.steps[1].id });
+  const magicianRecord = readStudyProgress(magician.id);
+  revisit.unmount();
+
+  writeStudyProgress({ ...resolveStudyProgress(moon, null), stepId: moon.steps[7].id });
+  const fetch = vi.fn<(url: string, init: RequestInit) => Promise<Response>>(() => new Promise(() => {}));
+  vi.stubGlobal('fetch', fetch);
+  const view = render(<LessonPlayer lesson={moon} />);
+  const dialog = view.container.querySelector<HTMLDialogElement>('dialog.lesson-restart-dialog')!;
+  dialog.showModal = () => dialog.setAttribute('open', '');
+  dialog.close = () => dialog.removeAttribute('open');
+  expect(screen.getByText('Etapa 8 de 15 · Investigar')).toBeTruthy();
+  fireEvent.click(screen.getAllByRole('radio')[0]);
+  clickButton('Conferir');
+  const signal = fetch.mock.calls[0][1].signal!;
+  clickButton('Recomeçar do início');
+  expect(within(dialog).getByRole('heading').textContent).toContain(moon.title);
+  fireEvent.click(within(dialog).getByRole('button', { name: 'Cancelar' }));
+  expect(signal.aborted).toBe(false);
+  expect(readStudyProgress(moon.id)?.stepId).toBe(moon.steps[7].id);
+  clickButton('Recomeçar do início');
+  fireEvent.click(within(dialog).getByRole('button', { name: 'Recomeçar do início' }));
+  expect(signal.aborted).toBe(true);
+  expect(screen.getByText('Etapa 1 de 15 · Conhecer')).toBeTruthy();
+  expect(readStudyProgress(moon.id)).toBeNull();
+  expect(readStudyProgress(magician.id)).toEqual(magicianRecord);
+  expect(localStorage.getItem(progressKey)).toBe(foolRecord);
 });

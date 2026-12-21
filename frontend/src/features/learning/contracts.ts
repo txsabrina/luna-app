@@ -140,8 +140,12 @@ export function isStudyLessonPath(path: string) {
   return studyCards.some(card => path === `/lessons/${lessonCatalog[card].id}`);
 }
 
+export function studyCardId(lessonId: string) {
+  return studyCards.find(card => lessonCatalog[card].id === lessonId);
+}
+
 export function isLesson(value: unknown, id = foolLessonId): value is Lesson {
-  const cardId = studyCards.find(card => lessonCatalog[card].id === id);
+  const cardId = studyCardId(id);
   if (!cardId) return false;
   const metadata = lessonCatalog[cardId];
   return object(value) && value.id === id

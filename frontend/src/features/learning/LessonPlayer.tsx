@@ -2,7 +2,8 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { LumeGuide } from '../../components/LumeGuide/LumeGuide';
 import { CardViewer } from '../../components/CardViewer/CardViewer';
 import type { Lesson, Observation } from './contracts';
-import { foolLessonId } from './contracts';
+import { foolLessonId, studyCardId } from './contracts';
+import { cardHref } from '../preview/cardSelectors';
 import { SingleChoiceStep } from './SingleChoiceStep';
 import { ClassificationStep } from './ClassificationStep';
 import { StudyStep } from './StudyStep';
@@ -29,10 +30,13 @@ function ObservationStep({ step, onNext, active }: { step: Observation; onNext: 
 
 export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: (lesson: Lesson) => void }) {
   const firstStepId = lesson.steps[0].id;
-  const persistsProgress = lesson.id === foolLessonId;
+  const isFool = lesson.id === foolLessonId;
+  const cardId = studyCardId(lesson.id);
+  const returnsToCard = !isFool && cardId !== undefined;
+  const returnHref = returnsToCard ? cardHref(cardId) : '/modules/major-arcana';
   const partialMessage = lesson.partialCompletionMessage
     ?? 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.';
-  const [initialProgress] = useState(() => persistsProgress ? readStudyProgress() : null);
+  const [initialProgress] = useState(() => cardId ? readStudyProgress(lesson.id) : null);
   const [progress, setProgress] = useState(() => {
     const restored = resolveStudyProgress(lesson, initialProgress);
     return restored.ending === 'completed' ? { ...restored, stepId: firstStepId } : restored;
@@ -59,7 +63,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
   const nextPath = path.stepIds.at(-1) === stepId ? lesson.paths[pathIndex + 1] : undefined;
   const continueLabel = nextPath ? `Continuar para ${nextPath.title}` : undefined;
   useEffect(() => {
-    if (!persistsProgress || !saveEnabled) return;
+    if (!cardId || !saveEnabled) return;
     const saved = writeStudyProgress(progress);
     // Write after the new step renders; report the storage result outside this effect.
     let current = true;
@@ -71,7 +75,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         : 'Não foi possível salvar o progresso neste navegador.');
     });
     return () => { current = false; };
-  }, [progress, saveEnabled, persistsProgress]);
+  }, [progress, saveEnabled, cardId]);
 
   useEffect(() => {
     // Only explicit navigation moves focus, including a repeat selection of the same step.
@@ -106,7 +110,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
   }
   function restart() {
     restartDialog.current?.close();
-    if (!writeStudyProgress(null)) {
+    if (!writeStudyProgress(null, lesson.id)) {
       setStorageNotice('Não foi possível apagar o progresso salvo neste navegador.');
       return;
     }
@@ -158,7 +162,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         <button type="button" onClick={() => navigate(lesson.steps.at(-1)!.id)}>Voltar à ficha</button>
         <button type="button" onClick={() => navigate(firstStepId)}>Revisitar a aula</button>
         {progress.ending === 'completed' && onReview && <button type="button" onClick={() => onReview(lesson)}>Revisar O Louco</button>}
-        <a href="/modules/major-arcana">Voltar ao módulo</a>
+        <a href={returnHref}>{returnsToCard ? 'Voltar à carta' : 'Voltar ao módulo'}</a>
       </div>
     </section> : <>
       {step.lume && <LumeGuide guide={step.lume} />}
@@ -172,7 +176,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
           active={item.id === stepId} version={lesson.contentVersion} onNext={() => move(1)} continueLabel={item.id === stepId ? continueLabel : undefined} />}
         {item.type === 'classification' && <ClassificationStep step={item} lessonId={lesson.id}
           active={item.id === stepId} version={lesson.contentVersion} onNext={() => move(1)}
-          continueLabel={item.id === stepId && !persistsProgress ? continueLabel : undefined} />}
+          continueLabel={item.id === stepId && !isFool ? continueLabel : undefined} />}
         {item.type === 'study' && <StudyStep step={item} active={item.id === stepId} onNext={() => move(1)} continueLabel={item.id === stepId ? continueLabel : undefined} />}
       </div>)}
       <div key={`${attempt}-${step.id}`} className="lesson-reading">
@@ -194,7 +198,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
       </div>
       <div className="lesson-actions">
         {index > 0 && <button type="button" onClick={() => move(-1)}>Etapa anterior</button>}
-        <a href="/modules/major-arcana">Pausar e voltar ao módulo</a>
+        <a href={returnHref}>{returnsToCard ? 'Pausar e voltar à carta' : 'Pausar e voltar ao módulo'}</a>
       </div>
     </>}
     {hasSavedProgress && <div className="lesson-actions">
@@ -205,9 +209,9 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         Recomeçar do início
       </button>
     </div>}
-    {persistsProgress && <dialog className="lesson-restart-dialog" ref={restartDialog} aria-labelledby={restartTitle} aria-describedby={restartDescription}
+    {cardId && <dialog className="lesson-restart-dialog" ref={restartDialog} aria-labelledby={restartTitle} aria-describedby={restartDescription}
       onClose={() => restartButton.current?.focus()}>
-      <h2 id={restartTitle}>Recomeçar O Louco?</h2>
+      <h2 id={restartTitle}>{isFool ? 'Recomeçar O Louco?' : `Recomeçar a aula “${lesson.title}”?`}</h2>
       <p id={restartDescription}>Isso apaga o progresso salvo desta aula neste navegador.</p>
       <div className="lesson-actions">
         <button ref={cancelRestartButton} type="button" onClick={() => restartDialog.current?.close()}>Cancelar</button>
@@ -217,7 +221,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
     <p className="study-session-note" aria-live="polite" hidden={!storageNotice}>{storageNotice}</p>
     <details className="lesson-editorial"><summary>Sobre a carta e esta aula</summary>
       <p><strong>Imagem:</strong> Baralho autoral do Luna, inspirado no Waite–Smith.</p>
-      {persistsProgress && <p>Observar descreve a imagem. Abertura, começo e espontaneidade são o recorte interpretativo desta aula, não um significado universal, diagnóstico ou previsão.</p>}
+      {isFool && <p>Observar descreve a imagem. Abertura, começo e espontaneidade são o recorte interpretativo desta aula, não um significado universal, diagnóstico ou previsão.</p>}
       <p>A procedência detalhada, autoria nominal e condições de uso da arte autoral ainda precisam ser documentadas. Não usamos imagens dos prints Astra.</p>
     </details>
   </article>;

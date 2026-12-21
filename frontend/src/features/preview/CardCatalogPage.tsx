@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { request } from '../learning/api';
 import { catalogLessonId, isLesson } from '../learning/contracts';
 import type { Lesson } from '../learning/contracts';
+import { lessonActionLabel, readStudyProgress, watchStudyProgress } from '../learning/studyProgress';
 import { catalogCards } from './cards';
 import { cardHref, getCardGroup, groupHref, modulesHref, searchCards } from './cardSelectors';
 import { CatalogCardImage } from './CatalogCardImage';
@@ -60,14 +61,19 @@ function CardPresentation({ card, lessonId }: { card: (typeof catalogCards)[numb
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const [expanded, setExpanded] = useState(false);
-  const [access, setAccess] = useState<'loading' | 'available' | 'unavailable'>('loading');
+  const [access, setAccess] = useState<{ kind: 'loading' | 'unavailable' } | { kind: 'available'; lesson: Lesson }>({ kind: 'loading' });
+  const [saved, setSaved] = useState(() => lessonId ? readStudyProgress(lessonId) : null);
   const [attempt, setAttempt] = useState(0);
+  useEffect(() => {
+    if (!lessonId) return;
+    return watchStudyProgress(() => setSaved(readStudyProgress(lessonId)), lessonId);
+  }, [lessonId]);
   useEffect(() => {
     if (!lessonId) return;
     const controller = new AbortController();
     void request(`/lessons/${lessonId}`, (value): value is Lesson => isLesson(value, lessonId), controller.signal)
-      .then(() => { if (!controller.signal.aborted) setAccess('available'); })
-      .catch(() => { if (!controller.signal.aborted) setAccess('unavailable'); });
+      .then(lesson => { if (!controller.signal.aborted) setAccess({ kind: 'available', lesson }); })
+      .catch(() => { if (!controller.signal.aborted) setAccess({ kind: 'unavailable' }); });
     return () => controller.abort();
   }, [lessonId, attempt]);
   const group = getCardGroup(card.groupId)!;
@@ -82,11 +88,11 @@ function CardPresentation({ card, lessonId }: { card: (typeof catalogCards)[numb
       </div>
       <div><p>Baralho autoral do Luna, inspirado no Waite–Smith.</p>
         {lessonId ? <div className="lp-remote">
-          {access === 'available' && <a className="lp-action" href={`/lessons/${lessonId}`}>Abrir aula</a>}
-          {access === 'loading' && <p role="status">Verificando se a aula está disponível…</p>}
-          {access === 'unavailable' && <>
+          {access.kind === 'available' && <a className="lp-action" href={`/lessons/${lessonId}`}>{lessonActionLabel(access.lesson, saved)}</a>}
+          {access.kind === 'loading' && <p role="status">Verificando se a aula está disponível…</p>}
+          {access.kind === 'unavailable' && <>
             <p role="status">A aula está indisponível no momento.</p>
-            <button type="button" onClick={() => { setAccess('loading'); setAttempt(value => value + 1); }}>Tentar novamente</button>
+            <button type="button" onClick={() => { setAccess({ kind: 'loading' }); setAttempt(value => value + 1); }}>Tentar novamente</button>
           </>}
         </div> : card.lessonAvailability === 'available' ? <RemotePreviewLink label="Abrir aula" /> :
           <p>A aula desta carta está em preparação. Você já pode explorar sua imagem.</p>}

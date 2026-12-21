@@ -2,7 +2,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import App from '../../App';
 import { groupHref, cardHref, modulesHref } from './cardSelectors';
-import { magicianLessonPath } from '../learning/contracts';
+import { magicianLessonId, magicianLessonPath } from '../learning/contracts';
+import { writeStudyProgress } from '../learning/studyProgress';
 import magician from '../../../../backend/src/main/resources/content/tarot/magician-intention-to-action.v1.json';
 
 function open(path: string) {
@@ -11,6 +12,7 @@ function open(path: string) {
 }
 afterEach(() => {
   cleanup(); vi.unstubAllGlobals(); vi.restoreAllMocks();
+  writeStudyProgress(null, magicianLessonId);
   window.history.replaceState({}, '', '/');
 });
 
@@ -99,5 +101,18 @@ describe('Catálogo local', () => {
     const link = await screen.findByRole('link', { name: 'Abrir aula' });
     expect(link.getAttribute('href')).toBe(magicianLessonPath);
     expect(fetch).toHaveBeenLastCalledWith(`/api/v1${magicianLessonPath}`, expect.objectContaining({ method: 'GET' }));
+  });
+  it.each([
+    ['open', 1, 'etapa-removida', [], 'Abrir aula'],
+    ['partial', 1, magician.lesson.steps[15].id, [magician.lesson.steps[0].id], 'Retomar aula'],
+    ['completed', 1, magician.lesson.steps[15].id, magician.lesson.steps.map(step => step.id), 'Revisitar aula'],
+    ['completed', 2, 'etapa-removida', [magician.lesson.steps[0].id], 'Retomar aula'],
+  ] as const)('valida o registro %s (conteúdo v%s) na consulta existente', async (ending, contentVersion, stepId, traversed, label) => {
+    writeStudyProgress({ storageVersion: 1, lessonId: magicianLessonId, contentVersion, stepId, traversed: [...traversed], ending });
+    const fetch = vi.fn().mockResolvedValue({ ok: true, json: async () => magician.lesson });
+    vi.stubGlobal('fetch', fetch);
+    open(cardHref('major-01-magician'));
+    expect((await screen.findByRole('link', { name: label })).getAttribute('href')).toBe(magicianLessonPath);
+    expect(fetch).toHaveBeenCalledTimes(1);
   });
 });
