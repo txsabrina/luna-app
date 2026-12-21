@@ -18,17 +18,21 @@ public class LessonContent {
     private record Metadata(int version, int stepCount, String cardId) {}
     private static final String FOOL = "fool-first-step";
     private static final String MAGICIAN = "magician-intention-to-action";
-    private static final Map<String, Metadata> METADATA = Map.of(
-            FOOL, new Metadata(CONTENT_VERSION, 20, "major-00-fool"),
-            MAGICIAN, new Metadata(1, 16, "major-01-magician"),
-            "high-priestess-before-the-silence", new Metadata(1, 15, "major-02-high-priestess"),
-            "empress-conditions-for-growth", new Metadata(1, 15, "major-03-empress"),
-            "emperor-purpose-of-structure", new Metadata(1, 15, "major-04-emperor"),
-            "hierophant-learning-from-tradition", new Metadata(1, 15, "major-05-hierophant"),
-            "lovers-choosing-what-matters", new Metadata(1, 15, "major-06-lovers"),
-            "chariot-keeping-direction", new Metadata(1, 15, "major-07-chariot"),
-            "strength-measured-firmness", new Metadata(1, 15, "major-08-strength"),
-            "hermit-light-for-the-next-step", new Metadata(1, 15, "major-09-hermit"));
+    private static final Map<String, Metadata> METADATA = Map.ofEntries(
+            Map.entry(FOOL, new Metadata(CONTENT_VERSION, 20, "major-00-fool")),
+            Map.entry(MAGICIAN, new Metadata(1, 16, "major-01-magician")),
+            Map.entry("high-priestess-before-the-silence", new Metadata(1, 15, "major-02-high-priestess")),
+            Map.entry("empress-conditions-for-growth", new Metadata(1, 15, "major-03-empress")),
+            Map.entry("emperor-purpose-of-structure", new Metadata(1, 15, "major-04-emperor")),
+            Map.entry("hierophant-learning-from-tradition", new Metadata(1, 15, "major-05-hierophant")),
+            Map.entry("lovers-choosing-what-matters", new Metadata(1, 15, "major-06-lovers")),
+            Map.entry("chariot-keeping-direction", new Metadata(1, 15, "major-07-chariot")),
+            Map.entry("strength-measured-firmness", new Metadata(1, 15, "major-08-strength")),
+            Map.entry("hermit-light-for-the-next-step", new Metadata(1, 15, "major-09-hermit")),
+            Map.entry("wheel-of-fortune-adapting-to-change", new Metadata(1, 15, "major-10-wheel-of-fortune")),
+            Map.entry("justice-criteria-for-decisions", new Metadata(1, 15, "major-11-justice")),
+            Map.entry("hanged-man-purposeful-pause", new Metadata(1, 15, "major-12-hanged-man")),
+            Map.entry("death-naming-what-ended", new Metadata(1, 15, "major-13-death")));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {

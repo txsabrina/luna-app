@@ -1,0 +1,474 @@
+{
+  "lesson": {
+    "id": "wheel-of-fortune-adapting-to-change",
+    "contentVersion": 1,
+    "title": "A Roda da Fortuna: mudar de posição não é mudar de valor",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Separar condições variáveis, respostas escolhidas e resultados observados.",
+      "Reconhecer o que pode permanecer quando o cenário muda.",
+      "Preparar duas ações viáveis para uma mesma intenção.",
+      "Ler ciclos e oportunidades sem prever sorte, prazos ou recompensas."
+    ],
+    "steps": [
+      {
+        "id": "01-o-contexto-se-move",
+        "title": "O contexto se move",
+        "type": "study",
+        "paragraphs": [
+          "A Roda da Fortuna pode colocar em primeiro plano condições que mudam sem pedir licença: espaço, disponibilidade, oportunidade. Uma mudança no resultado não prova, por si só, que você ficou melhor ou pior. O mesmo preparo pode funcionar numa situação e não em outra.",
+          "Imagine uma atividade que funciona num grupo de quatro, mas não num grupo de doze. O que mudou: a habilidade de quem conduz, a condição da atividade ou as duas coisas? O que seria preciso saber?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se mudaram a sala de lugar, não quer dizer que você desaprendeu a dar a oficina. Mas talvez seja hora de olhar o tamanho da mesa."
+        }
+      },
+      {
+        "id": "02-centro-borda-e-posicao",
+        "title": "Centro, borda e posição",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um elemento que concentre o olhar e outro que esteja ao redor dele. Se não encontrar um centro claro, descreva dois elementos em posições distintas. Imagine deslocar um deles: o que mudaria na composição sem que o elemento deixasse de ser o mesmo?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura está acima da outra’ descreve a posição na imagem. ‘Ela vai permanecer acima’ acrescenta uma previsão que a posição não permite fazer."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-10-wheel-of-fortune",
+        "imageAlt": "A Roda da Fortuna, baralho autoral do Luna. Roda dourada entre nuvens, com figuras ao redor do aro e nos quatro cantos."
+      },
+      {
+        "id": "03-condicao-resposta-ou-desfecho",
+        "title": "Condição, resposta ou desfecho?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma sessão de leitura estava marcada num auditório. Classifique cada frase pelo papel que ela tem na mudança de plano.",
+        "items": [
+          {
+            "id": "o-auditorio-ficou-indisponivel",
+            "label": "O auditório ficou indisponível."
+          },
+          {
+            "id": "dividimos-a-leitura-em-dois-grupos-para-usar-uma-sala-menor",
+            "label": "Dividimos a leitura em dois grupos para usar uma sala menor."
+          },
+          {
+            "id": "as-duas-leituras-aconteceram-mas-uma-delas-comecou-com-atraso",
+            "label": "As duas leituras aconteceram, mas uma delas começou com atraso."
+          }
+        ],
+        "categories": [
+          {
+            "id": "condicao",
+            "label": "Condição"
+          },
+          {
+            "id": "resposta",
+            "label": "Resposta"
+          },
+          {
+            "id": "desfecho-observado",
+            "label": "Desfecho observado"
+          }
+        ]
+      },
+      {
+        "id": "04-coordenar-o-que-depende-de-nos",
+        "title": "Coordenar o que depende de nós",
+        "type": "study",
+        "paragraphs": [
+          "Você organiza uma oficina no pátio. O grupo conhece as tarefas, mas o espaço externo pode ficar indisponível."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Carro",
+            "paragraphs": [
+              "Como distribuir material e tempo para que o grupo consiga trabalhar na direção escolhida?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Roda",
+            "paragraphs": [
+              "Qual parte do plano depende de uma condição ainda incerta? Que alternativa preservaria a experiência se ela mudasse?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Coordenar bem o trabalho ajuda, mas não fixa todas as condições em que ele vai acontecer."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-que-fica-no-centro",
+        "title": "O que fica no centro?",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, o desenho da roda distingue um centro e uma borda. Podemos usar esse contraste para pensar na diferença entre um objetivo e as maneiras de alcançá-lo.",
+          "Escolha um elemento central ou estável na carta do Luna. Depois pense numa aula cujo objetivo é observar texturas. Se ela precisa sair do jardim e ir para dentro, o que teria de permanecer para continuar sendo uma aula sobre texturas?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta possível",
+            "paragraphs": [
+              "A observação de texturas permanece. O percurso pelo jardim pode dar lugar à comparação de folhas, tecidos e papéis sobre uma mesa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-10-wheel-of-fortune",
+        "imageAlt": "A Roda da Fortuna, baralho autoral do Luna. Roda dourada entre nuvens, com figuras ao redor do aro e nos quatro cantos."
+      },
+      {
+        "id": "06-uma-posicao-nao-conta-a-trajetoria-inteira",
+        "title": "Uma posição não conta a trajetória inteira",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, várias figuras ocupam posições diferentes ao redor da roda. A composição permite pensar em mudanças de posição, mas não informa quando elas ocorreriam nem o que viria depois.",
+          "O que muda entre dizer ‘Esta oportunidade não está mais disponível’ e ‘A próxima vai aparecer logo’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase pode ser confirmada olhando a situação atual. A segunda afirma algo sobre o futuro. A roda é uma pista para pensar a mudança, não um relógio para contar quando ela vem."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-um-episodio-ja-e-um-ciclo",
+        "title": "Um episódio já é um ciclo?",
+        "type": "study",
+        "paragraphs": [
+          "Sua oficina recebeu mais gente depois de mudar de título. Foi a primeira vez com o título novo, e o horário também mudou.",
+          "Diga o que você sabe e o que ainda é hipótese. Que comparação ajudaria a examinar a influência do título?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação",
+            "paragraphs": [
+              "Você sabe que houve mais participantes naquele encontro. Pode comparar encontros de horário parecido antes de atribuir a diferença ao título. Mesmo assim, outros fatores podem influenciar. Um episódio não estabelece um ciclo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-escolher-uma-resposta-que-possa-mudar",
+        "title": "Escolher uma resposta que possa mudar",
+        "paragraphs": [
+          "Uma oficina precisa acontecer no sábado. Você só saberá na manhã do evento se o pátio estará livre. O objetivo é explorar contrastes de textura, não ensinar a circular pelo pátio."
+        ],
+        "type": "single-choice",
+        "question": "Qual preparo preserva melhor o objetivo nas duas condições?",
+        "options": [
+          {
+            "id": "confirmar-que-a-atividade-sera-no-patio-e-combinar-uma-nova-data-se-ele-nao-estiver-livre",
+            "label": "Confirmar que a atividade será no pátio e combinar uma nova data se ele não estiver livre."
+          },
+          {
+            "id": "preparar-uma-busca-de-texturas-para-o-patio-e-uma-comparacao-de-materiais-sobre-a-mesa-para-a-sala",
+            "label": "Preparar uma busca de texturas para o pátio e uma comparação de materiais sobre a mesa para a sala."
+          },
+          {
+            "id": "usar-apenas-uma-explicacao-verbal-que-funcione-em-qualquer-lugar",
+            "label": "Usar apenas uma explicação verbal que funcione em qualquer lugar."
+          }
+        ]
+      },
+      {
+        "id": "09-quando-uma-oportunidade-pede-uma-aposta-menor",
+        "title": "Quando uma oportunidade pede uma aposta menor",
+        "type": "study",
+        "paragraphs": [
+          "Abriu uma vaga numa oficina que desperta sua curiosidade. A pessoa responsável permite experimentar o primeiro encontro antes de assumir a sequência.",
+          "Separe o que mudou no cenário, o que você pode escolher agora e o que só vai saber depois de experimentar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A vaga é a condição nova. Ir ao primeiro encontro é uma escolha limitada. Só depois posso dizer se a prática me interessa. A abertura de uma oportunidade não garante que ela seja boa para mim."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-descreva-o-sinal-de-troca",
+        "title": "Descreva o sinal de troca",
+        "type": "study",
+        "paragraphs": [
+          "Para a oficina de texturas, complete: ‘Se souber até… que a condição é…, uso o plano…; caso contrário, uso…’. Escolha uma informação verificável, não um pressentimento."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um sinal",
+            "paragraphs": [
+              "Se o pátio estiver confirmado antes de distribuir o material, faço a exploração externa. Se não houver confirmação nesse momento, organizo a comparação na sala. O sinal é a confirmação do espaço, não a impressão de que ele provavelmente vai abrir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-adaptar-nao-e-fingir-que-nada-mudou",
+        "title": "Adaptar não é fingir que nada mudou",
+        "type": "study",
+        "paragraphs": [
+          "A sessão passa do auditório para uma sala menor."
+        ],
+        "blocks": [
+          {
+            "label": "Manter o nome",
+            "paragraphs": [
+              "Anunciar o mesmo encontro, no mesmo horário, sem dizer que metade do grupo terá de esperar do lado de fora."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Manter o propósito",
+            "paragraphs": [
+              "Organizar duas leituras menores e informar o novo formato às pessoas. Reconhecer que nem todo mundo poderá assistir ao grupo inteiro."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual resposta preserva o objetivo sem esconder o custo do ajuste?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma alternativa útil pode ter perdas. Dar nome a elas ajuda a decidir se a adaptação realmente serve."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-sorte-vai-virar",
+        "title": "Reformular “a sorte vai virar”",
+        "type": "study",
+        "paragraphs": [
+          "A Roda anuncia que sua sorte vai virar a favor.",
+          "Reescreva para alguém que quer participar de um grupo de leitura, mas ainda não conhece os horários. Inclua uma coisa que pode variar e uma resposta que não dependa de acertar a previsão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "Os horários ainda podem mudar. Vale perguntar quais opções são reais e decidir depois qual cabe na sua semana. Se nenhuma couber, você pode experimentar outra forma de partilhar a leitura.",
+              "A frase oferece alternativas sem prometer que o grupo vai se ajustar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-muda-revele-o-que-permanece",
+        "title": "Lembre o que muda, revele o que permanece",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre uma pista clássica de rotação ou mudança de posição. Diga uma coisa que pode variar num plano e outra que vale manter."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Localize a pista que você lembrou ou escolha outra que apareça nesta arte. Use-a para reconstruir a diferença: o plano pode mudar de posição sem perder o objetivo. A imagem não escolhe a nova condição."
+        ],
+        "cardId": "major-10-wheel-of-fortune",
+        "imageAlt": "A Roda da Fortuna, baralho autoral do Luna. Roda dourada entre nuvens, com figuras ao redor do aro e nos quatro cantos."
+      },
+      {
+        "id": "14-dois-cenarios-uma-intencao",
+        "title": "Dois cenários, uma intenção",
+        "type": "study",
+        "paragraphs": [
+          "Você quer que um grupo compare duas interpretações da mesma carta. Ainda não sabe se haverá um exemplar para cada pessoa ou apenas uma imagem que todos possam ver.",
+          "Escolha uma pista visual. Complete: ‘Quero manter… O que pode variar é… Se houver…, faremos… Se não houver…, faremos… Vou escolher o formato quando souber…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano possível",
+            "paragraphs": [
+              "A borda da roda clássica me faz pensar na condição que muda. Quero manter a comparação. Com uma carta por pessoa, cada uma escolhe sua pista antes da conversa. Com uma imagem para todos, escolhemos duas pistas nela e comparamos as leituras. Decido quando confirmar quantos exemplares estarão disponíveis."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-10-wheel-of-fortune",
+        "imageAlt": "A Roda da Fortuna, baralho autoral do Luna. Roda dourada entre nuvens, com figuras ao redor do aro e nos quatro cantos."
+      },
+      {
+        "id": "15-ficha-da-roda-da-fortuna",
+        "title": "Ficha da Roda da Fortuna",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Perceber condições variáveis e ajustar a resposta sem confundir mudança de cenário com mudança de valor."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Reconhecer o que não se controla sem entregar ao acaso tudo o que ainda pode ser escolhido."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Centro e borda: o que permanece e o que varia. Figuras em posições distintas: mudanças de lugar, não destinos fixos."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Qual condição mudou? O que quero manter? Qual resposta cabe em cada cenário? Que sinal indica a hora de trocar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta prevê prazo, recompensa, punição ou sorte garantida."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Preparar uma alternativa não é pedir que a roda pare."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-contexto-se-move",
+          "02-centro-borda-e-posicao",
+          "03-condicao-resposta-ou-desfecho",
+          "04-coordenar-o-que-depende-de-nos"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-que-fica-no-centro",
+          "06-uma-posicao-nao-conta-a-trajetoria-inteira",
+          "07-um-episodio-ja-e-um-ciclo",
+          "08-escolher-uma-resposta-que-possa-mudar"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-quando-uma-oportunidade-pede-uma-aposta-menor",
+          "10-descreva-o-sinal-de-troca",
+          "11-adaptar-nao-e-fingir-que-nada-mudou",
+          "12-reformular-a-sorte-vai-virar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-muda-revele-o-que-permanece",
+          "14-dois-cenarios-uma-intencao",
+          "15-ficha-da-roda-da-fortuna"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou responder a duas condições possíveis sem depender de saber de antemão qual virá.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-condicao-resposta-ou-desfecho": {
+      "items": {
+        "o-auditorio-ficou-indisponivel": {
+          "expectedCategoryId": "condicao",
+          "feedback": {
+            "condicao": "O cenário mudou. A frase ainda não diz o que a equipe fez em resposta.",
+            "resposta": "O cenário mudou. A frase ainda não diz o que a equipe fez em resposta.",
+            "desfecho-observado": "O cenário mudou. A frase ainda não diz o que a equipe fez em resposta."
+          }
+        },
+        "dividimos-a-leitura-em-dois-grupos-para-usar-uma-sala-menor": {
+          "expectedCategoryId": "resposta",
+          "feedback": {
+            "condicao": "É uma ação escolhida diante da nova condição; ainda não descreve seu efeito.",
+            "resposta": "É uma ação escolhida diante da nova condição; ainda não descreve seu efeito.",
+            "desfecho-observado": "É uma ação escolhida diante da nova condição; ainda não descreve seu efeito."
+          }
+        },
+        "as-duas-leituras-aconteceram-mas-uma-delas-comecou-com-atraso": {
+          "expectedCategoryId": "desfecho-observado",
+          "feedback": {
+            "condicao": "A frase relata o que aconteceu depois da decisão. Não precisa chamar tudo de sucesso ou tudo de fracasso.",
+            "resposta": "A frase relata o que aconteceu depois da decisão. Não precisa chamar tudo de sucesso ou tudo de fracasso.",
+            "desfecho-observado": "A frase relata o que aconteceu depois da decisão. Não precisa chamar tudo de sucesso ou tudo de fracasso."
+          }
+        }
+      }
+    },
+    "08-escolher-uma-resposta-que-possa-mudar": {
+      "expectedOptionId": "preparar-uma-busca-de-texturas-para-o-patio-e-uma-comparacao-de-materiais-sobre-a-mesa-para-a-sala",
+      "feedback": {
+        "confirmar-que-a-atividade-sera-no-patio-e-combinar-uma-nova-data-se-ele-nao-estiver-livre": "Preserva o formato externo, mas depende de um espaço que não está confirmado e contraria a necessidade de fazer a oficina no sábado.",
+        "preparar-uma-busca-de-texturas-para-o-patio-e-uma-comparacao-de-materiais-sobre-a-mesa-para-a-sala": "O lugar muda; o que se quer observar permanece. Você pode escolher o formato quando souber qual espaço tem.",
+        "usar-apenas-uma-explicacao-verbal-que-funcione-em-qualquer-lugar": "Reduz a dependência do espaço, mas perde a observação direta que era o propósito da atividade."
+      }
+    }
+  }
+}

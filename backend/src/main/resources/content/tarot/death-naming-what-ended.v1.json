@@ -1,0 +1,461 @@
+{
+  "lesson": {
+    "id": "death-naming-what-ended",
+    "contentVersion": 1,
+    "title": "A Morte: dizer o que terminou, sem inventar o que vem depois",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir uma pausa do fim de uma forma de trabalho.",
+      "Separar encerramento, preservação e futuro em aberto.",
+      "Nomear um custo sem exigir que ele seja compensado por uma novidade.",
+      "Construir uma leitura de transição sem prever morte, perda ou renovação."
+    ],
+    "steps": [
+      {
+        "id": "01-terminar-esta-versao",
+        "title": "Terminar esta versão",
+        "type": "study",
+        "paragraphs": [
+          "A Morte pode ajudar a pensar no que deixa de continuar na mesma forma. Uma publicação pode encerrar a edição impressa sem apagar os textos que publicou. Parte do material pode servir a outro projeto, mas também pode apenas ficar disponível para consulta. Uma possibilidade não é uma obrigação de substituição.",
+          "Pense num caderno que você parou de usar. O que terminou: o uso daquele caderno, o valor das anotações ou as duas coisas?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Um projeto pode acabar sem virar um erro. E sem ter de renascer na segunda-feira."
+        }
+      },
+      {
+        "id": "02-observe-a-cena-sem-decidir-o-futuro",
+        "title": "Observe a cena sem decidir o futuro",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma figura, uma direção ou um contraste. Descreva o que pode apontar. Se a cena sugerir movimento, diga que pista produz essa impressão sem afirmar aonde a figura vai chegar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura montada ocupa o primeiro plano’ descreve a cena clássica. ‘A figura anuncia uma perda que vai acontecer comigo’ não é algo que o enquadramento permita afirmar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-13-death",
+        "imageAlt": "A Morte, baralho autoral do Luna. Figura esquelética montada num cavalo branco, com estandarte escuro e uma rosa clara."
+      },
+      {
+        "id": "03-pausa-fim-ou-continuidade-em-outra-forma",
+        "title": "Pausa, fim ou continuidade em outra forma?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Classifique o que aconteceu em cada caso.",
+        "items": [
+          {
+            "id": "o-grupo-para-nas-ferias-e-ja-marcou-a-data-de-retorno",
+            "label": "O grupo para nas férias e já marcou a data de retorno."
+          },
+          {
+            "id": "a-ultima-edicao-impressa-saiu-o-grupo-decidiu-nao-produzir-outras",
+            "label": "A última edição impressa saiu. O grupo decidiu não produzir outras."
+          },
+          {
+            "id": "parte-da-equipe-criou-um-boletim-novo-usando-algumas-secoes-da-revista",
+            "label": "Parte da equipe criou um boletim novo usando algumas seções da revista."
+          }
+        ],
+        "categories": [
+          {
+            "id": "pausa",
+            "label": "Pausa"
+          },
+          {
+            "id": "fim-daquela-forma",
+            "label": "Fim daquela forma"
+          },
+          {
+            "id": "continuidade-transformada",
+            "label": "Continuidade transformada"
+          }
+        ]
+      },
+      {
+        "id": "04-suspender-uma-decisao-ou-reconhecer-um-fim",
+        "title": "Suspender uma decisão ou reconhecer um fim?",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo teme que seu calendário de encontros seja insustentável. Considere duas situações: a equipe suspendeu um encontro para testar outro horário; ou decidiu que o formato semanal terminou."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Enforcado",
+            "paragraphs": [
+              "O que a pausa permite observar antes de decidir como os encontros voltam?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Morte",
+            "paragraphs": [
+              "O que precisa ser encerrado agora que a decisão de não manter o formato semanal foi tomada?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pausa ainda guarda uma pergunta sobre o retorno. Um encerramento não precisa manter a forma antiga à espera de uma resposta que já foi dada."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-cena-varias-reacoes",
+        "title": "Uma cena, várias reações",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, uma figura esquelética montada aparece junto de pessoas em posições diferentes. A cena pode ajudar a pensar que uma mudança não é vivida da mesma maneira por todos. As posições não informam o destino de cada pessoa.",
+          "Na carta do Luna, observe a posição relativa de dois elementos. Se só uma figura estiver evidente, compare primeiro plano e fundo. Que parte da cena recebe mais atenção? O que essa ênfase não permite concluir?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-13-death",
+        "imageAlt": "A Morte, baralho autoral do Luna. Figura esquelética montada num cavalo branco, com estandarte escuro e uma rosa clara."
+      },
+      {
+        "id": "06-a-rosa-nao-compensa-a-perda",
+        "title": "A rosa não compensa a perda",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, uma rosa clara aparece no estandarte escuro. Podemos usar o contraste para pensar na convivência entre fim e possibilidade. A possibilidade não faz do fim uma coisa boa.",
+          "Um clube que você gostava encerrou os encontros. O acervo continua disponível.",
+          "O que muda entre reconhecer que o acervo permanece e dizer que o clube não fará falta?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "O acervo preserva materiais. Ele não substitui o horário compartilhado, as conversas e a prática em grupo. Uma coisa permanecer não anula o que terminou."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-horizonte-nao-promete-o-proximo-capitulo",
+        "title": "O horizonte não promete o próximo capítulo",
+        "type": "study",
+        "paragraphs": [
+          "Há luz ao longe, entre torres, na imagem clássica. Uma leitura possível é reconhecer que a cena não ocupa todo o horizonte. Isso não diz o que acontecerá em seguida.",
+          "Compare ‘Ainda não sei o que farei depois’ com ‘Se uma coisa acabou, outra melhor deve começar’. Qual frase deixa o futuro em aberto?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "A primeira reconhece um limite do que se sabe. A segunda exige uma compensação que nem a carta nem a situação estabeleceram."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-dar-nome-ao-que-se-encerra",
+        "title": "Dar nome ao que se encerra",
+        "paragraphs": [
+          "Uma revista coletiva encerrou a edição impressa. A equipe pode arquivar os números antigos. Não há decisão sobre uma edição digital."
+        ],
+        "type": "single-choice",
+        "question": "Qual leitura separa fim, preservação e futuro em aberto?",
+        "options": [
+          {
+            "id": "anunciar-que-a-revista-continuara-em-formato-digital-ja-que-os-numeros-antigos-podem-ser-consultados",
+            "label": "Anunciar que a revista continuará em formato digital, já que os números antigos podem ser consultados."
+          },
+          {
+            "id": "encerrar-a-edicao-impressa-guardar-o-acervo-e-deixar-uma-edicao-digital-como-questao-ainda-nao-decidida",
+            "label": "Encerrar a edição impressa, guardar o acervo e deixar uma edição digital como questão ainda não decidida."
+          },
+          {
+            "id": "guardar-todo-o-material-mas-evitar-dizer-se-a-impressao-terminou-para-manter-as-opcoes-abertas",
+            "label": "Guardar todo o material, mas evitar dizer se a impressão terminou para manter as opções abertas."
+          }
+        ]
+      },
+      {
+        "id": "09-quando-o-fim-tem-custo",
+        "title": "Quando o fim tem custo",
+        "type": "study",
+        "paragraphs": [
+          "Um encontro semanal de leitura terminou. Uma participante quer que o grupo volte; outra não pode mais manter o horário. Não existe acordo sobre um formato novo.",
+          "Nomeie uma perda prática sem procurar imediatamente um benefício. Depois diga o que ainda pode ser cuidado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O espaço semanal para conversar sobre o livro deixou de existir. Podemos organizar os comentários já produzidos para que não se percam. Isso não substitui os encontros nem resolve se voltaremos."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-encerrar-nao-e-apagar",
+        "title": "Encerrar não é apagar",
+        "type": "study",
+        "paragraphs": [
+          "Uma versão de um projeto não será usada. Há imagens e anotações que ainda podem servir para consulta.",
+          "Proponha um gesto de fechamento em três partes: o que arquivar, quem avisar e que compromisso deixar de manter."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um fechamento",
+            "paragraphs": [
+              "Identifico a versão como encerrada e guardo as imagens com as anotações. Aviso a equipe de que não haverá outra rodada de revisão. Libero o horário reservado para essa versão. Não preciso destruir o trabalho para deixar de administrá-lo como ativo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-a-ruptura-e-o-encerramento-sao-perguntas-diferentes",
+        "title": "A ruptura e o encerramento são perguntas diferentes",
+        "type": "study",
+        "paragraphs": [
+          "A sala de um grupo foi interditada. Perder o acesso interrompeu a atividade. Mais tarde, o grupo decidiu não voltar ao antigo formato de encontros, mesmo que encontre outro local."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Torre",
+            "paragraphs": [
+              "O que a interrupção mostrou sobre a dependência daquela sala? O que ainda era possível fazer no dia da interdição?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Morte",
+            "paragraphs": [
+              "O que termina com a decisão de não retomar o formato antigo? Que compromissos e materiais precisam de fechamento?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A ruptura explica por que foi preciso responder ao que aconteceu. O encerramento nomeia o que não terá continuidade. Uma coisa não decide automaticamente a outra."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-sem-anunciar-uma-tragedia",
+        "title": "Reformular sem anunciar uma tragédia",
+        "type": "study",
+        "paragraphs": [
+          "A carta diz que uma perda inevitável está chegando.",
+          "A pessoa já informou que não vai continuar usando a primeira versão de um projeto.",
+          "Formule uma leitura que parta dessa decisão e ajude a dar um fechamento. Não acrescente previsão nem prometa uma versão melhor."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "Se esta versão não vai continuar, que parte precisa ser encerrada com cuidado e que material vale manter? Uma versão futura fica em aberto; não é condição para fechar a atual."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-cena-e-o-horizonte",
+        "title": "Lembre a cena e o horizonte",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de movimento e uma do fundo da cena. Pense numa coisa que pode terminar e numa coisa que ainda não seria possível afirmar depois desse fim."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira quais pistas aparecem nesta arte e escolha outra se precisar. Você pode usar a diferença entre primeiro plano e horizonte para nomear o que já está em cena sem preencher o futuro."
+        ],
+        "cardId": "major-13-death",
+        "imageAlt": "A Morte, baralho autoral do Luna. Figura esquelética montada num cavalo branco, com estandarte escuro e uma rosa clara."
+      },
+      {
+        "id": "14-termina-permanece-fica-em-aberto",
+        "title": "Termina, permanece, fica em aberto",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo decidiu encerrar uma revista após seis edições. Tem autorização para manter os textos publicados num arquivo consultável. Algumas pessoas cogitam criar um boletim, mas ninguém assumiu a produção.",
+          "Escolha uma pista visual e complete: ‘Termina… Permanece… Fica em aberto…’. Depois diga um gesto que feche o que terminou sem comprometer o futuro."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O contraste entre a cena central e o horizonte clássico me ajuda a separar assuntos. Termina o compromisso de produzir novas edições. Permanecem os seis números em arquivo. Fica em aberto se haverá um boletim. Posso comunicar a última edição e onde ler as anteriores sem anunciar a próxima publicação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-13-death",
+        "imageAlt": "A Morte, baralho autoral do Luna. Figura esquelética montada num cavalo branco, com estandarte escuro e uma rosa clara."
+      },
+      {
+        "id": "15-ficha-da-morte",
+        "title": "Ficha da Morte",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer que uma forma terminou e distinguir o que ainda pode permanecer ou se transformar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Dar lugar ao custo do fim sem apagar a experiência, forçar uma lição ou prometer substituição."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Figura montada e reações distintas: transição que não é vivida igualmente. Rosa no estandarte e luz ao longe: possibilidade sem garantia."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que terminou? O que vale preservar? O que fica em aberto? Que gesto encerra esta parte?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "previsões de morte ou perda concreta, renovação garantida e “Foi melhor assim” dito no lugar de quem viveu o fim."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Um fim não precisa fingir que já conhece o próximo começo."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-terminar-esta-versao",
+          "02-observe-a-cena-sem-decidir-o-futuro",
+          "03-pausa-fim-ou-continuidade-em-outra-forma",
+          "04-suspender-uma-decisao-ou-reconhecer-um-fim"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-cena-varias-reacoes",
+          "06-a-rosa-nao-compensa-a-perda",
+          "07-o-horizonte-nao-promete-o-proximo-capitulo",
+          "08-dar-nome-ao-que-se-encerra"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-quando-o-fim-tem-custo",
+          "10-encerrar-nao-e-apagar",
+          "11-a-ruptura-e-o-encerramento-sao-perguntas-diferentes",
+          "12-reformular-sem-anunciar-uma-tragedia"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-cena-e-o-horizonte",
+          "14-termina-permanece-fica-em-aberto",
+          "15-ficha-da-morte"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer o que terminou, preservar o que importa e deixar o futuro em aberto.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-pausa-fim-ou-continuidade-em-outra-forma": {
+      "items": {
+        "o-grupo-para-nas-ferias-e-ja-marcou-a-data-de-retorno": {
+          "expectedCategoryId": "pausa",
+          "feedback": {
+            "pausa": "Há uma interrupção delimitada; o formato anterior continua previsto.",
+            "fim-daquela-forma": "Há uma interrupção delimitada; o formato anterior continua previsto.",
+            "continuidade-transformada": "Há uma interrupção delimitada; o formato anterior continua previsto."
+          }
+        },
+        "a-ultima-edicao-impressa-saiu-o-grupo-decidiu-nao-produzir-outras": {
+          "expectedCategoryId": "fim-daquela-forma",
+          "feedback": {
+            "pausa": "Não é um intervalo à espera da próxima edição. A produção impressa foi encerrada.",
+            "fim-daquela-forma": "Não é um intervalo à espera da próxima edição. A produção impressa foi encerrada.",
+            "continuidade-transformada": "Não é um intervalo à espera da próxima edição. A produção impressa foi encerrada."
+          }
+        },
+        "parte-da-equipe-criou-um-boletim-novo-usando-algumas-secoes-da-revista": {
+          "expectedCategoryId": "continuidade-transformada",
+          "feedback": {
+            "pausa": "Alguns elementos seguem adiante, mas não fazem do boletim a mesma revista.",
+            "fim-daquela-forma": "Alguns elementos seguem adiante, mas não fazem do boletim a mesma revista.",
+            "continuidade-transformada": "Alguns elementos seguem adiante, mas não fazem do boletim a mesma revista."
+          }
+        }
+      }
+    },
+    "08-dar-nome-ao-que-se-encerra": {
+      "expectedOptionId": "encerrar-a-edicao-impressa-guardar-o-acervo-e-deixar-uma-edicao-digital-como-questao-ainda-nao-decidida",
+      "feedback": {
+        "anunciar-que-a-revista-continuara-em-formato-digital-ja-que-os-numeros-antigos-podem-ser-consultados": "Um arquivo mantém acesso ao que já saiu. Não cria uma nova publicação nem confirma que alguém a fará.",
+        "encerrar-a-edicao-impressa-guardar-o-acervo-e-deixar-uma-edicao-digital-como-questao-ainda-nao-decidida": "Você reconhece o fim dessa forma sem apagar o trabalho feito ou transformar uma possibilidade em compromisso.",
+        "guardar-todo-o-material-mas-evitar-dizer-se-a-impressao-terminou-para-manter-as-opcoes-abertas": "Preservar material é útil. Ocultar uma decisão já tomada deixa a equipe esperando uma continuidade que não está prevista."
+      }
+    }
+  }
+}

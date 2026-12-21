@@ -1,0 +1,477 @@
+{
+  "lesson": {
+    "id": "hanged-man-purposeful-pause",
+    "contentVersion": 1,
+    "title": "O Enforcado: o que a pausa muda?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir pausa deliberada, mudança de perspectiva e adiamento.",
+      "Testar uma leitura a partir de outro ponto de observação.",
+      "Dar à espera uma condição de retorno.",
+      "Reconhecer que aprender sob uma restrição não torna a restrição desejável."
+    ],
+    "steps": [
+      {
+        "id": "01-suspender-nao-e-abandonar",
+        "title": "Suspender não é abandonar",
+        "type": "study",
+        "paragraphs": [
+          "O Enforcado pode sugerir suspender por um momento uma decisão ou a maneira habitual de olhar. Uma pausa com propósito abre espaço para obter um dado ou testar outro ponto de vista. O adiamento sem critério deixa a decisão no mesmo lugar, só que para depois.",
+          "Se você releu uma instrução três vezes e ela continua confusa, o que poderia mudar além do número de releituras?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma pausa pode mudar a pergunta. Não precisa virar um endereço."
+        }
+      },
+      {
+        "id": "02-o-eixo-da-imagem",
+        "title": "O eixo da imagem",
+        "type": "study",
+        "paragraphs": [
+          "Observe orientação e apoio. Escolha um elemento que esteja fora da posição que você esperava. Se a orientação não ficar clara, descreva onde a figura se apoia ou como o espaço a enquadra."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A cabeça está abaixo dos pés’ descreve uma posição na cena clássica. ‘A figura quer continuar ali’ atribui uma vontade que o eixo da imagem não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-12-hanged-man",
+        "imageAlt": "O Enforcado, baralho autoral do Luna. Figura suspensa por um pé num galho, com a outra perna dobrada e luz em torno da cabeça."
+      },
+      {
+        "id": "03-pausar-mudar-o-ponto-de-vista-ou-adiar",
+        "title": "Pausar, mudar o ponto de vista ou adiar?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Classifique o movimento principal que cada frase propõe.",
+        "items": [
+          {
+            "id": "antes-de-escolher-o-fundo-espero-a-prova-de-impressao-para-conferir-se-o-texto-continua-legivel",
+            "label": "Antes de escolher o fundo, espero a prova de impressão para conferir se o texto continua legível."
+          },
+          {
+            "id": "vou-reler-a-sequencia-pelo-efeito-final-e-buscar-o-que-deveria-ter-preparado-esse-efeito",
+            "label": "Vou reler a sequência pelo efeito final e buscar o que deveria ter preparado esse efeito."
+          },
+          {
+            "id": "vou-deixar-para-decidir-quando-nao-sentir-duvida-nenhuma",
+            "label": "Vou deixar para decidir quando não sentir dúvida nenhuma."
+          }
+        ],
+        "categories": [
+          {
+            "id": "pausa-com-proposito",
+            "label": "Pausa com propósito"
+          },
+          {
+            "id": "mudanca-de-perspectiva",
+            "label": "Mudança de perspectiva"
+          },
+          {
+            "id": "adiamento-sem-criterio",
+            "label": "Adiamento sem critério"
+          }
+        ]
+      },
+      {
+        "id": "04-investigar-e-mudar-o-lugar-de-onde-se-olha",
+        "title": "Investigar e mudar o lugar de onde se olha",
+        "type": "study",
+        "paragraphs": [
+          "A abertura de uma história parece desconectada do final. Você já releu o começo várias vezes."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Eremita",
+            "paragraphs": [
+              "Qual trecho posso investigar, e qual ligação procuro nele?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta do Enforcado",
+            "paragraphs": [
+              "Se eu começar pelo final, que informação percebo que deveria estar presente desde a abertura?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Delimitar a busca ajuda a não examinar tudo ao mesmo tempo. Mudar a perspectiva ajuda quando o recorte habitual não mostra o que você precisa ver."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-onde-a-figura-se-apoia",
+        "title": "Onde a figura se apoia?",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, uma figura está suspensa por um pé, com a outra perna dobrada. A composição torna visível uma posição incomum. Não diz, sozinha, se a figura escolheu a situação nem se prefere que ela continue.",
+          "Na carta do Luna, descreva uma relação entre posição e apoio. Depois imagine parar a edição de uma cena enquanto um leitor tenta acompanhá-la. O que fica suspenso? O que você ainda pode fazer nesse intervalo?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-12-hanged-man",
+        "imageAlt": "O Enforcado, baralho autoral do Luna. Figura suspensa por um pé num galho, com a outra perna dobrada e luz em torno da cabeça."
+      },
+      {
+        "id": "06-uma-descoberta-nao-justifica-todo-desconforto",
+        "title": "Uma descoberta não justifica todo desconforto",
+        "type": "study",
+        "paragraphs": [
+          "O halo na versão clássica pode evocar uma nova percepção. Isso não faz de toda restrição uma oportunidade desejável.",
+          "Uma interrupção atrasou um projeto. Durante a pausa, você percebeu que as instruções de montagem poderiam ser menores.",
+          "Separe o que você descobriu do custo da interrupção."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Reduzir as instruções é um aprendizado. O atraso continua sendo um custo. Aproveitar a descoberta não obriga dizer que o atraso foi necessário ou benéfico."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-aparencia-nao-e-consentimento",
+        "title": "Aparência não é consentimento",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica, a expressão da figura pode parecer serena. A ausência de um sinal visível de pânico não informa o que ela escolheu.",
+          "O que falta entre observar ‘a expressão parece tranquila’ e concluir ‘a pessoa aceitou a situação’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Falta informação sobre a escolha da pessoa e as condições em que ela foi feita. O Enforcado não manda aceitar uma situação só porque ainda é possível olhar para ela de outro lugar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-pausa-produz-outra-informacao",
+        "title": "Qual pausa produz outra informação?",
+        "paragraphs": [
+          "O início de um texto foi revisado várias vezes. Quem escreveu já sabe o que quer dizer. A dúvida é em que ponto uma leitora nova deixa de acompanhar a explicação."
+        ],
+        "type": "single-choice",
+        "question": "Qual próximo passo muda o ponto de observação?",
+        "options": [
+          {
+            "id": "fazer-mais-uma-revisao-pelo-mesmo-roteiro-e-comparar-as-palavras-das-duas-versoes",
+            "label": "Fazer mais uma revisão pelo mesmo roteiro e comparar as palavras das duas versões."
+          },
+          {
+            "id": "pedir-que-a-leitora-avalie-se-gostou-do-tema",
+            "label": "Pedir que a leitora avalie se gostou do tema."
+          },
+          {
+            "id": "pausar-a-edicao-e-pedir-que-uma-leitora-indique-a-primeira-passagem-que-nao-conseguiu-acompanhar",
+            "label": "Pausar a edição e pedir que uma leitora indique a primeira passagem que não conseguiu acompanhar."
+          }
+        ]
+      },
+      {
+        "id": "09-refaca-a-pergunta-pelo-outro-lado",
+        "title": "Refaça a pergunta pelo outro lado",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa chega no meio de uma oficina e tenta começar por uma instrução escrita para quem viu a demonstração inicial.",
+          "Imagine que você chegou nessa hora. Que pergunta precisaria ser respondida antes de conseguir dar o primeiro passo?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta possível",
+            "paragraphs": [
+              "‘Qual peça eu separo antes de montar?’ A pergunta desloca a atenção: o problema pode não ser explicar melhor a última etapa, mas tornar visível a preparação que antes parecia óbvia."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-de-uma-saida-a-espera",
+        "title": "Dê uma saída à espera",
+        "type": "study",
+        "paragraphs": [
+          "Complete: ‘Vou suspender… até… Se o dado não chegar nesse ponto, vou…’. Defina uma condição que você consiga reconhecer."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano possível",
+            "paragraphs": [
+              "Suspendo a versão final até receber a leitura do primeiro parágrafo. Se o comentário não vier até o próximo encontro, leio em voz alta, marco o primeiro termo sem explicação e preparo uma versão de teste. Não preciso esperar uma certeza que ninguém combinou me trazer."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-o-que-voce-suspende-e-o-que-preserva",
+        "title": "O que você suspende e o que preserva?",
+        "type": "study",
+        "paragraphs": [
+          "Um conto tem uma cena de que você gosta, mas algumas pessoas dizem que o início demora a chegar ao conflito."
+        ],
+        "blocks": [
+          {
+            "label": "Suspender uma escolha",
+            "paragraphs": [
+              "Testar a abertura sem a cena para descobrir o que muda no ritmo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Renunciar antes de observar",
+            "paragraphs": [
+              "Apagar toda cena de que você gosta para evitar qualquer crítica."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Nomeie o que pode ser testado sem abandonar o que você quer preservar no conto."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Retirar algo de uma versão de teste não obriga a mantê-lo fora para sempre. E mudar de perspectiva não exige esconder sua voz."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-pausar-nao-e-declarar-encerrado",
+        "title": "Pausar não é declarar encerrado",
+        "paragraphs": [
+          "As instruções faladas de uma oficina deixaram parte do grupo sem saber como começar. Ainda há material e tempo para uma rodada."
+        ],
+        "type": "single-choice",
+        "question": "Qual ação suspende o formato atual sem decidir mais do que o cenário permite?",
+        "options": [
+          {
+            "id": "pausar-uma-rodada-mostrar-o-primeiro-gesto-e-observar-se-mais-pessoas-conseguem-comecar",
+            "label": "Pausar uma rodada, mostrar o primeiro gesto e observar se mais pessoas conseguem começar."
+          },
+          {
+            "id": "encerrar-a-oficina-porque-a-primeira-instrucao-nao-funcionou",
+            "label": "Encerrar a oficina porque a primeira instrução não funcionou."
+          },
+          {
+            "id": "repetir-toda-a-explicacao-mais-devagar-sem-testar-outra-forma",
+            "label": "Repetir toda a explicação mais devagar, sem testar outra forma."
+          }
+        ]
+      },
+      {
+        "id": "13-lembre-o-eixo-nao-uma-sentenca",
+        "title": "Lembre o eixo, não uma sentença",
+        "type": "study",
+        "paragraphs": [
+          "Lembre a orientação clássica da figura. Pense numa situação em que mudar de posição ajudaria a ver algo e em outra em que apenas prolongaria a espera."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a relação entre figura, apoio e espaço. A pista pode ajudar a pensar numa troca de perspectiva. O que dá função à pausa é o que você procura esclarecer e como decide voltar."
+        ],
+        "cardId": "major-12-hanged-man",
+        "imageAlt": "O Enforcado, baralho autoral do Luna. Figura suspensa por um pé num galho, com a outra perna dobrada e luz em torno da cabeça."
+      },
+      {
+        "id": "14-troque-de-lugar-e-combine-o-retorno",
+        "title": "Troque de lugar e combine o retorno",
+        "type": "study",
+        "paragraphs": [
+          "Sua explicação para organizar uma estante parte da ordem em que os livros serão guardados. Uma pessoa que chega para ajudar quer saber onde consultar a lista.",
+          "Escolha uma pista visual e complete: ‘Vou suspender… Do outro ponto de vista, a pergunta é… Vou testar… Volto a decidir quando…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma prática possível",
+            "paragraphs": [
+              "A figura invertida na cena clássica me lembra de trocar a ordem da observação. Suspendo a revisão da sequência dos livros. Do ponto de vista de quem chega, a pergunta é: ‘Onde encontro a lista?’. Peço que uma pessoa tente começar usando só as instruções. Volto à edição quando ela indicar onde procurou ou depois de uma tentativa curta, se ainda não tiver encontrado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-12-hanged-man",
+        "imageAlt": "O Enforcado, baralho autoral do Luna. Figura suspensa por um pé num galho, com a outra perna dobrada e luz em torno da cabeça."
+      },
+      {
+        "id": "15-ficha-do-enforcado",
+        "title": "Ficha do Enforcado",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Suspender uma decisão ou um modo de olhar para aprender algo que o percurso habitual não mostrou."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Pausa que informa versus espera que se prolonga sem critério."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Suspensão e pernas em posições distintas: outro eixo de observação. Halo: possibilidade de perceber algo, não prova de que o desconforto era necessário."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que estou suspendendo? De onde vou olhar? Que dado procuro? Quando volto a decidir?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Sacrificar-se é sempre necessário” e “A carta manda esperar”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Mudar o ponto de vista não obriga você a ficar de cabeça para baixo."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-suspender-nao-e-abandonar",
+          "02-o-eixo-da-imagem",
+          "03-pausar-mudar-o-ponto-de-vista-ou-adiar",
+          "04-investigar-e-mudar-o-lugar-de-onde-se-olha"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-onde-a-figura-se-apoia",
+          "06-uma-descoberta-nao-justifica-todo-desconforto",
+          "07-aparencia-nao-e-consentimento",
+          "08-qual-pausa-produz-outra-informacao"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-refaca-a-pergunta-pelo-outro-lado",
+          "10-de-uma-saida-a-espera",
+          "11-o-que-voce-suspende-e-o-que-preserva",
+          "12-pausar-nao-e-declarar-encerrado"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-eixo-nao-uma-sentenca",
+          "14-troque-de-lugar-e-combine-o-retorno",
+          "15-ficha-do-enforcado"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou testar outro ponto de vista e dar à pausa uma condição clara de retorno.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-pausar-mudar-o-ponto-de-vista-ou-adiar": {
+      "items": {
+        "antes-de-escolher-o-fundo-espero-a-prova-de-impressao-para-conferir-se-o-texto-continua-legivel": {
+          "expectedCategoryId": "pausa-com-proposito",
+          "feedback": {
+            "pausa-com-proposito": "A decisão espera um dado específico que pode orientar o retorno.",
+            "mudanca-de-perspectiva": "A decisão espera um dado específico que pode orientar o retorno.",
+            "adiamento-sem-criterio": "A decisão espera um dado específico que pode orientar o retorno."
+          }
+        },
+        "vou-reler-a-sequencia-pelo-efeito-final-e-buscar-o-que-deveria-ter-preparado-esse-efeito": {
+          "expectedCategoryId": "mudanca-de-perspectiva",
+          "feedback": {
+            "pausa-com-proposito": "Você troca de ponto de partida, em vez de repetir a leitura na mesma direção.",
+            "mudanca-de-perspectiva": "Você troca de ponto de partida, em vez de repetir a leitura na mesma direção.",
+            "adiamento-sem-criterio": "Você troca de ponto de partida, em vez de repetir a leitura na mesma direção."
+          }
+        },
+        "vou-deixar-para-decidir-quando-nao-sentir-duvida-nenhuma": {
+          "expectedCategoryId": "adiamento-sem-criterio",
+          "feedback": {
+            "pausa-com-proposito": "O retorno depende de uma certeza sem condição observável de chegada.",
+            "mudanca-de-perspectiva": "O retorno depende de uma certeza sem condição observável de chegada.",
+            "adiamento-sem-criterio": "O retorno depende de uma certeza sem condição observável de chegada."
+          }
+        }
+      }
+    },
+    "08-qual-pausa-produz-outra-informacao": {
+      "expectedOptionId": "pausar-a-edicao-e-pedir-que-uma-leitora-indique-a-primeira-passagem-que-nao-conseguiu-acompanhar",
+      "feedback": {
+        "fazer-mais-uma-revisao-pelo-mesmo-roteiro-e-comparar-as-palavras-das-duas-versoes": "Pode melhorar a redação, mas não traz a experiência de quem lê sem conhecer a intenção.",
+        "pedir-que-a-leitora-avalie-se-gostou-do-tema": "Traz uma perspectiva nova sobre interesse, mas não pergunta onde a explicação deixou de funcionar.",
+        "pausar-a-edicao-e-pedir-que-uma-leitora-indique-a-primeira-passagem-que-nao-conseguiu-acompanhar": "Você troca o lugar de onde observa e dá à pausa uma finalidade diretamente ligada à dúvida."
+      }
+    },
+    "12-pausar-nao-e-declarar-encerrado": {
+      "expectedOptionId": "pausar-uma-rodada-mostrar-o-primeiro-gesto-e-observar-se-mais-pessoas-conseguem-comecar",
+      "feedback": {
+        "pausar-uma-rodada-mostrar-o-primeiro-gesto-e-observar-se-mais-pessoas-conseguem-comecar": "Você testa se ver a ação muda a experiência. Em seguida, terá um sinal para retomar ou fazer outro ajuste.",
+        "encerrar-a-oficina-porque-a-primeira-instrucao-nao-funcionou": "Uma falha de formato não demonstra que a prática precise terminar.",
+        "repetir-toda-a-explicacao-mais-devagar-sem-testar-outra-forma": "A velocidade pode importar, mas essa resposta não examina se o grupo precisa ver o gesto."
+      }
+    }
+  }
+}
