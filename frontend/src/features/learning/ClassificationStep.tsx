@@ -36,7 +36,7 @@ export function ClassificationStep({ step, lessonId, version, onNext, active = t
     }
   }
   return <>
-    <p>{step.instruction}</p>
+    {step.instruction && <p>{step.instruction}</p>}
     {step.items.map((item, index) => <fieldset key={item.id} disabled={loading || !!result} className="answer-options">
       <legend>{item.label}</legend>
       {step.categories.map((category, categoryIndex) => <label key={category.id}>

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { request } from '../learning/api';
-import { isLesson, magicianCardId, magicianLessonId, magicianLessonPath } from '../learning/contracts';
+import { catalogLessonId, isLesson } from '../learning/contracts';
 import type { Lesson } from '../learning/contracts';
 import { catalogCards } from './cards';
 import { cardHref, getCardGroup, groupHref, modulesHref, searchCards } from './cardSelectors';
@@ -44,7 +44,7 @@ export function CardCatalogPage({ groupId }: { groupId: string }) {
       {cards.map(card => <li key={card.id}><a href={cardHref(card.id)}>
         <CatalogCardImage card={card} decorative lazy sizes={view === 'list' ? '72px' : catalogGridSizes} />
         <div><h2>{card.displayNamePtBR}</h2><p>{card.artTitleEn} · {card.displayNumber}</p>
-          <p>{card.id === magicianCardId ? 'Ver apresentação' : card.lessonAvailability === 'available' ? 'Aula disponível' : 'Aula em preparação'}</p>
+          <p>{catalogLessonId(card.id) ? 'Ver apresentação' : card.lessonAvailability === 'available' ? 'Aula disponível' : 'Aula em preparação'}</p>
         </div>
       </a></li>)}
     </ul>}
@@ -52,21 +52,24 @@ export function CardCatalogPage({ groupId }: { groupId: string }) {
 }
 
 export function CardPresentationPage({ cardId }: { cardId: string }) {
+  const card = catalogCards.find(item => item.id === cardId);
+  return card ? <CardPresentation key={card.id} card={card} lessonId={catalogLessonId(cardId)} /> : <NotFound />;
+}
+
+function CardPresentation({ card, lessonId }: { card: (typeof catalogCards)[number]; lessonId?: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const [expanded, setExpanded] = useState(false);
-  const card = catalogCards.find(item => item.id === cardId);
-  const [magicianAccess, setMagicianAccess] = useState<'loading' | 'available' | 'unavailable'>('loading');
+  const [access, setAccess] = useState<'loading' | 'available' | 'unavailable'>('loading');
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
-    if (cardId !== magicianCardId) return;
+    if (!lessonId) return;
     const controller = new AbortController();
-    void request(magicianLessonPath, (value): value is Lesson => isLesson(value, magicianLessonId), controller.signal)
-      .then(() => { if (!controller.signal.aborted) setMagicianAccess('available'); })
-      .catch(() => { if (!controller.signal.aborted) setMagicianAccess('unavailable'); });
+    void request(`/lessons/${lessonId}`, (value): value is Lesson => isLesson(value, lessonId), controller.signal)
+      .then(() => { if (!controller.signal.aborted) setAccess('available'); })
+      .catch(() => { if (!controller.signal.aborted) setAccess('unavailable'); });
     return () => controller.abort();
-  }, [cardId, attempt]);
-  if (!card) return <NotFound />;
+  }, [lessonId, attempt]);
   const group = getCardGroup(card.groupId)!;
   return <>
     <header className="lp-intro">
@@ -78,12 +81,12 @@ export function CardPresentationPage({ cardId }: { cardId: string }) {
         <button ref={trigger} type="button" onClick={() => { setExpanded(true); dialog.current?.showModal(); }}>Ampliar carta</button>
       </div>
       <div><p>Baralho autoral do Luna, inspirado no Waite–Smith.</p>
-        {cardId === magicianCardId ? <div className="lp-remote">
-          {magicianAccess === 'available' && <a className="lp-action" href={magicianLessonPath}>Abrir aula</a>}
-          {magicianAccess === 'loading' && <p role="status">Verificando se a aula está disponível…</p>}
-          {magicianAccess === 'unavailable' && <>
+        {lessonId ? <div className="lp-remote">
+          {access === 'available' && <a className="lp-action" href={`/lessons/${lessonId}`}>Abrir aula</a>}
+          {access === 'loading' && <p role="status">Verificando se a aula está disponível…</p>}
+          {access === 'unavailable' && <>
             <p role="status">A aula está indisponível no momento.</p>
-            <button type="button" onClick={() => { setMagicianAccess('loading'); setAttempt(value => value + 1); }}>Tentar novamente</button>
+            <button type="button" onClick={() => { setAccess('loading'); setAttempt(value => value + 1); }}>Tentar novamente</button>
           </>}
         </div> : card.lessonAvailability === 'available' ? <RemotePreviewLink label="Abrir aula" /> :
           <p>A aula desta carta está em preparação. Você já pode explorar sua imagem.</p>}

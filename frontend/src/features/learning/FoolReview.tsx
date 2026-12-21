@@ -30,7 +30,7 @@ function FoolReviewActivities({ summary, imageAlt }: { summary: Study; imageAlt:
     <p className="lesson-position">Atividade {activity + 1} de {reviewActivities.length}</p>
     <h2 className="lesson-content-title" ref={heading} tabIndex={-1}>{consulting ? summary.title : title}</h2>
     {consulting ? <div className="lesson-reading">
-      <LumeGuide guide={summary.lume} />
+      {summary.lume && <LumeGuide guide={summary.lume} />}
       <StudyReading step={summary} />
       {summary.reflection && <p className="study-text">{summary.reflection}</p>}
       <div className="lesson-actions"><button type="button" onClick={() => setConsulting(false)}>Voltar à atividade</button></div>

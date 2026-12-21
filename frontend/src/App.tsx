@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import './App.css';
 import { LearningPage } from './features/learning/LearningPage';
 import { FoolReview } from './features/learning/FoolReview';
-import { foolLessonPath, foolReviewPath, magicianLessonPath } from './features/learning/contracts';
+import { foolLessonPath, foolReviewPath, isStudyLessonPath } from './features/learning/contracts';
 import type { Lesson } from './features/learning/contracts';
 import { PreviewPage, type PreviewPath } from './features/preview/PreviewPage';
 
@@ -120,7 +120,7 @@ export default function App() {
     return <PreviewPage path={path as PreviewPath} />;
   }
 
-  if (path === foolLessonPath || path === foolReviewPath || path === magicianLessonPath) {
+  if (path === foolReviewPath || isStudyLessonPath(path)) {
     const reviewing = path === foolReviewPath;
     const lessonPath = reviewing ? foolLessonPath : path;
     function openReview(lesson: Lesson) {

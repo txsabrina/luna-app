@@ -4,6 +4,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import dev.luna.learning.domain.Lesson;
 import jakarta.enterprise.context.ApplicationScoped;
 import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -19,11 +20,17 @@ public class LessonContent {
     private static final String MAGICIAN = "magician-intention-to-action";
     private static final Map<String, Metadata> METADATA = Map.of(
             FOOL, new Metadata(CONTENT_VERSION, 20, "major-00-fool"),
-            MAGICIAN, new Metadata(1, 16, "major-01-magician"));
+            MAGICIAN, new Metadata(1, 16, "major-01-magician"),
+            "high-priestess-before-the-silence", new Metadata(1, 15, "major-02-high-priestess"),
+            "empress-conditions-for-growth", new Metadata(1, 15, "major-03-empress"),
+            "emperor-purpose-of-structure", new Metadata(1, 15, "major-04-emperor"),
+            "hierophant-learning-from-tradition", new Metadata(1, 15, "major-05-hierophant"));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {
-        documents = Map.of(FOOL, load(mapper, FOOL), MAGICIAN, load(mapper, MAGICIAN));
+        documents = new LinkedHashMap<>();
+        METADATA.entrySet().stream().sorted(Map.Entry.comparingByValue(java.util.Comparator.comparing(Metadata::cardId)))
+                .forEach(entry -> documents.put(entry.getKey(), load(mapper, entry.getKey())));
     }
 
     private static Document load(ObjectMapper mapper, String id) {
@@ -40,7 +47,7 @@ public class LessonContent {
 
     public Document document() { return document(FOOL); }
     public Document document(String id) { return documents.get(id); }
-    public List<Lesson> lessons() { return List.of(document(FOOL).lesson(), document(MAGICIAN).lesson()); }
+    public List<Lesson> lessons() { return documents.values().stream().map(Document::lesson).toList(); }
 
     private static java.util.Set<String> optionIds(java.util.List<Lesson.Option> options) {
         if (options == null || options.isEmpty()) throw new IllegalStateException("Missing options");
@@ -57,17 +64,18 @@ public class LessonContent {
             throw new IllegalStateException("Missing document fields");
         var lesson = document.lesson();
         var metadata = lesson.id() == null ? null : METADATA.get(lesson.id());
+        boolean editorialBatch = metadata != null && metadata.stepCount() == 15;
         if (metadata == null || lesson.contentVersion() != metadata.version()
                 || !"AVAILABLE".equals(lesson.status()) || lesson.title() == null
                 || lesson.objectives() == null || lesson.objectives().isEmpty()
                 || lesson.steps() == null || lesson.steps().size() != metadata.stepCount()
-                || (MAGICIAN.equals(lesson.id()) && (lesson.completionMessage() == null || lesson.completionMessage().isBlank())))
+                || (!FOOL.equals(lesson.id()) && (lesson.completionMessage() == null || lesson.completionMessage().isBlank())))
             throw new IllegalStateException("Invalid lesson metadata");
         var ids = new HashSet<String>();
         var assessed = new HashSet<String>();
         for (var step : lesson.steps()) {
             if (step == null || step.id() == null || step.id().isBlank() || !ids.add(step.id()) || step.title() == null
-                    || step.lume() == null || step.lume().message() == null || step.lume().mood() == null)
+                    || (step.lume() == null ? !editorialBatch : step.lume().message() == null || step.lume().mood() == null))
                 throw new IllegalStateException("Invalid step");
             if (step instanceof Lesson.Explanation explanation) {
                 if (explanation.paragraphs() == null || explanation.paragraphs().isEmpty() || explanation.cta() == null)
@@ -98,14 +106,14 @@ public class LessonContent {
                         || (study.cardMode().equals("reveal") && (study.afterReveal() == null || study.afterReveal().isEmpty())))
                     throw new IllegalStateException("Invalid study activity");
                 for (var block : study.blocks())
-                    if (block == null || block.label() == null || block.label().isBlank()
+                    if (block == null || (block.label() == null ? !editorialBatch || block.collapsible() : block.label().isBlank())
                             || block.paragraphs() == null || block.paragraphs().isEmpty())
                         throw new IllegalStateException("Invalid study block");
             } else if (step instanceof Lesson.Classification classification) {
                 var items = optionIds(classification.items());
                 var categories = optionIds(classification.categories());
                 var assessment = document.assessments().get(step.id());
-                if (classification.instruction() == null || categories.size() < 2 || assessment == null
+                if ((!editorialBatch && classification.instruction() == null) || categories.size() < 2 || assessment == null
                         || assessment.items() == null || !items.equals(assessment.items().keySet())
                         || assessment.expectedOptionId() != null || assessment.feedback() != null)
                     throw new IllegalStateException("Invalid classification assessment");
@@ -123,7 +131,7 @@ public class LessonContent {
                     if (option == null || option.id() == null || option.id().isBlank() || !options.add(option.id()) || option.label() == null)
                         throw new IllegalStateException("Invalid choice option");
                 var assessment = document.assessments().get(step.id());
-                if (assessment == null || assessment.items() != null || assessment.explanation() == null || assessment.feedback() == null
+                if (assessment == null || assessment.items() != null || (!editorialBatch && assessment.explanation() == null) || assessment.feedback() == null
                         || !options.contains(assessment.expectedOptionId())
                         || !options.equals(assessment.feedback().keySet())
                         || assessment.feedback().values().stream().anyMatch(value -> value == null || value.isBlank()))

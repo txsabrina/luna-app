@@ -58,7 +58,7 @@ export function SingleChoiceStep({ lessonId, version, step, onNext, active = tru
         <h3>{state.result.correct ? 'Resposta esperada selecionada' : 'Vamos comparar as possibilidades'}</h3>
         <p>{state.result.selectedOptionFeedback}</p>
         <p><span aria-hidden="true">✓ </span><strong>Resposta esperada:</strong> {step.options.find(option => option.id === state.result.expectedOptionId)?.label}</p>
-        <p>{state.result.explanation}</p>
+        {state.result.explanation && <p>{state.result.explanation}</p>}
       </section>}
     </div>
     {state.kind === 'success' && <div className="lesson-actions">

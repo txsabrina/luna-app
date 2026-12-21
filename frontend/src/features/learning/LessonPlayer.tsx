@@ -30,6 +30,8 @@ function ObservationStep({ step, onNext, active }: { step: Observation; onNext: 
 export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: (lesson: Lesson) => void }) {
   const firstStepId = lesson.steps[0].id;
   const persistsProgress = lesson.id === foolLessonId;
+  const partialMessage = lesson.partialCompletionMessage
+    ?? 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.';
   const [initialProgress] = useState(() => persistsProgress ? readStudyProgress() : null);
   const [progress, setProgress] = useState(() => {
     const restored = resolveStudyProgress(lesson, initialProgress);
@@ -151,7 +153,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
     </div>
     <h2 className="lesson-content-title" ref={heading} tabIndex={-1}>{showEnding ? 'Encerramento da aula' : step.title}</h2>
     {showEnding ? <section>
-      <p>{progress.ending === 'completed' ? lesson.completionMessage ?? 'Você percorreu os quatro caminhos de O Louco.' : 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.'}</p>
+      <p>{progress.ending === 'completed' ? lesson.completionMessage ?? 'Você percorreu os quatro caminhos de O Louco.' : partialMessage}</p>
       <div className="lesson-actions">
         <button type="button" onClick={() => navigate(lesson.steps.at(-1)!.id)}>Voltar à ficha</button>
         <button type="button" onClick={() => navigate(firstStepId)}>Revisitar a aula</button>
@@ -159,7 +161,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         <a href="/modules/major-arcana">Voltar ao módulo</a>
       </div>
     </section> : <>
-      <LumeGuide guide={step.lume} />
+      {step.lume && <LumeGuide guide={step.lume} />}
       {(step.type === 'single-choice' || step.type === 'classification') && <div className="lesson-reading">
         {step.paragraphs?.map((text, index) => <p key={index}>{text}</p>)}
         {step.type === 'classification' && step.note && <p>{step.note}</p>}

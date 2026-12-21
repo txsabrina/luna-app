@@ -5,13 +5,13 @@ import type { Study } from './contracts';
 export function StudyReading({ step }: { step: Study }) {
   return <>
     {step.paragraphs.map((text, index) => <p className="study-text" key={index}>{text}</p>)}
-    {step.blocks.map(block => block.collapsible ? <details className="study-support" key={block.label}>
+    {step.blocks.map((block, index) => block.collapsible ? <details className="study-support" key={index}>
       <summary>{block.label}</summary>
       {block.paragraphs.map((text, index) => <p className="study-text" key={index}>{text}</p>)}
-    </details> : <section className="study-support" key={block.label}>
-      <h3>{block.label}</h3>
+    </details> : <div className="study-support" key={index}>
+      {block.label && <h3>{block.label}</h3>}
       {block.paragraphs.map((text, index) => <p className="study-text" key={index}>{text}</p>)}
-    </section>)}
+    </div>)}
   </>;
 }
 

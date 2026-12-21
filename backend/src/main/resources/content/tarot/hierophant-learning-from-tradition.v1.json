@@ -1,0 +1,442 @@
+{
+  "lesson": {
+    "id": "hierophant-learning-from-tradition",
+    "contentVersion": 1,
+    "title": "O Hierofante: aprender com uma tradição sem parar de perguntar",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir método, convenção e apelo à autoridade.",
+      "Comparar duas escolas sem misturar suas premissas.",
+      "Verificar a função de uma prática antes de adaptá-la.",
+      "Reconhecer como uma tradição dá acesso e também pode restringi-lo."
+    ],
+    "steps": [
+      {
+        "id": "01-o-conhecimento-que-vem-de-antes",
+        "title": "O conhecimento que vem de antes",
+        "type": "study",
+        "paragraphs": [
+          "O Hierofante nos convida a olhar para como uma prática é transmitida: alguém mostra, outras pessoas experimentam e o grupo aprende um vocabulário comum. Receber um método não exige tratá-lo como universal.",
+          "Lembre algo que você aprendeu observando alguém. O que ajudou mais: ouvir uma explicação, ver o gesto ou tentar com orientação?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma tradição pode poupar anos de tentativa. Também pode emprestar respostas para perguntas que você nem fez."
+        }
+      },
+      {
+        "id": "02-quem-ensina-quem-aprende",
+        "title": "Quem ensina, quem aprende?",
+        "type": "study",
+        "paragraphs": [
+          "Se houver várias figuras, observe posição e direção entre elas. Se houver uma só, repare no que destaca seu papel na composição: um gesto, um objeto ou seu lugar na cena."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘As figuras estão voltadas para o centro’ pode ser uma observação. ‘Elas concordam com tudo’ atribui uma atitude que não se vê."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-05-hierophant",
+        "imageAlt": "O Hierofante, baralho autoral do Luna. Figura central sentada, com a mão erguida, diante de duas figuras ajoelhadas e chaves cruzadas."
+      },
+      {
+        "id": "03-metodo-convencao-ou-apelo-a-autoridade",
+        "title": "Método, convenção ou apelo à autoridade?",
+        "paragraphs": [],
+        "type": "classification",
+        "items": [
+          {
+            "id": "vamos-comparar-duas-tiragens-feitas-com-a-mesma-pergunta-para-perceber-o-que-muda-entre-elas",
+            "label": "Vamos comparar duas tiragens feitas com a mesma pergunta para perceber o que muda entre elas."
+          },
+          {
+            "id": "neste-grupo-sempre-comecamos-pela-pessoa-a-esquerda",
+            "label": "Neste grupo, sempre começamos pela pessoa à esquerda."
+          },
+          {
+            "id": "a-interpretacao-esta-certa-porque-a-pessoa-mais-antiga-disse",
+            "label": "A interpretação está certa porque a pessoa mais antiga disse."
+          }
+        ],
+        "categories": [
+          {
+            "id": "metodo",
+            "label": "Método"
+          },
+          {
+            "id": "convencao",
+            "label": "Convenção"
+          },
+          {
+            "id": "apelo-a-autoridade",
+            "label": "Apelo à autoridade"
+          }
+        ]
+      },
+      {
+        "id": "04-um-vocabulario-comum",
+        "title": "Um vocabulário comum",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo de música usa um sinal combinado para começar junto. Uma participante quer trocar o sinal.",
+          "O que precisa permanecer: o sinal específico ou a possibilidade de todos reconhecerem a entrada?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Se todo mundo reconhecer o novo sinal, a função permanece. A forma pode mudar; o grupo precisa aprender a mudança para que o sinal ainda coordene a entrada."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-figura-central-e-os-aprendizes",
+        "title": "A figura central e os aprendizes",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, duas figuras aparecem diante de uma figura central sentada. A disposição pode apoiar leituras de ensino, ritual ou transmissão institucional. Não comprova qualidade de ensino.",
+          "Imagine duas turmas com a mesma disposição de lugares. Numa delas, as pessoas podem testar e perguntar; na outra, só repetem. Que diferença de aprendizagem a posição das cadeiras não mostraria?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "06-o-que-as-chaves-abrem",
+        "title": "O que as chaves abrem?",
+        "type": "study",
+        "paragraphs": [
+          "Chaves cruzadas aparecem na versão clássica. Como associação, podem lembrar acesso ao conhecimento ou controle de quem pode entrar.",
+          "Mostrar como usar os materiais antes de entregar a chave da oficina.",
+          "Entregar a chave apenas às pessoas do círculo de amizade."
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira condição pode preparar quem entra, desde que haja um caminho real para aprender. A segunda restringe acesso por proximidade, não pelo que a prática exige."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-repetir-para-entender-o-que-a-ordem-faz",
+        "title": "Repetir para entender o que a ordem faz",
+        "type": "study",
+        "paragraphs": [
+          "Compare duas sequências. Na primeira, descreva um detalhe da carta e depois leia uma interpretação. Na segunda, leia a interpretação antes de olhar a imagem. Qual diferença você esperaria notar?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver o propósito do exercício",
+            "paragraphs": [
+              "Observar antes ajuda a distinguir o que chamou sua atenção daquilo que a leitura sugeriu procurar. A ordem tem essa função; não precisa virar regra universal para toda consulta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-duas-escolas-dois-metodos",
+        "title": "Duas escolas, dois métodos",
+        "paragraphs": [
+          "Uma escola lê cartas invertidas. Outra devolve todas à posição normal. Você quer aprender o que cada abordagem faz."
+        ],
+        "type": "single-choice",
+        "question": "Qual comparação preserva a lógica das duas?",
+        "options": [
+          {
+            "id": "aplicar-cada-abordagem-separadamente-a-mesma-pergunta-e-registrar-o-que-a-orientacao-muda-em-cada-leitura",
+            "label": "Aplicar cada abordagem separadamente à mesma pergunta e registrar o que a orientação muda em cada leitura."
+          },
+          {
+            "id": "usar-a-orientacao-apenas-quando-ela-combinar-com-a-primeira-interpretacao-que-eu-imaginei",
+            "label": "Usar a orientação apenas quando ela combinar com a primeira interpretação que eu imaginei."
+          },
+          {
+            "id": "escolher-a-abordagem-mais-antiga-e-tratar-a-outra-como-erro",
+            "label": "Escolher a abordagem mais antiga e tratar a outra como erro."
+          }
+        ]
+      },
+      {
+        "id": "09-aprender-uma-linguagem-sem-adotar-todas-as-respostas",
+        "title": "Aprender uma linguagem sem adotar todas as respostas",
+        "type": "study",
+        "paragraphs": [
+          "Na sua turma, ‘pista’ nomeia o detalhe visível, e ‘associação’ nomeia a relação proposta a partir dele. Você gosta da distinção, mas não concorda com uma associação da professora.",
+          "Use o vocabulário comum para formular sua discordância."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "‘Vejo a mesma pista, mas proponho outra associação para esta pergunta.’ Você mantém uma linguagem compartilhada sem fingir concordância."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-separe-o-passo-da-razao",
+        "title": "Separe o passo da razão",
+        "type": "study",
+        "paragraphs": [
+          "Faça do meu jeito, assim todo mundo fez.",
+          "Responda com um passo que você aceita experimentar e uma pergunta sobre a função do passo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Vou tentar nessa ordem uma vez. O que ela facilita, e como posso notar a diferença?’ Você não precisa descartar a prática para perguntar por que ela funciona."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-coordenar-nao-e-o-mesmo-que-ensinar",
+        "title": "Coordenar não é o mesmo que ensinar",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina começa e termina no horário, mas as participantes não conseguem repetir o gesto quando tentam sozinhas."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Imperador",
+            "paragraphs": [
+              "Os turnos, o espaço e os recursos foram organizados de forma previsível?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta do Hierofante",
+            "paragraphs": [
+              "Como o gesto foi demonstrado, experimentado e retomado? As participantes sabem o que observar ao repeti-lo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A oficina pode estar organizada e ainda precisar mudar como a prática é transmitida."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-adaptar-sem-perder-a-funcao",
+        "title": "Adaptar sem perder a função",
+        "type": "study",
+        "paragraphs": [
+          "Um exercício de desenho pede copiar uma garrafa para praticar a comparação entre altura e largura. Você só tem uma caneca à mão.",
+          "Proponha uma adaptação que preserve a habilidade treinada. Depois diga uma mudança que faria o exercício perder essa função."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Posso desenhar a caneca se continuar comparando altura e largura antes de traçar. Contornar uma silhueta pronta, sem fazer nenhuma comparação, já pratica outra coisa. O objeto era substituível; a operação não."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-um-sinal-de-transmissao",
+        "title": "Lembre um sinal de transmissão",
+        "type": "study",
+        "paragraphs": [
+          "Antes de olhar, lembre uma pista clássica de transmissão ou acesso. Diga como ela poderia sugerir tanto dar acesso quanto restringi-lo."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que aparece na releitura. Chaves podem abrir ou fechar, mas não dizem por si mesmas quem pode entrar. Perguntar quais são as condições de acesso ajuda a distinguir as duas leituras."
+        ],
+        "cardId": "major-05-hierophant",
+        "imageAlt": "O Hierofante, baralho autoral do Luna. Figura central sentada, com a mão erguida, diante de duas figuras ajoelhadas e chaves cruzadas."
+      },
+      {
+        "id": "14-compare-duas-praticas-de-estudo",
+        "title": "Compare duas práticas de estudo",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma prática que já ouviu apresentar como ‘só se faz assim’. Use uma pista da carta para falar de transmissão e complete: ‘Neste método… A função pode ser… Para comparar com outro, eu verificaria…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação",
+            "paragraphs": [
+              "‘Neste método, as cartas invertidas são lidas na posição normal. Uma função pode ser manter a orientação fora dos critérios de leitura. Em outro método, eu verificaria o que a orientação acrescenta sem trocar a pergunta nem misturar as regras.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-05-hierophant",
+        "imageAlt": "O Hierofante, baralho autoral do Luna. Figura central sentada, com a mão erguida, diante de duas figuras ajoelhadas e chaves cruzadas."
+      },
+      {
+        "id": "15-ficha-do-hierofante",
+        "title": "Ficha do Hierofante",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Transmitir práticas e aprender uma linguagem compartilhada."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Tradição que dá acesso versus autoridade que impede perguntas."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Figura central e participantes: transmissão. Chaves: acesso ou restrição. Gesto ritual: forma repetida cuja função precisa ser compreendida."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "De qual tradição vem? Para que serve? O que posso adaptar sem perder a função? Como comparo sem misturar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "Uma escola está certa para todo mundo só porque é tradicional."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Receber uma prática não é assinar um contrato com todas as respostas."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-conhecimento-que-vem-de-antes",
+          "02-quem-ensina-quem-aprende",
+          "03-metodo-convencao-ou-apelo-a-autoridade",
+          "04-um-vocabulario-comum"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-figura-central-e-os-aprendizes",
+          "06-o-que-as-chaves-abrem",
+          "07-repetir-para-entender-o-que-a-ordem-faz",
+          "08-duas-escolas-dois-metodos"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-aprender-uma-linguagem-sem-adotar-todas-as-respostas",
+          "10-separe-o-passo-da-razao",
+          "11-coordenar-nao-e-o-mesmo-que-ensinar",
+          "12-adaptar-sem-perder-a-funcao"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-um-sinal-de-transmissao",
+          "14-compare-duas-praticas-de-estudo",
+          "15-ficha-do-hierofante"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou aprender com uma tradição sem abrir mão de perguntar, comparar e adaptar.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-metodo-convencao-ou-apelo-a-autoridade": {
+      "items": {
+        "vamos-comparar-duas-tiragens-feitas-com-a-mesma-pergunta-para-perceber-o-que-muda-entre-elas": {
+          "expectedCategoryId": "metodo",
+          "feedback": {
+            "metodo": "O procedimento tem uma finalidade de estudo que você pode explicar e experimentar.",
+            "convencao": "O procedimento tem uma finalidade de estudo que você pode explicar e experimentar.",
+            "apelo-a-autoridade": "O procedimento tem uma finalidade de estudo que você pode explicar e experimentar."
+          }
+        },
+        "neste-grupo-sempre-comecamos-pela-pessoa-a-esquerda": {
+          "expectedCategoryId": "convencao",
+          "feedback": {
+            "metodo": "O acordo coordena a participação. Outro grupo poderia escolher outra ordem.",
+            "convencao": "O acordo coordena a participação. Outro grupo poderia escolher outra ordem.",
+            "apelo-a-autoridade": "O acordo coordena a participação. Outro grupo poderia escolher outra ordem."
+          }
+        },
+        "a-interpretacao-esta-certa-porque-a-pessoa-mais-antiga-disse": {
+          "expectedCategoryId": "apelo-a-autoridade",
+          "feedback": {
+            "metodo": "A posição da pessoa foi usada no lugar de uma explicação que pudesse ser examinada.",
+            "convencao": "A posição da pessoa foi usada no lugar de uma explicação que pudesse ser examinada.",
+            "apelo-a-autoridade": "A posição da pessoa foi usada no lugar de uma explicação que pudesse ser examinada."
+          }
+        }
+      }
+    },
+    "08-duas-escolas-dois-metodos": {
+      "expectedOptionId": "aplicar-cada-abordagem-separadamente-a-mesma-pergunta-e-registrar-o-que-a-orientacao-muda-em-cada-leitura",
+      "feedback": {
+        "aplicar-cada-abordagem-separadamente-a-mesma-pergunta-e-registrar-o-que-a-orientacao-muda-em-cada-leitura": "A pergunta fica constante, e as regras de cada método continuam identificáveis.",
+        "usar-a-orientacao-apenas-quando-ela-combinar-com-a-primeira-interpretacao-que-eu-imaginei": "Isso cria uma terceira regra sem dizer qual é; já não compara o que as duas escolas ensinam.",
+        "escolher-a-abordagem-mais-antiga-e-tratar-a-outra-como-erro": "A antiguidade não explica a função de um método nem mostra o que ele faz nesta leitura."
+      }
+    }
+  }
+}

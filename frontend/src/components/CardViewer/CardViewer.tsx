@@ -1,10 +1,11 @@
 import { useRef, useState } from 'react';
 import { cardImageMetadata } from '../../features/preview/cardImageMetadata';
+import { catalogCards } from '../../features/preview/cards';
 import type { StudyCardId } from '../../features/learning/contracts';
 
 export function CardViewer({ cardId, alt, inverted = false }: { cardId: StudyCardId; alt: string; inverted?: boolean }) {
   const image = cardImageMetadata[cardId];
-  const cardName = cardId === 'major-00-fool' ? 'O Louco' : 'O Mago';
+  const cardName = catalogCards.find(card => card.id === cardId)!.displayNamePtBR;
   const fallback = image.variants[0];
   const enlarged = image.variants[image.variants.length - 1];
   const srcSet = image.variants.map(variant => `${variant.src} ${variant.width}w`).join(', ');

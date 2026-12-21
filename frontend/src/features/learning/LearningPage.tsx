@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { request } from './api';
-import { isLesson, isNavigation, magicianLessonId } from './contracts';
+import { foolLessonId, isLesson, isNavigation } from './contracts';
 import type { Lesson, Navigation } from './contracts';
 import { LessonPlayer } from './LessonPlayer';
 import { remotePreview } from '../preview/data';
@@ -66,7 +66,7 @@ export function LearningPage({ path, onReview }: { path: string; onReview?: (les
         <p>O restante do conteúdo está em produção.</p>
         <ul className="navigation-list">{state.navigation.children.map(child => <li key={child.id}>
           <a href={`/${section === 'courses' ? 'modules' : 'lessons'}/${encodeURIComponent(child.id)}`}>{child.title}</a>
-          {child.id !== magicianLessonId && <p>{remotePreview.description}</p>}
+          {(section === 'courses' || child.id === foolLessonId) && <p>{remotePreview.description}</p>}
         </li>)}</ul>
       </article>}
       {state.kind === 'lesson' && <LessonPlayer key={`${state.lesson.id}-${state.lesson.contentVersion}`} lesson={state.lesson} onReview={onReview} />}

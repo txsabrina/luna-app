@@ -1,7 +1,6 @@
 export type Lume = { mood: string; message: string };
 export type Option = { id: string; label: string };
-type BaseStep = { id: string; title: string; lume: Lume };
-export type StudyCardId = 'major-00-fool' | 'major-01-magician';
+type BaseStep = { id: string; title: string; lume?: Lume | null };
 export type Explanation = BaseStep & {
   type: 'explanation'; paragraphs: string[]; cta: string;
 };
@@ -17,12 +16,12 @@ export type Exploration = BaseStep & {
   symbols: (Option & { observation: string; interpretation: string })[]; reflection?: string | null;
 };
 export type Classification = BaseStep & {
-  type: 'classification'; instruction: string; items: Option[]; categories: Option[];
+  type: 'classification'; instruction?: string | null; items: Option[]; categories: Option[];
   paragraphs?: string[] | null; note?: string | null;
 };
 export type Study = BaseStep & {
   type: 'study'; paragraphs: string[];
-  blocks: { label: string; paragraphs: string[]; collapsible: boolean }[];
+  blocks: { label: string | null; paragraphs: string[]; collapsible: boolean }[];
   cardMode: 'none' | 'visible' | 'reveal' | 'rotate'; cardId?: StudyCardId | null;
   imageAlt?: string | null; afterReveal?: string[] | null; reflection?: string | null; cta: string;
 };
@@ -35,6 +34,7 @@ export type Lesson = {
   objectives: string[]; steps: Step[];
   paths: { id: string; title: string; stepIds: string[] }[];
   completionMessage?: string | null;
+  partialCompletionMessage?: string | null;
 };
 export type Navigation = {
   id: string; title: string; status: 'PREVIEW'; parentId: string;
@@ -42,7 +42,7 @@ export type Navigation = {
 };
 export type Evaluation = {
   correct: boolean; selectedOptionFeedback: string;
-  expectedOptionId: string; explanation: string;
+  expectedOptionId: string; explanation: string | null;
 };
 
 type ObjectValue = Record<string, unknown>;
@@ -62,10 +62,10 @@ function options(value: unknown, observation = false): boolean {
     return true;
   });
 }
-function isStep(value: unknown, cardId: StudyCardId): value is Step {
+function isStep(value: unknown, cardId: StudyCardId, editorialBatch: boolean): value is Step {
   if (!object(value) || typeof value.id !== 'string' || !value.id.trim() || typeof value.title !== 'string'
-    || !object(value.lume) || typeof value.lume.mood !== 'string'
-    || typeof value.lume.message !== 'string') return false;
+    || (!(editorialBatch && value.lume == null) && (!object(value.lume) || typeof value.lume.mood !== 'string'
+    || typeof value.lume.message !== 'string'))) return false;
   switch (value.type) {
     case 'study': return strings(value.paragraphs) && typeof value.cta === 'string'
       && ['none', 'visible', 'reveal', 'rotate'].includes(String(value.cardMode))
@@ -74,7 +74,8 @@ function isStep(value: unknown, cardId: StudyCardId): value is Step {
       && (value.afterReveal == null || strings(value.afterReveal))
       && (value.reflection == null || typeof value.reflection === 'string')
       && Array.isArray(value.blocks) && value.blocks.every(block => object(block)
-        && typeof block.label === 'string' && strings(block.paragraphs) && typeof block.collapsible === 'boolean');
+        && (typeof block.label === 'string' || (editorialBatch && block.label === null && block.collapsible === false))
+        && strings(block.paragraphs) && typeof block.collapsible === 'boolean');
     case 'explanation': return strings(value.paragraphs) && typeof value.cta === 'string';
     case 'observation': return value.cardId === cardId && !('imagePath' in value)
       && (value.instruction == null || typeof value.instruction === 'string')
@@ -83,7 +84,7 @@ function isStep(value: unknown, cardId: StudyCardId): value is Step {
       && strings(value.paragraphs) && options(value.symbols) && (value.symbols as ObjectValue[]).every(symbol =>
         typeof symbol.observation === 'string' && typeof symbol.interpretation === 'string')
       && (value.reflection == null || typeof value.reflection === 'string');
-    case 'classification': return typeof value.instruction === 'string' && options(value.items)
+    case 'classification': return (typeof value.instruction === 'string' || (editorialBatch && value.instruction == null)) && options(value.items)
       && (value.paragraphs == null || strings(value.paragraphs)) && (value.note == null || typeof value.note === 'string')
       && options(value.categories) && (value.categories as unknown[]).length >= 2
       && !('assessments' in value) && !('expectedCategoryId' in value) && !('feedback' in value)
@@ -103,18 +104,38 @@ export const foolStepCount = 20;
 export const magicianLessonId = 'magician-intention-to-action';
 export const magicianLessonPath = `/lessons/${magicianLessonId}`;
 export const magicianCardId = 'major-01-magician';
+const lessonCatalog = {
+  'major-00-fool': { id: foolLessonId, version: foolContentVersion, steps: foolStepCount },
+  [magicianCardId]: { id: magicianLessonId, version: 1, steps: 16 },
+  'major-02-high-priestess': { id: 'high-priestess-before-the-silence', version: 1, steps: 15 },
+  'major-03-empress': { id: 'empress-conditions-for-growth', version: 1, steps: 15 },
+  'major-04-emperor': { id: 'emperor-purpose-of-structure', version: 1, steps: 15 },
+  'major-05-hierophant': { id: 'hierophant-learning-from-tradition', version: 1, steps: 15 },
+};
+export type StudyCardId = keyof typeof lessonCatalog;
+const studyCards = Object.keys(lessonCatalog) as StudyCardId[];
+
+export function catalogLessonId(cardId: string) {
+  const card = studyCards.find(id => id === cardId && id !== 'major-00-fool');
+  return card && lessonCatalog[card].id;
+}
+
+export function isStudyLessonPath(path: string) {
+  return studyCards.some(card => path === `/lessons/${lessonCatalog[card].id}`);
+}
 
 export function isLesson(value: unknown, id = foolLessonId): value is Lesson {
-  if (id !== foolLessonId && id !== magicianLessonId) return false;
-  const magician = id === magicianLessonId;
-  const cardId = magician ? magicianCardId : 'major-00-fool';
+  const cardId = studyCards.find(card => lessonCatalog[card].id === id);
+  if (!cardId) return false;
+  const metadata = lessonCatalog[cardId];
   return object(value) && value.id === id
-    && value.contentVersion === (magician ? 1 : foolContentVersion) && typeof value.title === 'string'
-    && (magician ? typeof value.completionMessage === 'string' && !!value.completionMessage.trim()
+    && value.contentVersion === metadata.version && typeof value.title === 'string'
+    && (id !== foolLessonId ? typeof value.completionMessage === 'string' && !!value.completionMessage.trim()
       : value.completionMessage == null || typeof value.completionMessage === 'string')
     && value.status === 'AVAILABLE' && strings(value.objectives)
-    && Array.isArray(value.steps) && value.steps.length === (magician ? 16 : foolStepCount)
-    && value.steps.every(step => isStep(step, cardId))
+    && (value.partialCompletionMessage == null || typeof value.partialCompletionMessage === 'string')
+    && Array.isArray(value.steps) && value.steps.length === metadata.steps
+    && value.steps.every(step => isStep(step, cardId, metadata.steps === 15))
     && new Set(value.steps.map(step => step.id)).size === value.steps.length
     && Array.isArray(value.paths) && value.paths.length === 4
     && value.paths.every(path => object(path) && typeof path.id === 'string' && typeof path.title === 'string'
@@ -139,5 +160,5 @@ export function isClassificationEvaluation(value: unknown): value is Classificat
 export function isEvaluation(value: unknown): value is Evaluation {
   return object(value) && typeof value.correct === 'boolean'
     && typeof value.selectedOptionFeedback === 'string'
-    && typeof value.expectedOptionId === 'string' && typeof value.explanation === 'string';
+    && typeof value.expectedOptionId === 'string' && (value.explanation === null || typeof value.explanation === 'string');
 }
