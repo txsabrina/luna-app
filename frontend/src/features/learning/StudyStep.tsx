@@ -25,7 +25,7 @@ export function StudyStep({ step, active, onNext, continueLabel }: {
     <StudyReading step={step} />
     {step.cardMode === 'reveal' && !revealed && <button type="button" onClick={() => setRevealed(true)}>Revelar a carta</button>}
     {active && step.cardMode !== 'none' && (step.cardMode !== 'reveal' || revealed)
-      && <CardViewer cardId="major-00-fool" alt={step.imageAlt!} inverted={inverted} />}
+      && <CardViewer cardId={step.cardId!} alt={step.imageAlt!} inverted={inverted} />}
     {step.cardMode === 'rotate' && <button type="button" aria-pressed={inverted} onClick={() => setInverted(value => !value)}>
       {inverted ? 'Voltar à posição normal' : 'Inverter para observar'}
     </button>}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { request } from './api';
-import { isLesson, isNavigation } from './contracts';
+import { isLesson, isNavigation, magicianLessonId } from './contracts';
 import type { Lesson, Navigation } from './contracts';
 import { LessonPlayer } from './LessonPlayer';
 import { remotePreview } from '../preview/data';
@@ -23,7 +23,7 @@ export function LearningPage({ path, onReview }: { path: string; onReview?: (les
       try {
         const endpoint = `/${section}/${encodeURIComponent(id ?? '')}`;
         if (section === 'lessons') {
-          const lesson = await request(endpoint, isLesson, controller.signal);
+          const lesson = await request(endpoint, (value): value is Lesson => isLesson(value, id), controller.signal);
           if (!controller.signal.aborted) setState({ kind: 'lesson', lesson });
         } else if (section === 'courses' || section === 'modules') {
           const navigation = await request(endpoint, isNavigation, controller.signal);
@@ -42,16 +42,15 @@ export function LearningPage({ path, onReview }: { path: string; onReview?: (les
     {isContentNavigation && <a className="lp-back" href={isTrail ? '/' : section === 'courses' ? '/trails/tarot' : '/courses/tarot-cards-foundations'}>
       {isTrail ? 'Voltar às trilhas' : section === 'courses' ? 'Voltar à trilha de Tarô' : 'Voltar ao curso'}
     </a>}
-    {path !== '/lessons/fool-first-step' && <nav className="lesson-breadcrumb" aria-label="Hierarquia de estudos">
+    {section !== 'lessons' && <nav className="lesson-breadcrumb" aria-label="Hierarquia de estudos">
       <a href="/">Trilhas</a><span aria-hidden="true"> / </span>
       <a href="/trails/tarot">Tarô</a>
-      {(section === 'courses' || section === 'modules' || section === 'lessons') && <>
+      {(section === 'courses' || section === 'modules') && <>
         <span aria-hidden="true"> / </span><a href="/courses/tarot-cards-foundations">Cartas e fundamentos</a>
       </>}
-      {(section === 'modules' || section === 'lessons') && <>
+      {section === 'modules' && <>
         <span aria-hidden="true"> / </span><a href="/modules/major-arcana">Arcanos Maiores</a>
       </>}
-      {section === 'lessons' && <><span aria-hidden="true"> / </span><span>O Louco</span></>}
     </nav>}
     {isTrail ? <article className="lesson-surface">
       <h1>Tarô</h1><p>Investigue imagens e tradições simbólicas com interpretações contextualizadas.</p>
@@ -67,7 +66,7 @@ export function LearningPage({ path, onReview }: { path: string; onReview?: (les
         <p>O restante do conteúdo está em produção.</p>
         <ul className="navigation-list">{state.navigation.children.map(child => <li key={child.id}>
           <a href={`/${section === 'courses' ? 'modules' : 'lessons'}/${encodeURIComponent(child.id)}`}>{child.title}</a>
-          <p>{remotePreview.description}</p>
+          {child.id !== magicianLessonId && <p>{remotePreview.description}</p>}
         </li>)}</ul>
       </article>}
       {state.kind === 'lesson' && <LessonPlayer key={`${state.lesson.id}-${state.lesson.contentVersion}`} lesson={state.lesson} onReview={onReview} />}

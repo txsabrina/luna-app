@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { LumeGuide } from '../../components/LumeGuide/LumeGuide';
 import { CardViewer } from '../../components/CardViewer/CardViewer';
 import type { Lesson, Observation } from './contracts';
+import { foolLessonId } from './contracts';
 import { SingleChoiceStep } from './SingleChoiceStep';
 import { ClassificationStep } from './ClassificationStep';
 import { StudyStep } from './StudyStep';
@@ -12,7 +13,7 @@ function ObservationStep({ step, onNext, active }: { step: Observation; onNext: 
   return <>
         {active && <CardViewer cardId={step.cardId} alt={step.imageAlt} />}
     <fieldset className="answer-options">
-      <legend>Escolha o detalhe que chamou sua atenção. Não há resposta correta.</legend>
+      <legend>{step.instruction ?? 'Escolha o detalhe que chamou sua atenção. Não há resposta correta.'}</legend>
       {step.options.map(option => <label key={option.id}>
         <input type="radio" name={step.id} value={option.id} checked={selected === option.id}
           onChange={() => setSelected(option.id)} /><span>{option.label}</span>
@@ -28,7 +29,8 @@ function ObservationStep({ step, onNext, active }: { step: Observation; onNext: 
 
 export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: (lesson: Lesson) => void }) {
   const firstStepId = lesson.steps[0].id;
-  const [initialProgress] = useState(readStudyProgress);
+  const persistsProgress = lesson.id === foolLessonId;
+  const [initialProgress] = useState(() => persistsProgress ? readStudyProgress() : null);
   const [progress, setProgress] = useState(() => {
     const restored = resolveStudyProgress(lesson, initialProgress);
     return restored.ending === 'completed' ? { ...restored, stepId: firstStepId } : restored;
@@ -55,7 +57,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
   const nextPath = path.stepIds.at(-1) === stepId ? lesson.paths[pathIndex + 1] : undefined;
   const continueLabel = nextPath ? `Continuar para ${nextPath.title}` : undefined;
   useEffect(() => {
-    if (!saveEnabled) return;
+    if (!persistsProgress || !saveEnabled) return;
     const saved = writeStudyProgress(progress);
     // Write after the new step renders; report the storage result outside this effect.
     let current = true;
@@ -67,7 +69,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         : 'Não foi possível salvar o progresso neste navegador.');
     });
     return () => { current = false; };
-  }, [progress, saveEnabled]);
+  }, [progress, saveEnabled, persistsProgress]);
 
   useEffect(() => {
     // Only explicit navigation moves focus, including a repeat selection of the same step.
@@ -149,7 +151,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
     </div>
     <h2 className="lesson-content-title" ref={heading} tabIndex={-1}>{showEnding ? 'Encerramento da aula' : step.title}</h2>
     {showEnding ? <section>
-      <p>{progress.ending === 'completed' ? 'Você percorreu os quatro caminhos de O Louco.' : 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.'}</p>
+      <p>{progress.ending === 'completed' ? lesson.completionMessage ?? 'Você percorreu os quatro caminhos de O Louco.' : 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.'}</p>
       <div className="lesson-actions">
         <button type="button" onClick={() => navigate(lesson.steps.at(-1)!.id)}>Voltar à ficha</button>
         <button type="button" onClick={() => navigate(firstStepId)}>Revisitar a aula</button>
@@ -167,7 +169,8 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         {item.type === 'single-choice' && <SingleChoiceStep step={item} lessonId={lesson.id}
           active={item.id === stepId} version={lesson.contentVersion} onNext={() => move(1)} continueLabel={item.id === stepId ? continueLabel : undefined} />}
         {item.type === 'classification' && <ClassificationStep step={item} lessonId={lesson.id}
-          active={item.id === stepId} version={lesson.contentVersion} onNext={() => move(1)} />}
+          active={item.id === stepId} version={lesson.contentVersion} onNext={() => move(1)}
+          continueLabel={item.id === stepId && !persistsProgress ? continueLabel : undefined} />}
         {item.type === 'study' && <StudyStep step={item} active={item.id === stepId} onNext={() => move(1)} continueLabel={item.id === stepId ? continueLabel : undefined} />}
       </div>)}
       <div key={`${attempt}-${step.id}`} className="lesson-reading">
@@ -200,7 +203,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         Recomeçar do início
       </button>
     </div>}
-    <dialog className="lesson-restart-dialog" ref={restartDialog} aria-labelledby={restartTitle} aria-describedby={restartDescription}
+    {persistsProgress && <dialog className="lesson-restart-dialog" ref={restartDialog} aria-labelledby={restartTitle} aria-describedby={restartDescription}
       onClose={() => restartButton.current?.focus()}>
       <h2 id={restartTitle}>Recomeçar O Louco?</h2>
       <p id={restartDescription}>Isso apaga o progresso salvo desta aula neste navegador.</p>
@@ -208,11 +211,11 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         <button ref={cancelRestartButton} type="button" onClick={() => restartDialog.current?.close()}>Cancelar</button>
         <button type="button" onClick={restart}>Recomeçar do início</button>
       </div>
-    </dialog>
+    </dialog>}
     <p className="study-session-note" aria-live="polite" hidden={!storageNotice}>{storageNotice}</p>
     <details className="lesson-editorial"><summary>Sobre a carta e esta aula</summary>
       <p><strong>Imagem:</strong> Baralho autoral do Luna, inspirado no Waite–Smith.</p>
-      <p>Observar descreve a imagem. Abertura, começo e espontaneidade são o recorte interpretativo desta aula, não um significado universal, diagnóstico ou previsão.</p>
+      {persistsProgress && <p>Observar descreve a imagem. Abertura, começo e espontaneidade são o recorte interpretativo desta aula, não um significado universal, diagnóstico ou previsão.</p>}
       <p>A procedência detalhada, autoria nominal e condições de uso da arte autoral ainda precisam ser documentadas. Não usamos imagens dos prints Astra.</p>
     </details>
   </article>;

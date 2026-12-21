@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import './App.css';
 import { LearningPage } from './features/learning/LearningPage';
 import { FoolReview } from './features/learning/FoolReview';
-import { foolLessonPath, foolReviewPath } from './features/learning/contracts';
+import { foolLessonPath, foolReviewPath, magicianLessonPath } from './features/learning/contracts';
 import type { Lesson } from './features/learning/contracts';
 import { PreviewPage, type PreviewPath } from './features/preview/PreviewPage';
 
@@ -120,8 +120,9 @@ export default function App() {
     return <PreviewPage path={path as PreviewPath} />;
   }
 
-  if (path === foolLessonPath || path === foolReviewPath) {
+  if (path === foolLessonPath || path === foolReviewPath || path === magicianLessonPath) {
     const reviewing = path === foolReviewPath;
+    const lessonPath = reviewing ? foolLessonPath : path;
     function openReview(lesson: Lesson) {
       window.history.pushState(null, '', foolReviewPath);
       setReviewLesson(lesson);
@@ -130,7 +131,7 @@ export default function App() {
     // Keep the player mounted for browser Back from the in-session review.
     return <ContentShell study review={reviewing}><div className={quiet ? 'quiet' : ''}>
       {(!reviewing || reviewLesson) && <div hidden={reviewing}>
-        <LearningPage path={foolLessonPath} onReview={openReview} />
+        <LearningPage key={lessonPath} path={lessonPath} onReview={lessonPath === foolLessonPath ? openReview : undefined} />
         <details className="study-preferences"><summary>Preferências da aula</summary>
           <label className="content-motion"><input type="checkbox" checked={quiet} onChange={event => setQuiet(event.target.checked)} />
             <span>Modo tranquilo: sem animações<small>{quiet ? 'Ativado nesta sessão' : 'Desativado · respeita a preferência do dispositivo'}</small></span>

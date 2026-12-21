@@ -1,0 +1,289 @@
+{
+  "lesson": {
+    "id": "magician-intention-to-action",
+    "contentVersion": 1,
+    "title": "O Mago — o que você faz com o que tem à mão?",
+    "status": "AVAILABLE",
+    "completionMessage": "Você percorreu os quatro caminhos de O Mago. Quando voltar à ficha, escolha uma pergunta, olhe uma pista da carta e reconstrua a leitura com suas próprias palavras.",
+    "objectives": [
+      "Distinguir intenção, recurso, habilidade e ação.",
+      "Construir uma interpretação apoiada em uma pista da imagem.",
+      "Escolher uma leitura adequada à pergunta, em vez de listar significados.",
+      "Reconhecer onde termina uma interpretação e começa uma suposição.",
+      "Comparar O Louco e O Mago sem tratá-los como fases obrigatórias."
+    ],
+    "steps": [
+      {
+        "id": "01-intention", "type": "explanation", "title": "Da intenção ao gesto",
+        "lume": { "mood": "curious", "message": "Uma ideia pode estar muito clara na sua cabeça e ainda não ter ganhado forma. Vamos descobrir o que ajuda a tirar essa ideia dali?" },
+        "paragraphs": [
+          "Na leitura que vamos explorar, O Mago convida a olhar para o que liga uma intenção a uma ação. Querer desenhar é uma intenção. Ter papel é dispor de um recurso. Saber esboçar é uma habilidade. Traçar a primeira linha é uma ação.",
+          "Essas coisas se ajudam, mas não são a mesma coisa. Você pode ter uma ferramenta e não saber usá-la; pode ter habilidade e ainda não saber qual ação serve ao que quer fazer.",
+          "Pense numa coisa pequena que você sabe fazer com poucos recursos. O que torna isso possível: o que você tem, o que sabe fazer ou os dois?"
+        ],
+        "cta": "Olhar a carta"
+      },
+      {
+        "id": "02-observe", "type": "observation", "title": "Olhe antes de nomear",
+        "lume": { "mood": "curious", "message": "Vamos esquecer por um instante que a carta se chama O Mago. O que seu olhar encontra antes de procurar um significado?" },
+        "cardId": "major-01-magician",
+        "imageAlt": "O Mago, baralho autoral do Luna inspirado no Waite–Smith: a figura ergue um bastão e aponta a outra mão para baixo. Há um símbolo de infinito sobre a cabeça e objetos sobre uma mesa.",
+        "instruction": "Escolha por onde começar a observação.",
+        "options": [
+          { "id": "posture", "label": "A postura da figura", "feedback": "Descreva a posição do corpo ou a direção de um gesto. Tente dizer onde está e para onde aponta antes de dizer o que significa." },
+          { "id": "objects", "label": "Os objetos e o espaço em volta", "feedback": "Escolha um objeto ou uma região da imagem. Observe onde aparece e o que está perto, sem atribuir uma função que a imagem não mostre." },
+          { "id": "contrast", "label": "As cores e os contrastes", "feedback": "Veja o que se destaca e o que fica em segundo plano. Um contraste pode guiar seu olhar sem ter um significado fixo." }
+        ]
+      },
+      {
+        "id": "03-classify-action", "type": "classification", "title": "Ter, saber usar, fazer",
+        "lume": { "mood": "curious", "message": "Se eu tiver um caderno fechado à minha frente, tenho um recurso. Não tenho, só por isso, um plano escrito." },
+        "instruction": "Escolha uma categoria para cada frase.",
+        "categories": [
+          { "id": "intention", "label": "Intenção" }, { "id": "resource", "label": "Recurso" },
+          { "id": "skill", "label": "Habilidade" }, { "id": "action", "label": "Ação" }
+        ],
+        "items": [
+          { "id": "goal", "label": "Quero explicar uma ideia com clareza." },
+          { "id": "notes", "label": "Tenho anotações sobre o assunto." },
+          { "id": "summarize", "label": "Sei resumir um texto com minhas próprias palavras." },
+          { "id": "sentence", "label": "Escrevi uma frase resumindo a ideia." }
+        ]
+      },
+      {
+        "id": "04-compare-fool", "type": "study", "title": "O que mudou desde O Louco?",
+        "lume": { "mood": "curious", "message": "O Louco e O Mago podem conversar com a mesma situação. O que muda é a pergunta que cada leitura traz para o primeiro plano." },
+        "paragraphs": ["Quero experimentar escrever um conto, mas nunca terminei um."],
+        "blocks": [
+          { "label": "Pelo olhar de O Louco", "collapsible": true, "paragraphs": ["O que posso experimentar sem precisar saber de antemão como o conto vai terminar? Escrever uma cena pode ser um começo."] },
+          { "label": "Pelo olhar de O Mago", "collapsible": true, "paragraphs": ["O que já tenho ou sei fazer que ajuda a escrever essa cena? Posso usar uma lembrança, um lugar que conheço ou meu jeito de descrever conversas."] }
+        ],
+        "reflection": "Uma leitura abre espaço para experimentar; a outra ajuda a escolher com o que experimentar. Elas podem coexistir. Não é preciso viver primeiro uma carta e depois a outra.",
+        "cardMode": "none", "cta": "Continuar para Investigar"
+      },
+      {
+        "id": "05-table", "type": "study", "title": "O que está sobre a mesa?",
+        "lume": { "mood": "curious", "message": "Quando olhar para a imagem, separe duas perguntas: ‘O que está ali?’ e ‘Que uso eu imagino para isso?’" },
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, a mesa reúne um bastão, uma taça, uma espada e um pentáculo. Podemos ler esse conjunto como uma cena de recursos disponíveis. A imagem não diz qual instrumento a figura vai escolher nem qual resultado vai obter.",
+          "Olhe a carta do Luna e escolha um detalhe que você realmente vê. Descreva-o como se estivesse ajudando alguém a localizá-lo. Só depois imagine uma associação possível para esse detalhe."
+        ],
+        "blocks": [{ "label": "Ver a diferença", "collapsible": true, "paragraphs": ["‘Há objetos reunidos sobre uma mesa’ descreve a cena clássica. ‘Esses objetos podem sugerir recursos à disposição’ já é uma leitura. ‘A figura domina todos eles’ vai além do que a cena permite observar."] }],
+        "cardMode": "visible", "cardId": "major-01-magician",
+        "imageAlt": "O Mago, baralho autoral do Luna inspirado no Waite–Smith: a figura ergue um bastão e aponta a outra mão para baixo. Há um símbolo de infinito sobre a cabeça e objetos sobre uma mesa.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "06-gesture", "type": "study", "title": "Um gesto em duas direções",
+        "lume": { "mood": "curious", "message": "Uma mão aponta para cima, outra se volta para baixo na versão clássica. Antes de interpretar, repare que descrevemos direções, não o que a figura está pensando." },
+        "paragraphs": [
+          "Podemos usar esse contraste para pensar na relação entre uma ideia e uma ação concreta. Nessa leitura, o movimento da imagem ajuda a perguntar: de que forma o que imagino pode virar algo que eu faça?",
+          "Essa é uma associação possível, não uma fórmula. O gesto, por si só, não prova que a figura realizou alguma coisa."
+        ],
+        "blocks": [],
+        "reflection": "Observe que gestos ou direções você percebe na carta do Luna. Agora pense em duas frases: ‘Minha ideia é…’ e ‘Um gesto que daria forma a essa ideia seria…’. A segunda frase deve dizer o que seria feito, não como tudo terminaria.",
+        "cardMode": "visible", "cardId": "major-01-magician",
+        "imageAlt": "O Mago, baralho autoral do Luna inspirado no Waite–Smith: a figura ergue um bastão e aponta a outra mão para baixo. Há um símbolo de infinito sobre a cabeça e objetos sobre uma mesa.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-two-readings", "type": "study", "title": "Uma pista, mais de uma leitura",
+        "lume": { "mood": "curious", "message": "A mesma pista pode sustentar mais de uma leitura. O importante é conseguir explicar a ligação." },
+        "paragraphs": ["Pista da referência clássica: vários instrumentos reunidos na mesa."],
+        "blocks": [
+          { "label": "Recursos disponíveis", "collapsible": true, "paragraphs": ["Se a pergunta é ‘Com que posso começar?’, a variedade sobre a mesa pode sugerir olhar primeiro para o que já está à disposição."] },
+          { "label": "Escolher em vez de acumular", "collapsible": true, "paragraphs": ["Se a pergunta é ‘Por que não saio do lugar, mesmo tendo opções?’, a mesma variedade pode sugerir a necessidade de escolher o que serve à tarefa."] },
+          { "label": "Reflexão", "collapsible": false, "paragraphs": ["As duas leituras partem da variedade. Qual delas você usaria se a pessoa já tivesse ferramentas suficientes, mas vivesse procurando outra antes de tentar?"] },
+          { "label": "Ver devolutiva", "collapsible": true, "paragraphs": ["A segunda responde mais diretamente à dificuldade de escolher. A primeira ganha força quando a pessoa ainda não percebeu o que tem à disposição."] }
+        ],
+        "cardMode": "none", "cta": "Continuar"
+      },
+      {
+        "id": "08-classify-evidence", "type": "classification", "title": "Vejo, associo ou concluo?",
+        "lume": { "mood": "curious", "message": "Uma leitura fica mais convincente quando você mostra onde termina a descrição e onde começa sua interpretação." },
+        "instruction": "As frases descrevem ou interpretam a versão clássica Waite–Smith.",
+        "categories": [
+          { "id": "observation", "label": "Observação" }, { "id": "association", "label": "Associação possível" },
+          { "id": "unsupported", "label": "Conclusão sem apoio" }
+        ],
+        "items": [
+          { "id": "objects", "label": "Há vários objetos reunidos sobre a mesa." },
+          { "id": "resources", "label": "A mesa pode sugerir recursos disponíveis para uma tarefa." },
+          { "id": "mastery", "label": "A figura sabe usar qualquer ferramenta à perfeição." },
+          { "id": "hands", "label": "Uma mão está mais alta que a outra." }
+        ]
+      },
+      {
+        "id": "09-focus", "type": "study", "title": "A pergunta escolhe o foco",
+        "lume": { "mood": "curious", "message": "Não precisamos trocar a carta. Precisamos ouvir a pergunta." },
+        "paragraphs": [],
+        "blocks": [
+          { "label": "Tenho vontade de começar, mas não sei com o que contar.", "collapsible": false, "paragraphs": ["Dê destaque aos recursos disponíveis: materiais, tempo, experiência anterior ou alguém a quem pedir ajuda."] },
+          { "label": "Já tenho o material, mas não consigo fazer o que imagino.", "collapsible": false, "paragraphs": ["Dê destaque à habilidade: o que precisa ser aprendido ou praticado? Comprar outra ferramenta talvez não resolva essa dificuldade."] },
+          { "label": "Sei o que quero e já tenho o necessário. O que falta?", "collapsible": false, "paragraphs": ["Dê destaque à ação: escolha um gesto observável que transforme a intenção em algo que possa ser experimentado."] },
+          { "label": "Reflexão", "collapsible": false, "paragraphs": ["Se alguém tem tudo de que precisa para começar, mas não sabe usar uma ferramenta essencial, qual foco merece menos espaço na leitura: reunir mais recursos ou praticar a habilidade que falta?"] },
+          { "label": "Ver comentário", "collapsible": true, "paragraphs": ["Reunir mais recursos merece menos espaço nesse caso. A pergunta aponta para o uso de uma ferramenta, não para a falta dela."] }
+        ],
+        "cardMode": "none", "cta": "Continuar"
+      },
+      {
+        "id": "10-context", "type": "single-choice", "title": "Qual recurso faz diferença agora?",
+        "lume": { "mood": "curious", "message": "Ter uma mesa cheia não ajuda a escolher por onde começar. Primeiro me conta: o que você quer fazer?" },
+        "paragraphs": ["Você quer explicar a uma amiga uma ideia que ainda está meio solta. Tem anotações, um aplicativo de slides e a possibilidade de ensaiar em voz alta. Antes de montar uma apresentação, quer descobrir se consegue dizer a ideia central em uma frase clara."],
+        "question": "Qual ação serve melhor a essa intenção agora?",
+        "options": [
+          { "id": "organize", "label": "Organizar as anotações por assunto." },
+          { "id": "slides", "label": "Abrir os slides e montar a primeira tela." },
+          { "id": "rehearse", "label": "Ensaiar uma explicação curta em voz alta." }
+        ]
+      },
+      {
+        "id": "11-improvise", "type": "study", "title": "Habilidade, improviso e controle",
+        "lume": { "mood": "curious", "message": "Improvisar bem não é fingir que você domina tudo. É perceber o que ainda dá para fazer quando o plano muda." },
+        "paragraphs": [
+          "Você preparou uma apresentação curta. Na hora de começar, o projetor não funciona. Você conhece o assunto e tem três tópicos anotados.",
+          "“Posso usar os tópicos e explicar a ideia sem os slides.”",
+          "“Se eu souber improvisar, vou garantir que todo mundo goste.”",
+          "O que a primeira frase reconhece que a segunda tenta controlar?"
+        ],
+        "blocks": [{ "label": "Ver devolutiva", "collapsible": true, "paragraphs": ["A primeira usa uma habilidade e um recurso que continuam disponíveis apesar do imprevisto. A segunda transforma essa habilidade em garantia sobre a reação de outras pessoas. Saber conduzir uma ação não é controlar seu resultado."] }],
+        "cardMode": "none", "cta": "Continuar"
+      },
+      {
+        "id": "12-rephrase", "type": "study", "title": "Reescreva uma leitura exagerada",
+        "lume": { "mood": "curious", "message": "Vamos tornar a leitura mais precisa sem tirar dela o impulso de agir." },
+        "paragraphs": [
+          "“O Mago garante que seu projeto vai funcionar se você se concentrar.”",
+          "Reescreva mentalmente a frase. Preserve a ideia de usar seus recursos, mas troque a garantia de sucesso por uma ação que você possa testar."
+        ],
+        "blocks": [{ "label": "Ver uma reformulação", "collapsible": true, "paragraphs": [
+          "O Mago pode convidar você a escolher um recurso disponível e testar uma parte do projeto, observando o que funciona e o que precisa mudar.",
+          "A reformulação preserva a iniciativa, mas não trata concentração como garantia. A leitura sugere uma ação e deixa o desfecho aberto."
+        ] }],
+        "cardMode": "none", "cta": "Continuar para Praticar e consolidar"
+      },
+      {
+        "id": "13-recall", "type": "study", "title": "Lembre antes de revelar",
+        "lume": { "mood": "curious", "message": "Antes de rever a imagem, tente puxar uma pista da memória. Uma só já basta para recomeçar a leitura." },
+        "paragraphs": ["Lembre de um detalhe visual e tente dizer a diferença entre um recurso e uma habilidade."],
+        "blocks": [],
+        "cardMode": "reveal", "cardId": "major-01-magician",
+        "imageAlt": "O Mago, baralho autoral do Luna inspirado no Waite–Smith: a figura ergue um bastão e aponta a outra mão para baixo. Há um símbolo de infinito sobre a cabeça e objetos sobre uma mesa.",
+        "afterReveal": [
+          "Confira o detalhe que você lembrou. Se ele não estiver onde imaginou, atualize a descrição. Se ele pertencer à versão clássica e não aparecer na arte do Luna, use essa diferença para separar as duas imagens.",
+          "Anotações são um recurso. Conseguir transformar essas anotações em uma explicação curta é uma habilidade."
+        ],
+        "cta": "Continuar"
+      },
+      {
+        "id": "14-same-question", "type": "study", "title": "Louco e Mago diante da mesma pergunta",
+        "lume": { "mood": "curious", "message": "Vamos dar o mesmo cenário às duas cartas, sem fazer uma ganhar da outra." },
+        "paragraphs": [
+          "Quero aprender a cozinhar, mas fico adiando porque ainda não me considero boa. Como posso começar?",
+          "Tente formular duas leituras: uma que abra espaço para experimentar e outra que ajude a escolher o que usar."
+        ],
+        "blocks": [
+          { "label": "O Louco", "collapsible": true, "paragraphs": ["Escolher uma receita simples pode ser uma experiência, não uma prova de que você já sabe cozinhar."] },
+          { "label": "O Mago", "collapsible": true, "paragraphs": ["Escolha uma receita que use os utensílios que você já tem e uma técnica que possa praticar durante o preparo."] }
+        ],
+        "reflection": "A primeira leitura questiona a exigência de se sentir pronta. A segunda transforma a vontade de começar em uma escolha executável. Nenhuma promete que a receita sairá bem na primeira tentativa.",
+        "cardMode": "none", "cta": "Continuar"
+      },
+      {
+        "id": "15-three-sentences", "type": "study", "title": "Uma leitura em três frases",
+        "lume": { "mood": "curious", "message": "Agora é sua vez. Não comece por ‘O Mago significa’. Comece mostrando o que você viu." },
+        "paragraphs": [
+          "Use a carta do Luna ou o seu baralho Waite–Smith. Escolha uma pergunta:\n\n• Que recurso eu ainda não considerei?\n• Qual habilidade vale praticar antes de avançar?\n• Que ação pequena daria forma a esta ideia?",
+          "Escolha um detalhe da carta e complete mentalmente:\n1. ‘Eu vejo…’\n2. ‘Isso pode sugerir…’\n3. ‘Para esta pergunta, eu pensaria em…’"
+        ],
+        "blocks": [{ "label": "Ver exemplo: leitura da versão clássica", "collapsible": true, "paragraphs": ["Vejo instrumentos diferentes reunidos numa mesa. Isso pode sugerir que tenho mais de um recurso à disposição. Se quero explicar melhor uma ideia, eu pensaria em usar as anotações para ensaiar uma frase antes de preparar a apresentação."] }],
+        "reflection": "O detalhe existe na carta que você usou? A associação responde à pergunta? A ação sugerida ainda faz sentido sem uma promessa de sucesso?",
+        "cardMode": "visible", "cardId": "major-01-magician",
+        "imageAlt": "O Mago, baralho autoral do Luna inspirado no Waite–Smith: a figura ergue um bastão e aponta a outra mão para baixo. Há um símbolo de infinito sobre a cabeça e objetos sobre uma mesa.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "16-summary", "type": "study", "title": "Sua ficha de O Mago",
+        "lume": { "mood": "curious", "message": "Não leve uma lista enorme de significados. Leve uma pergunta que ajude a reconstruir a leitura." },
+        "paragraphs": [],
+        "blocks": [
+          { "label": "Núcleo", "collapsible": false, "paragraphs": ["Dar forma a uma intenção usando recursos, habilidades e ações adequados à situação."] },
+          { "label": "Tensão", "collapsible": false, "paragraphs": ["Dispor de recursos não é dominar seu uso. Saber agir não é controlar o resultado."] },
+          { "label": "Quatro distinções", "collapsible": false, "paragraphs": [
+            "Intenção: o que quero realizar.", "Recurso: aquilo com que posso contar.", "Habilidade: o que sei fazer ou posso praticar.",
+            "Ação: o gesto concreto que leva a ideia para fora do pensamento."
+          ] },
+          { "label": "Pistas da referência clássica", "collapsible": false, "paragraphs": [
+            "Mesa e instrumentos: podem sugerir recursos disponíveis, mas não garantem domínio nem indicam automaticamente o melhor recurso.",
+            "Gesto em duas direções: pode apoiar uma leitura que liga ideia e ação. Não é prova de que a ação deu certo."
+          ] },
+          { "label": "Perguntas para levar", "collapsible": false, "paragraphs": [
+            "O que quero fazer, exatamente?", "Com o que já posso contar?", "O que preciso praticar?", "Que gesto me permite experimentar e aprender com o resultado?"
+          ] },
+          { "label": "Evitar", "collapsible": false, "paragraphs": [
+            "“Basta querer muito.”", "“Ter a ferramenta é saber usá-la.”", "“Se deu errado, faltou intenção.”", "“O Mago garante o resultado.”"
+          ] }
+        ],
+        "cardMode": "none", "cta": "Encerrar a aula"
+      }
+    ],
+    "paths": [
+      { "id": "know", "title": "Conhecer", "stepIds": ["01-intention", "02-observe", "03-classify-action", "04-compare-fool"] },
+      { "id": "investigate", "title": "Investigar", "stepIds": ["05-table", "06-gesture", "07-two-readings", "08-classify-evidence"] },
+      { "id": "interpret", "title": "Interpretar", "stepIds": ["09-focus", "10-context", "11-improvise", "12-rephrase"] },
+      { "id": "practice", "title": "Praticar e consolidar", "stepIds": ["13-recall", "14-same-question", "15-three-sentences", "16-summary"] }
+    ]
+  },
+  "assessments": {
+    "03-classify-action": {
+      "explanation": "Se a intenção está clara, mas a ação não acontece, vale perguntar o que falta: um recurso, prática para usá-lo ou a escolha do próximo gesto.",
+      "items": {
+        "goal": { "expectedCategoryId": "intention", "feedback": {
+          "intention": "Isso diz o que você quer alcançar, não como vai fazê-lo.", "resource": "Isso diz o que você quer alcançar, não como vai fazê-lo.",
+          "skill": "Isso diz o que você quer alcançar, não como vai fazê-lo.", "action": "Isso diz o que você quer alcançar, não como vai fazê-lo."
+        } },
+        "notes": { "expectedCategoryId": "resource", "feedback": {
+          "intention": "As anotações são material disponível. Ainda falta decidir como usá-las.", "resource": "As anotações são material disponível. Ainda falta decidir como usá-las.",
+          "skill": "As anotações são material disponível. Ainda falta decidir como usá-las.", "action": "As anotações são material disponível. Ainda falta decidir como usá-las."
+        } },
+        "summarize": { "expectedCategoryId": "skill", "feedback": {
+          "intention": "Aqui aparece algo que você sabe fazer, não um objeto disponível nem uma ação já executada.", "resource": "Aqui aparece algo que você sabe fazer, não um objeto disponível nem uma ação já executada.",
+          "skill": "Aqui aparece algo que você sabe fazer, não um objeto disponível nem uma ação já executada.", "action": "Aqui aparece algo que você sabe fazer, não um objeto disponível nem uma ação já executada."
+        } },
+        "sentence": { "expectedCategoryId": "action", "feedback": {
+          "intention": "A frase escrita é resultado de um gesto concreto que você consegue observar e revisar.", "resource": "A frase escrita é resultado de um gesto concreto que você consegue observar e revisar.",
+          "skill": "A frase escrita é resultado de um gesto concreto que você consegue observar e revisar.", "action": "A frase escrita é resultado de um gesto concreto que você consegue observar e revisar."
+        } }
+      }
+    },
+    "08-classify-evidence": {
+      "items": {
+        "objects": { "expectedCategoryId": "observation", "feedback": {
+          "observation": "Outra pessoa pode conferir essa descrição olhando a imagem clássica.", "association": "Outra pessoa pode conferir essa descrição olhando a imagem clássica.",
+          "unsupported": "Outra pessoa pode conferir essa descrição olhando a imagem clássica."
+        } },
+        "resources": { "expectedCategoryId": "association", "feedback": {
+          "observation": "Você propõe uma relação entre a imagem e uma ideia, sem afirmar que ela seja obrigatória.", "association": "Você propõe uma relação entre a imagem e uma ideia, sem afirmar que ela seja obrigatória.",
+          "unsupported": "Você propõe uma relação entre a imagem e uma ideia, sem afirmar que ela seja obrigatória."
+        } },
+        "mastery": { "expectedCategoryId": "unsupported", "feedback": {
+          "observation": "Ver ferramentas não permite medir a habilidade de quem está diante delas.", "association": "Ver ferramentas não permite medir a habilidade de quem está diante delas.",
+          "unsupported": "Ver ferramentas não permite medir a habilidade de quem está diante delas."
+        } },
+        "hands": { "expectedCategoryId": "observation", "feedback": {
+          "observation": "Essa frase descreve a posição das mãos sem atribuir motivo ou intenção.", "association": "Essa frase descreve a posição das mãos sem atribuir motivo ou intenção.",
+          "unsupported": "Essa frase descreve a posição das mãos sem atribuir motivo ou intenção."
+        } }
+      }
+    },
+    "10-context": {
+      "expectedOptionId": "rehearse",
+      "explanation": "O recurso ganha valor pelo que permite fazer nesta situação.",
+      "feedback": {
+        "organize": "Ajuda se estiver faltando organizar a matéria-prima. Mas você ainda não terá testado se consegue explicar a ideia em uma frase.",
+        "slides": "Pode ajudar se o problema for mostrar a ideia visualmente. Aqui, a pergunta é se você consegue formulá-la com clareza.",
+        "rehearse": "Essa ação testa diretamente se a ideia já pode ser dita de forma clara. Se a frase não sair, você descobre o que precisa ajustar."
+      }
+    }
+  }
+}

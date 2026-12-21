@@ -2,6 +2,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import App from '../../App';
 import { groupHref, cardHref, modulesHref } from './cardSelectors';
+import { magicianLessonPath } from '../learning/contracts';
+import magician from '../../../../backend/src/main/resources/content/tarot/magician-intention-to-action.v1.json';
 
 function open(path: string) {
   window.history.replaceState({}, '', path);
@@ -85,5 +87,17 @@ describe('Catálogo local', () => {
     fireEvent(screen.getByRole('dialog'), new Event('cancel', { cancelable: true }));
     expect(screen.queryByRole('dialog')).toBeNull();
     expect(document.activeElement).toBe(trigger);
+  });
+  it('confirma a aula de O Mago pela API antes de oferecer a ação no catálogo', async () => {
+    const fetch = vi.fn().mockRejectedValueOnce(new Error('Offline'))
+      .mockResolvedValueOnce({ ok: true, json: async () => magician.lesson });
+    vi.stubGlobal('fetch', fetch);
+    open(cardHref('major-01-magician'));
+    expect(screen.queryByRole('link', { name: 'Abrir aula' })).toBeNull();
+    await screen.findByText('A aula está indisponível no momento.');
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }));
+    const link = await screen.findByRole('link', { name: 'Abrir aula' });
+    expect(link.getAttribute('href')).toBe(magicianLessonPath);
+    expect(fetch).toHaveBeenLastCalledWith(`/api/v1${magicianLessonPath}`, expect.objectContaining({ method: 'GET' }));
   });
 });

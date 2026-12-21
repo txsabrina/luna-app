@@ -4,6 +4,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import dev.luna.learning.domain.Lesson;
 import jakarta.enterprise.context.ApplicationScoped;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Map;
 
 @ApplicationScoped
@@ -13,19 +14,33 @@ public class LessonContent {
     public record Assessment(String expectedOptionId, String explanation, Map<String, String> feedback,
                              Map<String, ItemAssessment> items) {}
     public record Document(Lesson lesson, Map<String, Assessment> assessments) {}
-    private final Document document;
+    private record Metadata(int version, int stepCount, String cardId) {}
+    private static final String FOOL = "fool-first-step";
+    private static final String MAGICIAN = "magician-intention-to-action";
+    private static final Map<String, Metadata> METADATA = Map.of(
+            FOOL, new Metadata(CONTENT_VERSION, 20, "major-00-fool"),
+            MAGICIAN, new Metadata(1, 16, "major-01-magician"));
+    private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {
-        try (var stream = LessonContent.class.getResourceAsStream("/content/tarot/fool-first-step.v1.json")) {
+        documents = Map.of(FOOL, load(mapper, FOOL), MAGICIAN, load(mapper, MAGICIAN));
+    }
+
+    private static Document load(ObjectMapper mapper, String id) {
+        try (var stream = LessonContent.class.getResourceAsStream("/content/tarot/" + id + ".v1.json")) {
             if (stream == null) throw new IllegalStateException("Missing lesson content");
-            document = mapper.readValue(stream, Document.class);
+            var document = mapper.readValue(stream, Document.class);
             validate(document);
+            if (!id.equals(document.lesson().id())) throw new IllegalStateException("Unexpected lesson ID");
+            return document;
         } catch (Exception exception) {
-            throw new IllegalStateException("Invalid lesson content", exception);
+            throw new IllegalStateException("Invalid lesson content: " + id, exception);
         }
     }
 
-    public Document document() { return document; }
+    public Document document() { return document(FOOL); }
+    public Document document(String id) { return documents.get(id); }
+    public List<Lesson> lessons() { return List.of(document(FOOL).lesson(), document(MAGICIAN).lesson()); }
 
     private static java.util.Set<String> optionIds(java.util.List<Lesson.Option> options) {
         if (options == null || options.isEmpty()) throw new IllegalStateException("Missing options");
@@ -41,10 +56,12 @@ public class LessonContent {
         if (document == null || document.lesson() == null || document.assessments() == null)
             throw new IllegalStateException("Missing document fields");
         var lesson = document.lesson();
-        if (!"fool-first-step".equals(lesson.id()) || lesson.contentVersion() != CONTENT_VERSION
+        var metadata = lesson.id() == null ? null : METADATA.get(lesson.id());
+        if (metadata == null || lesson.contentVersion() != metadata.version()
                 || !"AVAILABLE".equals(lesson.status()) || lesson.title() == null
                 || lesson.objectives() == null || lesson.objectives().isEmpty()
-                || lesson.steps() == null || lesson.steps().size() != 20)
+                || lesson.steps() == null || lesson.steps().size() != metadata.stepCount()
+                || (MAGICIAN.equals(lesson.id()) && (lesson.completionMessage() == null || lesson.completionMessage().isBlank())))
             throw new IllegalStateException("Invalid lesson metadata");
         var ids = new HashSet<String>();
         var assessed = new HashSet<String>();
@@ -57,14 +74,14 @@ public class LessonContent {
                     throw new IllegalStateException("Invalid explanation");
             } else if (step instanceof Lesson.Observation observation) {
                 var options = new HashSet<String>();
-                if (!"major-00-fool".equals(observation.cardId()) || observation.imageAlt() == null
+                if (!metadata.cardId().equals(observation.cardId()) || observation.imageAlt() == null
                         || observation.options() == null || observation.options().isEmpty())
                     throw new IllegalStateException("Invalid observation");
                 for (var option : observation.options())
                     if (option == null || option.id() == null || option.id().isBlank() || !options.add(option.id()) || option.label() == null || option.feedback() == null)
                         throw new IllegalStateException("Invalid observation option");
             } else if (step instanceof Lesson.Exploration exploration) {
-                if (!"major-00-fool".equals(exploration.cardId()) || exploration.imageAlt() == null
+                if (!metadata.cardId().equals(exploration.cardId()) || exploration.imageAlt() == null
                         || exploration.paragraphs() == null || exploration.paragraphs().isEmpty()
                         || exploration.symbols() == null || exploration.symbols().isEmpty())
                     throw new IllegalStateException("Invalid exploration");
@@ -77,7 +94,7 @@ public class LessonContent {
                 if (study.paragraphs() == null || study.blocks() == null || study.cta() == null
                         || study.cta().isBlank() || study.cardMode() == null
                         || !java.util.Set.of("none", "visible", "reveal", "rotate").contains(study.cardMode())
-                        || (!study.cardMode().equals("none") && (!"major-00-fool".equals(study.cardId()) || study.imageAlt() == null))
+                        || (!study.cardMode().equals("none") && (!metadata.cardId().equals(study.cardId()) || study.imageAlt() == null))
                         || (study.cardMode().equals("reveal") && (study.afterReveal() == null || study.afterReveal().isEmpty())))
                     throw new IllegalStateException("Invalid study activity");
                 for (var block : study.blocks())

@@ -1,12 +1,14 @@
 package dev.luna.learning.domain;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
+import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 import java.util.List;
 
 /** Presentation contract: no assessment key or quiz feedback is included. */
 public record Lesson(String id, int contentVersion, String title, String status,
-                     List<String> objectives, List<Step> steps, List<LearningPath> paths) {
+                     List<String> objectives, List<Step> steps, List<LearningPath> paths,
+                     @JsonInclude(JsonInclude.Include.NON_NULL) String completionMessage) {
     public record LearningPath(String id, String title, List<String> stepIds) {}
     public record Lume(String mood, String message) {}
     public record Option(String id, String label) {}
@@ -30,7 +32,8 @@ public record Lesson(String id, int contentVersion, String title, String status,
                               List<String> paragraphs, String cta) implements Step {}
     public record Observation(String id, String title, Lume lume,
                               String cardId, String imageAlt,
-                              List<ObservationOption> options) implements Step {}
+                               List<ObservationOption> options,
+                               @JsonInclude(JsonInclude.Include.NON_NULL) String instruction) implements Step {}
     public record Symbol(String id, String label, String observation, String interpretation) {}
     public record Exploration(String id, String title, Lume lume, String cardId, String imageAlt,
                               List<String> paragraphs, List<Symbol> symbols, String reflection) implements Step {}

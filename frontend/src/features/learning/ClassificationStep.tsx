@@ -3,8 +3,8 @@ import { request } from './api';
 import { isClassificationEvaluation } from './contracts';
 import type { Classification, ClassificationEvaluation } from './contracts';
 
-export function ClassificationStep({ step, lessonId, version, onNext, active = true }: {
-  step: Classification; lessonId: string; version: number; onNext: () => void; active?: boolean;
+export function ClassificationStep({ step, lessonId, version, onNext, active = true, continueLabel = 'Continuar' }: {
+  step: Classification; lessonId: string; version: number; onNext: () => void; active?: boolean; continueLabel?: string;
 }) {
   const [selected, setSelected] = useState<Record<string, string>>({});
   const [result, setResult] = useState<ClassificationEvaluation | null>(null);
@@ -57,11 +57,12 @@ export function ClassificationStep({ step, lessonId, version, onNext, active = t
           <p>{item.correct ? 'Correto.' : 'Outra classificação era esperada.'} {item.feedback}</p>
           <p>Categoria esperada: {step.categories.find(category => category.id === item.expectedCategoryId)?.label}</p>
         </li>)}</ul>
+        {result.explanation && <p>{result.explanation}</p>}
       </section>}
     </div>
     {result && <div className="lesson-actions">
       <button type="button" onClick={() => { setResult(null); firstOption.current?.focus(); }}>Tentar novamente</button>
-      <button type="button" onClick={onNext}>Continuar</button>
+      <button type="button" onClick={onNext}>{continueLabel}</button>
     </div>}
   </>;
 }

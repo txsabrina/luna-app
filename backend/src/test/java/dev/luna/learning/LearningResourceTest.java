@@ -26,9 +26,62 @@ class LearningResourceTest {
                 .POST(HttpRequest.BodyPublishers.ofString(body)).build(), HttpResponse.BodyHandlers.ofString());
     }
     private HttpResponse<String> classify(String body) throws Exception {
-        return client.send(HttpRequest.newBuilder(base.resolve("/api/v1/lessons/fool-first-step/steps/09-observe-interpret/classify"))
+        return post("/api/v1/lessons/fool-first-step/steps/09-observe-interpret/classify", body);
+    }
+    private HttpResponse<String> post(String path, String body) throws Exception {
+        return client.send(HttpRequest.newBuilder(base.resolve(path))
                 .header("Content-Type", "application/json").POST(HttpRequest.BodyPublishers.ofString(body)).build(),
                 HttpResponse.BodyHandlers.ofString());
+    }
+
+    @Test
+    void magicianHasItsOwnPublicContentAndAssessments() throws Exception {
+        var path = "/api/v1/lessons/magician-intention-to-action";
+        var response = get(path);
+        assertEquals(200, response.statusCode());
+        var lesson = json(response);
+        assertEquals(1, lesson.get("contentVersion").asInt());
+        assertEquals(16, lesson.get("steps").size());
+        assertEquals(4, lesson.get("paths").size());
+        for (var section : lesson.get("paths")) assertEquals(4, section.get("stepIds").size());
+        assertFalse(response.body().contains("expectedCategoryId"));
+        assertFalse(response.body().contains("expectedOptionId"));
+        assertFalse(response.body().contains("assessments"));
+        assertFalse(response.body().contains("A frase escrita é resultado"));
+        assertEquals("magician-intention-to-action", json(get("/api/v1/modules/major-arcana"))
+                .get("children").get(1).get("id").asText());
+
+        var definitions = post(path + "/steps/03-classify-action/classify", """
+                {"contentVersion":1,"assignments":[
+                  {"itemId":"goal","categoryId":"action"}, {"itemId":"notes","categoryId":"resource"},
+                  {"itemId":"summarize","categoryId":"skill"}, {"itemId":"sentence","categoryId":"action"}]}
+                """);
+        assertEquals(200, definitions.statusCode());
+        assertFalse(json(definitions).get("correct").asBoolean());
+        assertEquals("intention", json(definitions).get("items").get(0).get("expectedCategoryId").asText());
+        assertTrue(json(definitions).get("explanation").asText().startsWith("Se a intenção está clara"));
+
+        var classification = path + "/steps/08-classify-evidence/classify";
+        var assignments = """
+                {"contentVersion":1,"assignments":[
+                  {"itemId":"objects","categoryId":"observation"}, {"itemId":"resources","categoryId":"association"},
+                  {"itemId":"mastery","categoryId":"unsupported"}, {"itemId":"hands","categoryId":"observation"}]}
+                """;
+        var evidence = post(classification, assignments);
+        assertEquals(200, evidence.statusCode());
+        assertTrue(json(evidence).get("correct").asBoolean());
+        assertEquals(400, post(classification, assignments.replace("hands", "objects")).statusCode());
+        assertEquals(400, post(classification, assignments.replace("observation", "unknown")).statusCode());
+        assertEquals(409, post(classification, assignments.replace("\"contentVersion\":1", "\"contentVersion\":4")).statusCode());
+
+        for (var option : java.util.List.of("organize", "slides", "rehearse")) {
+            var choice = post(path + "/steps/10-context/evaluate", mapper.writeValueAsString(
+                    java.util.Map.of("contentVersion", 1, "selectedOptionId", option)));
+            assertEquals(200, choice.statusCode());
+            assertEquals(option.equals("rehearse"), json(choice).get("correct").asBoolean());
+            assertEquals("rehearse", json(choice).get("expectedOptionId").asText());
+            assertFalse(json(choice).get("selectedOptionFeedback").asText().isBlank());
+        }
     }
     @Test
     void classificationHttpContract() throws Exception {

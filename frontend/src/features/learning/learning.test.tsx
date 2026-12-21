@@ -210,21 +210,21 @@ describe('Caminho da prévia', () => {
       : url.includes('10-connection') ? { ...result, expectedOptionId: 'motion-edge' } : result));
     vi.stubGlobal('fetch', fetch);
     const { container } = render(<LessonPlayer lesson={lesson} />);
-    await userEvent.click(screen.getByRole('button', { name: 'Vamos investigar' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Vamos investigar' }));
     expect(screen.queryByRole('button', { name: 'Continuar' })).toBeNull();
     expect(screen.getByRole('button', { name: 'Prefiro continuar observando' })).toHaveProperty('disabled', false);
-    await userEvent.click(screen.getByRole('radio', { name: 'Cachorro' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Cachorro' }));
     expect(screen.getByRole('status').textContent).toContain('Guarde essa pista');
     expect(fetch).not.toHaveBeenCalled();
-    await userEvent.click(screen.getByRole('button', { name: 'Continuar' }));
-    await userEvent.click(screen.getByRole('button', { name: 'Etapa anterior' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Continuar' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Etapa anterior' }));
     expect(screen.getByRole('heading', { name: 'Observação livre' })).toBeTruthy();
-    await userEvent.click(screen.getByRole('radio', { name: 'Cachorro' }));
-    await userEvent.click(screen.getByRole('button', { name: 'Continuar' }));
-    await userEvent.click(screen.getByRole('button', { name: 'Experimentar uma situação' }));
-    await userEvent.click(screen.getByRole('radio', { name: 'Reunir referências.' }));
-    await userEvent.click(screen.getByRole('button', { name: 'Conferir' }));
-    await userEvent.click(await screen.findByRole('button', { name: 'Continuar para Investigar' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Cachorro' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Continuar' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Experimentar uma situação' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Reunir referências.' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Conferir' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Continuar para Investigar' }));
     // Scope exploration queries to the current reading, excluding the mounted inactive activities.
     for (let i = 0; i < 4; i++) {
       const reading = within(container.querySelector<HTMLElement>('.lesson-surface > .lesson-reading')!);
@@ -232,25 +232,25 @@ describe('Caminho da prévia', () => {
     }
     expect(screen.getByRole('button', { name: 'Conferir' })).toHaveProperty('disabled', true);
     for (const radio of screen.getAllByRole('radio', { name: 'Observação' })) fireEvent.click(radio);
-    await userEvent.click(screen.getByRole('button', { name: 'Conferir' }));
-    await userEvent.click(await screen.findByRole('button', { name: 'Continuar' }));
-    await userEvent.click(screen.getByRole('radio', { name: 'Rosa + trouxa.' }));
-    await userEvent.click(screen.getByRole('button', { name: 'Conferir' }));
-    await userEvent.click(await screen.findByRole('button', { name: 'Continuar para Interpretar' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Conferir' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Continuar' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Rosa + trouxa.' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Conferir' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Continuar para Interpretar' }));
     expect(screen.getByRole('heading', { name: 'O zero e o começo aberto' })).toBeTruthy();
-    await userEvent.click(screen.getByRole('button', { name: 'Abrir mapa das etapas' }));
-    await userEvent.click(document.querySelectorAll<HTMLButtonElement>('.lesson-step-button')[19]);
-    await userEvent.click(screen.getByRole('button', { name: 'Encerrar a aula' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir mapa das etapas' }));
+    fireEvent.click(document.querySelectorAll<HTMLButtonElement>('.lesson-step-button')[19]);
+    fireEvent.click(screen.getByRole('button', { name: 'Encerrar a aula' }));
     expect(screen.getByText('Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.')).toBeTruthy();
     expect(screen.getByText('Seu progresso fica salvo neste navegador, neste endereço do app.')).toBeTruthy();
     await waitFor(() => expect(fetch).toHaveBeenCalledTimes(3));
     expect(screen.getByRole('link', { name: 'Voltar ao módulo' }).getAttribute('href'))
       .toBe('/modules/major-arcana');
-    await userEvent.click(screen.getByRole('button', { name: 'Revisitar a aula' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Revisitar a aula' }));
     expect(screen.getByRole('heading', { name: 'Abertura' })).toBeTruthy();
     expect(screen.getByRole('heading', { name: 'Abertura' })).toBe(document.activeElement);
     expect(screen.queryByRole('heading', { name: 'Encerramento da aula' })).toBeNull();
-    await userEvent.click(screen.getByRole('button', { name: 'Vamos investigar' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Vamos investigar' }));
     expect(screen.queryByRole('button', { name: 'Continuar' })).toBeNull();
     expect(screen.getByRole('button', { name: 'Prefiro continuar observando' })).toHaveProperty('disabled', false);
     expect(screen.getByRole('radio', { name: 'Cachorro' })).toHaveProperty('checked', false);

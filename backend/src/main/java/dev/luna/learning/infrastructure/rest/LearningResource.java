@@ -27,7 +27,7 @@ public class LearningResource {
     public Navigation module(@PathParam("id") String id) {
         if (!"major-arcana".equals(id)) throw missing();
         return new Navigation(id, "Arcanos Maiores", "PREVIEW", "tarot-cards-foundations",
-                List.of(new Link("fool-first-step", "O Louco — o primeiro passo", "AVAILABLE")));
+                service.lessons().stream().map(lesson -> new Link(lesson.id(), lesson.title(), lesson.status())).toList());
     }
 
     @GET @Path("/lessons/{id}")
