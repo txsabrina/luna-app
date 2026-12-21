@@ -1,0 +1,474 @@
+{
+  "lesson": {
+    "id": "star-caring-for-hope",
+    "contentVersion": 1,
+    "title": "A Estrela: esperança que pode ser cuidada",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir possibilidade, garantia e sinal observado.",
+      "Reconhecer um recurso disponível sem negar o que ainda custa.",
+      "Escolher um gesto de continuidade e um sinal ao alcance desse gesto.",
+      "Oferecer apoio sem transformar esperança em cobrança ou exposição."
+    ],
+    "steps": [
+      {
+        "id": "01-deixar-uma-possibilidade-aberta",
+        "title": "Deixar uma possibilidade aberta",
+        "type": "study",
+        "paragraphs": [
+          "A Estrela pode ajudar a reconhecer o que ainda vale sustentar, mesmo quando o resultado não está claro. ‘Consigo tentar uma parte’ abre uma possibilidade. ‘Desta vez tudo vai dar certo’ afirma um desfecho. Não precisamos da segunda frase para agir a partir da primeira.",
+          "Pense num trabalho que ficou parado. O que ainda pode ser usado, mesmo que você não queira retomar o trabalho inteiro?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma estrela pode orientar um trecho. Não precisa assinar embaixo do final da história."
+        }
+      },
+      {
+        "id": "02-uma-luz-entre-outras-coisas",
+        "title": "Uma luz entre outras coisas",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um ponto luminoso ou outro elemento que oriente seu olhar. Descreva sua relação com o restante da cena. Diga o que recebe destaque e o que não passa a ser visível por causa disso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Vejo um ponto claro sobre a figura’ é uma descrição possível. ‘Esse ponto resolve o caminho inteiro’ já é uma promessa que o enquadramento não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-17-star",
+        "imageAlt": "A Estrela, baralho autoral do Luna. Figura ajoelhada junto a uma lagoa verte água de dois jarros, sob um céu estrelado."
+      },
+      {
+        "id": "03-possibilidade-garantia-ou-sinal-observado",
+        "title": "Possibilidade, garantia ou sinal observado?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa quer voltar a escrever. Classifique o que cada frase pode sustentar.",
+        "items": [
+          {
+            "id": "ainda-posso-abrir-o-caderno-e-experimentar-uma-cena-curta",
+            "label": "Ainda posso abrir o caderno e experimentar uma cena curta."
+          },
+          {
+            "id": "se-eu-escrever-hoje-vou-recuperar-de-vez-o-entusiasmo-antigo",
+            "label": "Se eu escrever hoje, vou recuperar de vez o entusiasmo antigo."
+          },
+          {
+            "id": "ontem-escrevi-duas-linhas-a-partir-de-uma-anotacao-antiga",
+            "label": "Ontem, escrevi duas linhas a partir de uma anotação antiga."
+          }
+        ],
+        "categories": [
+          {
+            "id": "possibilidade",
+            "label": "Possibilidade"
+          },
+          {
+            "id": "garantia-sem-apoio",
+            "label": "Garantia sem apoio"
+          },
+          {
+            "id": "sinal-observado",
+            "label": "Sinal observado"
+          }
+        ]
+      },
+      {
+        "id": "04-depois-da-torre-sem-obrigacao-de-recomecar",
+        "title": "Depois da Torre, sem obrigação de recomeçar",
+        "type": "study",
+        "paragraphs": [
+          "Uma apresentação foi interrompida. O grupo guardou o roteiro e ainda não decidiu se vai marcar outra data."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Torre",
+            "paragraphs": [
+              "O que interrompeu a apresentação? Qual fragilidade ficou visível e o que precisou de atenção primeiro?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Estrela",
+            "paragraphs": [
+              "O que ainda pode ser cuidado, mesmo sem saber se haverá outro encontro? Talvez valha preservar as anotações e deixar a decisão sobre apresentar de novo para depois."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "É possível cuidar de algo depois de uma ruptura sem dizer que ela trouxe uma lição necessária. E não é preciso viver essas cartas em sequência."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-ponto-de-referencia-nao-e-um-mapa",
+        "title": "Um ponto de referência não é um mapa",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, uma estrela maior se destaca entre outras menores. Podemos tomar esse contraste como uma referência principal acompanhada de apoios discretos.",
+          "Escolha na arte do Luna um elemento que oriente seu olhar e outro que você percebeu depois. Imagine uma prática retomada aos poucos: qual referência ajuda a escolher o próximo gesto? Que apoio menor ajuda a sustentar esse gesto?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "O roteiro me ajuda a lembrar o que eu queria praticar. Um horário curto ajuda a começar. Nenhum dos dois informa como a sessão vai terminar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-17-star",
+        "imageAlt": "A Estrela, baralho autoral do Luna. Figura ajoelhada junto a uma lagoa verte água de dois jarros, sob um céu estrelado."
+      },
+      {
+        "id": "06-duas-direcoes-de-cuidado",
+        "title": "Duas direções de cuidado",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica, a figura verte água de dois recipientes: uma parte volta à água; outra vai para a terra. A composição pode apoiar uma leitura sobre cuidar de necessidades diferentes.",
+          "Um grupo quer organizar o material que já produziu e também voltar a experimentar ideias novas.",
+          "O que precisa de manutenção? O que pede uma tentativa nova?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma divisão possível",
+            "paragraphs": [
+              "Identificar as anotações antigas mantém o que está disponível. Escolher uma delas para iniciar uma prática cria uma tentativa nova. Arrumar o acervo não precisa ocupar o lugar de toda a experiência."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-abertura-nao-exige-exposicao-total",
+        "title": "Abertura não exige exposição total",
+        "type": "study",
+        "paragraphs": [
+          "A figura clássica aparece nua numa paisagem aberta. Podemos associar essa composição a vulnerabilidade ou disponibilidade. Ela não obriga ninguém a mostrar tudo o que produz.",
+          "Você quer voltar a compartilhar seus desenhos, mas só quer comentários sobre como a imagem conduz o olhar.",
+          "Escolha o que compartilhar, com quem e que comentário pedir. Diga o que pode permanecer privado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma proposta",
+            "paragraphs": [
+              "Mostro um esboço a uma pessoa que aceitou comentar. Peço que me diga onde olhou primeiro. Não preciso compartilhar o caderno todo nem explicar por que fiquei um tempo sem desenhar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-um-gesto-do-tamanho-da-possibilidade",
+        "title": "Um gesto do tamanho da possibilidade",
+        "paragraphs": [
+          "Você quer descobrir se ainda gosta de escrever cenas. Tem um caderno de ideias e vinte minutos livres hoje."
+        ],
+        "type": "single-choice",
+        "question": "Qual ação dá um sinal útil sem transformar a retomada num compromisso maior?",
+        "options": [
+          {
+            "id": "planejar-o-livro-inteiro-antes-de-escrever-para-saber-se-vale-apostar-na-ideia",
+            "label": "Planejar o livro inteiro antes de escrever para saber se vale apostar na ideia."
+          },
+          {
+            "id": "escolher-uma-anotacao-escrever-um-pequeno-trecho-e-perceber-o-que-teve-vontade-de-explorar-durante-a-tentativa",
+            "label": "Escolher uma anotação, escrever um pequeno trecho e perceber o que teve vontade de explorar durante a tentativa."
+          },
+          {
+            "id": "separar-um-novo-caderno-mas-so-comecar-quando-recuperar-o-entusiasmo-que-tinha-antes",
+            "label": "Separar um novo caderno, mas só começar quando recuperar o entusiasmo que tinha antes."
+          }
+        ]
+      },
+      {
+        "id": "09-o-horizonte-e-o-proximo-gesto",
+        "title": "O horizonte e o próximo gesto",
+        "type": "study",
+        "paragraphs": [
+          "Você gostaria de voltar a mostrar seu trabalho. Hoje, o que cabe é escolher algo curto para uma leitura de teste.",
+          "Separe uma direção, um gesto pequeno e uma condição de cuidado. Não use a reação de outra pessoa como prova do valor de todo o trabalho."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano",
+            "paragraphs": [
+              "A direção é voltar a compartilhar. O gesto é enviar uma cena curta a uma leitora. A condição é pedir um comentário sobre a clareza da abertura, em vez de pedir um julgamento da obra inteira."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-bom-encontro-nao-promete-uma-temporada",
+        "title": "Um bom encontro não promete uma temporada",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Reconhecer um sinal",
+            "paragraphs": [
+              "‘O formato pequeno funcionou neste encontro. Podemos tentar outro e conferir se ele continua cabendo.’"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pedir que o sinal prove tudo",
+            "paragraphs": [
+              "‘Se funcionou hoje, já podemos anunciar um ano inteiro no mesmo formato.’"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Que parte da decisão o primeiro encontro informa? Que compromisso ainda precisa de outra evidência?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um sinal pequeno pode sustentar o próximo passo. Ele não precisa ser ampliado até virar certeza para ter valor."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-oferecer-apoio-sem-cobrar-retorno",
+        "title": "Oferecer apoio sem cobrar retorno",
+        "type": "study",
+        "paragraphs": [
+          "Uma personagem diz que sente falta de tocar música, mas não quer assumir um ensaio semanal.",
+          "Proponha uma oferta que ela possa aceitar, adaptar ou recusar. Não use o apoio como forma de exigir que melhore ou volte a tocar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma oferta possível",
+            "paragraphs": [
+              "‘Se quiser, posso deixar o instrumento disponível e a gente experimenta uma música curta. Não precisa combinar o próximo encontro agora.’ A oferta cria uma condição, não uma dívida."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-tudo-vai-melhorar",
+        "title": "Reformular “tudo vai melhorar”",
+        "type": "study",
+        "paragraphs": [
+          "A Estrela diz que tudo vai melhorar, basta acreditar.",
+          "Reescreva para alguém que ainda tem o material de um projeto parado, mas não quer retomá-lo inteiro. Nomeie um recurso, um gesto opcional e o que continua sem resposta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "O material ainda permite uma tentativa menor. Você pode reler uma cena para ver se há algo que queira conservar. Isso não decide se o projeto deve voltar nem garante que você vai se sentir como antes."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-uma-referencia-e-seu-alcance",
+        "title": "Lembre uma referência e seu alcance",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de luz ou de cuidado. Diga o que ela pode orientar e algo que ela não pode garantir."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Localize a pista ou escolha outra possível nesta arte. Uma luz pode marcar uma direção; a água pode sugerir um cuidado. Nenhuma das duas precisa responder por toda a paisagem."
+        ],
+        "cardId": "major-17-star",
+        "imageAlt": "A Estrela, baralho autoral do Luna. Figura ajoelhada junto a uma lagoa verte água de dois jarros, sob um céu estrelado."
+      },
+      {
+        "id": "14-um-recurso-um-gesto-um-sinal",
+        "title": "Um recurso, um gesto, um sinal",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo de leitura parou de se reunir. Você ainda tem algumas anotações e sente vontade de conversar sobre um dos textos. Não sabe se alguém quer voltar a fazer encontros regulares.",
+          "Escolha uma pista visual. Complete: ‘Ainda tenho… Posso cuidar disso fazendo… Vou reconhecer um sinal de continuidade se… O que continua em aberto é…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A estrela maior da cena clássica me lembra de escolher uma referência, não um plano inteiro. Ainda tenho anotações de um texto. Posso escolher uma pergunta e convidar alguém para uma conversa única. Um sinal seria conseguirmos conversar sobre aquela pergunta. Se haverá um grupo regular continua em aberto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-17-star",
+        "imageAlt": "A Estrela, baralho autoral do Luna. Figura ajoelhada junto a uma lagoa verte água de dois jarros, sob um céu estrelado."
+      },
+      {
+        "id": "15-ficha-da-estrela",
+        "title": "Ficha da Estrela",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer uma referência e sustentar uma possibilidade com um gesto que caiba no momento."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Esperança que orienta versus promessa que cobra um resultado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Estrela maior e estrelas menores: referência e apoios. Água voltando à água e chegando à terra: cuidados distintos. Paisagem aberta: disponibilidade que não exige exposição total."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que ainda está disponível? Que gesto posso oferecer? Qual sinal cabe observar? O que continua em aberto?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Tudo vai melhorar”, “Você precisa ser positiva” e “Se houve uma perda, foi para abrir espaço para algo melhor.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode cuidar de uma possibilidade sem prometer que ela vai virar um plano."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-deixar-uma-possibilidade-aberta",
+          "02-uma-luz-entre-outras-coisas",
+          "03-possibilidade-garantia-ou-sinal-observado",
+          "04-depois-da-torre-sem-obrigacao-de-recomecar"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-ponto-de-referencia-nao-e-um-mapa",
+          "06-duas-direcoes-de-cuidado",
+          "07-abertura-nao-exige-exposicao-total",
+          "08-um-gesto-do-tamanho-da-possibilidade"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-o-horizonte-e-o-proximo-gesto",
+          "10-um-bom-encontro-nao-promete-uma-temporada",
+          "11-oferecer-apoio-sem-cobrar-retorno",
+          "12-reformular-tudo-vai-melhorar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-uma-referencia-e-seu-alcance",
+          "14-um-recurso-um-gesto-um-sinal",
+          "15-ficha-da-estrela"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou sustentar uma possibilidade e reconhecer seu alcance sem transformá-la em garantia.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-possibilidade-garantia-ou-sinal-observado": {
+      "items": {
+        "ainda-posso-abrir-o-caderno-e-experimentar-uma-cena-curta": {
+          "expectedCategoryId": "possibilidade",
+          "feedback": {
+            "possibilidade": "Identifica algo que talvez possa ser feito. Não afirma que aconteceu ou vai funcionar.",
+            "garantia-sem-apoio": "Identifica algo que talvez possa ser feito. Não afirma que aconteceu ou vai funcionar.",
+            "sinal-observado": "Identifica algo que talvez possa ser feito. Não afirma que aconteceu ou vai funcionar."
+          }
+        },
+        "se-eu-escrever-hoje-vou-recuperar-de-vez-o-entusiasmo-antigo": {
+          "expectedCategoryId": "garantia-sem-apoio",
+          "feedback": {
+            "possibilidade": "A tentativa não permite prever como a pessoa vai se sentir depois.",
+            "garantia-sem-apoio": "A tentativa não permite prever como a pessoa vai se sentir depois.",
+            "sinal-observado": "A tentativa não permite prever como a pessoa vai se sentir depois."
+          }
+        },
+        "ontem-escrevi-duas-linhas-a-partir-de-uma-anotacao-antiga": {
+          "expectedCategoryId": "sinal-observado",
+          "feedback": {
+            "possibilidade": "Mostra uma ação que já aconteceu. Não precisa representar uma retomada completa.",
+            "garantia-sem-apoio": "Mostra uma ação que já aconteceu. Não precisa representar uma retomada completa.",
+            "sinal-observado": "Mostra uma ação que já aconteceu. Não precisa representar uma retomada completa."
+          }
+        }
+      }
+    },
+    "08-um-gesto-do-tamanho-da-possibilidade": {
+      "expectedOptionId": "escolher-uma-anotacao-escrever-um-pequeno-trecho-e-perceber-o-que-teve-vontade-de-explorar-durante-a-tentativa",
+      "feedback": {
+        "planejar-o-livro-inteiro-antes-de-escrever-para-saber-se-vale-apostar-na-ideia": "Planejar pode ser útil depois. Hoje, a dúvida é como você se sente ao voltar à prática, não se tem um livro completo.",
+        "escolher-uma-anotacao-escrever-um-pequeno-trecho-e-perceber-o-que-teve-vontade-de-explorar-durante-a-tentativa": "O gesto cabe no tempo e produz uma observação sobre a prática sem prometer continuidade.",
+        "separar-um-novo-caderno-mas-so-comecar-quando-recuperar-o-entusiasmo-que-tinha-antes": "Preparar material pode ajudar, mas a condição escolhida impede descobrir o que a própria tentativa desperta."
+      }
+    }
+  }
+}

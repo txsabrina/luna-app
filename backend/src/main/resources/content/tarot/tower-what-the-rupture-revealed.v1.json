@@ -1,0 +1,467 @@
+{
+  "lesson": {
+    "id": "tower-what-the-rupture-revealed",
+    "contentVersion": 1,
+    "title": "A Torre: o que a ruptura revelou?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Separar acontecimento, impacto e hipótese sobre a causa.",
+      "Identificar uma suposição exposta sem tratá-la como causa comprovada.",
+      "Escolher uma ação de estabilização antes de reconstruir.",
+      "Ler ruptura sem prever catástrofe ou impor uma lição positiva."
+    ],
+    "steps": [
+      {
+        "id": "01-o-que-caiu-e-o-que-ficou-de-pe",
+        "title": "O que caiu e o que ficou de pé?",
+        "type": "study",
+        "paragraphs": [
+          "A Torre pode colocar em foco uma ruptura que interrompe um plano e torna uma fragilidade visível. O que aconteceu, o efeito que teve e a razão de ter acontecido são perguntas diferentes. Às vezes, é possível agir sobre o efeito antes de conhecer a causa.",
+          "Imagine que uma apresentação para de funcionar. O que você consegue constatar na hora? O que ainda seria só uma explicação possível?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Antes da moral da história, eu queria saber se ainda temos o roteiro em papel."
+        }
+      },
+      {
+        "id": "02-descreva-a-mudanca-visivel",
+        "title": "Descreva a mudança visível",
+        "type": "study",
+        "paragraphs": [
+          "Procure uma diferença brusca de posição, direção ou luz. Descreva a pista que chama atenção. Se não vir deslocamento claro, observe o que contrasta com a parte mais estável da cena."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma figura aparece inclinada fora da construção’ pode ser descrito. ‘Ela entrou em pânico porque ignorou um aviso’ acrescenta emoção, causa e uma história que a imagem não conta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-16-tower",
+        "imageAlt": "A Torre, baralho autoral do Luna. Um raio atinge uma torre em chamas; a coroa do topo e duas figuras caem."
+      },
+      {
+        "id": "03-acontecimento-impacto-ou-hipotese",
+        "title": "Acontecimento, impacto ou hipótese?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo tentou iniciar uma apresentação. Classifique cada frase pelo que ela informa.",
+        "items": [
+          {
+            "id": "ao-tentar-abrir-os-slides-apareceu-uma-mensagem-de-erro",
+            "label": "Ao tentar abrir os slides, apareceu uma mensagem de erro."
+          },
+          {
+            "id": "o-grupo-nao-conseguiu-mostrar-as-imagens-na-abertura",
+            "label": "O grupo não conseguiu mostrar as imagens na abertura."
+          },
+          {
+            "id": "talvez-a-copia-tenha-ficado-incompleta-durante-a-transferencia",
+            "label": "Talvez a cópia tenha ficado incompleta durante a transferência."
+          }
+        ],
+        "categories": [
+          {
+            "id": "acontecimento-observado",
+            "label": "Acontecimento observado"
+          },
+          {
+            "id": "impacto-observado",
+            "label": "Impacto observado"
+          },
+          {
+            "id": "hipotese",
+            "label": "Hipótese"
+          }
+        ]
+      },
+      {
+        "id": "04-interrupcao-e-encerramento-nao-sao-sinonimos",
+        "title": "Interrupção e encerramento não são sinônimos",
+        "type": "study",
+        "paragraphs": [
+          "Uma sala fica indisponível no dia da oficina. Algumas semanas depois, o grupo decide encerrar aquele formato de encontro."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Torre",
+            "paragraphs": [
+              "O que a falta da sala interrompeu? O que a equipe descobriu sobre a dependência daquele espaço?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Morte",
+            "paragraphs": [
+              "Depois da decisão, o que não vai continuar? O que vale guardar e quais compromissos precisam ser fechados?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A ruptura exigiu uma resposta naquele dia. Ela não decidiu sozinha o que deveria terminar semanas depois."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-acontecimento-subito-nao-explica-tudo",
+        "title": "Um acontecimento súbito não explica tudo",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica Waite–Smith, um raio atinge a torre. Pode ser uma pista de interrupção súbita. Não é uma explicação universal para por que mudanças acontecem, nem prova de que alguém provocou ou mereceu o rompimento.",
+          "Escolha uma pista de contraste ou movimento na carta do Luna. Use-a para pensar numa mudança que altera prioridades. Qual seria a primeira pergunta sobre a situação, antes de explicar por que ela aconteceu?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-16-tower",
+        "imageAlt": "A Torre, baralho autoral do Luna. Um raio atinge uma torre em chamas; a coroa do topo e duas figuras caem."
+      },
+      {
+        "id": "06-a-coroa-perdeu-sua-posicao",
+        "title": "A coroa perdeu sua posição",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, o topo coroado da torre se desprende. Uma associação possível é uma estrutura que parecia firme perder sua posição quando encontra uma condição que não foi prevista.",
+          "A equipe sempre ensaiou usando equipamento emprestado. Só no dia da apresentação descobriu que não teria acesso a ele.",
+          "Qual suposição foi exposta? Essa suposição explica, por si só, por que o equipamento ficou indisponível?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "O plano dependia de ter acesso ao equipamento. A falha tornou essa dependência visível. A razão da indisponibilidade ainda é outra pergunta. Não é preciso resolvê-la para notar a fragilidade do plano."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-impacto-vem-antes-da-licao",
+        "title": "O impacto vem antes da lição",
+        "type": "study",
+        "paragraphs": [
+          "As figuras que caem na cena clássica deslocam a atenção da construção para quem vive o impacto. Podemos usar essa mudança de foco antes de falar em reconstrução.",
+          "O material de uma oficina não chegou. Parte do grupo já está esperando, e a atividade prevista não pode começar.",
+          "Diga quem deixou de conseguir fazer o quê. Depois separe isso de uma opinião sobre o que o grupo deveria aprender."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "As pessoas chegaram, mas não puderam iniciar o exercício previsto. Esse é o impacto imediato. ‘Foi bom, porque aprenderam a improvisar’ é uma avaliação que o cenário não sustenta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-primeiro-passo-depois-da-ruptura",
+        "title": "O primeiro passo depois da ruptura",
+        "paragraphs": [
+          "O arquivo de slides não abre. A sessão já começou, as imagens não podem ser exibidas e há uma cópia do roteiro em papel."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta ajuda o grupo sem inventar uma causa?",
+        "options": [
+          {
+            "id": "anunciar-que-a-transferencia-corrompeu-o-arquivo-e-pedir-que-aguardem-a-correcao",
+            "label": "Anunciar que a transferência corrompeu o arquivo e pedir que aguardem a correção."
+          },
+          {
+            "id": "dizer-que-os-slides-nao-abriram-usar-o-roteiro-para-a-parte-que-ainda-cabe-e-verificar-o-arquivo-separadamente",
+            "label": "Dizer que os slides não abriram, usar o roteiro para a parte que ainda cabe e verificar o arquivo separadamente."
+          },
+          {
+            "id": "refazer-todos-os-slides-antes-de-voltar-a-falar-com-o-grupo",
+            "label": "Refazer todos os slides antes de voltar a falar com o grupo."
+          }
+        ]
+      },
+      {
+        "id": "09-qual-suposicao-merece-um-teste",
+        "title": "Qual suposição merece um teste?",
+        "type": "study",
+        "paragraphs": [
+          "Um vídeo ficou sem som na apresentação. O mesmo vídeo tinha som no computador em que foi preparado. Ninguém o havia testado no equipamento do local.",
+          "Nomeie a condição tratada como garantida. Proponha um teste que exponha essa dependência na próxima vez, sem afirmar que já conhece a causa desta falha."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um teste",
+            "paragraphs": [
+              "O plano presumiu que o equipamento do local reproduziria o som. Na próxima vez, testo um trecho no equipamento real antes de receber o grupo. Isso verifica a condição, mas não prova por que o som faltou neste episódio."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-o-que-ainda-funciona",
+        "title": "O que ainda funciona?",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina perdeu a projeção. Há três cópias impressas e uma explicação que dependia de mostrar uma imagem por vez.",
+          "Separe: o que ficou indisponível, o que ainda existe e o que não sabemos. Proponha uma continuação limitada que preserve parte do objetivo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma continuação",
+            "paragraphs": [
+              "A projeção não está disponível; as cópias estão. Não sei se o problema volta hoje. Posso formar três grupos para comparar a primeira imagem, sem prometer que vamos cobrir a sequência toda."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-aproveitar-uma-parte-nao-torna-o-rompimento-desejavel",
+        "title": "Aproveitar uma parte não torna o rompimento desejável",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Reconhecer o que permanece",
+            "paragraphs": [
+              "‘Ao menos o roteiro ficou acessível. Dá para usá-lo para preparar outro encontro.’"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Justificar o que aconteceu",
+            "paragraphs": [
+              "‘Ainda bem que falhou. Foi a melhor coisa que podia acontecer.’"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual fala oferece um próximo passo sem decidir que a experiência foi boa para todo mundo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Reconhecer uma possibilidade concreta não obriga a recontar a ruptura como benefício."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-sem-anunciar-desastre",
+        "title": "Reformular sem anunciar desastre",
+        "type": "study",
+        "paragraphs": [
+          "A Torre diz que tudo vai desmoronar.",
+          "Uma exposição depende de uma única cópia de sua sequência de apresentação. Ela ainda não foi aberta no equipamento do local.",
+          "Troque a previsão por uma pergunta sobre a fragilidade do plano. Inclua algo que possa ser conferido antes do evento."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "Que parte da apresentação ficaria indisponível se essa cópia não abrisse? Vamos testá-la no local e identificar uma parte que ainda possa ser mostrada de outro modo. Não é preciso prever uma falha para verificar a dependência."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-um-acontecimento-e-um-impacto",
+        "title": "Lembre um acontecimento e um impacto",
+        "type": "study",
+        "paragraphs": [
+          "Antes de olhar, lembre uma pista clássica de ruptura e uma pista do que acontece com as figuras. Diga por que elas não respondem à mesma pergunta."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que esta arte mostra. A estrutura atingida e as figuras em movimento podem ajudar a separar acontecimento e impacto. Isso não fornece automaticamente o contexto ou a causa da cena."
+        ],
+        "cardId": "major-16-tower",
+        "imageAlt": "A Torre, baralho autoral do Luna. Um raio atinge uma torre em chamas; a coroa do topo e duas figuras caem."
+      },
+      {
+        "id": "14-estabilizar-primeiro-explicar-depois",
+        "title": "Estabilizar primeiro, explicar depois",
+        "type": "study",
+        "paragraphs": [
+          "Durante um encontro, a pasta compartilhada com as leituras fica inacessível. Duas pessoas têm cópias dos primeiros textos. Uma participante acha que alguém apagou a pasta, mas ninguém conferiu.",
+          "Escolha uma pista da carta e complete: ‘Constatamos… Isso impede… Ainda não sabemos… Primeiro faremos…’. Depois nomeie uma suposição que merece ser testada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta possível",
+            "paragraphs": [
+              "O raio clássico me lembra da interrupção. Constatamos que não abrimos a pasta. Sem ela, não podemos seguir toda a ordem prevista. Ainda não sabemos se foi apagada. Primeiro, avisamos a mudança e usamos as cópias para os dois primeiros textos. Depois verificamos a hipótese e testamos se o encontro precisa depender de um único acesso."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-16-tower",
+        "imageAlt": "A Torre, baralho autoral do Luna. Um raio atinge uma torre em chamas; a coroa do topo e duas figuras caem."
+      },
+      {
+        "id": "15-ficha-da-torre",
+        "title": "Ficha da Torre",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer uma interrupção e a fragilidade que ela tornou visível."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Responder ao impacto sem inventar causa nem apressar a reconstrução."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Raio: mudança súbita. Topo deslocado: perda de uma posição que parecia firme. Figuras em queda: impacto vivido."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que ocorreu? O que isso impediu? O que ainda funciona? Qual suposição agora posso examinar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "previsão de catástrofe, atribuição de culpa sem evidência e a ideia de que todo rompimento foi necessário."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Às vezes a primeira ação útil é menor do que a ruptura."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-que-caiu-e-o-que-ficou-de-pe",
+          "02-descreva-a-mudanca-visivel",
+          "03-acontecimento-impacto-ou-hipotese",
+          "04-interrupcao-e-encerramento-nao-sao-sinonimos"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-acontecimento-subito-nao-explica-tudo",
+          "06-a-coroa-perdeu-sua-posicao",
+          "07-o-impacto-vem-antes-da-licao",
+          "08-o-primeiro-passo-depois-da-ruptura"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-qual-suposicao-merece-um-teste",
+          "10-o-que-ainda-funciona",
+          "11-aproveitar-uma-parte-nao-torna-o-rompimento-desejavel",
+          "12-reformular-sem-anunciar-desastre"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-um-acontecimento-e-um-impacto",
+          "14-estabilizar-primeiro-explicar-depois",
+          "15-ficha-da-torre"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou separar o que ocorreu, o que a ruptura afetou e a primeira ação que ainda era possível.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-acontecimento-impacto-ou-hipotese": {
+      "items": {
+        "ao-tentar-abrir-os-slides-apareceu-uma-mensagem-de-erro": {
+          "expectedCategoryId": "acontecimento-observado",
+          "feedback": {
+            "acontecimento-observado": "A frase relata o que foi visto, sem explicar a causa do erro.",
+            "impacto-observado": "A frase relata o que foi visto, sem explicar a causa do erro.",
+            "hipotese": "A frase relata o que foi visto, sem explicar a causa do erro."
+          }
+        },
+        "o-grupo-nao-conseguiu-mostrar-as-imagens-na-abertura": {
+          "expectedCategoryId": "impacto-observado",
+          "feedback": {
+            "acontecimento-observado": "Diz o que a falha impediu na atividade. Não estabelece por que o arquivo falhou.",
+            "impacto-observado": "Diz o que a falha impediu na atividade. Não estabelece por que o arquivo falhou.",
+            "hipotese": "Diz o que a falha impediu na atividade. Não estabelece por que o arquivo falhou."
+          }
+        },
+        "talvez-a-copia-tenha-ficado-incompleta-durante-a-transferencia": {
+          "expectedCategoryId": "hipotese",
+          "feedback": {
+            "acontecimento-observado": "É uma explicação a verificar. A mensagem de erro não a confirma.",
+            "impacto-observado": "É uma explicação a verificar. A mensagem de erro não a confirma.",
+            "hipotese": "É uma explicação a verificar. A mensagem de erro não a confirma."
+          }
+        }
+      }
+    },
+    "08-o-primeiro-passo-depois-da-ruptura": {
+      "expectedOptionId": "dizer-que-os-slides-nao-abriram-usar-o-roteiro-para-a-parte-que-ainda-cabe-e-verificar-o-arquivo-separadamente",
+      "feedback": {
+        "anunciar-que-a-transferencia-corrompeu-o-arquivo-e-pedir-que-aguardem-a-correcao": "Anuncia uma hipótese como fato e cria uma expectativa de solução sem saber o que falhou.",
+        "dizer-que-os-slides-nao-abriram-usar-o-roteiro-para-a-parte-que-ainda-cabe-e-verificar-o-arquivo-separadamente": "Informa o que ocorreu, aproveita o que permanece disponível e deixa a causa em aberto.",
+        "refazer-todos-os-slides-antes-de-voltar-a-falar-com-o-grupo": "Reconstruir pode ser necessário depois. Agora, isso amplia o trabalho antes de descobrir o que ainda é utilizável."
+      }
+    }
+  }
+}

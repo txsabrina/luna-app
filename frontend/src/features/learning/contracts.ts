@@ -119,6 +119,10 @@ const lessonCatalog = {
   'major-11-justice': { id: 'justice-criteria-for-decisions', version: 1, steps: 15 },
   'major-12-hanged-man': { id: 'hanged-man-purposeful-pause', version: 1, steps: 15 },
   'major-13-death': { id: 'death-naming-what-ended', version: 1, steps: 15 },
+  'major-14-temperance': { id: 'temperance-adjusting-the-mix', version: 1, steps: 15 },
+  'major-15-devil': { id: 'devil-benefits-and-costs', version: 1, steps: 15 },
+  'major-16-tower': { id: 'tower-what-the-rupture-revealed', version: 1, steps: 15 },
+  'major-17-star': { id: 'star-caring-for-hope', version: 1, steps: 15 },
 };
 export type StudyCardId = keyof typeof lessonCatalog;
 const studyCards = Object.keys(lessonCatalog) as StudyCardId[];

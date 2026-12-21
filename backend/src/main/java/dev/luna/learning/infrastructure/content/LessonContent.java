@@ -32,7 +32,11 @@ public class LessonContent {
             Map.entry("wheel-of-fortune-adapting-to-change", new Metadata(1, 15, "major-10-wheel-of-fortune")),
             Map.entry("justice-criteria-for-decisions", new Metadata(1, 15, "major-11-justice")),
             Map.entry("hanged-man-purposeful-pause", new Metadata(1, 15, "major-12-hanged-man")),
-            Map.entry("death-naming-what-ended", new Metadata(1, 15, "major-13-death")));
+            Map.entry("death-naming-what-ended", new Metadata(1, 15, "major-13-death")),
+            Map.entry("temperance-adjusting-the-mix", new Metadata(1, 15, "major-14-temperance")),
+            Map.entry("devil-benefits-and-costs", new Metadata(1, 15, "major-15-devil")),
+            Map.entry("tower-what-the-rupture-revealed", new Metadata(1, 15, "major-16-tower")),
+            Map.entry("star-caring-for-hope", new Metadata(1, 15, "major-17-star")));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {
