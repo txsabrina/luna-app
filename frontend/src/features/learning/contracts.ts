@@ -112,6 +112,17 @@ export function isFirstStepsLesson(id: string) {
   return firstStepsLessons.includes(id);
 }
 
+const wandsLessons = {
+  'wands-ace': { id: 'wands-ace-first-attempt', version: 1, steps: 15 },
+  'wands-two': { id: 'wands-two-comparing-directions', version: 1, steps: 15 },
+  'wands-three': { id: 'wands-three-following-up', version: 1, steps: 15 },
+  'wands-four': { id: 'wands-four-recognizing-a-milestone', version: 1, steps: 15 },
+};
+
+export function isWandsLesson(id: string) {
+  return Object.values(wandsLessons).some(lesson => lesson.id === id);
+}
+
 const lessonCatalog = {
   'major-00-fool': { id: foolLessonId, version: foolContentVersion, steps: foolStepCount },
   [magicianCardId]: { id: magicianLessonId, version: 1, steps: 16 },
@@ -135,6 +146,7 @@ const lessonCatalog = {
   'major-19-sun': { id: 'sun-sharing-clarity', version: 1, steps: 15 },
   'major-20-judgement': { id: 'judgement-reconsidering-without-condemnation', version: 1, steps: 15 },
   'major-21-world': { id: 'world-closing-without-perfection', version: 1, steps: 15 },
+  ...wandsLessons,
 };
 export type StudyCardId = keyof typeof lessonCatalog;
 const studyCards = Object.keys(lessonCatalog) as StudyCardId[];

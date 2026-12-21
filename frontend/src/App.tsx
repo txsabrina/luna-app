@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import './App.css';
 import { LearningPage } from './features/learning/LearningPage';
 import { FoolReview } from './features/learning/FoolReview';
-import { firstStepsModulePath, foolLessonPath, foolReviewPath, isFirstStepsLesson, isStudyLessonPath } from './features/learning/contracts';
+import { firstStepsModulePath, foolLessonPath, foolReviewPath, isFirstStepsLesson, isStudyLessonPath, isWandsLesson } from './features/learning/contracts';
+import { groupHref } from './features/preview/cardSelectors';
 import type { Lesson } from './features/learning/contracts';
 import { PreviewPage, type PreviewPath } from './features/preview/PreviewPage';
 
@@ -129,8 +130,9 @@ export default function App() {
       setPath(foolReviewPath);
     }
     // Keep the player mounted for browser Back from the in-session review.
-    const moduleLink = isFirstStepsLesson(lessonPath.slice('/lessons/'.length))
-      ? { href: firstStepsModulePath, label: 'Primeiros passos' } : undefined;
+    const lessonId = lessonPath.slice('/lessons/'.length);
+    const moduleLink = isFirstStepsLesson(lessonId) ? { href: firstStepsModulePath, label: 'Primeiros passos' }
+      : isWandsLesson(lessonId) ? { href: groupHref('wands'), label: 'Paus' } : undefined;
     return <ContentShell study review={reviewing} moduleLink={moduleLink}><div className={quiet ? 'quiet' : ''}>
       {(!reviewing || reviewLesson) && <div hidden={reviewing}>
         <LearningPage key={lessonPath} path={lessonPath} onReview={lessonPath === foolLessonPath ? openReview : undefined} />
@@ -143,6 +145,8 @@ export default function App() {
       {reviewing && <FoolReview sessionLesson={reviewLesson} />}
     </div></ContentShell>;
   }
+
+  if (path === '/modules/wands') return <PreviewPage path={groupHref('wands') as PreviewPath} />;
 
   if (path === '/trails/tarot' || path.startsWith('/courses/') || path.startsWith('/modules/')) {
     return <ContentShell><div className={quiet ? 'quiet' : ''}><LearningPage path={path} />

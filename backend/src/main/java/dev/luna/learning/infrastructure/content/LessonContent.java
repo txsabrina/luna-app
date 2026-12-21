@@ -17,6 +17,10 @@ public class LessonContent {
     public record Document(Lesson lesson, Map<String, Assessment> assessments) {}
     public static final String FIRST_STEPS = "tarot-foundations";
     public static final String MAJOR_ARCANA = "major-arcana";
+    public static final String WANDS = "wands";
+    private static final List<String> WANDS_LESSON_IDS = List.of(
+            "wands-ace-first-attempt", "wands-two-comparing-directions",
+            "wands-three-following-up", "wands-four-recognizing-a-milestone");
     private record Metadata(int version, int stepCount, String cardId, String moduleId) {
         Metadata(int version, int stepCount, String cardId) {
             this(version, stepCount, cardId, MAJOR_ARCANA);
@@ -49,7 +53,11 @@ public class LessonContent {
             Map.entry("world-closing-without-perfection", new Metadata(1, 15, "major-21-world")),
             Map.entry("first-steps-deck", new Metadata(1, 8, "major-00-fool", FIRST_STEPS)),
             Map.entry("first-steps-image", new Metadata(1, 8, "major-00-fool", FIRST_STEPS)),
-            Map.entry("first-steps-reading", new Metadata(1, 8, "major-00-fool", FIRST_STEPS)));
+            Map.entry("first-steps-reading", new Metadata(1, 8, "major-00-fool", FIRST_STEPS)),
+            Map.entry(WANDS_LESSON_IDS.get(0), new Metadata(1, 15, "wands-ace", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(1), new Metadata(1, 15, "wands-two", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(2), new Metadata(1, 15, "wands-three", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(3), new Metadata(1, 15, "wands-four", WANDS)));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {
@@ -75,6 +83,7 @@ public class LessonContent {
     public Document document() { return document(FOOL); }
     public Document document(String id) { return documents.get(id); }
     public List<Lesson> lessons(String moduleId) {
+        if (WANDS.equals(moduleId)) return WANDS_LESSON_IDS.stream().map(id -> document(id).lesson()).toList();
         return documents.entrySet().stream().filter(entry -> METADATA.get(entry.getKey()).moduleId().equals(moduleId))
                 .map(entry -> entry.getValue().lesson()).toList();
     }

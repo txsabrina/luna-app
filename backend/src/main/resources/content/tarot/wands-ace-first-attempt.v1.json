@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "wands-ace-first-attempt",
+    "contentVersion": 1,
+    "title": "Ás de Paus — Da faísca à primeira tentativa",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir vontade momentânea, tentativa e compromisso.",
+      "Ler o bastão oferecido como possibilidade, sem presumir obrigação.",
+      "Escolher um primeiro gesto que investigue uma curiosidade concreta.",
+      "Avaliar o que a tentativa ensinou sem exigir que ela vire projeto."
+    ],
+    "steps": [
+      {
+        "id": "01-uma-ideia-apareceu-e-agora",
+        "title": "Uma ideia apareceu. E agora?",
+        "type": "study",
+        "paragraphs": [
+          "O Ás de Paus pode destacar o momento em que uma possibilidade desperta vontade de experimentar. Isso ainda não diz se você vai gostar da prática, se quer assumir um projeto ou se tem condições de continuar. O primeiro gesto pode servir justamente para descobrir.",
+          "Pense em algo que gostaria de experimentar uma vez, mesmo sem querer prometer uma segunda."
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode gostar da ideia de fazer uma gravura sem precisar se matricular imediatamente em três oficinas de gravura."
+        }
+      },
+      {
+        "id": "02-observe-a-oferta-antes-de-inventar-quem-a-recebe",
+        "title": "Observe a oferta antes de inventar quem a recebe",
+        "type": "study",
+        "paragraphs": [
+          "Localize o elemento que mais chama seu olhar. Descreva sua posição e o espaço em volta. Se uma mão estiver visível, observe como ela se relaciona com o bastão. Se não estiver, descreva a direção do bastão ou sua relação com o fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A mão segura um bastão’ descreve uma relação na cena clássica. ‘Alguém aceitou uma proposta’ acrescenta uma ação que a cena não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-ace",
+        "imageAlt": "Ás de Paus, baralho autoral do Luna. Uma mão sai de uma nuvem e segura um bastão com brotos acima de uma paisagem com rio e castelo."
+      },
+      {
+        "id": "03-faisca-tentativa-ou-compromisso",
+        "title": "Faísca, tentativa ou compromisso?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Classifique o que cada frase mostra sobre uma ideia de criação.",
+        "items": [
+          {
+            "id": "vi-uma-gravura-e-fiquei-curiosa-para-saber-como-se-faz",
+            "label": "Vi uma gravura e fiquei curiosa para saber como se faz."
+          },
+          {
+            "id": "testei-uma-impressao-simples-para-perceber-como-o-traco-sai-no-papel",
+            "label": "Testei uma impressão simples para perceber como o traço sai no papel."
+          },
+          {
+            "id": "combinei-entregar-tres-impressoes-para-a-mostra-no-fim-do-mes",
+            "label": "Combinei entregar três impressões para a mostra no fim do mês."
+          }
+        ],
+        "categories": [
+          {
+            "id": "faisca",
+            "label": "Faísca"
+          },
+          {
+            "id": "tentativa",
+            "label": "Tentativa"
+          },
+          {
+            "id": "compromisso",
+            "label": "Compromisso"
+          }
+        ]
+      },
+      {
+        "id": "04-o-primeiro-passo-e-o-que-desperta-vontade-de-da-lo",
+        "title": "O primeiro passo e o que desperta vontade de dá-lo",
+        "type": "study",
+        "paragraphs": [
+          "Você vê alguém imprimir um desenho à mão e pensa em tentar."
+        ],
+        "blocks": [
+          {
+            "label": "Pelo olhar de O Louco",
+            "paragraphs": [
+              "Que passo cabe mesmo sem saber como será o resultado?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pelo olhar do Ás de Paus",
+            "paragraphs": [
+              "O que nessa ideia acendeu a curiosidade? É criar o desenho, transferir a marca para o papel ou ver duas impressões diferentes?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Não são leituras rivais. A primeira destaca a abertura ao desconhecido. A segunda ajuda a descobrir o que vale experimentar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-bastao-aparece-antes-do-projeto",
+        "title": "O bastão aparece antes do projeto",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma mão sai de uma nuvem segurando um bastão com brotos. A imagem não mostra uma oficina instalada nem uma obra terminada. Podemos ler o bastão como algo que está à disposição, antes de sabermos o que será feito com ele.",
+          "Encontre na carta do Luna o elemento que parece mais imediatamente disponível ao olhar. Que detalhe lhe dá destaque: escala, posição, contraste ou outra característica?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-ace",
+        "imageAlt": "Ás de Paus, baralho autoral do Luna. Uma mão sai de uma nuvem e segura um bastão com brotos acima de uma paisagem com rio e castelo."
+      },
+      {
+        "id": "06-brotar-nao-e-florescer",
+        "title": "Brotar não é florescer",
+        "type": "study",
+        "paragraphs": [
+          "Os brotos do bastão clássico podem sugerir um começo em atividade. Não comprovam que haverá crescimento contínuo.",
+          "Se alguém escreve uma primeira frase de que gosta, o que isso já mostra? O que ainda não mostra?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um comentário",
+            "paragraphs": [
+              "A frase existe e despertou interesse. Ela não garante que sustente um conto inteiro. É possível gostar dela e experimentar mais um trecho sem decidir o destino do texto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-a-curiosidade-tambem-tem-foco",
+        "title": "A curiosidade também tem foco",
+        "type": "study",
+        "paragraphs": [
+          "Você diz que quer experimentar fazer um livreto."
+        ],
+        "blocks": [
+          {
+            "label": "Curiosidade pelo objeto",
+            "paragraphs": [
+              "Quero descobrir como uma folha dobrada vira várias páginas."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Curiosidade pela história",
+            "paragraphs": [
+              "Quero ver se uma cena cabe em seis quadros."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual tentativa mudaria conforme a curiosidade?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Dobrar papel testa a estrutura. Rascunhar seis quadros testa a cena. Ter vontade de fazer um livreto ainda não escolhe qual dessas experiências vale tentar primeiro."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-um-gesto-que-responde-a-curiosidade",
+        "title": "Um gesto que responde à curiosidade",
+        "paragraphs": [
+          "Você quer descobrir se gosta de contar uma cena em imagens. Tem papel, lápis e vinte minutos. Não quer produzir um livreto pronto."
+        ],
+        "type": "single-choice",
+        "question": "Qual tentativa responde melhor ao que você quer descobrir?",
+        "options": [
+          {
+            "id": "pesquisar-estilos-de-capa-e-separar-referencias-para-o-livreto",
+            "label": "Pesquisar estilos de capa e separar referências para o livreto."
+          },
+          {
+            "id": "rascunhar-tres-quadros-e-ver-se-a-passagem-de-um-para-o-outro-desperta-vontade-de-continuar",
+            "label": "Rascunhar três quadros e ver se a passagem de um para o outro desperta vontade de continuar."
+          },
+          {
+            "id": "montar-primeiro-um-livreto-em-branco-com-o-numero-final-de-paginas",
+            "label": "Montar primeiro um livreto em branco com o número final de páginas."
+          }
+        ]
+      },
+      {
+        "id": "09-convite-nao-e-dever",
+        "title": "Convite não é dever",
+        "type": "study",
+        "paragraphs": [
+          "Convidaram você para ajudar com um mural. A ideia atrai, mas a pessoa responsável não explicou quanto tempo seria necessário.",
+          "Separe o que desperta seu interesse do que você ainda precisa saber antes de aceitar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta possível",
+            "paragraphs": [
+              "‘Gostei da ideia de experimentar as cores. Posso ver como funciona uma sessão antes de combinar minha participação no mural inteiro?’ O interesse é verdadeiro mesmo sem uma resposta definitiva."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-o-que-basta-para-experimentar",
+        "title": "O que basta para experimentar?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma ideia fictícia. Complete: ‘Quero descobrir… Para a menor tentativa, preciso de… Não preciso preparar ainda…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Quero descobrir se gosto de narrar uma cena em áudio. Preciso de um trecho e de uma gravação simples. Não preciso de vinheta, equipamento novo ou calendário de episódios para ouvir a tentativa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-quando-a-faisca-muda-de-lugar",
+        "title": "Quando a faísca muda de lugar",
+        "type": "study",
+        "paragraphs": [
+          "Ao preparar um mural, você percebe que prefere testar combinações de cor a desenhar figuras grandes.",
+          "O que mudou: a ideia inicial deixou de valer ou você descobriu uma parte diferente que quer explorar?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A tentativa produziu informação. Você pode explorar a cor numa escala menor, voltar ao mural ou parar. Encontrar outro interesse não torna a primeira tentativa um desperdício."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-aproveite-agora-ou-perca-a-chance",
+        "title": "Reformular “aproveite agora ou perca a chance”",
+        "type": "study",
+        "paragraphs": [
+          "O Ás de Paus diz que você precisa aceitar agora, senão vai perder sua oportunidade.",
+          "Transforme a urgência numa leitura que preserve curiosidade e liberdade de escolha."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A ideia parece despertar vontade de experimentar. Vale perguntar qual parte você quer testar e se há um jeito de fazê-lo sem assumir o projeto inteiro.’ A carta não informa prazo nem decide por você."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-comecou-nao-o-que-terminou",
+        "title": "Lembre o que começou, não o que terminou",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre uma pista da cena clássica que sugira algo disponível ou começando. Diga uma coisa que ela não garante."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Localize sua pista ou escolha outra que apareça nesta arte. Algo pode chamar você para uma tentativa sem informar seu resultado."
+        ],
+        "cardId": "wands-ace",
+        "imageAlt": "Ás de Paus, baralho autoral do Luna. Uma mão sai de uma nuvem e segura um bastão com brotos acima de uma paisagem com rio e castelo."
+      },
+      {
+        "id": "14-da-faisca-a-um-ensaio-pequeno",
+        "title": "Da faísca a um ensaio pequeno",
+        "type": "study",
+        "paragraphs": [
+          "Você gosta da ideia de criar uma página ilustrada sobre uma lembrança, mas não sabe se prefere desenhar o lugar ou narrar o que aconteceu nele.",
+          "Escolha uma pista da carta. Complete: ‘O que me atrai é… Quero descobrir se… Vou testar fazendo… Depois vou notar…’. O sinal precisa dizer algo sobre a curiosidade, não se a página ficou boa o bastante para mostrar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma tentativa possível",
+            "paragraphs": [
+              "Os brotos do bastão clássico me lembram de algo que começa a aparecer. Quero descobrir se desenhar o lugar me devolve detalhes da lembrança. Faço um esboço sem acabamento. Depois noto se apareceram detalhes que eu não teria incluído escrevendo direto. Ainda não preciso escolher o formato final."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-ace",
+        "imageAlt": "Ás de Paus, baralho autoral do Luna. Uma mão sai de uma nuvem e segura um bastão com brotos acima de uma paisagem com rio e castelo."
+      },
+      {
+        "id": "15-ficha-do-as-de-paus",
+        "title": "Ficha do Ás de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Perceber uma possibilidade que desperta vontade e testá-la com um primeiro gesto."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Entusiasmo que abre uma experiência versus urgência que transforma a ideia em obrigação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Mão e bastão: algo apresentado à atenção. Brotos: início possível, não resultado garantido."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que me atrai? O que quero descobrir? Que tentativa é pequena o bastante? O que posso notar depois?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Toda inspiração precisa virar projeto” e “O início garante sucesso.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma faísca não precisa virar fogueira para ter valido a pena."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-uma-ideia-apareceu-e-agora",
+          "02-observe-a-oferta-antes-de-inventar-quem-a-recebe",
+          "03-faisca-tentativa-ou-compromisso",
+          "04-o-primeiro-passo-e-o-que-desperta-vontade-de-da-lo"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-bastao-aparece-antes-do-projeto",
+          "06-brotar-nao-e-florescer",
+          "07-a-curiosidade-tambem-tem-foco",
+          "08-um-gesto-que-responde-a-curiosidade"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-convite-nao-e-dever",
+          "10-o-que-basta-para-experimentar",
+          "11-quando-a-faisca-muda-de-lugar",
+          "12-reformular-aproveite-agora-ou-perca-a-chance"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-comecou-nao-o-que-terminou",
+          "14-da-faisca-a-um-ensaio-pequeno",
+          "15-ficha-do-as-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou transformar uma curiosidade numa tentativa que ensina algo, sem precisar prometer o que vem depois.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-faisca-tentativa-ou-compromisso": {
+      "items": {
+        "vi-uma-gravura-e-fiquei-curiosa-para-saber-como-se-faz": {
+          "expectedCategoryId": "faisca",
+          "feedback": {
+            "faisca": "O interesse apareceu. Ainda não houve prática nem acordo de continuidade.",
+            "tentativa": "O interesse apareceu. Ainda não houve prática nem acordo de continuidade.",
+            "compromisso": "O interesse apareceu. Ainda não houve prática nem acordo de continuidade."
+          }
+        },
+        "testei-uma-impressao-simples-para-perceber-como-o-traco-sai-no-papel": {
+          "expectedCategoryId": "tentativa",
+          "feedback": {
+            "faisca": "Houve uma ação que permite aprender algo, sem prometer a próxima.",
+            "tentativa": "Houve uma ação que permite aprender algo, sem prometer a próxima.",
+            "compromisso": "Houve uma ação que permite aprender algo, sem prometer a próxima."
+          }
+        },
+        "combinei-entregar-tres-impressoes-para-a-mostra-no-fim-do-mes": {
+          "expectedCategoryId": "compromisso",
+          "feedback": {
+            "faisca": "Agora há uma entrega assumida com a qual outras pessoas podem contar.",
+            "tentativa": "Agora há uma entrega assumida com a qual outras pessoas podem contar.",
+            "compromisso": "Agora há uma entrega assumida com a qual outras pessoas podem contar."
+          }
+        }
+      }
+    },
+    "08-um-gesto-que-responde-a-curiosidade": {
+      "expectedOptionId": "rascunhar-tres-quadros-e-ver-se-a-passagem-de-um-para-o-outro-desperta-vontade-de-continuar",
+      "feedback": {
+        "pesquisar-estilos-de-capa-e-separar-referencias-para-o-livreto": "Pode ajudar a definir aparência, mas não permite experimentar contar a cena em imagens.",
+        "rascunhar-tres-quadros-e-ver-se-a-passagem-de-um-para-o-outro-desperta-vontade-de-continuar": "O gesto testa a parte da ideia que lhe interessa, sem exigir acabamento ou compromisso maior.",
+        "montar-primeiro-um-livreto-em-branco-com-o-numero-final-de-paginas": "Isso testa o objeto físico. Aqui, a curiosidade é sobre narrar com imagens, não sobre encadernar."
+      }
+    }
+  }
+}

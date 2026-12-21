@@ -2,8 +2,8 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { LumeGuide } from '../../components/LumeGuide/LumeGuide';
 import { CardViewer } from '../../components/CardViewer/CardViewer';
 import type { Lesson, Observation } from './contracts';
-import { firstStepsModulePath, foolLessonId, isFirstStepsLesson, studyCardId } from './contracts';
-import { cardHref } from '../preview/cardSelectors';
+import { firstStepsModulePath, foolLessonId, isFirstStepsLesson, isWandsLesson, studyCardId } from './contracts';
+import { cardHref, groupHref } from '../preview/cardSelectors';
 import { SingleChoiceStep } from './SingleChoiceStep';
 import { ClassificationStep } from './ClassificationStep';
 import { StudyStep } from './StudyStep';
@@ -34,12 +34,14 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
   const introductory = isFirstStepsLesson(lesson.id);
   const hasCardArtwork = !introductory || lesson.steps.some(item => item.type === 'study' && item.cardMode !== 'none');
   const cardId = studyCardId(lesson.id);
-  const returnsToCard = !isFool && cardId !== undefined;
+  const wands = isWandsLesson(lesson.id);
+  const persistsProgress = cardId !== undefined && !wands;
+  const returnsToCard = !isFool && persistsProgress;
   const returnHref = returnsToCard ? cardHref(cardId)
-    : introductory ? firstStepsModulePath : '/modules/major-arcana';
+    : wands ? groupHref('wands') : introductory ? firstStepsModulePath : '/modules/major-arcana';
   const partialMessage = lesson.partialCompletionMessage
     ?? 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.';
-  const [initialProgress] = useState(() => cardId ? readStudyProgress(lesson.id) : null);
+  const [initialProgress] = useState(() => persistsProgress ? readStudyProgress(lesson.id) : null);
   const [progress, setProgress] = useState(() => {
     const restored = resolveStudyProgress(lesson, initialProgress);
     return restored.ending === 'completed' ? { ...restored, stepId: firstStepId } : restored;
@@ -66,7 +68,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
   const nextPath = path.stepIds.at(-1) === stepId ? lesson.paths[pathIndex + 1] : undefined;
   const continueLabel = nextPath ? `Continuar para ${nextPath.title}` : undefined;
   useEffect(() => {
-    if (!cardId || !saveEnabled) return;
+    if (!persistsProgress || !saveEnabled) return;
     const saved = writeStudyProgress(progress);
     // Write after the new step renders; report the storage result outside this effect.
     let current = true;
@@ -78,7 +80,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         : 'Não foi possível salvar o progresso neste navegador.');
     });
     return () => { current = false; };
-  }, [progress, saveEnabled, cardId]);
+  }, [progress, saveEnabled, persistsProgress]);
 
   useEffect(() => {
     // Only explicit navigation moves focus, including a repeat selection of the same step.
@@ -212,7 +214,7 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
         Recomeçar do início
       </button>
     </div>}
-    {cardId && <dialog className="lesson-restart-dialog" ref={restartDialog} aria-labelledby={restartTitle} aria-describedby={restartDescription}
+    {persistsProgress && <dialog className="lesson-restart-dialog" ref={restartDialog} aria-labelledby={restartTitle} aria-describedby={restartDescription}
       onClose={() => restartButton.current?.focus()}>
       <h2 id={restartTitle}>{isFool ? 'Recomeçar O Louco?' : `Recomeçar a aula “${lesson.title}”?`}</h2>
       <p id={restartDescription}>Isso apaga o progresso salvo desta aula neste navegador.</p>
