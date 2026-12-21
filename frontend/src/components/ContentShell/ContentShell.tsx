@@ -19,14 +19,15 @@ function Star({ small = false }: { small?: boolean }) {
 }
 
 
-export function ContentShell({ children, preview = false, study = false, review = false }: {
+export function ContentShell({ children, preview = false, study = false, review = false, moduleLink }: {
   children: ReactNode; preview?: boolean; study?: boolean; review?: boolean;
+  moduleLink?: { href: string; label: string };
 }) {
  return <div className={`content-shell ${preview ? 'local-preview' : 'content-api'}${study ? ' study-shell' : ''}`}>
  <div className="content-app">
  <a className="content-skip" href="#preview-content">Ir para o conteúdo</a>
        <header className="content-header">
-        {study ? <a className="study-back" href={review ? '/preview' : '/modules/major-arcana'}>{review ? 'Voltar ao início' : 'Arcanos Maiores'}</a> :
+        {study ? <a className="study-back" href={review ? '/preview' : moduleLink?.href ?? '/modules/major-arcana'}>{review ? 'Voltar ao início' : moduleLink?.label ?? 'Arcanos Maiores'}</a> :
           <div className="content-stars"><Star small /><Star /></div>}
         <a className="content-brand" href={preview || review ? '/preview' : '/'} aria-label="Luna — Início">
           <svg className="content-moon" viewBox="0 0 48 56" aria-hidden="true" focusable="false">

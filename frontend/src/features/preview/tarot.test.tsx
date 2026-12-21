@@ -57,11 +57,12 @@ describe('Cursos e módulos locais de Tarô', () => {
     expect(screen.getByRole('link', { name: 'Abrir aula de O Louco' }).getAttribute('href'))
       .toBe('/lessons/fool-first-step');
     expect(screen.getByText('A aula precisa da API em execução.')).toBeTruthy();
-    for (const card of cards.filter((_, index) => index !== 1)) {
+    for (const card of cards.slice(2)) {
       expect(within(card).queryByRole('link', { name: /prévia/ })).toBeNull();
       expect(within(card).getByText('Conteúdo em preparação')).toBeTruthy();
     }
-    expect(within(cards[0]).queryByRole('link')).toBeNull();
+    expect(within(cards[0]).getByRole('link', { name: 'Explorar módulo' }).getAttribute('href'))
+      .toBe('/modules/tarot-foundations');
     expect(screen.getAllByRole('link', { name: 'Explorar cartas' })).toHaveLength(5);
     expect(screen.getByText(/não aulas implementadas/)).toBeTruthy();
     expect(screen.getByText(/não significados universais exclusivos/)).toBeTruthy();

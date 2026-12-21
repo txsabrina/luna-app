@@ -1,0 +1,252 @@
+{
+  "lesson": {
+    "id": "first-steps-reading",
+    "contentVersion": 1,
+    "status": "AVAILABLE",
+    "title": "Sua primeira leitura de uma carta",
+    "description": "Escolha uma pergunta, explore duas leituras possíveis e decida qual delas ajuda mais nesta situação.",
+    "objectives": [
+      "Reformular uma pergunta que exige previsão ou resposta de terceiros.",
+      "Fazer uma leitura de uma carta, do enunciado à síntese.",
+      "Comparar duas interpretações que se sustentam na imagem.",
+      "Fechar com uma pergunta ou um gesto possível, sem tratar a leitura como ordem, garantia ou diagnóstico."
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-a-pergunta-escolhe-o-trabalho-da-leitura",
+          "02-qual-pergunta-cabe-em-uma-carta"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "03-escolha-uma-carta-sem-precisar-sortear",
+          "04-duas-pistas-duas-possibilidades"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "05-de-um-criterio-a-sua-escolha",
+          "06-feche-sem-transformar-a-carta-em-ordem"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "07-faca-uma-leitura-sua-do-comeco-ao-fim",
+          "08-ficha-uma-carta-uma-pergunta-um-proximo-passo"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "01-a-pergunta-escolhe-o-trabalho-da-leitura",
+        "title": "A pergunta escolhe o trabalho da leitura",
+        "lume": {
+          "mood": "curious",
+          "message": "Antes de pedir que uma carta resolva o dia inteiro, vamos combinar o que gostaríamos de enxergar melhor."
+        },
+        "type": "study",
+        "paragraphs": [
+          "Uma leitura de uma carta não precisa prever um resultado. Ela pode ajudar a olhar uma situação de outro ângulo, reconhecer um recurso ou formular uma pergunta melhor.",
+          "Em vez de ‘O curso vai dar certo para mim?’, experimente ‘O que vale observar no primeiro encontro para decidir se quero continuar?’. A segunda pergunta define uma situação e deixa a decisão com você.",
+          "Pense numa pergunta que começa com ‘Será que vai…?’. O que seria útil observar antes de tentar respondê-la?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "02-qual-pergunta-cabe-em-uma-carta",
+        "title": "Qual pergunta cabe em uma carta?",
+        "question": "Qual pergunta dá à leitura um foco que você pode usar?",
+        "type": "single-choice",
+        "paragraphs": [
+          "Você está pensando em participar de uma oficina de escrita e quer usar uma carta para refletir antes do primeiro encontro."
+        ],
+        "options": [
+          {
+            "id": "a",
+            "label": "O que vale observar no primeiro encontro para saber se o formato combina comigo?"
+          },
+          {
+            "id": "b",
+            "label": "A pessoa que conduz a oficina vai achar meu texto bom?"
+          },
+          {
+            "id": "c",
+            "label": "A oficina vai mudar tudo no meu jeito de escrever?"
+          }
+        ]
+      },
+      {
+        "id": "03-escolha-uma-carta-sem-precisar-sortear",
+        "title": "Escolha uma carta sem precisar sortear",
+        "type": "study",
+        "paragraphs": [
+          "Você pode usar O Louco na tela ou escolher uma carta do seu baralho físico. Não é preciso sortear nem usar inversões. Para este exercício, vale escolher de propósito: o que estamos praticando é a leitura.",
+          "Leia de novo a pergunta sobre a oficina. Escolha dois detalhes da carta que você realmente vê. Se estiver com O Louco, pode começar pelo cachorro e pela trouxa. Deixe os significados para depois de localizar os detalhes."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cardId": "major-00-fool",
+        "imageAlt": "O Louco, baralho autoral do Luna inspirado no Waite–Smith: uma figura próxima de uma borda, acompanhada por um cachorro, carrega uma flor branca e uma pequena trouxa. O rosto se volta para cima; há montanhas ao fundo.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "04-duas-pistas-duas-possibilidades",
+        "title": "Duas pistas, duas possibilidades",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "O cachorro: como as pessoas se orientam no grupo?",
+            "paragraphs": [
+              "Vejo o cachorro próximo à figura. Uma possibilidade é pensar em companhia e apoio. No primeiro encontro, eu observaria como o grupo recebe perguntas e orienta quem está começando."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "A trouxa: com que posso contar para participar?",
+            "paragraphs": [
+              "Vejo a trouxa que acompanha a figura. Uma possibilidade é pensar em recursos já disponíveis. No primeiro encontro, eu observaria se posso começar com um texto que já tenho ou se o formato exige uma preparação diferente."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "As duas leituras ajudam a observar a oficina. Qual seria mais útil se sua principal dúvida fosse o apoio do grupo? E se fosse o que você precisa preparar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Duas interpretações podem se sustentar. O contexto ajuda a escolher qual merece mais espaço."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "visible",
+        "cardId": "major-00-fool",
+        "imageAlt": "O Louco, baralho autoral do Luna inspirado no Waite–Smith: uma figura próxima de uma borda, acompanhada por um cachorro, carrega uma flor branca e uma pequena trouxa. O rosto se volta para cima; há montanhas ao fundo.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-de-um-criterio-a-sua-escolha",
+        "title": "Dê um critério à sua escolha",
+        "type": "study",
+        "paragraphs": [
+          "Você já tem um texto e sabe o que levar. Sua dúvida é se haverá espaço para fazer perguntas durante o encontro.",
+          "Escolha uma das duas leituras da etapa anterior. Diga por que ela atende melhor a esta dúvida e que parte da outra leitura ainda poderia ser útil."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma escolha justificada",
+            "paragraphs": [
+              "A leitura do cachorro ajuda mais agora porque minha dúvida é sobre apoio no grupo. A trouxa ainda pode me lembrar de levar um texto conhecido para não ter de resolver a preparação toda no encontro. A leitura secundária não precisa ser descartada; ela só responde a outra parte da situação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "06-feche-sem-transformar-a-carta-em-ordem",
+        "title": "Feche sem transformar a carta em ordem",
+        "type": "study",
+        "paragraphs": [
+          "O Louco diz que você deve se inscrever porque tudo vai dar certo.",
+          "Reescreva como uma leitura que sugira o que observar ou perguntar. Não diga qual decisão a pessoa deve tomar nem garanta o resultado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "O Louco pode convidar a experimentar o primeiro encontro sem tratar isso como compromisso com a oficina inteira. Posso observar se há espaço para perguntas e confirmar se é possível participar uma vez antes de decidir. A carta não garante que o formato vai funcionar para mim."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-faca-uma-leitura-sua-do-comeco-ao-fim",
+        "title": "Faça uma leitura sua, do começo ao fim",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma situação simples, real ou fictícia. Se preferir, use esta: ‘Quero voltar a fazer algo criativo. O que vale observar numa primeira tentativa?’.",
+          "1. Diga o que quer entender, sem pedir uma previsão.",
+          "2. Localize duas pistas da carta.",
+          "3. Proponha uma leitura para cada pista.",
+          "4. Escolha a que conversa mais diretamente com sua pergunta e diga por quê.",
+          "5. Feche com algo que possa observar, experimentar ou perguntar. Deixe em aberto o que ainda não sabe.",
+          "Você pode fazer tudo mentalmente. Não é preciso escrever nem compartilhar uma situação pessoal."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura completa",
+            "paragraphs": [
+              "Minha pergunta é: ‘Como testar se voltar a desenhar ainda me interessa?’. Em O Louco, o passo da figura me faz pensar numa tentativa curta. A trouxa me faz pensar em começar com os materiais que já tenho. Dou mais espaço ao passo porque quero experimentar, não reorganizar todos os materiais. Posso desenhar por alguns minutos e notar que parte me deu vontade de continuar. Isso não diz se vou querer desenhar toda semana."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Autoconferência",
+            "paragraphs": [
+              "Minha pista aparece na carta? Expliquei como ela se liga à pergunta? O próximo passo faz sentido mesmo sem uma promessa de resultado?"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "visible",
+        "cardId": "major-00-fool",
+        "imageAlt": "O Louco, baralho autoral do Luna inspirado no Waite–Smith: uma figura próxima de uma borda, acompanhada por um cachorro, carrega uma flor branca e uma pequena trouxa. O rosto se volta para cima; há montanhas ao fundo.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-ficha-uma-carta-uma-pergunta-um-proximo-passo",
+        "title": "Ficha: uma carta, uma pergunta, um próximo passo",
+        "lume": {
+          "mood": "curious",
+          "message": "Se você consegue dizer por que escolheu uma leitura e o que ela não responde, já tem mais do que uma frase decorada."
+        },
+        "type": "study",
+        "paragraphs": [
+          "1. Pergunte algo que a leitura possa ajudar a examinar.",
+          "2. Olhe a carta antes de recorrer à lista de significados.",
+          "3. Proponha mais de uma leitura quando houver base na imagem.",
+          "4. Escolha a leitura pelo contexto, não pela que soa mais definitiva.",
+          "5. Feche com uma observação, uma pergunta ou uma ação possível.",
+          "6. Deixe explícito o que ainda não sabe.",
+          "Volte a O Louco ou escolha outra carta dos Arcanos Maiores. Experimente o mesmo método com uma pergunta diferente."
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Encerrar a aula"
+      }
+    ],
+    "completionMessage": "Você praticou uma leitura de uma carta: fez uma pergunta, sustentou uma interpretação e encontrou um próximo passo possível.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "02-qual-pergunta-cabe-em-uma-carta": {
+      "expectedOptionId": "a",
+      "feedback": {
+        "a": "A pergunta tem um contexto, um momento e um objetivo. A carta pode ajudar você a escolher o que observar, sem decidir se deve continuar.",
+        "b": "A pergunta depende de prever a opinião de outra pessoa. Você pode reformulá-la para pensar em que tipo de devolutiva pedir.",
+        "c": "A pergunta pede um resultado amplo antes de haver experiência. Um primeiro encontro oferece algo mais concreto para observar."
+      }
+    }
+  }
+}

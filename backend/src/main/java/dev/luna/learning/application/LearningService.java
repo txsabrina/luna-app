@@ -67,7 +67,7 @@ public class LearningService {
         return document.lesson();
     }
 
-    public java.util.List<Lesson> lessons() { return content.lessons(); }
+    public java.util.List<Lesson> lessons(String moduleId) { return content.lessons(moduleId); }
 
     public Evaluation evaluate(String lessonId, String stepId, Integer version, String optionId) {
         var lesson = lesson(lessonId);

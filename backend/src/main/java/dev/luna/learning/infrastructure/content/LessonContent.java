@@ -15,7 +15,13 @@ public class LessonContent {
     public record Assessment(String expectedOptionId, String explanation, Map<String, String> feedback,
                              Map<String, ItemAssessment> items) {}
     public record Document(Lesson lesson, Map<String, Assessment> assessments) {}
-    private record Metadata(int version, int stepCount, String cardId) {}
+    public static final String FIRST_STEPS = "tarot-foundations";
+    public static final String MAJOR_ARCANA = "major-arcana";
+    private record Metadata(int version, int stepCount, String cardId, String moduleId) {
+        Metadata(int version, int stepCount, String cardId) {
+            this(version, stepCount, cardId, MAJOR_ARCANA);
+        }
+    }
     private static final String FOOL = "fool-first-step";
     private static final String MAGICIAN = "magician-intention-to-action";
     private static final Map<String, Metadata> METADATA = Map.ofEntries(
@@ -40,12 +46,17 @@ public class LessonContent {
             Map.entry("moon-walking-through-uncertainty", new Metadata(1, 15, "major-18-moon")),
             Map.entry("sun-sharing-clarity", new Metadata(1, 15, "major-19-sun")),
             Map.entry("judgement-reconsidering-without-condemnation", new Metadata(1, 15, "major-20-judgement")),
-            Map.entry("world-closing-without-perfection", new Metadata(1, 15, "major-21-world")));
+            Map.entry("world-closing-without-perfection", new Metadata(1, 15, "major-21-world")),
+            Map.entry("first-steps-deck", new Metadata(1, 8, "major-00-fool", FIRST_STEPS)),
+            Map.entry("first-steps-image", new Metadata(1, 8, "major-00-fool", FIRST_STEPS)),
+            Map.entry("first-steps-reading", new Metadata(1, 8, "major-00-fool", FIRST_STEPS)));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {
         documents = new LinkedHashMap<>();
-        METADATA.entrySet().stream().sorted(Map.Entry.comparingByValue(java.util.Comparator.comparing(Metadata::cardId)))
+        METADATA.entrySet().stream().sorted(java.util.Comparator
+                        .comparing((Map.Entry<String, Metadata> entry) -> entry.getValue().cardId())
+                        .thenComparing(Map.Entry::getKey))
                 .forEach(entry -> documents.put(entry.getKey(), load(mapper, entry.getKey())));
     }
 
@@ -63,7 +74,10 @@ public class LessonContent {
 
     public Document document() { return document(FOOL); }
     public Document document(String id) { return documents.get(id); }
-    public List<Lesson> lessons() { return documents.values().stream().map(Document::lesson).toList(); }
+    public List<Lesson> lessons(String moduleId) {
+        return documents.entrySet().stream().filter(entry -> METADATA.get(entry.getKey()).moduleId().equals(moduleId))
+                .map(entry -> entry.getValue().lesson()).toList();
+    }
 
     private static java.util.Set<String> optionIds(java.util.List<Lesson.Option> options) {
         if (options == null || options.isEmpty()) throw new IllegalStateException("Missing options");
@@ -80,10 +94,12 @@ public class LessonContent {
             throw new IllegalStateException("Missing document fields");
         var lesson = document.lesson();
         var metadata = lesson.id() == null ? null : METADATA.get(lesson.id());
-        boolean editorialBatch = metadata != null && metadata.stepCount() == 15;
+        boolean introductory = metadata != null && FIRST_STEPS.equals(metadata.moduleId());
+        boolean editorialBatch = metadata != null && (metadata.stepCount() == 15 || introductory);
         if (metadata == null || lesson.contentVersion() != metadata.version()
                 || !"AVAILABLE".equals(lesson.status()) || lesson.title() == null
                 || lesson.objectives() == null || lesson.objectives().isEmpty()
+                || (introductory && (lesson.description() == null || lesson.description().isBlank()))
                 || lesson.steps() == null || lesson.steps().size() != metadata.stepCount()
                 || (!FOOL.equals(lesson.id()) && (lesson.completionMessage() == null || lesson.completionMessage().isBlank())))
             throw new IllegalStateException("Invalid lesson metadata");

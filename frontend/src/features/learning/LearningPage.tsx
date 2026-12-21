@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { request } from './api';
-import { foolLessonId, isLesson, isNavigation } from './contracts';
+import { firstStepsModulePath, foolLessonId, isLesson, isNavigation } from './contracts';
 import type { Lesson, Navigation } from './contracts';
 import { LessonPlayer } from './LessonPlayer';
 import { remotePreview } from '../preview/data';
@@ -14,6 +14,8 @@ export function LearningPage({ path, onReview }: { path: string; onReview?: (les
   const [retry, setRetry] = useState(0);
   const [, section, id] = path.split('/');
   const isTrail = section === 'trails' && id === 'tarot';
+  const firstSteps = path === firstStepsModulePath;
+  const courseHref = firstSteps ? '/preview/taro/cartas-e-fundamentos' : '/courses/tarot-cards-foundations';
   const isContentNavigation = isTrail || section === 'courses' || section === 'modules';
   useEffect(() => {
     if (isTrail) return;
@@ -39,17 +41,17 @@ export function LearningPage({ path, onReview }: { path: string; onReview?: (les
   }, [section, id, retry, isTrail]);
 
   return <section className="learning-page">
-    {isContentNavigation && <a className="lp-back" href={isTrail ? '/' : section === 'courses' ? '/trails/tarot' : '/courses/tarot-cards-foundations'}>
+    {isContentNavigation && <a className="lp-back" href={isTrail ? '/' : section === 'courses' ? '/trails/tarot' : courseHref}>
       {isTrail ? 'Voltar às trilhas' : section === 'courses' ? 'Voltar à trilha de Tarô' : 'Voltar ao curso'}
     </a>}
     {section !== 'lessons' && <nav className="lesson-breadcrumb" aria-label="Hierarquia de estudos">
       <a href="/">Trilhas</a><span aria-hidden="true"> / </span>
       <a href="/trails/tarot">Tarô</a>
       {(section === 'courses' || section === 'modules') && <>
-        <span aria-hidden="true"> / </span><a href="/courses/tarot-cards-foundations">Cartas e fundamentos</a>
+        <span aria-hidden="true"> / </span><a href={courseHref}>Cartas e fundamentos</a>
       </>}
       {section === 'modules' && <>
-        <span aria-hidden="true"> / </span><a href="/modules/major-arcana">Arcanos Maiores</a>
+        <span aria-hidden="true"> / </span>{firstSteps ? <span aria-current="page">Primeiros passos</span> : <a href="/modules/major-arcana">Arcanos Maiores</a>}
       </>}
     </nav>}
     {isTrail ? <article className="lesson-surface">
@@ -62,11 +64,17 @@ export function LearningPage({ path, onReview }: { path: string; onReview?: (les
         <p>{state.message}</p><button type="button" onClick={() => setRetry(value => value + 1)}>Tentar novamente</button>
       </div>}
       {state.kind === 'navigation' && <article className="lesson-surface">
-        <p className="lesson-badge">{remotePreview.description}</p><h1>{state.navigation.title}</h1>
-        <p>O restante do conteúdo está em produção.</p>
+        {!firstSteps && <p className="lesson-badge">{remotePreview.description}</p>}
+        <h1>{state.navigation.title}</h1>
+        <p>{firstSteps ? 'Três aulas opcionais. Comece pela que quiser.' : 'O restante do conteúdo está em produção.'}</p>
         <ul className="navigation-list">{state.navigation.children.map(child => <li key={child.id}>
-          <a href={`/${section === 'courses' ? 'modules' : 'lessons'}/${encodeURIComponent(child.id)}`}>{child.title}</a>
-          {(section === 'courses' || child.id === foolLessonId) && <p>{remotePreview.description}</p>}
+          {firstSteps ? <>
+            <h2>{child.title}</h2><p>{child.description}</p>
+            {child.status === 'AVAILABLE' && <a href={`/lessons/${encodeURIComponent(child.id)}`} aria-label={`Abrir aula: ${child.title}`}>Abrir aula</a>}
+          </> : <>
+            <a href={`/${section === 'courses' ? 'modules' : 'lessons'}/${encodeURIComponent(child.id)}`}>{child.title}</a>
+            {(child.id === foolLessonId || (section === 'courses' && child.status === 'PREVIEW')) && <p>{remotePreview.description}</p>}
+          </>}
         </li>)}</ul>
       </article>}
       {state.kind === 'lesson' && <LessonPlayer key={`${state.lesson.id}-${state.lesson.contentVersion}`} lesson={state.lesson} onReview={onReview} />}

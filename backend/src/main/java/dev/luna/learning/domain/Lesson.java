@@ -9,7 +9,8 @@ import java.util.List;
 public record Lesson(String id, int contentVersion, String title, String status,
                      List<String> objectives, List<Step> steps, List<LearningPath> paths,
                       @JsonInclude(JsonInclude.Include.NON_NULL) String completionMessage,
-                      @JsonInclude(JsonInclude.Include.NON_NULL) String partialCompletionMessage) {
+                       @JsonInclude(JsonInclude.Include.NON_NULL) String partialCompletionMessage,
+                       @JsonInclude(JsonInclude.Include.NON_NULL) String description) {
     public record LearningPath(String id, String title, List<String> stepIds) {}
     public record Lume(String mood, String message) {}
     public record Option(String id, String label) {}

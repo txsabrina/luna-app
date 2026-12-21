@@ -3,6 +3,7 @@ import { CatalogCardImage } from './CatalogCardImage';
 import { modulesHref } from './cardSelectors';
 import { foundationsModules, previewTrails, tarotCourses } from './data';
 import { PreviewImage, RemotePreviewLink } from './PreviewElements';
+import { firstStepsModuleId, firstStepsModulePath } from '../learning/contracts';
 
 export function TarotPages({ modulesPage }: { modulesPage: boolean }) {
   const tarot = previewTrails.find(trail => trail.id === 'tarot')!;
@@ -29,6 +30,7 @@ export function TarotPages({ modulesPage }: { modulesPage: boolean }) {
           {module.cardCount} cartas{module.id === 'major-arcana' ? ' ' : ': '}{module.description}
         </> : module.description}</p>
         <p className="lp-status">{module.status}</p>
+        {module.id === firstStepsModuleId && <a className="lp-action lp-catalog-action" href={firstStepsModulePath}>Explorar módulo</a>}
         {module.cardCount && <a className="lp-action lp-catalog-action" href={`${modulesHref}/modulos/${module.id}`}>Explorar cartas</a>}
         {module.previewAvailable && <>
           <p className="lp-availability">Aula de O Louco disponível</p>

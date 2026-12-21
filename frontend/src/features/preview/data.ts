@@ -54,7 +54,7 @@ export type PreviewModule = {
   id: string;
   name: string;
   description: string;
-  status: 'Conteúdo em preparação' | 'Aulas em preparação';
+  status: 'Conteúdo em preparação' | 'Aulas em preparação' | 'Três aulas opcionais disponíveis';
   cardCount?: number;
   previewAvailable: boolean;
 };
@@ -87,7 +87,7 @@ export const foundationsModules: readonly PreviewModule[] = [
   {
     id: 'tarot-foundations', name: 'Primeiros passos',
     description: 'Estrutura do baralho, observação e perguntas de leitura.',
-    status: 'Conteúdo em preparação', previewAvailable: false,
+    status: 'Três aulas opcionais disponíveis', previewAvailable: false,
   },
   {
     id: 'major-arcana', name: 'Arcanos Maiores', cardCount: 22,

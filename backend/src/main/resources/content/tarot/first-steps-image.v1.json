@@ -1,0 +1,329 @@
+{
+  "lesson": {
+    "id": "first-steps-image",
+    "contentVersion": 1,
+    "status": "AVAILABLE",
+    "title": "Da imagem à interpretação",
+    "description": "Saia de uma pista visível e construa uma interpretação que responda à pergunta, sem transformar associação em fato.",
+    "objectives": [
+      "Distinguir observação, associação e interpretação contextualizada.",
+      "Mostrar de onde veio uma associação.",
+      "Usar a mesma pista em contextos diferentes sem dizer que qualquer interpretação serve.",
+      "Reconhecer afirmações que ultrapassam o que a imagem sustenta."
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-tres-movimentos-nao-tres-sinonimos",
+          "02-primeiro-diga-onde-esta"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "03-a-trouxa-nao-vem-com-legenda",
+          "04-o-que-cada-frase-esta-fazendo"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "05-a-pergunta-muda-o-foco",
+          "06-mostre-a-ligacao-nao-so-o-significado"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "07-reconstrua-a-leitura-a-partir-de-outra-pista",
+          "08-ficha-pista-associacao-pergunta"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "01-tres-movimentos-nao-tres-sinonimos",
+        "title": "Três movimentos, não três sinônimos",
+        "lume": {
+          "mood": "curious",
+          "message": "Quando alguém diz ‘essa carta fala de liberdade’, eu quero saber: o que você viu, e por que isso conversa com a pergunta?"
+        },
+        "type": "study",
+        "paragraphs": [
+          "Observação descreve o que é possível apontar na imagem. Associação propõe o que esse detalhe pode sugerir. Interpretação liga a associação à pergunta.",
+          "Você pode observar uma trouxa junto à figura, associá-la a algo que se leva no caminho e, diante de ‘Com que posso contar para começar?’, pensar numa experiência que já tem. Cada frase faz um trabalho diferente.",
+          "Qual parte outra pessoa consegue conferir olhando a carta? Qual parte você precisa explicar com suas próprias palavras?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "02-primeiro-diga-onde-esta",
+        "title": "Primeiro, diga onde está",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um detalhe. Descreva-o de modo que outra pessoa consiga localizá-lo. Use posição, direção, cor ou relação com outro elemento. Ainda não diga o que ele significa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘A figura segura uma rosa clara numa das mãos.’ Essa frase permite localizar o detalhe. ‘A figura está aberta ao novo’ já é uma interpretação possível, não a descrição da rosa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cardId": "major-00-fool",
+        "imageAlt": "O Louco, baralho autoral do Luna inspirado no Waite–Smith: uma figura próxima de uma borda, acompanhada por um cachorro, carrega uma flor branca e uma pequena trouxa. O rosto se volta para cima; há montanhas ao fundo.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "03-a-trouxa-nao-vem-com-legenda",
+        "title": "A trouxa não vem com legenda",
+        "type": "study",
+        "paragraphs": [
+          "Localize a trouxa e compare duas associações possíveis."
+        ],
+        "blocks": [
+          {
+            "label": "Algo que levo comigo",
+            "paragraphs": [
+              "A trouxa pode lembrar experiência, material ou outro recurso que continua disponível mesmo quando começo algo novo."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "O que escolho carregar",
+            "paragraphs": [
+              "A trouxa pode levar a perguntar o que vale levar para a próxima tentativa e o que deixaria o percurso pesado. A imagem não mostra o que está dentro nem diz se a trouxa é pesada."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pista admite mais de uma associação. Você pode escolher entre elas pela pergunta, sem converter nenhuma em fato visual."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "visible",
+        "cardId": "major-00-fool",
+        "imageAlt": "O Louco, baralho autoral do Luna inspirado no Waite–Smith: uma figura próxima de uma borda, acompanhada por um cachorro, carrega uma flor branca e uma pequena trouxa. O rosto se volta para cima; há montanhas ao fundo.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "04-o-que-cada-frase-esta-fazendo",
+        "title": "O que cada frase está fazendo?",
+        "instruction": "Classifique cada frase sobre O Louco. Quando uma frase liga uma associação a uma pergunta, ela já vai além da associação isolada.",
+        "categories": [
+          {
+            "id": "observacao",
+            "label": "Observação"
+          },
+          {
+            "id": "associacao-possivel",
+            "label": "Associação possível"
+          },
+          {
+            "id": "interpretacao-no-contexto",
+            "label": "Interpretação no contexto"
+          },
+          {
+            "id": "conclusao-sem-apoio",
+            "label": "Conclusão sem apoio"
+          }
+        ],
+        "type": "classification",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "A figura leva uma trouxa presa a um bastão."
+          },
+          {
+            "id": "item-2",
+            "label": "A trouxa pode sugerir bagagem de experiências."
+          },
+          {
+            "id": "item-3",
+            "label": "Para ‘Com que posso contar no começo?’, a trouxa me faz pensar em aproveitar uma habilidade que eu já pratico."
+          },
+          {
+            "id": "item-4",
+            "label": "A trouxa prova que a pessoa tem todos os recursos necessários."
+          }
+        ]
+      },
+      {
+        "id": "05-a-pergunta-muda-o-foco",
+        "title": "A pergunta muda o foco",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa quer voltar a desenhar. Use O Louco para pensar em duas perguntas diferentes, sem trocar a carta."
+        ],
+        "blocks": [
+          {
+            "label": "Com que posso contar para começar?",
+            "paragraphs": [
+              "A trouxa pode trazer à conversa o que já está disponível: um caderno, um material conhecido ou algo que a pessoa já sabe fazer."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Como experimentar sem precisar decidir tudo hoje?",
+            "paragraphs": [
+              "O passo da figura pode ganhar destaque. Uma tentativa curta permite começar sem decidir o estilo de todos os desenhos futuros."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual detalhe ganhou destaque em cada leitura? O que mudou: a imagem ou a pergunta?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma leitura pertinente não precisa usar todos os detalhes. Ela mostra por que aquela pista importa aqui."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "06-mostre-a-ligacao-nao-so-o-significado",
+        "title": "Mostre a ligação, não só o significado",
+        "question": "Qual resposta sustenta melhor a leitura?",
+        "type": "single-choice",
+        "paragraphs": [
+          "Uma pessoa pergunta: ‘Com que posso contar para começar a desenhar de novo?’. Você decide trabalhar com a trouxa de O Louco."
+        ],
+        "options": [
+          {
+            "id": "a",
+            "label": "A trouxa é bagagem; por isso, não preciso perguntar o que a pessoa já conhece ou tem disponível."
+          },
+          {
+            "id": "b",
+            "label": "A figura vai em frente, então o principal é desenhar logo, sem precisar examinar o que já está à mão."
+          },
+          {
+            "id": "c",
+            "label": "A trouxa pode lembrar o que a figura leva consigo. Para esta pergunta, eu procuraria um material conhecido ou uma habilidade que já possa ajudar na primeira tentativa."
+          }
+        ]
+      },
+      {
+        "id": "07-reconstrua-a-leitura-a-partir-de-outra-pista",
+        "title": "Reconstrua a leitura a partir de outra pista",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa se anima com uma oficina nova, mas ainda não conhece o grupo. Pergunta: ‘O que vale observar no primeiro encontro?’",
+          "Escolha um detalhe que não seja a trouxa. Complete mentalmente: ‘Eu vejo… Isso pode sugerir… Para esta pergunta, eu pensaria em…’. Por fim, diga uma coisa que sua leitura não permite afirmar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "Vejo um cachorro próximo à figura. Posso associá-lo à companhia. Para o primeiro encontro, eu observaria se há alguém a quem perguntar como as atividades funcionam. A carta não diz que uma pessoa específica vai me acolher."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cardId": "major-00-fool",
+        "imageAlt": "O Louco, baralho autoral do Luna inspirado no Waite–Smith: uma figura próxima de uma borda, acompanhada por um cachorro, carrega uma flor branca e uma pequena trouxa. O rosto se volta para cima; há montanhas ao fundo.",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-ficha-pista-associacao-pergunta",
+        "title": "Ficha: pista, associação, pergunta",
+        "lume": {
+          "mood": "curious",
+          "message": "Se sua leitura se perdeu, volte ao detalhe. Ele não dá todas as respostas, mas ajuda a lembrar de onde você partiu."
+        },
+        "type": "study",
+        "paragraphs": [
+          "1. O que vejo? Descreva uma pista que possa ser localizada.",
+          "2. O que isso pode sugerir? Formule uma associação possível.",
+          "3. Por que isso importa nesta pergunta? Explique a ligação.",
+          "4. O que não sei? Não complete a lacuna com uma certeza."
+        ],
+        "blocks": [
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "Eu sei que é assim porque a carta mostrou."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula"
+      }
+    ],
+    "completionMessage": "Você praticou construir uma interpretação e explicar por que uma pista da imagem ajuda a responder à pergunta.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "04-o-que-cada-frase-esta-fazendo": {
+      "items": {
+        "item-1": {
+          "expectedCategoryId": "observacao",
+          "feedback": {
+            "observacao": "A posição dos objetos pode ser conferida na imagem.",
+            "associacao-possivel": "A posição dos objetos pode ser conferida na imagem.",
+            "interpretacao-no-contexto": "A posição dos objetos pode ser conferida na imagem.",
+            "conclusao-sem-apoio": "A posição dos objetos pode ser conferida na imagem."
+          }
+        },
+        "item-2": {
+          "expectedCategoryId": "associacao-possivel",
+          "feedback": {
+            "observacao": "A frase propõe um sentido para o detalhe. Ainda não diz para qual pergunta esse sentido seria útil.",
+            "associacao-possivel": "A frase propõe um sentido para o detalhe. Ainda não diz para qual pergunta esse sentido seria útil.",
+            "interpretacao-no-contexto": "A frase propõe um sentido para o detalhe. Ainda não diz para qual pergunta esse sentido seria útil.",
+            "conclusao-sem-apoio": "A frase propõe um sentido para o detalhe. Ainda não diz para qual pergunta esse sentido seria útil."
+          }
+        },
+        "item-3": {
+          "expectedCategoryId": "interpretacao-no-contexto",
+          "feedback": {
+            "observacao": "A frase liga uma pista a uma associação e usa as duas para responder à pergunta.",
+            "associacao-possivel": "A frase liga uma pista a uma associação e usa as duas para responder à pergunta.",
+            "interpretacao-no-contexto": "A frase liga uma pista a uma associação e usa as duas para responder à pergunta.",
+            "conclusao-sem-apoio": "A frase liga uma pista a uma associação e usa as duas para responder à pergunta."
+          }
+        },
+        "item-4": {
+          "expectedCategoryId": "conclusao-sem-apoio",
+          "feedback": {
+            "observacao": "O desenho não revela o conteúdo da trouxa nem os recursos reais da pessoa. A palavra ‘prova’ passa desse limite.",
+            "associacao-possivel": "O desenho não revela o conteúdo da trouxa nem os recursos reais da pessoa. A palavra ‘prova’ passa desse limite.",
+            "interpretacao-no-contexto": "O desenho não revela o conteúdo da trouxa nem os recursos reais da pessoa. A palavra ‘prova’ passa desse limite.",
+            "conclusao-sem-apoio": "O desenho não revela o conteúdo da trouxa nem os recursos reais da pessoa. A palavra ‘prova’ passa desse limite."
+          }
+        }
+      }
+    },
+    "06-mostre-a-ligacao-nao-so-o-significado": {
+      "expectedOptionId": "c",
+      "feedback": {
+        "a": "A associação pode servir, mas não revela os recursos reais da pessoa. Ainda falta fazer a ligação com a situação.",
+        "b": "Essa leitura poderia responder a uma pergunta sobre começar. Aqui, deixa em segundo plano a pergunta sobre recursos.",
+        "c": "A leitura aponta a pista, propõe uma associação e explica por que ela é útil para esta pergunta, sem prometer resultado."
+      }
+    }
+  }
+}

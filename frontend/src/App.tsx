@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import './App.css';
 import { LearningPage } from './features/learning/LearningPage';
 import { FoolReview } from './features/learning/FoolReview';
-import { foolLessonPath, foolReviewPath, isStudyLessonPath } from './features/learning/contracts';
+import { firstStepsModulePath, foolLessonPath, foolReviewPath, isFirstStepsLesson, isStudyLessonPath } from './features/learning/contracts';
 import type { Lesson } from './features/learning/contracts';
 import { PreviewPage, type PreviewPath } from './features/preview/PreviewPage';
 
@@ -129,7 +129,9 @@ export default function App() {
       setPath(foolReviewPath);
     }
     // Keep the player mounted for browser Back from the in-session review.
-    return <ContentShell study review={reviewing}><div className={quiet ? 'quiet' : ''}>
+    const moduleLink = isFirstStepsLesson(lessonPath.slice('/lessons/'.length))
+      ? { href: firstStepsModulePath, label: 'Primeiros passos' } : undefined;
+    return <ContentShell study review={reviewing} moduleLink={moduleLink}><div className={quiet ? 'quiet' : ''}>
       {(!reviewing || reviewLesson) && <div hidden={reviewing}>
         <LearningPage key={lessonPath} path={lessonPath} onReview={lessonPath === foolLessonPath ? openReview : undefined} />
         <details className="study-preferences"><summary>Preferências da aula</summary>

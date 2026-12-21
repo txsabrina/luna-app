@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { LumeGuide } from '../../components/LumeGuide/LumeGuide';
 import { CardViewer } from '../../components/CardViewer/CardViewer';
 import type { Lesson, Observation } from './contracts';
-import { foolLessonId, studyCardId } from './contracts';
+import { firstStepsModulePath, foolLessonId, isFirstStepsLesson, studyCardId } from './contracts';
 import { cardHref } from '../preview/cardSelectors';
 import { SingleChoiceStep } from './SingleChoiceStep';
 import { ClassificationStep } from './ClassificationStep';
@@ -31,9 +31,12 @@ function ObservationStep({ step, onNext, active }: { step: Observation; onNext: 
 export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: (lesson: Lesson) => void }) {
   const firstStepId = lesson.steps[0].id;
   const isFool = lesson.id === foolLessonId;
+  const introductory = isFirstStepsLesson(lesson.id);
+  const hasCardArtwork = !introductory || lesson.steps.some(item => item.type === 'study' && item.cardMode !== 'none');
   const cardId = studyCardId(lesson.id);
   const returnsToCard = !isFool && cardId !== undefined;
-  const returnHref = returnsToCard ? cardHref(cardId) : '/modules/major-arcana';
+  const returnHref = returnsToCard ? cardHref(cardId)
+    : introductory ? firstStepsModulePath : '/modules/major-arcana';
   const partialMessage = lesson.partialCompletionMessage
     ?? 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.';
   const [initialProgress] = useState(() => cardId ? readStudyProgress(lesson.id) : null);
@@ -219,10 +222,10 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
       </div>
     </dialog>}
     <p className="study-session-note" aria-live="polite" hidden={!storageNotice}>{storageNotice}</p>
-    <details className="lesson-editorial"><summary>Sobre a carta e esta aula</summary>
+    {hasCardArtwork && <details className="lesson-editorial"><summary>Sobre a carta e esta aula</summary>
       <p><strong>Imagem:</strong> Baralho autoral do Luna, inspirado no Waite–Smith.</p>
       {isFool && <p>Observar descreve a imagem. Abertura, começo e espontaneidade são o recorte interpretativo desta aula, não um significado universal, diagnóstico ou previsão.</p>}
       <p>A procedência detalhada, autoria nominal e condições de uso da arte autoral ainda precisam ser documentadas. Não usamos imagens dos prints Astra.</p>
-    </details>
+    </details>}
   </article>;
 }

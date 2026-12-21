@@ -1,7 +1,10 @@
 package dev.luna.learning.infrastructure.rest;
 
+import com.fasterxml.jackson.annotation.JsonInclude;
 import dev.luna.learning.application.LearningService;
 import dev.luna.learning.domain.Lesson;
+import static dev.luna.learning.infrastructure.content.LessonContent.FIRST_STEPS;
+import static dev.luna.learning.infrastructure.content.LessonContent.MAJOR_ARCANA;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import java.util.List;
@@ -10,7 +13,8 @@ import java.util.List;
 @Produces(MediaType.APPLICATION_JSON)
 @Consumes(MediaType.APPLICATION_JSON)
 public class LearningResource {
-    public record Link(String id, String title, String status) {}
+    public record Link(String id, String title, String status,
+                       @JsonInclude(JsonInclude.Include.NON_NULL) String description) {}
     public record Navigation(String id, String title, String status, String parentId, List<Link> children) {}
     public record EvaluationRequest(Integer contentVersion, String selectedOptionId) {}
     private final LearningService service;
@@ -20,14 +24,22 @@ public class LearningResource {
     public Navigation course(@PathParam("id") String id) {
         if (!"tarot-cards-foundations".equals(id)) throw missing();
         return new Navigation(id, "Cartas e fundamentos", "PREVIEW", "tarot",
-                List.of(new Link("major-arcana", "Arcanos Maiores", "PREVIEW")));
+                List.of(new Link(FIRST_STEPS, "Primeiros passos", "AVAILABLE", null),
+                        new Link(MAJOR_ARCANA, "Arcanos Maiores", "PREVIEW", null)));
     }
 
     @GET @Path("/modules/{id}")
     public Navigation module(@PathParam("id") String id) {
-        if (!"major-arcana".equals(id)) throw missing();
-        return new Navigation(id, "Arcanos Maiores", "PREVIEW", "tarot-cards-foundations",
-                service.lessons().stream().map(lesson -> new Link(lesson.id(), lesson.title(), lesson.status())).toList());
+        if (FIRST_STEPS.equals(id)) return new Navigation(id, "Primeiros passos", "AVAILABLE", "tarot-cards-foundations",
+                lessonLinks(id));
+        if (MAJOR_ARCANA.equals(id)) return new Navigation(id, "Arcanos Maiores", "PREVIEW", "tarot-cards-foundations",
+                lessonLinks(id));
+        throw missing();
+    }
+
+    private List<Link> lessonLinks(String moduleId) {
+        return service.lessons(moduleId).stream()
+                .map(lesson -> new Link(lesson.id(), lesson.title(), lesson.status(), lesson.description())).toList();
     }
 
     @GET @Path("/lessons/{id}")

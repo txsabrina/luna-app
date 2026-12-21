@@ -37,8 +37,8 @@ export type Lesson = {
   partialCompletionMessage?: string | null;
 };
 export type Navigation = {
-  id: string; title: string; status: 'PREVIEW'; parentId: string;
-  children: { id: string; title: string; status: 'PREVIEW' | 'AVAILABLE' }[];
+  id: string; title: string; status: 'PREVIEW' | 'AVAILABLE'; parentId: string;
+  children: { id: string; title: string; status: 'PREVIEW' | 'AVAILABLE'; description?: string }[];
 };
 export type Evaluation = {
   correct: boolean; selectedOptionFeedback: string;
@@ -104,6 +104,14 @@ export const foolStepCount = 20;
 export const magicianLessonId = 'magician-intention-to-action';
 export const magicianLessonPath = `/lessons/${magicianLessonId}`;
 export const magicianCardId = 'major-01-magician';
+export const firstStepsModuleId = 'tarot-foundations';
+export const firstStepsModulePath = `/modules/${firstStepsModuleId}`;
+const firstStepsLessons = ['first-steps-deck', 'first-steps-image', 'first-steps-reading'];
+
+export function isFirstStepsLesson(id: string) {
+  return firstStepsLessons.includes(id);
+}
+
 const lessonCatalog = {
   'major-00-fool': { id: foolLessonId, version: foolContentVersion, steps: foolStepCount },
   [magicianCardId]: { id: magicianLessonId, version: 1, steps: 16 },
@@ -137,7 +145,8 @@ export function catalogLessonId(cardId: string) {
 }
 
 export function isStudyLessonPath(path: string) {
-  return studyCards.some(card => path === `/lessons/${lessonCatalog[card].id}`);
+  return firstStepsLessons.some(id => path === `/lessons/${id}`)
+    || studyCards.some(card => path === `/lessons/${lessonCatalog[card].id}`);
 }
 
 export function studyCardId(lessonId: string) {
@@ -145,9 +154,10 @@ export function studyCardId(lessonId: string) {
 }
 
 export function isLesson(value: unknown, id = foolLessonId): value is Lesson {
-  const cardId = studyCardId(id);
+  const introductory = isFirstStepsLesson(id);
+  const cardId = introductory ? 'major-00-fool' : studyCardId(id);
   if (!cardId) return false;
-  const metadata = lessonCatalog[cardId];
+  const metadata = introductory ? { version: 1, steps: 8 } : lessonCatalog[cardId];
   return object(value) && value.id === id
     && value.contentVersion === metadata.version && typeof value.title === 'string'
     && (id !== foolLessonId ? typeof value.completionMessage === 'string' && !!value.completionMessage.trim()
@@ -155,7 +165,7 @@ export function isLesson(value: unknown, id = foolLessonId): value is Lesson {
     && value.status === 'AVAILABLE' && strings(value.objectives)
     && (value.partialCompletionMessage == null || typeof value.partialCompletionMessage === 'string')
     && Array.isArray(value.steps) && value.steps.length === metadata.steps
-    && value.steps.every(step => isStep(step, cardId, metadata.steps === 15))
+    && value.steps.every(step => isStep(step, cardId, introductory || metadata.steps === 15))
     && new Set(value.steps.map(step => step.id)).size === value.steps.length
     && Array.isArray(value.paths) && value.paths.length === 4
     && value.paths.every(path => object(path) && typeof path.id === 'string' && typeof path.title === 'string'
@@ -166,9 +176,10 @@ export function isLesson(value: unknown, id = foolLessonId): value is Lesson {
 }
 export function isNavigation(value: unknown): value is Navigation {
   return object(value) && typeof value.id === 'string' && typeof value.title === 'string'
-    && value.status === 'PREVIEW' && typeof value.parentId === 'string'
+    && (value.status === 'PREVIEW' || value.status === 'AVAILABLE') && typeof value.parentId === 'string'
     && Array.isArray(value.children) && value.children.every(child => object(child)
-      && typeof child.id === 'string' && typeof child.title === 'string' && (child.status === 'PREVIEW' || child.status === 'AVAILABLE'));
+      && typeof child.id === 'string' && typeof child.title === 'string' && (child.status === 'PREVIEW' || child.status === 'AVAILABLE')
+      && (child.description === undefined || typeof child.description === 'string'));
 }
 export function isClassificationEvaluation(value: unknown): value is ClassificationEvaluation {
   return object(value) && typeof value.correct === 'boolean' && Array.isArray(value.items)

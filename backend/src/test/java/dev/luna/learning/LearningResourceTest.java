@@ -113,9 +113,12 @@ class LearningResourceTest {
         var course = get("/api/v1/courses/tarot-cards-foundations");
         assertEquals(200, course.statusCode());
         assertEquals("tarot", json(course).get("parentId").asText());
-        assertEquals("major-arcana", json(course).get("children").get(0).get("id").asText());
+        assertEquals("tarot-foundations", json(course).get("children").get(0).get("id").asText());
+        assertEquals("AVAILABLE", json(course).get("children").get(0).get("status").asText());
+        assertEquals("major-arcana", json(course).get("children").get(1).get("id").asText());
         var module = get("/api/v1/modules/major-arcana");
         assertEquals(200, module.statusCode());
+        assertEquals(22, json(module).get("children").size());
         assertEquals("fool-first-step", json(module).get("children").get(0).get("id").asText());
         var lesson = get("/api/v1/lessons/fool-first-step");
         assertEquals(200, lesson.statusCode());
