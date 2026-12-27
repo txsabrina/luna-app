@@ -134,6 +134,10 @@ const cupsLessons = {
   'cups-two': { id: 'cups-two-making-a-mutual-agreement', version: 1, steps: 15 },
   'cups-three': { id: 'cups-three-sharing-an-experience', version: 1, steps: 15 },
   'cups-four': { id: 'cups-four-considering-an-offer', version: 1, steps: 15 },
+  'cups-five': { id: 'cups-five-naming-loss-and-what-remains', version: 1, steps: 15 },
+  'cups-six': { id: 'cups-six-adapting-a-remembered-practice', version: 1, steps: 15 },
+  'cups-seven': { id: 'cups-seven-checking-possibilities', version: 1, steps: 15 },
+  'cups-eight': { id: 'cups-eight-deciding-whether-to-continue', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {

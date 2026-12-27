@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "cups-eight-deciding-whether-to-continue",
+    "contentVersion": 1,
+    "title": "Oito de Copas — Algo valeu a pena e ainda assim pode ficar para trás",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir pausa, mudança de participação e saída.",
+      "Observar afastamento sem presumir motivo, destino ou melhora.",
+      "Identificar quando um formato já não serve ao propósito atual.",
+      "Formular uma saída que reconheça o valor da experiência e esclareça compromissos atuais, quando for possível."
+    ],
+    "steps": [
+      {
+        "id": "01-o-valor-de-ontem-nao-decide-a-permanencia-de-hoje",
+        "title": "O valor de ontem não decide a permanência de hoje",
+        "type": "study",
+        "paragraphs": [
+          "O Oito de Copas pode colocar em foco a decisão de mudar uma participação ou deixar uma situação. Algo pode continuar visível, inteiro e disponível e, ainda assim, não servir ao que você busca agora. Isso não transforma a experiência em erro nem garante que a próxima escolha será melhor.",
+          "Imagine um grupo que ajudou você a aprender a observar cartas. Hoje você quer praticar explicar interpretações, e o grupo não faz esse tipo de exercício. O que mudou na sua pergunta?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode dizer ‘isso me ensinou muito’ e ‘não quero outro semestre no mesmo formato’ na mesma conversa."
+        }
+      },
+      {
+        "id": "02-uma-direcao-sem-destino-anunciado",
+        "title": "Uma direção sem destino anunciado",
+        "type": "study",
+        "paragraphs": [
+          "Observe a distância entre a figura e um grupo de elementos. Se a figura não estiver visível, compare o que fica no primeiro plano com o que conduz seu olhar ao fundo. Descreva uma direção sem inventar o destino."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura aparece afastada das taças’ descreve uma relação na cena clássica. ‘Ela encontrou algo melhor’ acrescenta uma chegada que a imagem não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-eight",
+        "imageAlt": "Oito de Copas, baralho autoral do Luna. Uma figura de capa e bastão se afasta de oito taças reunidas junto à água. Há montanhas e uma lua clara ao fundo."
+      },
+      {
+        "id": "03-pausar-mudar-o-formato-ou-sair",
+        "title": "Pausar, mudar o formato ou sair?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Classifique o que cada frase comunica sobre a participação numa roda de estudo.",
+        "items": [
+          {
+            "id": "vou-ficar-fora-neste-mes-e-decidir-no-proximo-encontro-de-planejamento-se-a-roda-ainda-cabe-na-minha-rotina",
+            "label": "Vou ficar fora neste mês e decidir no próximo encontro de planejamento se a roda ainda cabe na minha rotina."
+          },
+          {
+            "id": "nao-vou-mais-conduzir-as-leituras-mas-quero-participar-como-ouvinte-nas-datas-em-que-puder",
+            "label": "Não vou mais conduzir as leituras, mas quero participar como ouvinte nas datas em que puder."
+          },
+          {
+            "id": "nao-vou-continuar-no-grupo-podem-organizar-as-proximas-leituras-sem-contar-comigo",
+            "label": "Não vou continuar no grupo. Podem organizar as próximas leituras sem contar comigo."
+          }
+        ],
+        "categories": [
+          {
+            "id": "pausa-com-revisao",
+            "label": "Pausa com revisão"
+          },
+          {
+            "id": "mudanca-de-participacao",
+            "label": "Mudança de participação"
+          },
+          {
+            "id": "saida",
+            "label": "Saída"
+          }
+        ]
+      },
+      {
+        "id": "04-quatro-e-oito-responder-a-uma-oferta-ou-rever-a-permanencia",
+        "title": "Quatro e Oito: responder a uma oferta ou rever a permanência?",
+        "type": "study",
+        "paragraphs": [
+          "Você recebe um convite para uma oficina que não conhece. Ao mesmo tempo, considera deixar uma roda de que já participa."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Quatro de Copas",
+            "paragraphs": [
+              "Entendi a nova oferta? Quero aceitá-la, recusar ou pedir mais informação?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Oito de Copas",
+            "paragraphs": [
+              "Que papel a roda já cumpriu? O que meu compromisso atual inclui, e faz sentido mantê-lo nesse formato?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Não aceitar um convite novo e encerrar uma participação já estabelecida são decisões distintas. A segunda pode exigir esclarecer com o que outras pessoas ainda estão contando."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-as-tacas-nao-se-quebraram-para-a-figura-sair",
+        "title": "As taças não se quebraram para a figura sair",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, oito taças aparecem agrupadas no primeiro plano, enquanto uma figura com bastão se afasta pela paisagem. As taças não precisam parecer destruídas para que a composição sugira uma partida.",
+          "Escolha na arte do Luna uma pista de separação entre algo que permanece e algo que muda de posição. Se não houver uma direção clara, use a distância entre os elementos. Pense em algo que poderia continuar disponível mesmo depois de você deixar de usá-lo."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-eight",
+        "imageAlt": "Oito de Copas, baralho autoral do Luna. Uma figura de capa e bastão se afasta de oito taças reunidas junto à água. Há montanhas e uma lua clara ao fundo."
+      },
+      {
+        "id": "06-o-caminho-nao-promete-uma-troca-melhor",
+        "title": "O caminho não promete uma troca melhor",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, a paisagem é irregular e há um astro no céu. O caminho não está todo mostrado. Podemos associar essa composição à incerteza de uma transição, não à previsão de que a partida será um acerto.",
+          "O que muda entre ‘Este formato já não me ajuda a praticar’ e ‘Se eu sair, vou encontrar um grupo melhor’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase avalia uma experiência presente pelo que você quer realizar. A segunda promete um resultado futuro. É possível tomar a primeira como razão sem afirmar a segunda."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-e-se-a-mudanca-necessaria-for-menor",
+        "title": "E se a mudança necessária for menor?",
+        "type": "study",
+        "paragraphs": [
+          "Você quer deixar de conduzir uma roda toda semana, mas ainda gosta de ajudar a abrir o encontro quando tem tempo.",
+          "Compare sair da roda e deixar a função fixa. Que parte do problema cada alternativa resolveria? Que acordo a segunda exigiria?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Sair encerra a participação. Mudar de função retira a responsabilidade semanal e permite uma ajuda pontual, se o grupo deixar de contar com sua presença fixa. Trocar o nome da função, sem mudar o que esperam de você, não resolve."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-que-decisao-responde-a-necessidade-atual",
+        "title": "Que decisão responde à necessidade atual?",
+        "paragraphs": [
+          "A roda ajudou você a aprender a observar cartas. Hoje, seu objetivo é comparar interpretações com perguntas diferentes. Você já perguntou, e o grupo quer manter o formato atual. Só há tempo para um encontro de estudo por semana."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta preserva o que a roda teve de útil sem manter um compromisso que já não atende ao objetivo?",
+        "options": [
+          {
+            "id": "continuar-indo-e-esperar-que-o-grupo-mude-sem-dizer-que-o-formato-ja-nao-atende-ao-que-quero-praticar",
+            "label": "Continuar indo e esperar que o grupo mude, sem dizer que o formato já não atende ao que quero praticar."
+          },
+          {
+            "id": "sair-dizendo-que-a-roda-nunca-ensinou-nada-para-justificar-melhor-a-decisao",
+            "label": "Sair dizendo que a roda nunca ensinou nada, para justificar melhor a decisão."
+          },
+          {
+            "id": "reconhecer-o-que-aprendi-avisar-que-nao-vou-manter-a-presenca-semanal-e-usar-esse-tempo-para-experimentar-outra-forma-de-estudo",
+            "label": "Reconhecer o que aprendi, avisar que não vou manter a presença semanal e usar esse tempo para experimentar outra forma de estudo."
+          }
+        ]
+      },
+      {
+        "id": "09-um-incomodo-isolado-e-suficiente-para-que",
+        "title": "Um incômodo isolado é suficiente para quê?",
+        "type": "study",
+        "paragraphs": [
+          "Você gostou das últimas sessões de um grupo. Hoje saiu descontente porque não conseguiu experimentar a atividade planejada. Ainda não sabe se foi um problema de hoje ou do formato em geral.",
+          "Formule uma pergunta que ajude a distinguir o episódio da condição recorrente. A próxima decisão não precisa ser ficar indefinidamente nem sair hoje."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Nas próximas sessões, haverá tempo para cada pessoa tentar, ou o formato vai priorizar demonstração?’ A resposta ajuda a saber se a dificuldade de hoje muda a decisão sobre continuar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-encerrar-sem-deixar-um-compromisso-implicito",
+        "title": "Encerrar sem deixar um compromisso implícito",
+        "type": "study",
+        "paragraphs": [
+          "Você vai deixar um grupo de leitura. A próxima lista de textos ainda tem seu nome como responsável por reunir os arquivos. Outra pessoa pode assumir, mas ainda precisa da sequência já combinada.",
+          "Diga o que termina, que informação precisa ser entregue e o que não ficará prometido depois da passagem."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma saída possível",
+            "paragraphs": [
+              "‘Esta é minha última rodada. Envio a sequência e os arquivos que já reuni para quem assumir a próxima lista. Depois desta passagem, não vou acompanhar as novas versões.’ A saída não fica escondida sob uma ajuda sem prazo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-se-eu-mudar-de-ideia-nao-apago-a-decisao-anterior",
+        "title": "Se eu mudar de ideia, não apago a decisão anterior",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Sair para sempre como prova de firmeza",
+            "paragraphs": [
+              "Se eu voltar algum dia, quer dizer que minha saída não foi verdadeira."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Decidir pelas condições atuais",
+            "paragraphs": [
+              "Encerro agora porque o formato não atende ao que preciso. Se houver outra proposta, posso avaliá-la sem prometer voltar."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual posição permite que uma escolha seja clara hoje sem transformar o futuro em teste de coerência?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma saída pode ser real e não precisar adivinhar as condições de um novo convite."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-carta-diz-para-ir-embora",
+        "title": "Reformular “a carta diz para ir embora”",
+        "type": "study",
+        "paragraphs": [
+          "O Oito de Copas manda abandonar a situação porque outra coisa melhor já está esperando.",
+          "Reescreva para alguém que considera deixar uma oficina que já ajudou no passado. Nomeie um critério para decidir e uma incerteza que continuará aberta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A oficina já teve valor. Pergunte se o formato atual ainda ajuda você a praticar o que busca. Se não ajudar, vale considerar outra forma de participar ou encerrar. Nenhuma das duas decisões confirma o que você vai encontrar depois.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-ficou-e-o-que-mudou-de-lugar",
+        "title": "Lembre o que ficou e o que mudou de lugar",
+        "type": "study",
+        "paragraphs": [
+          "Lembre a relação entre figura e taças na cena clássica. Diga o que permanece visível e uma coisa que a posição da figura não permite saber."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra relação de distância. A imagem pode ajudar a pensar num afastamento. O motivo, o acordo e o destino precisam vir do contexto, não de um movimento que o desenho não termina."
+        ],
+        "cardId": "cups-eight",
+        "imageAlt": "Oito de Copas, baralho autoral do Luna. Uma figura de capa e bastão se afasta de oito taças reunidas junto à água. Há montanhas e uma lua clara ao fundo."
+      },
+      {
+        "id": "14-o-que-reconheco-o-que-encerro-o-que-nao-prometo",
+        "title": "O que reconheço, o que encerro, o que não prometo",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda semanal ajudou você a dirigir a atenção para a imagem. Agora você quer praticar leituras próprias, mas a roda decidiu continuar só com observação. Você não consegue manter os dois formatos na mesma semana. Tinha combinado enviar a lista de cartas do próximo encontro.",
+          "Escolha uma pista visual e complete: ‘Esta experiência me ajudou a… Hoje busco… Posso propor uma mudança ou comunicar uma saída dizendo… Do combinado atual, ainda preciso… Sobre o que vem depois, não posso prometer…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "As taças que permanecem na prancha clássica me lembram de não desqualificar o que aprendi. A roda me ajudou a localizar detalhes. Agora quero usar essas pistas em leituras próprias. Como o grupo quer manter o formato, aviso que não vou continuar semanalmente e envio a lista que já combinei. Posso testar uma prática em dupla sem prometer que vai funcionar melhor."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-eight",
+        "imageAlt": "Oito de Copas, baralho autoral do Luna. Uma figura de capa e bastão se afasta de oito taças reunidas junto à água. Há montanhas e uma lua clara ao fundo."
+      },
+      {
+        "id": "15-ficha-do-oito-de-copas",
+        "title": "Ficha do Oito de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Rever a permanência quando um formato já não serve ao propósito atual."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Deixar, pausar ou mudar sem negar o valor do percurso nem prometer que o próximo será melhor."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Taças reunidas: algo permanece. Figura afastada com bastão: deslocamento possível. Paisagem parcialmente visível: continuação em aberto."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que isso já me ofereceu? O que preciso agora? Uma mudança menor resolveria? O que preciso esclarecer ao sair?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta manda abandonar” e “Sair garante um destino melhor”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Reconhecer o que valeu a pena não obriga você a ficar para provar que valeu."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-valor-de-ontem-nao-decide-a-permanencia-de-hoje",
+          "02-uma-direcao-sem-destino-anunciado",
+          "03-pausar-mudar-o-formato-ou-sair",
+          "04-quatro-e-oito-responder-a-uma-oferta-ou-rever-a-permanencia"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-as-tacas-nao-se-quebraram-para-a-figura-sair",
+          "06-o-caminho-nao-promete-uma-troca-melhor",
+          "07-e-se-a-mudanca-necessaria-for-menor",
+          "08-que-decisao-responde-a-necessidade-atual"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-um-incomodo-isolado-e-suficiente-para-que",
+          "10-encerrar-sem-deixar-um-compromisso-implicito",
+          "11-se-eu-mudar-de-ideia-nao-apago-a-decisao-anterior",
+          "12-reformular-a-carta-diz-para-ir-embora"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-ficou-e-o-que-mudou-de-lugar",
+          "14-o-que-reconheco-o-que-encerro-o-que-nao-prometo",
+          "15-ficha-do-oito-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou distinguir o valor do que viveu da decisão de continuar, e formulou uma mudança sem inventar o desfecho.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-pausar-mudar-o-formato-ou-sair": {
+      "items": {
+        "vou-ficar-fora-neste-mes-e-decidir-no-proximo-encontro-de-planejamento-se-a-roda-ainda-cabe-na-minha-rotina": {
+          "expectedCategoryId": "pausa-com-revisao",
+          "feedback": {
+            "pausa-com-revisao": "A participação foi interrompida e há um momento para rever a escolha. O retorno ainda não foi prometido.",
+            "mudanca-de-participacao": "A participação foi interrompida e há um momento para rever a escolha. O retorno ainda não foi prometido.",
+            "saida": "A participação foi interrompida e há um momento para rever a escolha. O retorno ainda não foi prometido."
+          }
+        },
+        "nao-vou-mais-conduzir-as-leituras-mas-quero-participar-como-ouvinte-nas-datas-em-que-puder": {
+          "expectedCategoryId": "mudanca-de-participacao",
+          "feedback": {
+            "pausa-com-revisao": "Uma função termina. Outra forma de participar continua em consideração.",
+            "mudanca-de-participacao": "Uma função termina. Outra forma de participar continua em consideração.",
+            "saida": "Uma função termina. Outra forma de participar continua em consideração."
+          }
+        },
+        "nao-vou-continuar-no-grupo-podem-organizar-as-proximas-leituras-sem-contar-comigo": {
+          "expectedCategoryId": "saida",
+          "feedback": {
+            "pausa-com-revisao": "A frase encerra a participação atual sem deixar um retorno implícito.",
+            "mudanca-de-participacao": "A frase encerra a participação atual sem deixar um retorno implícito.",
+            "saida": "A frase encerra a participação atual sem deixar um retorno implícito."
+          }
+        }
+      }
+    },
+    "08-que-decisao-responde-a-necessidade-atual": {
+      "expectedOptionId": "reconhecer-o-que-aprendi-avisar-que-nao-vou-manter-a-presenca-semanal-e-usar-esse-tempo-para-experimentar-outra-forma-de-estudo",
+      "feedback": {
+        "continuar-indo-e-esperar-que-o-grupo-mude-sem-dizer-que-o-formato-ja-nao-atende-ao-que-quero-praticar": "Preserva a presença, mas depende de uma mudança que o grupo não aceitou assumir.",
+        "sair-dizendo-que-a-roda-nunca-ensinou-nada-para-justificar-melhor-a-decisao": "É possível encerrar sem negar a habilidade que o formato ajudou você a desenvolver.",
+        "reconhecer-o-que-aprendi-avisar-que-nao-vou-manter-a-presenca-semanal-e-usar-esse-tempo-para-experimentar-outra-forma-de-estudo": "A decisão parte de uma diferença atual de propósito. Reconhece o valor da roda sem prometer que a alternativa dará certo."
+      }
+    }
+  }
+}
