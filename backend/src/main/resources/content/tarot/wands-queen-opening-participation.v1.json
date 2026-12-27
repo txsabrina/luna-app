@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "wands-queen-opening-participation",
+    "contentVersion": 1,
+    "title": "Rainha de Paus — Dar confiança sem exigir performance",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir acolhimento, incentivo vago e exposição imposta.",
+      "Ler presença e abertura sem atribuir traços fixos à figura.",
+      "Criar formas reais de participar em ritmos diferentes.",
+      "Ajustar o convite pelo que as pessoas conseguem fazer, sem medir pertencimento pela quantidade de fala."
+    ],
+    "steps": [
+      {
+        "id": "01-um-convite-precisa-ter-por-onde-entrar",
+        "title": "Um convite precisa ter por onde entrar",
+        "type": "study",
+        "paragraphs": [
+          "A Rainha de Paus pode destacar uma presença que dá espaço para outras pessoas tentarem. Encorajar não é mandar alguém ser confiante. Pode ser mostrar o primeiro gesto, oferecer uma alternativa e deixar claro que observar também pode fazer parte da entrada.",
+          "Lembre uma atividade em que você sabia que era bem-vinda, mas não sabia o que podia fazer primeiro. Que indicação teria ajudado?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Dizer ‘fiquem à vontade’ ajuda. Dizer como participar ajuda ainda mais quem chegou agora."
+        }
+      },
+      {
+        "id": "02-presenca-nao-e-prova-de-personalidade",
+        "title": "Presença não é prova de personalidade",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um gesto, objeto ou contraste que dê destaque à figura. Descreva a posição de outro elemento em relação a ela. Não use ‘confiante’ como substituto da descrição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura sentada ocupa o centro’ pode ser conferido. ‘Ela nunca sente insegurança’ não pode ser inferido da pose."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-queen",
+        "imageAlt": "Rainha de Paus, baralho autoral do Luna. Uma figura coroada, sentada num trono com leões, segura um girassol; um gato preto está aos seus pés."
+      },
+      {
+        "id": "03-encorajamento-incentivo-vago-ou-exposicao-imposta",
+        "title": "Encorajamento, incentivo vago ou exposição imposta?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa chegou a uma oficina pela primeira vez. Classifique o que cada fala oferece.",
+        "items": [
+          {
+            "id": "voce-pode-olhar-a-primeira-rodada-testar-em-dupla-ou-comecar-por-este-exemplo-curto",
+            "label": "Você pode olhar a primeira rodada, testar em dupla ou começar por este exemplo curto."
+          },
+          {
+            "id": "relaxa-e-so-ter-coragem",
+            "label": "Relaxa, é só ter coragem."
+          },
+          {
+            "id": "para-se-soltar-voce-vai-abrir-a-roda-lendo-em-voz-alta",
+            "label": "Para se soltar, você vai abrir a roda lendo em voz alta."
+          }
+        ],
+        "categories": [
+          {
+            "id": "encorajamento-concreto",
+            "label": "Encorajamento concreto"
+          },
+          {
+            "id": "incentivo-vago",
+            "label": "Incentivo vago"
+          },
+          {
+            "id": "exposicao-imposta",
+            "label": "Exposição imposta"
+          }
+        ]
+      },
+      {
+        "id": "04-apoiar-o-crescimento-e-abrir-espaco-entre-pessoas",
+        "title": "Apoiar o crescimento e abrir espaço entre pessoas",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina tem bons materiais e tempo suficiente. As pessoas que chegaram agora ainda não conseguem entrar na discussão."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Imperatriz",
+            "paragraphs": [
+              "Que condições materiais e de tempo permitem sustentar a prática?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta da Rainha de Paus",
+            "paragraphs": [
+              "Como quem conduz pode tornar a entrada reconhecível, sem exigir que a primeira contribuição seja uma fala em público?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Recursos disponíveis ajudam, mas não garantem que alguém saiba como tomar parte. A presença de quem acolhe pode tornar esse caminho mais visível."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-flor-pode-orientar-a-atencao",
+        "title": "Uma flor pode orientar a atenção",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura segura um girassol e um bastão. A flor e o assento ajudam a organizar o foco da cena. Podemos usar esse destaque para pensar em visibilidade sem supor que ocupar o centro é a única forma de participar.",
+          "Na carta do Luna, localize um detalhe em destaque e um que você percebeu depois. Qual parte de uma atividade costuma ter mais visibilidade? Que contribuição útil pode ficar fora dela?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-queen",
+        "imageAlt": "Rainha de Paus, baralho autoral do Luna. Uma figura coroada, sentada num trono com leões, segura um girassol; um gato preto está aos seus pés."
+      },
+      {
+        "id": "06-o-gato-esta-presente-sem-ocupar-o-trono",
+        "title": "O gato está presente sem ocupar o trono",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, um gato escuro aparece diante do trono. A relação de posições permite falar de presenças diferentes no mesmo quadro. A cor do animal não prova ameaça nem traço de caráter.",
+          "Se alguém acompanha a conversa e ajuda a organizar os materiais, mas não fala na roda, o que é possível reconhecer?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A presença e a contribuição existem sem passar pelo centro da atenção. Se o objetivo for praticar uma leitura oral, podemos oferecer outra ocasião para isso, sem declarar que a participação anterior não valeu."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-mostrar-sem-fazer-no-lugar",
+        "title": "Mostrar sem fazer no lugar",
+        "type": "study",
+        "paragraphs": [
+          "Uma participante quer experimentar descrever uma carta, mas não sabe como começar e pede um exemplo.",
+          "Ofereça um começo que não entregue a resposta inteira. Deixe a escolha do detalhe com ela."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um apoio",
+            "paragraphs": [
+              "‘Uma descrição pode começar com “perto da borda, vejo…”. Quer escolher um lugar da carta ou prefere ver mais um exemplo?’ A frase dá uma entrada sem decidir o que a pessoa deve notar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-abrir-uma-porta-nao-montar-um-palco-obrigatorio",
+        "title": "Abrir uma porta, não montar um palco obrigatório",
+        "paragraphs": [
+          "Numa roda de prática, duas pessoas já têm leituras prontas. Uma iniciante diz que ainda não quer ler em voz alta, mas gostaria de tentar identificar um detalhe da carta."
+        ],
+        "type": "single-choice",
+        "question": "Qual convite atende ao que ela pediu e preserva a prática?",
+        "options": [
+          {
+            "id": "pedir-que-ela-faca-a-leitura-completa-primeiro-para-mostrar-que-todos-podem-falar",
+            "label": "Pedir que ela faça a leitura completa primeiro, para mostrar que todos podem falar."
+          },
+          {
+            "id": "entregar-uma-leitura-pronta-e-pedir-que-ela-apenas-concorde-com-a-interpretacao",
+            "label": "Entregar uma leitura pronta e pedir que ela apenas concorde com a interpretação."
+          },
+          {
+            "id": "mostrar-um-exemplo-de-descricao-e-oferecer-que-ela-observe-outro-detalhe-em-dupla-ou-so-para-si-antes-de-decidir-se-compartilha",
+            "label": "Mostrar um exemplo de descrição e oferecer que ela observe outro detalhe em dupla ou só para si, antes de decidir se compartilha."
+          }
+        ]
+      },
+      {
+        "id": "09-quem-entrou-na-pratica-nao-so-quem-falou",
+        "title": "Quem entrou na prática, não só quem falou",
+        "type": "study",
+        "paragraphs": [
+          "A roda ficou animada. As mesmas três pessoas fizeram todas as leituras. Você quer saber se as demais conseguiram experimentar.",
+          "Proponha uma forma simples de obter essa informação sem exigir um relato pessoal de cada participante."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma verificação",
+            "paragraphs": [
+              "Ofereço uma rodada em dupla e pergunto, de forma opcional, qual detalhe cada dupla conseguiu localizar. Mais falas em público não são a única evidência de prática."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-receber-um-nao-sem-fechar-a-porta",
+        "title": "Receber um “não” sem fechar a porta",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega diz que hoje só quer observar. Você quer mostrar que ela pode voltar numa próxima rodada, sem pressioná-la.",
+          "Formule uma resposta que respeite o não e mantenha uma forma visível de participar quando ela quiser."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Tudo bem observar. Se quiser experimentar depois, teremos uma rodada em dupla. Não precisa decidir agora.’ A abertura permanece disponível sem converter a recusa em constrangimento."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-rainha-e-rei-espaco-de-entrada-ou-direcao-comum",
+        "title": "Rainha e Rei: espaço de entrada ou direção comum?",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo prepara uma roda de leitura. Já sabe qual tema vai trabalhar, mas só duas pessoas se sentem à vontade para começar."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Rainha",
+            "paragraphs": [
+              "Que convite ou formato permite a outras pessoas experimentar sem imitar o jeito de quem já fala com facilidade?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei",
+            "paragraphs": [
+              "Quem decide a ordem e o formato da roda? Que propósito essas decisões precisam preservar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A Rainha ajuda a criar condições de participação. O Rei ajuda a distribuir decisões em torno de uma direção. Nenhuma dessas funções tem gênero obrigatório."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-se-imponha-para-ser-notada",
+        "title": "Reformular “se imponha para ser notada”",
+        "type": "study",
+        "paragraphs": [
+          "A Rainha de Paus manda dominar a sala para ser respeitada.",
+          "Reescreva para alguém que está conduzindo uma prática com pessoas de ritmos diferentes. Inclua um apoio e uma escolha."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Use sua presença para tornar o primeiro passo claro. Mostre um exemplo e ofereça mais de um jeito de tentar. Quem observa hoje não precisa provar seu interesse falando mais alto.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-destaque-e-uma-presenca-discreta",
+        "title": "Lembre o destaque e uma presença discreta",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um elemento central e outro que não ocupa o centro da prancha clássica. Diga o que cada um acrescenta à cena."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que aparece nesta arte. Você pode trocar os elementos. O destaque de uma figura não precisa diminuir a importância do que está ao redor."
+        ],
+        "cardId": "wands-queen",
+        "imageAlt": "Rainha de Paus, baralho autoral do Luna. Uma figura coroada, sentada num trono com leões, segura um girassol; um gato preto está aos seus pés."
+      },
+      {
+        "id": "14-duas-formas-de-entrar-um-sinal-de-participacao",
+        "title": "Duas formas de entrar, um sinal de participação",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda quer praticar a diferença entre observação e associação. Algumas pessoas gostam de responder em voz alta; outras preferem testar antes num grupo menor.",
+          "Escolha uma pista visual e complete: ‘Vou mostrar… Quem quiser pode começar por… Outra entrada é… Posso perceber que houve prática se…’. Inclua uma escolha que não dependa de mostrar confiança ao grupo inteiro."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um convite possível",
+            "paragraphs": [
+              "O contraste entre a figura central e o gato clássico me lembra que nem toda presença precisa ocupar o mesmo lugar. Mostro uma descrição e uma associação. Quem quiser compartilha uma dupla de frases; quem preferir, testa com uma colega. Um sinal de prática é conseguirem apontar qual frase descreve um detalhe, sem precisar anunciar o resultado na roda inteira."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-queen",
+        "imageAlt": "Rainha de Paus, baralho autoral do Luna. Uma figura coroada, sentada num trono com leões, segura um girassol; um gato preto está aos seus pés."
+      },
+      {
+        "id": "15-ficha-da-rainha-de-paus",
+        "title": "Ficha da Rainha de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Usar a própria presença para abrir possibilidades de participação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Encorajar sem exigir exposição; oferecer apoio sem tomar a escolha ou a autoria."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Girassol e bastão: elementos em destaque. Assento central e gato em primeiro plano: presenças em posições diferentes na mesma cena."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Qual primeiro passo está claro? Que alternativas existem? Quem ainda não pôde tentar? Como verificar sem constranger?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta descreve como uma mulher deve agir” e “Quem participa precisa mostrar confiança em público”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Deixe a porta visível. Ninguém precisa atravessá-la do mesmo jeito para pertencer."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-um-convite-precisa-ter-por-onde-entrar",
+          "02-presenca-nao-e-prova-de-personalidade",
+          "03-encorajamento-incentivo-vago-ou-exposicao-imposta",
+          "04-apoiar-o-crescimento-e-abrir-espaco-entre-pessoas"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-flor-pode-orientar-a-atencao",
+          "06-o-gato-esta-presente-sem-ocupar-o-trono",
+          "07-mostrar-sem-fazer-no-lugar",
+          "08-abrir-uma-porta-nao-montar-um-palco-obrigatorio"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-quem-entrou-na-pratica-nao-so-quem-falou",
+          "10-receber-um-nao-sem-fechar-a-porta",
+          "11-rainha-e-rei-espaco-de-entrada-ou-direcao-comum",
+          "12-reformular-se-imponha-para-ser-notada"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-destaque-e-uma-presenca-discreta",
+          "14-duas-formas-de-entrar-um-sinal-de-participacao",
+          "15-ficha-da-rainha-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou criar entradas diferentes para a mesma atividade e reconhecer participação sem exigir uma performance.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-encorajamento-incentivo-vago-ou-exposicao-imposta": {
+      "items": {
+        "voce-pode-olhar-a-primeira-rodada-testar-em-dupla-ou-comecar-por-este-exemplo-curto": {
+          "expectedCategoryId": "encorajamento-concreto",
+          "feedback": {
+            "encorajamento-concreto": "Há caminhos utilizáveis para entrar na atividade sem ter de demonstrar confiança antes.",
+            "incentivo-vago": "Há caminhos utilizáveis para entrar na atividade sem ter de demonstrar confiança antes.",
+            "exposicao-imposta": "Há caminhos utilizáveis para entrar na atividade sem ter de demonstrar confiança antes."
+          }
+        },
+        "relaxa-e-so-ter-coragem": {
+          "expectedCategoryId": "incentivo-vago",
+          "feedback": {
+            "encorajamento-concreto": "Expressa apoio, mas não diz como começar nem reduz a barreira da entrada.",
+            "incentivo-vago": "Expressa apoio, mas não diz como começar nem reduz a barreira da entrada.",
+            "exposicao-imposta": "Expressa apoio, mas não diz como começar nem reduz a barreira da entrada."
+          }
+        },
+        "para-se-soltar-voce-vai-abrir-a-roda-lendo-em-voz-alta": {
+          "expectedCategoryId": "exposicao-imposta",
+          "feedback": {
+            "encorajamento-concreto": "A visibilidade vira obrigação; a pessoa não escolheu como quer participar.",
+            "incentivo-vago": "A visibilidade vira obrigação; a pessoa não escolheu como quer participar.",
+            "exposicao-imposta": "A visibilidade vira obrigação; a pessoa não escolheu como quer participar."
+          }
+        }
+      }
+    },
+    "08-abrir-uma-porta-nao-montar-um-palco-obrigatorio": {
+      "expectedOptionId": "mostrar-um-exemplo-de-descricao-e-oferecer-que-ela-observe-outro-detalhe-em-dupla-ou-so-para-si-antes-de-decidir-se-compartilha",
+      "feedback": {
+        "pedir-que-ela-faca-a-leitura-completa-primeiro-para-mostrar-que-todos-podem-falar": "Iguala a oportunidade à obrigação de se expor, contrariando o que ela acabou de dizer.",
+        "entregar-uma-leitura-pronta-e-pedir-que-ela-apenas-concorde-com-a-interpretacao": "Reduz a exposição, mas também substitui a observação que ela disse querer praticar.",
+        "mostrar-um-exemplo-de-descricao-e-oferecer-que-ela-observe-outro-detalhe-em-dupla-ou-so-para-si-antes-de-decidir-se-compartilha": "Dá um ponto de partida, preserva a autoria e permite praticar sem converter o convite em obrigação."
+      }
+    }
+  }
+}

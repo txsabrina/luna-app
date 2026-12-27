@@ -24,7 +24,8 @@ public class LessonContent {
             "wands-five-comparing-proposals", "wands-six-scoping-recognition",
             "wands-seven-defending-a-criterion", "wands-eight-ordering-actions",
             "wands-nine-sustaining-effort", "wands-ten-redistributing-the-load",
-            "wands-page-exploring-a-question");
+            "wands-page-exploring-a-question", "wands-knight-calibrating-the-pace",
+            "wands-queen-opening-participation", "wands-king-delegating-decisions");
     private record Metadata(int version, int stepCount, String cardId, String moduleId) {
         Metadata(int version, int stepCount, String cardId) {
             this(version, stepCount, cardId, MAJOR_ARCANA);
@@ -68,7 +69,10 @@ public class LessonContent {
             Map.entry(WANDS_LESSON_IDS.get(7), new Metadata(1, 15, "wands-eight", WANDS)),
             Map.entry(WANDS_LESSON_IDS.get(8), new Metadata(1, 15, "wands-nine", WANDS)),
             Map.entry(WANDS_LESSON_IDS.get(9), new Metadata(1, 15, "wands-ten", WANDS)),
-            Map.entry(WANDS_LESSON_IDS.get(10), new Metadata(1, 15, "wands-page", WANDS)));
+            Map.entry(WANDS_LESSON_IDS.get(10), new Metadata(1, 15, "wands-page", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(11), new Metadata(1, 15, "wands-knight", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(12), new Metadata(1, 15, "wands-queen", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(13), new Metadata(1, 15, "wands-king", WANDS)));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {
