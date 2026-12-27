@@ -121,6 +121,9 @@ const wandsLessons = {
   'wands-six': { id: 'wands-six-scoping-recognition', version: 1, steps: 15 },
   'wands-seven': { id: 'wands-seven-defending-a-criterion', version: 1, steps: 15 },
   'wands-eight': { id: 'wands-eight-ordering-actions', version: 1, steps: 15 },
+  'wands-nine': { id: 'wands-nine-sustaining-effort', version: 1, steps: 15 },
+  'wands-ten': { id: 'wands-ten-redistributing-the-load', version: 1, steps: 15 },
+  'wands-page': { id: 'wands-page-exploring-a-question', version: 1, steps: 15 },
 };
 
 export function isWandsLesson(id: string) {

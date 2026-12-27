@@ -1,0 +1,458 @@
+{
+  "lesson": {
+    "id": "wands-ten-redistributing-the-load",
+    "contentVersion": 1,
+    "title": "Dez de Paus — Nem tudo precisa viajar no mesmo colo",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir quantidade de trabalho, concentração de responsabilidade e falta de prioridade.",
+      "Examinar como a carga interfere no que se consegue ver ou fazer.",
+      "Separar o que precisa ser feito, o que pode mudar de mãos e o que pode sair do recorte.",
+      "Delegar uma tarefa com decisão, informação e limite claros."
+    ],
+    "steps": [
+      {
+        "id": "01-o-trabalho-cresceu-o-acordo-tambem",
+        "title": "O trabalho cresceu. O acordo também?",
+        "type": "study",
+        "paragraphs": [
+          "O Dez de Paus pode destacar responsabilidades que se juntaram numa só pessoa ou num só momento. Algumas tarefas importam; outras foram incorporadas sem decisão. Uma leitura útil examina como a carga se formou, não apenas quanto esforço falta para terminar.",
+          "Imagine uma roda de leitura. Qual tarefa exige a mesma pessoa que já está conduzindo? Qual só ficou com ela por hábito?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você combinou levar os textos. Em que momento isso virou levar os textos, as cadeiras, as chaves e a resposta para tudo?"
+        }
+      },
+      {
+        "id": "02-o-que-a-carga-deixa-ver",
+        "title": "O que a carga deixa ver?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma relação entre figura, objetos e direção da cena. Observe se algo encobre outra parte da imagem. Se não houver obstrução clara, descreva onde o peso visual se concentra."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Os bastões ocupam a frente da figura’ descreve a composição clássica. ‘Ninguém ofereceu ajuda’ afirma algo sobre pessoas que a imagem não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-ten",
+        "imageAlt": "Dez de Paus, baralho autoral do Luna. Uma figura inclinada carrega um feixe de bastões amarrados por um caminho com construções ao fundo."
+      },
+      {
+        "id": "03-essencial-delegavel-ou-fora-do-recorte",
+        "title": "Essencial, delegável ou fora do recorte?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma leitura precisa acontecer hoje. A sala e os textos já existem. Classifique cada próxima tarefa pelo que o cenário informa.",
+        "items": [
+          {
+            "id": "dar-ao-publico-o-endereco-confirmado-do-encontro",
+            "label": "Dar ao público o endereço confirmado do encontro."
+          },
+          {
+            "id": "ordenar-as-copias-pela-sequencia-ja-combinada-outra-pessoa-tem-a-lista-o-material-e-pode-assumir",
+            "label": "Ordenar as cópias pela sequência já combinada; outra pessoa tem a lista, o material e pode assumir."
+          },
+          {
+            "id": "preparar-hoje-um-catalogo-ilustrado-que-ninguem-precisa-para-ler",
+            "label": "Preparar hoje um catálogo ilustrado que ninguém precisa para ler."
+          }
+        ],
+        "categories": [
+          {
+            "id": "essencial-para-acontecer",
+            "label": "Essencial para acontecer"
+          },
+          {
+            "id": "pode-mudar-de-maos",
+            "label": "Pode mudar de mãos"
+          },
+          {
+            "id": "fora-do-recorte-de-hoje",
+            "label": "Fora do recorte de hoje"
+          }
+        ]
+      },
+      {
+        "id": "04-nove-e-dez-limite-do-esforco-ou-desenho-da-carga",
+        "title": "Nove e Dez: limite do esforço ou desenho da carga?",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa já está cansada e ainda ficou responsável por confirmar a sala, imprimir textos e apresentar a abertura."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Nove de Paus",
+            "paragraphs": [
+              "Qual esforço ainda consegue fazer com atenção? Que sinal pede uma pausa ou um apoio imediato?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dez de Paus",
+            "paragraphs": [
+              "Como três responsabilidades chegaram à mesma pessoa? Quais precisam ser redistribuídas ou retiradas para o arranjo não se repetir?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pausa pode proteger o próximo gesto. Redistribuir a carga muda as condições que voltariam a desgastá-lo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-muitos-bastoes-num-so-trajeto",
+        "title": "Muitos bastões num só trajeto",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, uma figura carrega dez bastões reunidos diante do corpo. Um bastão sozinho e o feixe inteiro não pedem o mesmo gesto. A imagem permite pensar no efeito da concentração.",
+          "Escolha na carta do Luna uma pista de agrupamento, escala ou postura. Em uma tarefa coletiva fictícia, que atividades se tornam mais difíceis quando precisam caber na mesma hora ou pessoa?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-ten",
+        "imageAlt": "Dez de Paus, baralho autoral do Luna. Uma figura inclinada carrega um feixe de bastões amarrados por um caminho com construções ao fundo."
+      },
+      {
+        "id": "06-a-proximidade-da-chegada-nao-resolve-a-carga",
+        "title": "A proximidade da chegada não resolve a carga",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica, há construções adiante. Podemos imaginar um destino próximo sem concluir que a figura chegará sem dificuldade.",
+          "Falta uma hora para a abertura. A lista de participantes está pronta, mas ainda pediram novas etiquetas e uma mudança na capa.",
+          "Estar perto do horário é razão para carregar mais pedidos ou para decidir o que ainda precisa realmente chegar?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "O prazo torna mais importante separar o que permite abrir do que pode esperar. Acrescentar ‘só mais uma coisa’ não reduz o custo de tudo o que já foi assumido."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-a-carga-que-nao-aparece-na-lista",
+        "title": "A carga que não aparece na lista",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega recebe três tarefas pequenas. Também precisa responder a dúvidas, lembrar prazos e conferir a entrega de outras pessoas.",
+          "Diga que trabalho ficou invisível na expressão ‘três tarefas pequenas’. Qual responsabilidade poderia ter outra dona?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Conferir e lembrar todas as entregas é trabalho de coordenação. Cada responsável pode informar o próprio status num momento comum, sem depender de uma pessoa para pedir atualização a todas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-menos-concentracao-mesma-entrega",
+        "title": "Menos concentração, mesma entrega",
+        "paragraphs": [
+          "Restam quarenta minutos. Uma pessoa precisa conduzir a leitura. Outra pode organizar as cópias e já tem acesso à sequência. Ainda não há uma capa especial para os textos, mas as cópias são legíveis."
+        ],
+        "type": "single-choice",
+        "question": "Qual ajuste preserva a leitura sem manter toda a carga na mesma pessoa?",
+        "options": [
+          {
+            "id": "pedir-a-segunda-pessoa-que-organize-as-copias-pela-sequencia-deixar-a-capa-para-depois-e-proteger-o-tempo-da-conducao",
+            "label": "Pedir à segunda pessoa que organize as cópias pela sequência, deixar a capa para depois e proteger o tempo da condução."
+          },
+          {
+            "id": "manter-as-tarefas-com-quem-conduz-mas-pedir-que-organize-as-copias-mais-rapido",
+            "label": "Manter as tarefas com quem conduz, mas pedir que organize as cópias mais rápido."
+          },
+          {
+            "id": "entregar-tudo-a-segunda-pessoa-inclusive-a-conducao-sem-conferir-se-ela-pode-assumi-la",
+            "label": "Entregar tudo à segunda pessoa, inclusive a condução, sem conferir se ela pode assumi-la."
+          }
+        ]
+      },
+      {
+        "id": "09-delegar-nao-e-repassar-so-o-braco",
+        "title": "Delegar não é repassar só o braço",
+        "type": "study",
+        "paragraphs": [
+          "Você pede a alguém que organize as cópias, mas guarda a lista e exige ser consultada sobre cada página fora de ordem.",
+          "Encontre uma informação e uma decisão que precisam ir junto com a tarefa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma passagem de tarefa",
+            "paragraphs": [
+              "‘Aqui está a sequência aprovada. Se faltar uma cópia, use a reserva e me avise apenas se faltar o texto inteiro.’ A pessoa recebe o critério e pode resolver o caso previsto sem trazer a carga de volta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-adiar-nao-e-esconder",
+        "title": "Adiar não é esconder",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Adiar por decisão",
+            "paragraphs": [
+              "A capa especial não entra hoje. As cópias atuais serão usadas, e a capa volta à conversa se houver outra edição."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Adiar sem dizer",
+            "paragraphs": [
+              "A capa continua prometida, mas ninguém sabe quem a fará ou quando."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual fala retira trabalho real do encontro de hoje? O que a outra deixa esperando no plano?"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-carga-sem-pessoa-disponivel",
+        "title": "Uma carga sem pessoa disponível",
+        "type": "study",
+        "paragraphs": [
+          "Ninguém tem tempo de assumir a projeção. Os textos estão impressos, e o objetivo é a leitura pública, não demonstrar imagens.",
+          "Proponha um recorte que funcione sem inventar uma pessoa disponível para receber a tarefa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma alternativa",
+            "paragraphs": [
+              "Mantenho a leitura com os textos impressos e retiro a projeção desta edição. Se as imagens fossem essenciais ao propósito, teria de rever o formato ou a data. Delegar é uma possibilidade, não uma solução quando não há quem possa assumir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-voce-carrega-tudo-porque-e-forte",
+        "title": "Reformular “você carrega tudo porque é forte”",
+        "type": "study",
+        "paragraphs": [
+          "O Dez de Paus confirma que só você é capaz de terminar.",
+          "Reescreva para uma pessoa que virou ponto de passagem de toda decisão de uma oficina. Troque o elogio à sobrecarga por uma pergunta sobre a distribuição do trabalho."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Que decisões precisam mesmo da sua responsabilidade, e quais outra pessoa poderia tomar com o critério e os materiais certos? O que não precisa entrar nesta edição?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-feixe-depois-separe-as-partes",
+        "title": "Lembre o feixe, depois separe as partes",
+        "type": "study",
+        "paragraphs": [
+          "Lembre como os bastões aparecem reunidos na prancha clássica. Imagine uma tarefa urgente, uma delegável e uma dispensável."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira como a carga aparece nesta arte. A imagem ajuda a perceber concentração. Para decidir o que separar, precisamos olhar para a finalidade de cada parte, não apenas contar bastões."
+        ],
+        "cardId": "wands-ten",
+        "imageAlt": "Dez de Paus, baralho autoral do Luna. Uma figura inclinada carrega um feixe de bastões amarrados por um caminho com construções ao fundo."
+      },
+      {
+        "id": "14-um-mapa-para-redistribuir-a-carga",
+        "title": "Um mapa para redistribuir a carga",
+        "type": "study",
+        "paragraphs": [
+          "Você conduz uma mostra curta. Restam: fixar a ordem dos trabalhos, separar as etiquetas já escritas, revisar sua abertura e preparar um folheto opcional. Uma colega pode montar as etiquetas, desde que receba a lista e saiba como tratar uma etiqueta ausente.",
+          "Escolha uma pista visual e complete: ‘O essencial é… Eu mantenho… Outra pessoa pode assumir… Para decidir sem mim, ela precisa de… Hoje, deixamos de fazer…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distribuição possível",
+            "paragraphs": [
+              "O feixe clássico me faz olhar para tarefas agrupadas que podem ser separadas. Fixo a ordem e reviso minha abertura. Minha colega recebe a lista final e pode usar uma etiqueta provisória se faltar uma. Não fazemos o folheto hoje: a mostra consegue abrir sem ele."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-ten",
+        "imageAlt": "Dez de Paus, baralho autoral do Luna. Uma figura inclinada carrega um feixe de bastões amarrados por um caminho com construções ao fundo."
+      },
+      {
+        "id": "15-ficha-do-dez-de-paus",
+        "title": "Ficha do Dez de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Entender como a carga se concentra e reorganizá-la pelo propósito."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Honrar compromissos sem tratar toda tarefa incorporada como essencial."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Feixe: responsabilidades reunidas. Postura: relação com a carga. Construções ao fundo: destino possível, não chegada garantida."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que precisa chegar? Com quem? Que decisão vai junto? O que pode ficar para outra hora?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Quem é capaz precisa carregar tudo” e “Estar perto do fim obriga manter a carga como está”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma responsabilidade só deixou seu colo quando outra pessoa pode realmente cuidar dela — ou quando vocês decidiram retirá-la."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-trabalho-cresceu-o-acordo-tambem",
+          "02-o-que-a-carga-deixa-ver",
+          "03-essencial-delegavel-ou-fora-do-recorte",
+          "04-nove-e-dez-limite-do-esforco-ou-desenho-da-carga"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-muitos-bastoes-num-so-trajeto",
+          "06-a-proximidade-da-chegada-nao-resolve-a-carga",
+          "07-a-carga-que-nao-aparece-na-lista",
+          "08-menos-concentracao-mesma-entrega"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-delegar-nao-e-repassar-so-o-braco",
+          "10-adiar-nao-e-esconder",
+          "11-uma-carga-sem-pessoa-disponivel",
+          "12-reformular-voce-carrega-tudo-porque-e-forte"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-feixe-depois-separe-as-partes",
+          "14-um-mapa-para-redistribuir-a-carga",
+          "15-ficha-do-dez-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou separar, redistribuir e reduzir uma carga sem perder de vista o que a entrega precisava realizar.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-essencial-delegavel-ou-fora-do-recorte": {
+      "items": {
+        "dar-ao-publico-o-endereco-confirmado-do-encontro": {
+          "expectedCategoryId": "essencial-para-acontecer",
+          "feedback": {
+            "essencial-para-acontecer": "Sem saber aonde ir, parte do público pode não chegar. A informação atende a uma condição do encontro.",
+            "pode-mudar-de-maos": "Sem saber aonde ir, parte do público pode não chegar. A informação atende a uma condição do encontro.",
+            "fora-do-recorte-de-hoje": "Sem saber aonde ir, parte do público pode não chegar. A informação atende a uma condição do encontro."
+          }
+        },
+        "ordenar-as-copias-pela-sequencia-ja-combinada-outra-pessoa-tem-a-lista-o-material-e-pode-assumir": {
+          "expectedCategoryId": "pode-mudar-de-maos",
+          "feedback": {
+            "essencial-para-acontecer": "O trabalho continua necessário, mas não depende de quem está conduzindo. Há acesso, critério e disponibilidade.",
+            "pode-mudar-de-maos": "O trabalho continua necessário, mas não depende de quem está conduzindo. Há acesso, critério e disponibilidade.",
+            "fora-do-recorte-de-hoje": "O trabalho continua necessário, mas não depende de quem está conduzindo. Há acesso, critério e disponibilidade."
+          }
+        },
+        "preparar-hoje-um-catalogo-ilustrado-que-ninguem-precisa-para-ler": {
+          "expectedCategoryId": "fora-do-recorte-de-hoje",
+          "feedback": {
+            "essencial-para-acontecer": "A ideia pode ter valor depois. Não é condição para abrir a leitura que já foi combinada.",
+            "pode-mudar-de-maos": "A ideia pode ter valor depois. Não é condição para abrir a leitura que já foi combinada.",
+            "fora-do-recorte-de-hoje": "A ideia pode ter valor depois. Não é condição para abrir a leitura que já foi combinada."
+          }
+        }
+      }
+    },
+    "08-menos-concentracao-mesma-entrega": {
+      "expectedOptionId": "pedir-a-segunda-pessoa-que-organize-as-copias-pela-sequencia-deixar-a-capa-para-depois-e-proteger-o-tempo-da-conducao",
+      "feedback": {
+        "pedir-a-segunda-pessoa-que-organize-as-copias-pela-sequencia-deixar-a-capa-para-depois-e-proteger-o-tempo-da-conducao": "Há uma tarefa com outra responsável e uma melhoria adiada. As condições necessárias à leitura permanecem.",
+        "manter-as-tarefas-com-quem-conduz-mas-pedir-que-organize-as-copias-mais-rapido": "A distribuição não muda. O plano continua competindo com a preparação de quem precisa conduzir.",
+        "entregar-tudo-a-segunda-pessoa-inclusive-a-conducao-sem-conferir-se-ela-pode-assumi-la": "A carga muda de lugar sem que as condições de execução tenham sido examinadas."
+      }
+    }
+  }
+}

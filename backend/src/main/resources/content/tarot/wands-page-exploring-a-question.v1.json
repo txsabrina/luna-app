@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "wands-page-exploring-a-question",
+    "contentVersion": 1,
+    "title": "Pajem de Paus — Uma pergunta pequena para começar a explorar",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir curiosidade inicial, pergunta investigável e achado limitado.",
+      "Usar a postura da figura como pista de atenção, sem presumir ingenuidade.",
+      "Fazer uma tentativa que permita aprender algo específico.",
+      "Comunicar o que descobriu e formular a pergunta seguinte."
+    ],
+    "steps": [
+      {
+        "id": "01-a-vontade-encontra-uma-pergunta",
+        "title": "A vontade encontra uma pergunta",
+        "type": "study",
+        "paragraphs": [
+          "O Pajem de Paus pode representar uma postura de exploração: algo chama atenção e você quer descobrir como funciona. Uma tentativa dá mais informação quando existe uma pergunta que permite notar o que aconteceu. Aprender uma coisa não exige parecer especialista.",
+          "Pense em uma técnica que desperta curiosidade. O que você gostaria de descobrir em uma primeira tentativa, sem dominar a técnica?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a pergunta for ‘Como funciona tudo isso?’, podemos começar por uma parte que caiba na mesa."
+        }
+      },
+      {
+        "id": "02-onde-a-atencao-parece-pousar",
+        "title": "Onde a atenção parece pousar?",
+        "type": "study",
+        "paragraphs": [
+          "Descreva a posição de um objeto em relação à figura. Se conseguir localizar a direção da cabeça ou do olhar, inclua-a. Se não, diga que elemento orientou seu próprio olhar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘O bastão está erguido junto à figura’ localiza o objeto. ‘Ela não tem experiência’ não é algo que a postura comprove."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-page",
+        "imageAlt": "Pajem de Paus, baralho autoral do Luna. Uma figura com roupa estampada olha para um bastão erguido com folhas, diante de uma paisagem desértica."
+      },
+      {
+        "id": "03-curiosidade-pergunta-ou-achado",
+        "title": "Curiosidade, pergunta ou achado?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa quer experimentar criar carimbos de papel. Classifique o que cada frase acrescenta.",
+        "items": [
+          {
+            "id": "quero-saber-como-essas-marcas-sao-feitas",
+            "label": "Quero saber como essas marcas são feitas."
+          },
+          {
+            "id": "uma-dobra-no-papel-muda-o-contorno-da-marca-quando-uso-a-mesma-tinta",
+            "label": "Uma dobra no papel muda o contorno da marca quando uso a mesma tinta?"
+          },
+          {
+            "id": "nas-duas-impressoes-que-fiz-a-dobra-deixou-uma-linha-visivel",
+            "label": "Nas duas impressões que fiz, a dobra deixou uma linha visível."
+          }
+        ],
+        "categories": [
+          {
+            "id": "curiosidade",
+            "label": "Curiosidade"
+          },
+          {
+            "id": "pergunta-investigavel",
+            "label": "Pergunta investigável"
+          },
+          {
+            "id": "achado-observado",
+            "label": "Achado observado"
+          }
+        ]
+      },
+      {
+        "id": "04-as-e-pajem-vontade-de-testar-ou-vontade-de-descobrir",
+        "title": "Ás e Pajem: vontade de testar ou vontade de descobrir?",
+        "type": "study",
+        "paragraphs": [
+          "Você vê uma marca impressa e sente vontade de experimentar."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Paus",
+            "paragraphs": [
+              "O que acendeu a curiosidade? Que gesto pequeno me deixa experimentar essa parte, sem exigir que vire projeto?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Pajem de Paus",
+            "paragraphs": [
+              "Que diferença quero investigar? Depois da primeira marca, qual pergunta o que eu vi me permite fazer?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma tentativa pode dizer se algo interessa. Uma investigação também procura dizer o que mudou e o que ainda falta descobrir."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-bastao-em-foco",
+        "title": "Um bastão em foco",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura está em pé diante do bastão erguido. A relação entre postura e objeto pode sugerir atenção ao que está à mão. Não prova domínio nem falta de experiência.",
+          "Escolha um detalhe da carta do Luna que mereça ser olhado mais de perto. Faça uma pergunta sobre forma, cor ou posição que possa responder olhando. Depois formule uma associação simbólica e diga por que ela é de outro tipo."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-page",
+        "imageAlt": "Pajem de Paus, baralho autoral do Luna. Uma figura com roupa estampada olha para um bastão erguido com folhas, diante de uma paisagem desértica."
+      },
+      {
+        "id": "06-o-fundo-nao-responde-pelo-objeto",
+        "title": "O fundo não responde pelo objeto",
+        "type": "study",
+        "paragraphs": [
+          "A paisagem clássica é aberta, com elevações ao fundo. Ela pode ajudar a destacar figura e bastão, sem oferecer uma explicação pronta para o que a figura está fazendo.",
+          "Uma impressão saiu fraca. Você mudou tinta, papel e pressão ao mesmo tempo.",
+          "Qual observação você tem? Qual pergunta ainda não consegue responder?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Você viu uma marca fraca naquela combinação. Ainda não sabe se foi o papel, a tinta, a pressão ou a interação entre eles. Um teste menor é mais informativo do que dar um nome à causa agora."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-um-erro-pode-melhorar-a-pergunta",
+        "title": "Um erro pode melhorar a pergunta",
+        "type": "study",
+        "paragraphs": [
+          "Seu primeiro carimbo borrado não serve para a imagem que você queria. Uma parte do contorno, porém, ficou nítida.",
+          "Formule uma nova pergunta usando a diferença entre essas duas regiões. Não precisa chamar o resultado inteiro de sucesso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘A margem borrou porque o papel se moveu, ou porque havia mais tinta naquela parte?’ Posso comparar duas marcas mantendo o papel imóvel. O erro tornou a próxima pergunta mais específica."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-escolher-uma-tentativa-que-ensina",
+        "title": "Escolher uma tentativa que ensina",
+        "paragraphs": [
+          "Você tem dois tipos de papel e quer descobrir em qual deles é mais fácil reconhecer o contorno de um carimbo simples."
+        ],
+        "type": "single-choice",
+        "question": "Qual comparação responde mais diretamente à pergunta?",
+        "options": [
+          {
+            "id": "usar-um-desenho-e-uma-tinta-diferentes-em-cada-papel-para-perceber-qual-combinacao-fica-mais-bonita",
+            "label": "Usar um desenho e uma tinta diferentes em cada papel para perceber qual combinação fica mais bonita."
+          },
+          {
+            "id": "fazer-muitas-impressoes-no-papel-mais-caro-sem-usar-o-outro",
+            "label": "Fazer muitas impressões no papel mais caro, sem usar o outro."
+          },
+          {
+            "id": "usar-o-mesmo-carimbo-e-a-mesma-tinta-nos-dois-e-comparar-onde-o-contorno-fica-mais-facil-de-reconhecer",
+            "label": "Usar o mesmo carimbo e a mesma tinta nos dois e comparar onde o contorno fica mais fácil de reconhecer."
+          }
+        ]
+      },
+      {
+        "id": "09-novidade-nao-e-confirmacao",
+        "title": "Novidade não é confirmação",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Algo que eu não esperava",
+            "paragraphs": [
+              "Um dos papéis deixou aparecer uma textura nova."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Algo que ainda não sei",
+            "paragraphs": [
+              "Não sei se foi o papel ou a quantidade de tinta que produziu a textura."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Que interesse novo nasceu do primeiro teste? Que parte você precisaria observar novamente antes de chamar de descoberta geral?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Você pode gostar do que encontrou e ainda falar com precisão sobre o alcance do achado."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-pedir-uma-demonstracao-com-uma-pergunta",
+        "title": "Pedir uma demonstração com uma pergunta",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa do grupo sabe fazer o gesto que você tentou. Ela oferece mostrar como posiciona a folha.",
+          "Faça uma pergunta que ajude você a observar a demonstração e repetir o gesto depois."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Em que momento você segura a folha para ela não sair do lugar?’ Vou observar esse ponto e tentar o mesmo gesto. Não preciso copiar todos os materiais da demonstração para aprender esta parte."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-contar-o-achado-na-medida-do-teste",
+        "title": "Contar o achado na medida do teste",
+        "type": "study",
+        "paragraphs": [
+          "Complete: ‘Tentei… Observei… Ainda não sei…’. Use um exemplo em que a frase final não enfraquece, mas delimita o que você conseguiu descobrir."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um relato",
+            "paragraphs": [
+              "Tentei o mesmo carimbo em dois papéis. O contorno ficou mais visível neste papel durante as duas tentativas. Ainda não sei se a diferença permanece com outra tinta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-uma-grande-noticia-esta-chegando",
+        "title": "Reformular “uma grande notícia está chegando”",
+        "type": "study",
+        "paragraphs": [
+          "O Pajem de Paus anuncia uma notícia que vai mudar tudo.",
+          "Reescreva para alguém que encontrou uma técnica interessante. Transforme o anúncio em uma pergunta e numa tentativa possível."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Esta técnica chamou sua atenção. Qual efeito você quer entender? Experimente um trecho e anote mentalmente o que mudou. Descobrir isso já vale, mesmo que não decida o rumo do projeto.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-para-onde-voltaria-a-atencao",
+        "title": "Lembre para onde voltaria a atenção",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um detalhe clássico que ajude a pensar atenção. Diga uma pergunta que esse detalhe desperta, sem responder pela figura."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra. A observação pode mudar a pergunta inicial. Isso faz parte de explorar; não é erro a corrigir com um significado decorado."
+        ],
+        "cardId": "wands-page",
+        "imageAlt": "Pajem de Paus, baralho autoral do Luna. Uma figura com roupa estampada olha para um bastão erguido com folhas, diante de uma paisagem desértica."
+      },
+      {
+        "id": "14-pergunta-tentativa-achado-e-proximo-passo",
+        "title": "Pergunta, tentativa, achado e próximo passo",
+        "type": "study",
+        "paragraphs": [
+          "Você quer explorar um livreto. Projetou quatro quadros, mas suspeita que a ordem da história fique mais clara quando o primeiro quadro mostra o lugar antes da personagem.",
+          "Escolha uma pista visual e complete: ‘Quero descobrir… Vou mudar só… Vou observar… Se encontrar…, minha próxima pergunta será…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma exploração possível",
+            "paragraphs": [
+              "A atenção ao bastão clássico me lembra de olhar para uma coisa por vez. Troco só o primeiro quadro. Peço a alguém que diga onde a história começa em cada versão. Se o lugar ficar mais claro, pergunto se a mudança também alterou o momento em que a pessoa entendeu o que a personagem queria."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-page",
+        "imageAlt": "Pajem de Paus, baralho autoral do Luna. Uma figura com roupa estampada olha para um bastão erguido com folhas, diante de uma paisagem desértica."
+      },
+      {
+        "id": "15-ficha-do-pajem-de-paus",
+        "title": "Ficha do Pajem de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Converter curiosidade em exploração com uma pergunta observável."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Entusiasmo que abre a busca versus pressa para declarar que já entendeu tudo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Bastão erguido: objeto de atenção possível. Figura em pé e espaço aberto: ocasião para observar e explorar, não medida de competência."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que quero descobrir? O que posso variar? O que observei de fato? Que dúvida ficou melhor formulada?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“O Pajem é sempre uma pessoa jovem e inexperiente” e “A carta garante que chegará uma novidade”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma pergunta que ficou melhor já é uma descoberta útil."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-a-vontade-encontra-uma-pergunta",
+          "02-onde-a-atencao-parece-pousar",
+          "03-curiosidade-pergunta-ou-achado",
+          "04-as-e-pajem-vontade-de-testar-ou-vontade-de-descobrir"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-bastao-em-foco",
+          "06-o-fundo-nao-responde-pelo-objeto",
+          "07-um-erro-pode-melhorar-a-pergunta",
+          "08-escolher-uma-tentativa-que-ensina"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-novidade-nao-e-confirmacao",
+          "10-pedir-uma-demonstracao-com-uma-pergunta",
+          "11-contar-o-achado-na-medida-do-teste",
+          "12-reformular-uma-grande-noticia-esta-chegando"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-para-onde-voltaria-a-atencao",
+          "14-pergunta-tentativa-achado-e-proximo-passo",
+          "15-ficha-do-pajem-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou fazer uma pergunta pequena, testar uma diferença e contar o que descobriu sem ampliar o alcance do teste.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-curiosidade-pergunta-ou-achado": {
+      "items": {
+        "quero-saber-como-essas-marcas-sao-feitas": {
+          "expectedCategoryId": "curiosidade",
+          "feedback": {
+            "curiosidade": "Há um interesse, ainda sem escolher a parte a observar.",
+            "pergunta-investigavel": "Há um interesse, ainda sem escolher a parte a observar.",
+            "achado-observado": "Há um interesse, ainda sem escolher a parte a observar."
+          }
+        },
+        "uma-dobra-no-papel-muda-o-contorno-da-marca-quando-uso-a-mesma-tinta": {
+          "expectedCategoryId": "pergunta-investigavel",
+          "feedback": {
+            "curiosidade": "Já existe uma diferença para testar e uma condição que pode permanecer igual.",
+            "pergunta-investigavel": "Já existe uma diferença para testar e uma condição que pode permanecer igual.",
+            "achado-observado": "Já existe uma diferença para testar e uma condição que pode permanecer igual."
+          }
+        },
+        "nas-duas-impressoes-que-fiz-a-dobra-deixou-uma-linha-visivel": {
+          "expectedCategoryId": "achado-observado",
+          "feedback": {
+            "curiosidade": "Relata o que apareceu nessas tentativas, não o que vai acontecer com todo papel e toda tinta.",
+            "pergunta-investigavel": "Relata o que apareceu nessas tentativas, não o que vai acontecer com todo papel e toda tinta.",
+            "achado-observado": "Relata o que apareceu nessas tentativas, não o que vai acontecer com todo papel e toda tinta."
+          }
+        }
+      }
+    },
+    "08-escolher-uma-tentativa-que-ensina": {
+      "expectedOptionId": "usar-o-mesmo-carimbo-e-a-mesma-tinta-nos-dois-e-comparar-onde-o-contorno-fica-mais-facil-de-reconhecer",
+      "feedback": {
+        "usar-um-desenho-e-uma-tinta-diferentes-em-cada-papel-para-perceber-qual-combinacao-fica-mais-bonita": "A comparação pode revelar uma preferência estética, mas as mudanças juntas não ajudam a isolar o papel.",
+        "fazer-muitas-impressoes-no-papel-mais-caro-sem-usar-o-outro": "A repetição pode ensinar a usar esse papel, mas não responde à comparação entre os dois.",
+        "usar-o-mesmo-carimbo-e-a-mesma-tinta-nos-dois-e-comparar-onde-o-contorno-fica-mais-facil-de-reconhecer": "O teste mantém a pergunta e dá atenção à diferença que você quer observar."
+      }
+    }
+  }
+}

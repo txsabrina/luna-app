@@ -1,0 +1,483 @@
+{
+  "lesson": {
+    "id": "wands-nine-sustaining-effort",
+    "contentVersion": 1,
+    "title": "Nove de Paus — O que ainda dá para sustentar?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir cautela baseada em experiência de defesa automática.",
+      "Usar pistas de postura e apoio sem inferir a história da figura.",
+      "Identificar um limite para continuar, pausar ou pedir apoio.",
+      "Separar o valor de uma tarefa das condições de mantê-la hoje."
+    ],
+    "steps": [
+      {
+        "id": "01-continuar-nao-precisa-significar-continuar-igual",
+        "title": "Continuar não precisa significar continuar igual",
+        "type": "study",
+        "paragraphs": [
+          "O Nove de Paus pode destacar o esforço de manter algo depois de uma experiência difícil. A experiência anterior ajuda a notar limites e preparar apoio. Ela não obriga a repetir o esforço nas mesmas condições, nem demonstra que toda nova dificuldade será igual.",
+          "Pense num trabalho que vale continuar. O que precisaria mudar para que a próxima tentativa ainda fosse cuidadosa?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se o último ensaio cansou todo mundo, a resposta pode ser um ensaio diferente. Não precisa ser um discurso sobre resistência."
+        }
+      },
+      {
+        "id": "02-apoio-postura-e-espaco",
+        "title": "Apoio, postura e espaço",
+        "type": "study",
+        "paragraphs": [
+          "Observe como a figura se apoia, se posiciona ou se relaciona com os bastões. Se o apoio não estiver claro, descreva o espaço entre a figura e um elemento próximo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura segura um bastão junto ao corpo’ localiza uma relação. ‘Ela sabe que será atacada de novo’ inventa um passado e um futuro."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-nine",
+        "imageAlt": "Nove de Paus, baralho autoral do Luna. Uma figura com uma faixa na cabeça segura um bastão junto ao corpo; outros bastões estão de pé atrás dela."
+      },
+      {
+        "id": "03-cautela-limite-ou-defesa-automatica",
+        "title": "Cautela, limite ou defesa automática?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma equipe está preparando outro ensaio depois de uma sessão desgastante. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "na-sessao-anterior-perdemos-a-ordem-por-falta-de-marcacoes-vou-conferir-os-sinais-antes-de-comecar",
+            "label": "Na sessão anterior, perdemos a ordem por falta de marcações; vou conferir os sinais antes de começar."
+          },
+          {
+            "id": "se-nao-conseguirmos-mais-perceber-onde-erramos-paramos-a-rodada",
+            "label": "Se não conseguirmos mais perceber onde erramos, paramos a rodada."
+          },
+          {
+            "id": "o-ultimo-ensaio-foi-ruim-nao-aceito-testar-nenhum-formato-diferente",
+            "label": "O último ensaio foi ruim; não aceito testar nenhum formato diferente."
+          }
+        ],
+        "categories": [
+          {
+            "id": "cautela-informada",
+            "label": "Cautela informada"
+          },
+          {
+            "id": "limite-de-continuidade",
+            "label": "Limite de continuidade"
+          },
+          {
+            "id": "defesa-automatica",
+            "label": "Defesa automática"
+          }
+        ]
+      },
+      {
+        "id": "04-defender-um-criterio-e-avaliar-se-da-para-mante-lo",
+        "title": "Defender um critério e avaliar se dá para mantê-lo",
+        "type": "study",
+        "paragraphs": [
+          "Todas as pessoas precisam ter uma tentativa prática, mas o grupo já fez várias rodadas e as correções estão ficando imprecisas."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Sete de Paus",
+            "paragraphs": [
+              "Que razão ainda sustenta a tentativa de cada pessoa? Qual formato pode mudar sem abandonar essa razão?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Nove de Paus",
+            "paragraphs": [
+              "Com o tempo e a atenção que restam hoje, em que condições ainda dá para fazer uma tentativa útil? O que indicaria que é hora de parar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um critério pode continuar valendo mesmo quando a melhor maneira de protegê-lo é não repetir a rodada agora."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-curativo-esta-na-imagem-o-episodio-nao",
+        "title": "O curativo está na imagem; o episódio não",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura tem uma faixa na cabeça. Ela pode lembrar uma experiência que deixou marcas. A imagem não diz como isso aconteceu nem indica que a pessoa precise passar por outra dificuldade para provar alguma coisa.",
+          "Escolha uma pista de postura, vestuário ou posição nesta arte. Diga o que consegue apontar. Depois formule uma associação sobre preparação que não dependa de inventar um episódio anterior."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-nine",
+        "imageAlt": "Nove de Paus, baralho autoral do Luna. Uma figura com uma faixa na cabeça segura um bastão junto ao corpo; outros bastões estão de pé atrás dela."
+      },
+      {
+        "id": "06-o-bastao-mais-proximo",
+        "title": "O bastão mais próximo",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, um bastão está nas mãos da figura e outros aparecem atrás. Como associação, podemos perguntar o que está imediatamente à mão e o que ainda depende de alguém organizar.",
+          "Você pode ensaiar a própria fala, mas a passagem entre duas vozes só pode ser conferida com outra pessoa.",
+          "Separe o que pode sustentar sozinha do que já merece um pedido de apoio."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma divisão possível",
+            "paragraphs": [
+              "Posso marcar minha entrada agora. Para testar se as duas falas se encaixam, combino uma rodada curta com a outra leitora. Repetir meu trecho sozinha não responde à dúvida sobre a passagem."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-vigiar-tudo-tem-custo",
+        "title": "Vigiar tudo tem custo",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Cuidado que ajuda",
+            "paragraphs": [
+              "Conferir uma vez o sinal que faltou no último ensaio."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Vigilância que ocupa a tarefa",
+            "paragraphs": [
+              "Interromper a cena a cada fala para verificar se ninguém esqueceu de uma marcação."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual risco merece uma conferência? Em que momento a conferência começaria a impedir que você veja a cena inteira?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A atenção ajuda quando encontra um ponto a cuidar. Não precisa permanecer máxima durante todo o trabalho."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-nova-tentativa-ainda-vale-a-pena",
+        "title": "Qual nova tentativa ainda vale a pena?",
+        "paragraphs": [
+          "O grupo já fez dois ensaios completos. A abertura está estável; a passagem final ainda perde o sinal de entrada. Restam dez minutos, e as pessoas já confundem as correções."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão usa esses dez minutos sem pedir resistência no lugar de uma observação útil?",
+        "options": [
+          {
+            "id": "repetir-a-cena-inteira-para-garantir-que-nenhuma-parte-ficou-para-tras",
+            "label": "Repetir a cena inteira para garantir que nenhuma parte ficou para trás."
+          },
+          {
+            "id": "testar-so-a-passagem-final-com-um-sinal-claro-e-parar-se-o-grupo-ja-nao-conseguir-comparar-as-tentativas",
+            "label": "Testar só a passagem final com um sinal claro e parar se o grupo já não conseguir comparar as tentativas."
+          },
+          {
+            "id": "anotar-que-a-passagem-funcionou-para-evitar-outra-discussao",
+            "label": "Anotar que a passagem funcionou para evitar outra discussão."
+          }
+        ]
+      },
+      {
+        "id": "09-qual-cuidado-a-experiencia-realmente-ensinou",
+        "title": "Qual cuidado a experiência realmente ensinou?",
+        "type": "study",
+        "paragraphs": [
+          "Num evento anterior, as instruções de montagem chegaram depois do material. No próximo, a equipe e o espaço são outros.",
+          "Nomeie um cuidado que faz sentido manter e uma suspeita que não precisa carregar para o novo encontro."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Confirmo a ordem da montagem com antecedência. Não presumo que a nova equipe vá atrasar a entrega só porque isso aconteceu antes."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-pedir-apoio-antes-de-perder-o-fio",
+        "title": "Pedir apoio antes de perder o fio",
+        "type": "study",
+        "paragraphs": [
+          "Você consegue revisar o texto ou preparar a leitura hoje. Se fizer as duas tarefas sozinha, não terá como conferir a passagem entre os trechos com outra voz.",
+          "Peça uma ajuda pequena e definida. Diga o que ela permitirá observar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um pedido",
+            "paragraphs": [
+              "‘Pode ler comigo só estas duas entradas? Quero ver se o intervalo permite que cada uma reconheça sua vez.’ É um pedido verificável, não uma cobrança para outra pessoa assumir a leitura inteira."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-um-limite-nao-invalida-o-esforco-ja-feito",
+        "title": "Um limite não invalida o esforço já feito",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Parar com informação",
+            "paragraphs": [
+              "Já sabemos que a abertura funciona. Guardamos a dúvida sobre o final e voltamos a ela com duas vozes disponíveis."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Continuar para provar que valeu",
+            "paragraphs": [
+              "Agora que já ensaiamos tanto, precisamos repetir até sair inteiro."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual fala diferencia o valor do trabalho anterior da necessidade de fazer mais uma tentativa agora?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que você já aprendeu não desaparece quando decide parar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-aguente-mais-um-pouco",
+        "title": "Reformular “aguente mais um pouco”",
+        "type": "study",
+        "paragraphs": [
+          "O Nove de Paus diz que você tem de aguentar até o fim.",
+          "Reescreva para um grupo que ainda quer apresentar, mas já perdeu a capacidade de distinguir uma correção da outra."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Vale preservar a apresentação e registrar a última dúvida clara. Se outra rodada não permitir observá-la, interrompam o ensaio e combinem quem pode ajudar a testá-la depois.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-pista-e-a-funcao-do-apoio",
+        "title": "Lembre a pista e a função do apoio",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de esforço ou apoio. Qual preparação ela ajuda a imaginar? Qual história ela não comprova?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Localize sua pista ou escolha outra desta arte. Um apoio visível pode lembrar como sustentar um gesto, sem indicar por quanto tempo ele deve ser mantido."
+        ],
+        "cardId": "wands-nine",
+        "imageAlt": "Nove de Paus, baralho autoral do Luna. Uma figura com uma faixa na cabeça segura um bastão junto ao corpo; outros bastões estão de pé atrás dela."
+      },
+      {
+        "id": "14-continuar-pausar-ou-pedir-apoio",
+        "title": "Continuar, pausar ou pedir apoio",
+        "type": "study",
+        "paragraphs": [
+          "Você quer terminar uma demonstração curta. A abertura está clara, mas na terceira tentativa já não percebe se a pausa antes do exemplo ajuda ou atrapalha. Uma colega pode fazer uma leitura amanhã.",
+          "Escolha uma pista e complete: ‘Vale sustentar… Hoje ainda consigo… Vou pausar se… O apoio que vou pedir é…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O bastão junto da figura clássica me lembra de usar o apoio que tenho agora. Quero preservar a demonstração. Hoje, posso registrar as duas versões da pausa. Se eu já não ouvir diferença entre elas, paro de repetir. Amanhã peço à colega que indique em qual versão entendeu antes o que o exemplo mostraria."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-nine",
+        "imageAlt": "Nove de Paus, baralho autoral do Luna. Uma figura com uma faixa na cabeça segura um bastão junto ao corpo; outros bastões estão de pé atrás dela."
+      },
+      {
+        "id": "15-ficha-do-nove-de-paus",
+        "title": "Ficha do Nove de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Sustentar o que vale continuar, contando com limites e apoios reais."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Aprender com uma dificuldade sem esperar que toda tentativa a repita."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Faixa: marca visível, história não confirmada. Bastão próximo: apoio possível. Bastões atrás: contexto para pensar preparo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que ainda vale sustentar? Qual tentativa continua útil? Que sinal pede pausa? Quem pode ajudar a responder o que falta?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Insista a qualquer custo” e “A carta anuncia outro ataque”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Você não precisa usar o último resto de atenção para provar que a tarefa importa."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-continuar-nao-precisa-significar-continuar-igual",
+          "02-apoio-postura-e-espaco",
+          "03-cautela-limite-ou-defesa-automatica",
+          "04-defender-um-criterio-e-avaliar-se-da-para-mante-lo"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-curativo-esta-na-imagem-o-episodio-nao",
+          "06-o-bastao-mais-proximo",
+          "07-vigiar-tudo-tem-custo",
+          "08-qual-nova-tentativa-ainda-vale-a-pena"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-qual-cuidado-a-experiencia-realmente-ensinou",
+          "10-pedir-apoio-antes-de-perder-o-fio",
+          "11-um-limite-nao-invalida-o-esforco-ja-feito",
+          "12-reformular-aguente-mais-um-pouco"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-pista-e-a-funcao-do-apoio",
+          "14-continuar-pausar-ou-pedir-apoio",
+          "15-ficha-do-nove-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer o que pode continuar e escolher quando mudar a forma de sustentar o esforço.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-cautela-limite-ou-defesa-automatica": {
+      "items": {
+        "na-sessao-anterior-perdemos-a-ordem-por-falta-de-marcacoes-vou-conferir-os-sinais-antes-de-comecar": {
+          "expectedCategoryId": "cautela-informada",
+          "feedback": {
+            "cautela-informada": "A experiência anterior orienta uma preparação específica.",
+            "limite-de-continuidade": "A experiência anterior orienta uma preparação específica.",
+            "defesa-automatica": "A experiência anterior orienta uma preparação específica."
+          }
+        },
+        "se-nao-conseguirmos-mais-perceber-onde-erramos-paramos-a-rodada": {
+          "expectedCategoryId": "limite-de-continuidade",
+          "feedback": {
+            "cautela-informada": "Há uma condição para suspender uma tentativa que deixou de produzir informação útil.",
+            "limite-de-continuidade": "Há uma condição para suspender uma tentativa que deixou de produzir informação útil.",
+            "defesa-automatica": "Há uma condição para suspender uma tentativa que deixou de produzir informação útil."
+          }
+        },
+        "o-ultimo-ensaio-foi-ruim-nao-aceito-testar-nenhum-formato-diferente": {
+          "expectedCategoryId": "defesa-automatica",
+          "feedback": {
+            "cautela-informada": "Um episódio foi convertido em motivo para recusar qualquer alternativa, antes de examinar as diferenças.",
+            "limite-de-continuidade": "Um episódio foi convertido em motivo para recusar qualquer alternativa, antes de examinar as diferenças.",
+            "defesa-automatica": "Um episódio foi convertido em motivo para recusar qualquer alternativa, antes de examinar as diferenças."
+          }
+        }
+      }
+    },
+    "08-qual-nova-tentativa-ainda-vale-a-pena": {
+      "expectedOptionId": "testar-so-a-passagem-final-com-um-sinal-claro-e-parar-se-o-grupo-ja-nao-conseguir-comparar-as-tentativas",
+      "feedback": {
+        "repetir-a-cena-inteira-para-garantir-que-nenhuma-parte-ficou-para-tras": "Uma rodada inteira consome atenção que já está escassa e não dá foco à dificuldade localizada.",
+        "testar-so-a-passagem-final-com-um-sinal-claro-e-parar-se-o-grupo-ja-nao-conseguir-comparar-as-tentativas": "Preserva o objetivo, reduz o esforço e define quando a próxima repetição deixaria de informar.",
+        "anotar-que-a-passagem-funcionou-para-evitar-outra-discussao": "Parar pode ser legítimo. Dar a dificuldade por resolvida esconde o que ainda precisa de atenção."
+      }
+    }
+  }
+}
