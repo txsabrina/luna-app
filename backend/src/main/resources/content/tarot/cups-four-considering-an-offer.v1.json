@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "cups-four-considering-an-offer",
+    "contentVersion": 1,
+    "title": "Quatro de Copas — Nem toda oferta pede um sim, nem todo silêncio é um não",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir falta de interesse, falta de disponibilidade e informação insuficiente.",
+      "Descrever a relação entre figura e oferta sem inventar o motivo da resposta.",
+      "Formular um não, um “não agora” ou um pedido de esclarecimento.",
+      "Reconhecer que examinar uma oferta não obriga a aceitá-la."
+    ],
+    "steps": [
+      {
+        "id": "01-a-oferta-existe-a-resposta-ainda-e-sua",
+        "title": "A oferta existe. A resposta ainda é sua.",
+        "type": "study",
+        "paragraphs": [
+          "O Quatro de Copas pode destacar uma oferta que não encontra uma resposta imediata. Talvez a pessoa não queira. Talvez queira, mas não agora. Talvez ainda não entenda o que está sendo oferecido. Nem sempre a distância pede mais entusiasmo. Pode pedir uma pergunta mais precisa ou uma recusa clara.",
+          "Pense num convite fictício. O que seria diferente entre ‘não quero essa atividade’ e ‘não consigo assumir hoje’?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode agradecer o convite sem aceitar só para provar que reparou nele."
+        }
+      },
+      {
+        "id": "02-para-onde-a-figura-se-volta",
+        "title": "Para onde a figura se volta?",
+        "type": "study",
+        "paragraphs": [
+          "Descreva como a figura está posicionada em relação a um objeto próximo. Se não distinguir a direção do olhar, use distância, postura ou primeiro plano. Não preencha a descrição com ‘está entediada’ ou ‘não percebeu’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura está sentada com os braços cruzados’ descreve a cena clássica. ‘Ela rejeitou a taça por ingratidão’ presume uma decisão e ainda dá um motivo que a postura não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-four",
+        "imageAlt": "Quatro de Copas, baralho autoral do Luna. Uma figura sentada sob uma árvore cruza os braços. Há três taças no chão e uma quarta oferecida por uma mão que sai de uma nuvem."
+      },
+      {
+        "id": "03-nao-quero-nao-agora-ou-ainda-preciso-saber",
+        "title": "Não quero, não agora ou ainda preciso saber?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa recebeu o convite para um grupo de prática. Classifique o que cada resposta deixa claro.",
+        "items": [
+          {
+            "id": "obrigada-mas-nao-quero-participar-desse-grupo",
+            "label": "Obrigada, mas não quero participar desse grupo."
+          },
+          {
+            "id": "a-atividade-me-interessa-mas-nao-cabe-neste-mes-se-abrir-outra-edicao-posso-decidir-de-novo",
+            "label": "A atividade me interessa, mas não cabe neste mês. Se abrir outra edição, posso decidir de novo."
+          },
+          {
+            "id": "antes-de-responder-quero-saber-se-a-proposta-e-observar-ou-apresentar-uma-leitura",
+            "label": "Antes de responder, quero saber se a proposta é observar ou apresentar uma leitura."
+          }
+        ],
+        "categories": [
+          {
+            "id": "recusa",
+            "label": "Recusa"
+          },
+          {
+            "id": "nao-agora",
+            "label": "Não agora"
+          },
+          {
+            "id": "pedido-de-esclarecimento",
+            "label": "Pedido de esclarecimento"
+          }
+        ]
+      },
+      {
+        "id": "04-uma-taca-apresentada-duas-perguntas-diferentes",
+        "title": "Uma taça apresentada, duas perguntas diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega indica uma oficina. Você nota que o tema chama atenção, mas o convite ainda não despertou vontade de ir."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Copas",
+            "paragraphs": [
+              "Que parte da proposta aguçou meu interesse? Quero dar espaço a essa curiosidade de alguma forma?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Quatro de Copas",
+            "paragraphs": [
+              "O que não encaixa na oferta para mim agora? É o tema, o formato, o momento ou algo que ainda não sei?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A presença de uma oportunidade não produz receptividade por si. Você pode acolher um detalhe da proposta sem aceitar o conjunto."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-tres-tacas-a-frente-uma-oferecida-ao-lado",
+        "title": "Três taças à frente, uma oferecida ao lado",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, três taças estão diante da figura sentada e outra é apresentada por uma mão que sai de uma nuvem. A distribuição convida a perguntar como a atenção se divide entre o que já está presente e o que acaba de chegar. Não confirma que a figura viu a quarta taça ou que já decidiu rejeitá-la.",
+          "Na arte do Luna, compare dois elementos em posições diferentes. Qual chama seu olhar primeiro? Agora volte ao outro. O que mudou na sua descrição sem que a imagem se alterasse?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-four",
+        "imageAlt": "Quatro de Copas, baralho autoral do Luna. Uma figura sentada sob uma árvore cruza os braços. Há três taças no chão e uma quarta oferecida por uma mão que sai de uma nuvem."
+      },
+      {
+        "id": "06-o-motivo-nao-esta-escrito-na-postura",
+        "title": "O motivo não está escrito na postura",
+        "type": "study",
+        "paragraphs": [
+          "Os braços cruzados da figura clássica podem lembrar distância, reserva ou pausa. A posição não identifica o motivo.",
+          "Compare ‘Ela não respondeu ao convite’ com ‘Ela não respondeu porque acha a atividade inferior’. O que teria de ser confirmado para afirmar a segunda frase?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Seria preciso ouvir o motivo da própria pessoa, e talvez ela não queira explicá-lo. O silêncio não confirma nem aceitação, nem desprezo, nem que basta insistir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-oferta-nova-tambem-pode-repetir-a-anterior",
+        "title": "Uma oferta nova também pode repetir a anterior",
+        "type": "study",
+        "paragraphs": [
+          "Você já participa de uma roda semanal. Chega o convite para outra com nome diferente. As duas propostas pedem que cada participante prepare um texto e faça uma leitura em voz alta.",
+          "Diga o que parece novo e o que continua igual. Que diferença faria valer reavaliar a oferta?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação",
+            "paragraphs": [
+              "O nome e o grupo mudaram. A exigência de preparar e ler, não. Se minha dificuldade é o tempo de preparo, o novo grupo só muda a escolha se oferecer outro formato ou outra frequência."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-resposta-corresponde-ao-que-falta",
+        "title": "Qual resposta corresponde ao que falta?",
+        "paragraphs": [
+          "Você quer experimentar uma roda se puder só observar no primeiro encontro. O convite diz ‘participação aberta’, mas não explica se todas as pessoas precisam apresentar uma leitura."
+        ],
+        "type": "single-choice",
+        "question": "O que responde à sua dúvida sem confundir interesse com aceite?",
+        "options": [
+          {
+            "id": "confirmar-presenca-como-participante-da-rodada-e-negociar-depois-se-pedirem-que-eu-leia",
+            "label": "Confirmar presença como participante da rodada e negociar depois, se pedirem que eu leia."
+          },
+          {
+            "id": "perguntar-se-e-possivel-assistir-ao-primeiro-encontro-sem-apresentar-leitura-e-decidir-depois-da-resposta",
+            "label": "Perguntar se é possível assistir ao primeiro encontro sem apresentar leitura e decidir depois da resposta."
+          },
+          {
+            "id": "recusar-porque-participacao-aberta-significa-que-todas-terao-de-falar",
+            "label": "Recusar porque ‘participação aberta’ significa que todas terão de falar."
+          }
+        ]
+      },
+      {
+        "id": "09-um-nao-nao-precisa-virar-talvez-depois",
+        "title": "Um “não” não precisa virar “talvez depois”",
+        "type": "study",
+        "paragraphs": [
+          "Uma proposta foi explicada com clareza e não tem relação com o que você quer estudar. Você não quer receber o mesmo convite toda semana.",
+          "Formule uma recusa que não critique a atividade nem crie uma expectativa de retorno."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Obrigada por pensar em mim. Esse formato não é o que quero estudar, então não vou participar. Não precisa reservar vaga nem me avisar das próximas rodadas.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-pausar-sem-deixar-a-outra-pessoa-adivinhar",
+        "title": "Pausar sem deixar a outra pessoa adivinhar",
+        "type": "study",
+        "paragraphs": [
+          "Você quer olhar os materiais antes de responder a um convite. A organização precisa definir o tamanho do grupo até sexta.",
+          "Diga o que você quer considerar e quando consegue dar uma resposta. Se esse momento não servir à organização, deixe espaço para ela seguir sem contar com você."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Quero ver um exemplo antes de decidir. Consigo responder quinta. Se vocês precisarem fechar antes, não contem comigo nesta rodada.’ Pedir tempo não é pedir que a vaga permaneça aberta sem acordo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-distinguir-a-proposta-do-momento",
+        "title": "Distinguir a proposta do momento",
+        "type": "study",
+        "paragraphs": [
+          "Você recusou uma roda num dia cheio. Depois se pergunta se o formato também não lhe interessa."
+        ],
+        "blocks": [
+          {
+            "label": "Examinar a proposta",
+            "paragraphs": [
+              "Se eu tivesse tempo, gostaria de fazer essa atividade do jeito que foi apresentada?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Examinar a disponibilidade",
+            "paragraphs": [
+              "Mesmo sendo algo que quero, o que precisaria caber na minha semana para eu poder aceitar sem prometer mais do que consigo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "As duas respostas podem ser negativas. Separá-las ajuda a não refazer o convite quando a questão é o formato, nem descartar o formato quando a questão é o momento."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-voce-esta-deixando-passar-sua-chance",
+        "title": "Reformular “você está deixando passar sua chance”",
+        "type": "study",
+        "paragraphs": [
+          "O Quatro de Copas diz que você vai perder a melhor oportunidade se continuar fechada.",
+          "Reescreva para alguém que recebeu uma oferta de estudo e não sabe se está sem tempo, sem interesse ou sem informação. Não trate a recusa como defeito."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Vale distinguir o que não atrai você, o que não cabe agora e o que ainda não foi explicado. Se faltar um dado, pergunte. Se a proposta não servir mesmo depois de entendida, você pode recusar.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-quarta-taca-nao-a-reacao",
+        "title": "Lembre a quarta taça, não a reação",
+        "type": "study",
+        "paragraphs": [
+          "Lembre a posição da taça oferecida na cena clássica. Diga o que essa posição mostra e o que não informa sobre a resposta da figura."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Escolha a pista que encontra nesta arte ou outra relação de proximidade. Uma oferta pode estar visível para quem observa a carta sem que saibamos como a figura a recebeu."
+        ],
+        "cardId": "cups-four",
+        "imageAlt": "Quatro de Copas, baralho autoral do Luna. Uma figura sentada sob uma árvore cruza os braços. Há três taças no chão e uma quarta oferecida por uma mão que sai de uma nuvem."
+      },
+      {
+        "id": "14-tres-convites-tres-respostas-honestas",
+        "title": "Três convites, três respostas honestas",
+        "type": "study",
+        "paragraphs": [
+          "Você recebe três convites. Um tem tema que você não quer estudar. Outro oferece uma prática que interessa, mas cai no único horário em que você não pode ir. O terceiro parece caber, mas não diz se é preciso falar sobre uma situação pessoal.",
+          "Escolha uma pista da carta. Para cada convite, diga o que você já sabe e formule a resposta que cabe: recusa, ‘não agora’ ou pergunta. Não deixe uma promessa onde há só interesse."
+        ],
+        "blocks": [
+          {
+            "label": "Ver três respostas",
+            "paragraphs": [
+              "A posição diferente das taças clássicas me lembra de não tratar as ofertas como equivalentes. Para o primeiro: ‘Obrigada, esse tema não é o que procuro.’ Para o segundo: ‘Tenho interesse, mas este horário não cabe; posso reconsiderar se houver outra edição.’ Para o terceiro: ‘Posso participar usando uma situação fictícia, sem partilhar algo pessoal?’. A pergunta não confirma presença."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-four",
+        "imageAlt": "Quatro de Copas, baralho autoral do Luna. Uma figura sentada sob uma árvore cruza os braços. Há três taças no chão e uma quarta oferecida por uma mão que sai de uma nuvem."
+      },
+      {
+        "id": "15-ficha-do-quatro-de-copas",
+        "title": "Ficha do Quatro de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Examinar o que uma oferta pede e o que você está em condições de receber."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Dar atenção ao que chega sem tratar toda oferta como imperdível nem toda pausa como recusa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Três taças presentes e uma oferecida: atenção entre o que já está ali e o que chega. Figura sentada: uma postura visível, sem motivo ou resposta confirmados."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Entendi a proposta? Tenho interesse? Cabe agora? Que informação ainda mudaria minha resposta?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A figura é ingrata”, “Um não é um defeito” e “A carta prevê que a oportunidade nunca voltará”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Olhar para a taça não obriga você a pegá-la."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-a-oferta-existe-a-resposta-ainda-e-sua",
+          "02-para-onde-a-figura-se-volta",
+          "03-nao-quero-nao-agora-ou-ainda-preciso-saber",
+          "04-uma-taca-apresentada-duas-perguntas-diferentes"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-tres-tacas-a-frente-uma-oferecida-ao-lado",
+          "06-o-motivo-nao-esta-escrito-na-postura",
+          "07-uma-oferta-nova-tambem-pode-repetir-a-anterior",
+          "08-qual-resposta-corresponde-ao-que-falta"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-um-nao-nao-precisa-virar-talvez-depois",
+          "10-pausar-sem-deixar-a-outra-pessoa-adivinhar",
+          "11-distinguir-a-proposta-do-momento",
+          "12-reformular-voce-esta-deixando-passar-sua-chance"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-quarta-taca-nao-a-reacao",
+          "14-tres-convites-tres-respostas-honestas",
+          "15-ficha-do-quatro-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou distinguir uma recusa, um limite de momento e uma pergunta necessária, sem aceitar por obrigação.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-nao-quero-nao-agora-ou-ainda-preciso-saber": {
+      "items": {
+        "obrigada-mas-nao-quero-participar-desse-grupo": {
+          "expectedCategoryId": "recusa",
+          "feedback": {
+            "recusa": "A pessoa não deixa uma promessa de voltar ao assunto. É possível respeitar a resposta sem tentar descobrir um motivo oculto.",
+            "nao-agora": "A pessoa não deixa uma promessa de voltar ao assunto. É possível respeitar a resposta sem tentar descobrir um motivo oculto.",
+            "pedido-de-esclarecimento": "A pessoa não deixa uma promessa de voltar ao assunto. É possível respeitar a resposta sem tentar descobrir um motivo oculto."
+          }
+        },
+        "a-atividade-me-interessa-mas-nao-cabe-neste-mes-se-abrir-outra-edicao-posso-decidir-de-novo": {
+          "expectedCategoryId": "nao-agora",
+          "feedback": {
+            "recusa": "Existe interesse, mas a condição atual não permite. A decisão futura não está prometida.",
+            "nao-agora": "Existe interesse, mas a condição atual não permite. A decisão futura não está prometida.",
+            "pedido-de-esclarecimento": "Existe interesse, mas a condição atual não permite. A decisão futura não está prometida."
+          }
+        },
+        "antes-de-responder-quero-saber-se-a-proposta-e-observar-ou-apresentar-uma-leitura": {
+          "expectedCategoryId": "pedido-de-esclarecimento",
+          "feedback": {
+            "recusa": "A resposta ainda depende do formato. Pedir informação não é aceitar nem recusar.",
+            "nao-agora": "A resposta ainda depende do formato. Pedir informação não é aceitar nem recusar.",
+            "pedido-de-esclarecimento": "A resposta ainda depende do formato. Pedir informação não é aceitar nem recusar."
+          }
+        }
+      }
+    },
+    "08-qual-resposta-corresponde-ao-que-falta": {
+      "expectedOptionId": "perguntar-se-e-possivel-assistir-ao-primeiro-encontro-sem-apresentar-leitura-e-decidir-depois-da-resposta",
+      "feedback": {
+        "confirmar-presenca-como-participante-da-rodada-e-negociar-depois-se-pedirem-que-eu-leia": "Você assume um convite cujo formato ainda não conhece. A pergunta pode ser feita antes.",
+        "perguntar-se-e-possivel-assistir-ao-primeiro-encontro-sem-apresentar-leitura-e-decidir-depois-da-resposta": "A pergunta verifica a condição que muda sua escolha, sem presumir que o grupo já a oferece.",
+        "recusar-porque-participacao-aberta-significa-que-todas-terao-de-falar": "Recusar é uma opção legítima; a dificuldade é dar como certo um formato que o convite não explicou."
+      }
+    }
+  }
+}

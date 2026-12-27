@@ -3,6 +3,7 @@ package dev.luna.learning.infrastructure.rest;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import dev.luna.learning.application.LearningService;
 import dev.luna.learning.domain.Lesson;
+import static dev.luna.learning.infrastructure.content.LessonContent.CUPS;
 import static dev.luna.learning.infrastructure.content.LessonContent.FIRST_STEPS;
 import static dev.luna.learning.infrastructure.content.LessonContent.MAJOR_ARCANA;
 import static dev.luna.learning.infrastructure.content.LessonContent.WANDS;
@@ -27,7 +28,8 @@ public class LearningResource {
         return new Navigation(id, "Cartas e fundamentos", "PREVIEW", "tarot",
                 List.of(new Link(FIRST_STEPS, "Primeiros passos", "AVAILABLE", null),
                         new Link(MAJOR_ARCANA, "Arcanos Maiores", "PREVIEW", null),
-                        new Link(WANDS, "Paus", "PREVIEW", null)));
+                        new Link(WANDS, "Paus", "PREVIEW", null),
+                        new Link(CUPS, "Copas", "PREVIEW", null)));
     }
 
     @GET @Path("/modules/{id}")
@@ -37,6 +39,7 @@ public class LearningResource {
         if (MAJOR_ARCANA.equals(id)) return new Navigation(id, "Arcanos Maiores", "PREVIEW", "tarot-cards-foundations",
                 lessonLinks(id));
         if (WANDS.equals(id)) return new Navigation(id, "Paus", "PREVIEW", "tarot-cards-foundations", lessonLinks(id));
+        if (CUPS.equals(id)) return new Navigation(id, "Copas", "PREVIEW", "tarot-cards-foundations", lessonLinks(id));
         throw missing();
     }
 

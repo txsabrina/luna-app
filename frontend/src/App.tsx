@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react';
 import './App.css';
 import { LearningPage } from './features/learning/LearningPage';
 import { FoolReview } from './features/learning/FoolReview';
-import { firstStepsModulePath, foolLessonPath, foolReviewPath, isFirstStepsLesson, isStudyLessonPath, isWandsLesson } from './features/learning/contracts';
-import { groupHref } from './features/preview/cardSelectors';
+import { firstStepsModulePath, foolLessonPath, foolReviewPath, isFirstStepsLesson, isStudyLessonPath, minorArcanaLessonGroup } from './features/learning/contracts';
+import { getCardGroup, groupHref } from './features/preview/cardSelectors';
 import type { Lesson } from './features/learning/contracts';
 import { PreviewPage, type PreviewPath } from './features/preview/PreviewPage';
 
@@ -131,8 +131,10 @@ export default function App() {
     }
     // Keep the player mounted for browser Back from the in-session review.
     const lessonId = lessonPath.slice('/lessons/'.length);
+    const groupId = minorArcanaLessonGroup(lessonId);
+    const group = groupId && getCardGroup(groupId);
     const moduleLink = isFirstStepsLesson(lessonId) ? { href: firstStepsModulePath, label: 'Primeiros passos' }
-      : isWandsLesson(lessonId) ? { href: groupHref('wands'), label: 'Paus' } : undefined;
+      : groupId && group ? { href: groupHref(groupId), label: group.name } : undefined;
     return <ContentShell study review={reviewing} moduleLink={moduleLink}><div className={quiet ? 'quiet' : ''}>
       {(!reviewing || reviewLesson) && <div hidden={reviewing}>
         <LearningPage key={lessonPath} path={lessonPath} onReview={lessonPath === foolLessonPath ? openReview : undefined} />
@@ -146,7 +148,9 @@ export default function App() {
     </div></ContentShell>;
   }
 
-  if (path === '/modules/wands') return <PreviewPage path={groupHref('wands') as PreviewPath} />;
+  if (path === '/modules/wands' || path === '/modules/cups') {
+    return <PreviewPage path={groupHref(path === '/modules/wands' ? 'wands' : 'cups') as PreviewPath} />;
+  }
 
   if (path === '/trails/tarot' || path.startsWith('/courses/') || path.startsWith('/modules/')) {
     return <ContentShell><div className={quiet ? 'quiet' : ''}><LearningPage path={path} />

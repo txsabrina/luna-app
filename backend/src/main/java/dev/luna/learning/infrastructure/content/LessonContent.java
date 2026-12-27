@@ -18,6 +18,7 @@ public class LessonContent {
     public static final String FIRST_STEPS = "tarot-foundations";
     public static final String MAJOR_ARCANA = "major-arcana";
     public static final String WANDS = "wands";
+    public static final String CUPS = "cups";
     private static final List<String> WANDS_LESSON_IDS = List.of(
             "wands-ace-first-attempt", "wands-two-comparing-directions",
             "wands-three-following-up", "wands-four-recognizing-a-milestone",
@@ -26,6 +27,9 @@ public class LessonContent {
             "wands-nine-sustaining-effort", "wands-ten-redistributing-the-load",
             "wands-page-exploring-a-question", "wands-knight-calibrating-the-pace",
             "wands-queen-opening-participation", "wands-king-delegating-decisions");
+    private static final List<String> CUPS_LESSON_IDS = List.of(
+            "cups-ace-making-room-for-a-response", "cups-two-making-a-mutual-agreement",
+            "cups-three-sharing-an-experience", "cups-four-considering-an-offer");
     private record Metadata(int version, int stepCount, String cardId, String moduleId) {
         Metadata(int version, int stepCount, String cardId) {
             this(version, stepCount, cardId, MAJOR_ARCANA);
@@ -72,7 +76,11 @@ public class LessonContent {
             Map.entry(WANDS_LESSON_IDS.get(10), new Metadata(1, 15, "wands-page", WANDS)),
             Map.entry(WANDS_LESSON_IDS.get(11), new Metadata(1, 15, "wands-knight", WANDS)),
             Map.entry(WANDS_LESSON_IDS.get(12), new Metadata(1, 15, "wands-queen", WANDS)),
-            Map.entry(WANDS_LESSON_IDS.get(13), new Metadata(1, 15, "wands-king", WANDS)));
+            Map.entry(WANDS_LESSON_IDS.get(13), new Metadata(1, 15, "wands-king", WANDS)),
+            Map.entry(CUPS_LESSON_IDS.get(0), new Metadata(1, 15, "cups-ace", CUPS)),
+            Map.entry(CUPS_LESSON_IDS.get(1), new Metadata(1, 15, "cups-two", CUPS)),
+            Map.entry(CUPS_LESSON_IDS.get(2), new Metadata(1, 15, "cups-three", CUPS)),
+            Map.entry(CUPS_LESSON_IDS.get(3), new Metadata(1, 15, "cups-four", CUPS)));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {
@@ -99,6 +107,7 @@ public class LessonContent {
     public Document document(String id) { return documents.get(id); }
     public List<Lesson> lessons(String moduleId) {
         if (WANDS.equals(moduleId)) return WANDS_LESSON_IDS.stream().map(id -> document(id).lesson()).toList();
+        if (CUPS.equals(moduleId)) return CUPS_LESSON_IDS.stream().map(id -> document(id).lesson()).toList();
         return documents.entrySet().stream().filter(entry -> METADATA.get(entry.getKey()).moduleId().equals(moduleId))
                 .map(entry -> entry.getValue().lesson()).toList();
     }

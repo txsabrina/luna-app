@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { LumeGuide } from '../../components/LumeGuide/LumeGuide';
 import { CardViewer } from '../../components/CardViewer/CardViewer';
 import type { Lesson, Observation } from './contracts';
-import { firstStepsModulePath, foolLessonId, isFirstStepsLesson, isWandsLesson, studyCardId } from './contracts';
+import { firstStepsModulePath, foolLessonId, isFirstStepsLesson, minorArcanaLessonGroup, studyCardId } from './contracts';
 import { cardHref, groupHref } from '../preview/cardSelectors';
 import { SingleChoiceStep } from './SingleChoiceStep';
 import { ClassificationStep } from './ClassificationStep';
@@ -34,11 +34,11 @@ export function LessonPlayer({ lesson, onReview }: { lesson: Lesson; onReview?: 
   const introductory = isFirstStepsLesson(lesson.id);
   const hasCardArtwork = !introductory || lesson.steps.some(item => item.type === 'study' && item.cardMode !== 'none');
   const cardId = studyCardId(lesson.id);
-  const wands = isWandsLesson(lesson.id);
-  const persistsProgress = cardId !== undefined && !wands;
+  const groupId = minorArcanaLessonGroup(lesson.id);
+  const persistsProgress = cardId !== undefined && !groupId;
   const returnsToCard = !isFool && persistsProgress;
   const returnHref = returnsToCard ? cardHref(cardId)
-    : wands ? groupHref('wands') : introductory ? firstStepsModulePath : '/modules/major-arcana';
+    : groupId ? groupHref(groupId) : introductory ? firstStepsModulePath : '/modules/major-arcana';
   const partialMessage = lesson.partialCompletionMessage
     ?? 'Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.';
   const [initialProgress] = useState(() => persistsProgress ? readStudyProgress(lesson.id) : null);

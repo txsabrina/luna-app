@@ -1,0 +1,463 @@
+{
+  "lesson": {
+    "id": "cups-ace-making-room-for-a-response",
+    "contentVersion": 1,
+    "title": "Ás de Copas — Dar espaço ao que começa a tocar você",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir o que chamou sua atenção, o que você sentiu e o que escolhe fazer.",
+      "Ler a taça apresentada como imagem de abertura, não como promessa de vínculo.",
+      "Escolher uma forma pequena de acolher um interesse sem antecipar seu futuro."
+    ],
+    "steps": [
+      {
+        "id": "01-nem-todo-comeco-precisa-de-um-nome",
+        "title": "Nem todo começo precisa de um nome",
+        "type": "study",
+        "paragraphs": [
+          "O Ás de Copas pode colocar em primeiro plano uma experiência que nos toca antes de sabermos o que fazer com ela. Você pode notar curiosidade, prazer, comoção ou vontade de se aproximar. Sentir isso é diferente de decidir voltar, participar ou construir um vínculo.",
+          "Pense numa música que deu vontade de ouvir outra vez. O que você já sabe sobre a sua reação? O que ainda não sabe sobre a próxima?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode sair de uma leitura com vontade de ficar mais um pouco. Não precisa decidir na porta se encontrou o grupo da sua vida."
+        }
+      },
+      {
+        "id": "02-o-que-aparece-e-o-que-parece-se-mover",
+        "title": "O que aparece e o que parece se mover?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha o elemento que concentra seu olhar e descreva como ele se relaciona com o que está ao redor. Se perceber água ou um traço de movimento, indique de onde parece partir. Se não perceber, use posição, escala ou contraste."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘A taça ocupa o centro e há traços descendo dela’ localiza elementos na cena clássica. ‘Alguém acabou de se apaixonar’ não descreve a cena."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-ace",
+        "imageAlt": "Ás de Copas, baralho autoral do Luna. Uma mão sai de uma nuvem e sustenta uma taça que transborda sobre um lago com flores aquáticas; uma pomba branca desce em direção à taça."
+      },
+      {
+        "id": "03-acontecimento-resposta-ou-gesto",
+        "title": "Acontecimento, resposta ou gesto?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa ouviu um poema numa roda. Classifique o que cada frase acrescenta ao relato.",
+        "items": [
+          {
+            "id": "uma-participante-leu-um-poema-sobre-uma-casa-vazia",
+            "label": "Uma participante leu um poema sobre uma casa vazia."
+          },
+          {
+            "id": "o-final-me-comoveu-e-fiquei-com-vontade-de-ouvir-de-novo",
+            "label": "O final me comoveu e fiquei com vontade de ouvir de novo."
+          },
+          {
+            "id": "pedi-o-titulo-para-poder-reler-o-poema-mais-tarde",
+            "label": "Pedi o título para poder reler o poema mais tarde."
+          }
+        ],
+        "categories": [
+          {
+            "id": "acontecimento",
+            "label": "Acontecimento"
+          },
+          {
+            "id": "resposta-sentida",
+            "label": "Resposta sentida"
+          },
+          {
+            "id": "gesto-escolhido",
+            "label": "Gesto escolhido"
+          }
+        ]
+      },
+      {
+        "id": "04-as-de-paus-e-as-de-copas-experimentar-ou-acolher",
+        "title": "Ás de Paus e Ás de Copas: experimentar ou acolher?",
+        "type": "study",
+        "paragraphs": [
+          "Você ouve a gravação de uma história e sente vontade de voltar a ela."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Paus",
+            "paragraphs": [
+              "Que parte dessa ideia eu gostaria de experimentar fazendo? Talvez eu queira gravar uma cena com um ritmo parecido."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Ás de Copas",
+            "paragraphs": [
+              "O que me tocou na escuta? Posso voltar a esse trecho e perceber melhor minha reação antes de decidir se quero produzir algo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma leitura destaca uma possibilidade de ação. A outra dá atenção à experiência de receber algo. Você pode fazer as duas coisas, mas não precisa transformar toda reação em projeto."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-taca-apresentada-sem-resposta-pronta",
+        "title": "Uma taça apresentada, sem resposta pronta",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma mão surge de uma nuvem sustentando uma taça. A cena mostra a apresentação; não mostra alguém aceitando. Podemos ler a taça como algo que chega à atenção, sem presumir quem o receberá ou o que fará com ele.",
+          "Escolha na arte do Luna um elemento em destaque. Descreva o que o torna visível. Depois formule uma associação sobre abertura que não dependa de inventar uma pessoa para recebê-lo."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-ace",
+        "imageAlt": "Ás de Copas, baralho autoral do Luna. Uma mão sai de uma nuvem e sustenta uma taça que transborda sobre um lago com flores aquáticas; uma pomba branca desce em direção à taça."
+      },
+      {
+        "id": "06-transbordar-nao-e-medir",
+        "title": "Transbordar não é medir",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, a água transborda da taça e cai sobre uma superfície com plantas aquáticas. O movimento pode evocar uma experiência que se estende além do instante em que começou. O volume de água não mede a intensidade de um sentimento real.",
+          "Qual é a diferença entre dizer ‘Fiquei pensando no poema depois da roda’ e ‘O poema transformou minha vida’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase descreve um efeito que a pessoa já notou. A segunda pode até expressar intensidade, mas afirma um alcance que um encontro, por si só, não estabelece."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-um-contexto-para-o-simbolo",
+        "title": "Um contexto para o símbolo",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica, uma pomba desce em direção à taça levando uma hóstia, motivo associado à iconografia cristã. Reconhecer essa referência situa a imagem. Não obriga a ler a carta como bênção literal ou aprovação de uma decisão.",
+          "Separe o que você pode dizer sobre a imagem daquilo que a imagem não pode confirmar sobre uma situação sua."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Posso reconhecer um motivo religioso na composição. Também posso propor uma leitura sobre receber algo com atenção. Nenhuma dessas frases comprova que uma proposta foi aprovada por uma autoridade espiritual."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-como-acolher-sem-decidir-tudo",
+        "title": "Como acolher sem decidir tudo?",
+        "paragraphs": [
+          "Você foi a uma roda de leitura. Um trecho a comoveu. Ainda não sabe se o que a interessou foi o poema, a maneira de ouvi-lo em grupo ou as duas coisas."
+        ],
+        "type": "single-choice",
+        "question": "Qual gesto dá espaço a essa reação sem decidir seu futuro?",
+        "options": [
+          {
+            "id": "assumir-desde-ja-uma-funcao-fixa-na-roda-porque-se-comover-e-sinal-de-que-quero-pertencer-ao-grupo",
+            "label": "Assumir desde já uma função fixa na roda, porque se comover é sinal de que quero pertencer ao grupo."
+          },
+          {
+            "id": "pedir-o-titulo-e-reler-o-poema-depois-notar-se-tambem-sente-vontade-de-voltar-a-roda",
+            "label": "Pedir o título e reler o poema; depois notar se também sente vontade de voltar à roda."
+          },
+          {
+            "id": "esperar-ter-certeza-de-que-o-interesse-vai-durar-antes-de-procurar-o-poema",
+            "label": "Esperar ter certeza de que o interesse vai durar antes de procurar o poema."
+          }
+        ]
+      },
+      {
+        "id": "09-o-que-exatamente-me-tocou",
+        "title": "O que exatamente me tocou?",
+        "type": "study",
+        "paragraphs": [
+          "Depois de uma exposição, você quer guardar alguma coisa da experiência, mas não sabe se foi uma obra ou a conversa que aconteceu diante dela.",
+          "Formule duas possibilidades. Qual delas você consegue explorar sem precisar decidir que a outra está errada?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Posso voltar à obra e observar se o detalhe ainda me chama. Também posso lembrar a pergunta que a conversa abriu. Talvez a reação venha do encontro entre os dois, não de uma causa única."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-receber-apoio-sem-assumir-uma-divida",
+        "title": "Receber apoio sem assumir uma dívida",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega compartilha um texto porque lembrou de um assunto que interessa a você. Gostou do gesto, mas não quer combinar uma troca semanal de materiais.",
+          "Formule um agradecimento que reconheça o gesto sem inventar uma obrigação de continuidade."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Obrigada por lembrar desse assunto. Quero ler o texto com calma.’ Essa resposta acolhe o gesto. Não precisa prometer uma troca que ninguém combinou."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-o-que-posso-dizer-so-por-mim",
+        "title": "O que posso dizer só por mim?",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Uma frase sobre minha experiência",
+            "paragraphs": [
+              "Gostei de conversar e fiquei com vontade de repetir."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Uma frase que presume a experiência da outra pessoa",
+            "paragraphs": [
+              "Foi especial para nós duas, então vamos nos encontrar de novo."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que a segunda frase acrescenta sem ter recebido uma resposta? Como manter o convite aberto?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Você pode nomear sua abertura. A reciprocidade é outra pergunta — e precisa de espaço para a outra pessoa responder."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-um-novo-amor-esta-chegando",
+        "title": "Reformular “um novo amor está chegando”",
+        "type": "study",
+        "paragraphs": [
+          "O Ás de Copas anuncia que você vai começar um relacionamento.",
+          "Reescreva para alguém que saiu contente de uma conversa. Nomeie a abertura percebida e uma forma de acolhê-la, sem prever o que a outra pessoa vai querer."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A conversa despertou vontade de se aproximar. Você pode reconhecer essa vontade e, se quiser, propor outro encontro. A resposta e o que pode nascer da troca ainda estão em aberto.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-recipiente-nao-o-desfecho",
+        "title": "Lembre o recipiente, não o desfecho",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre um elemento da prancha clássica ligado a oferecer, receber ou transbordar. Diga algo que ele não garante."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua lembrança ou escolha outro detalhe visível. Uma taça apresentada pode lembrar abertura. Não diz quem vai aceitá-la, nem por quanto tempo o interesse permanecerá."
+        ],
+        "cardId": "cups-ace",
+        "imageAlt": "Ás de Copas, baralho autoral do Luna. Uma mão sai de uma nuvem e sustenta uma taça que transborda sobre um lago com flores aquáticas; uma pomba branca desce em direção à taça."
+      },
+      {
+        "id": "14-um-gesto-do-tamanho-do-que-senti",
+        "title": "Um gesto do tamanho do que senti",
+        "type": "study",
+        "paragraphs": [
+          "Numa oficina aberta, você ouviu uma história que a fez lembrar de algo que gostaria de escrever. Ainda não quer compartilhar a lembrança nem decidir se voltará à oficina.",
+          "Escolha uma pista da carta e complete: ‘O que aconteceu foi… O que me tocou foi… Posso dar espaço a isso fazendo… O que ainda não preciso decidir é…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A água da taça clássica me lembra que uma experiência pode continuar reverberando. Ouvi uma história e fiquei com vontade de escrever uma cena minha. Posso rascunhar uma frase só para mim. Não preciso mostrar a lembrança nem prometer voltar para que esse gesto valha."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-ace",
+        "imageAlt": "Ás de Copas, baralho autoral do Luna. Uma mão sai de uma nuvem e sustenta uma taça que transborda sobre um lago com flores aquáticas; uma pomba branca desce em direção à taça."
+      },
+      {
+        "id": "15-ficha-do-as-de-copas",
+        "title": "Ficha do Ás de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Dar atenção à abertura que uma experiência desperta."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Acolher o que se sente sem transformar intensidade inicial em obrigação ou promessa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Mão e taça: algo apresentado. Água transbordando: uma experiência que pode repercutir. Pomba e hóstia: motivo de contexto cristão, não garantia aplicada à situação de quem lê."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que aconteceu? O que senti? Que gesto cabe agora? O que ainda não preciso decidir?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta garante amor novo” e “Se mexeu comigo, preciso agir.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Se algo tocou você, já merece atenção. Não precisa vir acompanhado de um contrato com o futuro."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-nem-todo-comeco-precisa-de-um-nome",
+          "02-o-que-aparece-e-o-que-parece-se-mover",
+          "03-acontecimento-resposta-ou-gesto",
+          "04-as-de-paus-e-as-de-copas-experimentar-ou-acolher"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-taca-apresentada-sem-resposta-pronta",
+          "06-transbordar-nao-e-medir",
+          "07-um-contexto-para-o-simbolo",
+          "08-como-acolher-sem-decidir-tudo"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-o-que-exatamente-me-tocou",
+          "10-receber-apoio-sem-assumir-uma-divida",
+          "11-o-que-posso-dizer-so-por-mim",
+          "12-reformular-um-novo-amor-esta-chegando"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-recipiente-nao-o-desfecho",
+          "14-um-gesto-do-tamanho-do-que-senti",
+          "15-ficha-do-as-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou acolher uma experiência sem pedir que ela já decidisse o que vem depois.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-acontecimento-resposta-ou-gesto": {
+      "items": {
+        "uma-participante-leu-um-poema-sobre-uma-casa-vazia": {
+          "expectedCategoryId": "acontecimento",
+          "feedback": {
+            "acontecimento": "Diz o que houve na roda, não como a pessoa recebeu o poema.",
+            "resposta-sentida": "Diz o que houve na roda, não como a pessoa recebeu o poema.",
+            "gesto-escolhido": "Diz o que houve na roda, não como a pessoa recebeu o poema."
+          }
+        },
+        "o-final-me-comoveu-e-fiquei-com-vontade-de-ouvir-de-novo": {
+          "expectedCategoryId": "resposta-sentida",
+          "feedback": {
+            "acontecimento": "A frase dá nome à experiência de quem ouviu. Não fala pelas outras pessoas nem promete uma ação.",
+            "resposta-sentida": "A frase dá nome à experiência de quem ouviu. Não fala pelas outras pessoas nem promete uma ação.",
+            "gesto-escolhido": "A frase dá nome à experiência de quem ouviu. Não fala pelas outras pessoas nem promete uma ação."
+          }
+        },
+        "pedi-o-titulo-para-poder-reler-o-poema-mais-tarde": {
+          "expectedCategoryId": "gesto-escolhido",
+          "feedback": {
+            "acontecimento": "A pessoa tomou uma iniciativa pequena para dar espaço ao interesse que percebeu.",
+            "resposta-sentida": "A pessoa tomou uma iniciativa pequena para dar espaço ao interesse que percebeu.",
+            "gesto-escolhido": "A pessoa tomou uma iniciativa pequena para dar espaço ao interesse que percebeu."
+          }
+        }
+      }
+    },
+    "08-como-acolher-sem-decidir-tudo": {
+      "expectedOptionId": "pedir-o-titulo-e-reler-o-poema-depois-notar-se-tambem-sente-vontade-de-voltar-a-roda",
+      "feedback": {
+        "assumir-desde-ja-uma-funcao-fixa-na-roda-porque-se-comover-e-sinal-de-que-quero-pertencer-ao-grupo": "A reação merece atenção, mas não informa se você quer ou pode assumir uma função.",
+        "pedir-o-titulo-e-reler-o-poema-depois-notar-se-tambem-sente-vontade-de-voltar-a-roda": "A releitura ajuda a distinguir o interesse pelo texto da vontade de partilhar outra experiência com o grupo.",
+        "esperar-ter-certeza-de-que-o-interesse-vai-durar-antes-de-procurar-o-poema": "Você não precisa prometer continuidade para reler. A decisão maior pode ficar em aberto."
+      }
+    }
+  }
+}

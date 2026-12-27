@@ -1,0 +1,458 @@
+{
+  "lesson": {
+    "id": "cups-three-sharing-an-experience",
+    "contentVersion": 1,
+    "title": "Três de Copas — Partilhar sem exigir a mesma alegria",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir estar no mesmo lugar, contribuir e partilhar uma experiência.",
+      "Reconhecer apoios concretos, inclusive os que não ocupam o centro.",
+      "Propor um gesto de celebração com mais de uma forma de participar.",
+      "Dar espaço a reações diferentes sem negar o que houve de bom."
+    ],
+    "steps": [
+      {
+        "id": "01-a-experiencia-nao-precisa-ser-igual-para-ser-compartilhada",
+        "title": "A experiência não precisa ser igual para ser compartilhada",
+        "type": "study",
+        "paragraphs": [
+          "O Três de Copas pode destacar o que acontece quando pessoas partilham atenção, apoio ou celebração. O foco não é só o evento realizado. É como as pessoas tornam a ocasião comum, sem precisar sentir, contribuir ou aparecer da mesma maneira.",
+          "Lembre ou imagine um encontro agradável. O que houve de compartilhado além de todo mundo estar no mesmo lugar?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se uma pessoa quer brindar e a outra quer ouvir, ainda pode haver encontro. A alegria não precisa fazer chamada."
+        }
+      },
+      {
+        "id": "02-como-a-imagem-aproxima-as-figuras",
+        "title": "Como a imagem aproxima as figuras?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha dois elementos e descreva o que orienta o olhar de um para o outro. Se houver um gesto em comum, localize-o. Se não houver figuras distintas, observe agrupamento, repetição ou espaço entre os elementos."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘As taças aparecem erguidas perto umas das outras’ descreve uma relação. ‘Todas sentem a mesma alegria’ não é algo que a altura das taças permita confirmar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-three",
+        "imageAlt": "Três de Copas, baralho autoral do Luna. Três figuras erguem taças juntas, com flores e frutas no primeiro plano."
+      },
+      {
+        "id": "03-presenca-apoio-ou-imposicao",
+        "title": "Presença, apoio ou imposição?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma roda encerrou uma leitura coletiva. Classifique o que cada frase informa sobre a participação.",
+        "items": [
+          {
+            "id": "cinco-pessoas-ficaram-na-sala-durante-toda-a-leitura",
+            "label": "Cinco pessoas ficaram na sala durante toda a leitura."
+          },
+          {
+            "id": "uma-participante-separou-as-copias-e-ajudou-quem-chegou-depois-a-encontrar-o-trecho",
+            "label": "Uma participante separou as cópias e ajudou quem chegou depois a encontrar o trecho."
+          },
+          {
+            "id": "para-provar-que-gostou-todo-mundo-vai-ter-de-contar-algo-pessoal-na-roda-de-encerramento",
+            "label": "Para provar que gostou, todo mundo vai ter de contar algo pessoal na roda de encerramento."
+          }
+        ],
+        "categories": [
+          {
+            "id": "presenca-observada",
+            "label": "Presença observada"
+          },
+          {
+            "id": "apoio-concreto",
+            "label": "Apoio concreto"
+          },
+          {
+            "id": "participacao-imposta",
+            "label": "Participação imposta"
+          }
+        ]
+      },
+      {
+        "id": "04-o-marco-e-a-maneira-de-partilha-lo",
+        "title": "O marco e a maneira de partilhá-lo",
+        "type": "study",
+        "paragraphs": [
+          "O grupo realizou sua primeira leitura aberta e quer fazer um gesto de reconhecimento ao final."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Quatro de Paus",
+            "paragraphs": [
+              "O que de fato aconteceu e quais apoios sustentaram esse marco?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Três de Copas",
+            "paragraphs": [
+              "Como dar às pessoas uma ocasião de partilhar o que viveram sem obrigar todas a falar ou reagir do mesmo modo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um marco pode ser reconhecido mesmo sem brindes. E uma experiência pode ser partilhada mesmo sem ser uma grande conquista."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-tres-tacas-voltadas-para-um-gesto-comum",
+        "title": "Três taças voltadas para um gesto comum",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, três figuras erguem taças num arranjo próximo. A cena pode sugerir celebração ou comunhão. O gesto comum não conta o que ocorreu antes nem indica a mesma experiência interior para todas.",
+          "Encontre na arte do Luna um centro compartilhado ou um gesto que organize a cena. Se não houver um centro claro, descreva como a proximidade reúne as partes. Depois pense em algo que um grupo pode partilhar sem chegar à mesma opinião."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-three",
+        "imageAlt": "Três de Copas, baralho autoral do Luna. Três figuras erguem taças juntas, com flores e frutas no primeiro plano."
+      },
+      {
+        "id": "06-o-primeiro-plano-nao-e-todo-o-encontro",
+        "title": "O primeiro plano não é todo o encontro",
+        "type": "study",
+        "paragraphs": [
+          "Frutas e outros elementos da colheita aparecem junto às figuras na versão clássica. A composição deixa visível tanto o gesto das taças quanto o entorno material. Podemos olhar para o que foi reunido, não só para quem recebe mais atenção.",
+          "Imagine uma roda que funcionou porque alguém tornou os textos fáceis de encontrar. Como reconhecer essa contribuição sem obrigar quem ajudou a aparecer no centro da celebração?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Posso agradecer pela organização dos textos. Se quiser incluir nomes numa publicação, pergunto antes. Reconhecer uma contribuição não dá direito de decidir sua exposição."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-um-centro-comum-com-mais-de-uma-entrada",
+        "title": "Um centro comum com mais de uma entrada",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo quer partilhar um trecho marcante da leitura. Algumas pessoas preferem ler em voz alta; outras querem contribuir sem falar na frente de todos.",
+          "Proponha duas maneiras de participar que ainda sirvam ao mesmo encontro. Inclua a possibilidade de apenas ouvir."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um formato",
+            "paragraphs": [
+              "Deixo quem quiser ler uma frase e ofereço a opção de indicar uma página para que outra pessoa leia. Quem só quiser ouvir pode ficar na roda sem precisar justificar sua escolha."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-celebrar-sem-transformar-gratidao-em-presenca-obrigatoria",
+        "title": "Celebrar sem transformar gratidão em presença obrigatória",
+        "paragraphs": [
+          "Após uma leitura, o grupo quer agradecer às pessoas que ajudaram. Algumas querem brindar; uma precisa sair logo; outra prefere não falar em público."
+        ],
+        "type": "single-choice",
+        "question": "Qual formato permite partilhar o reconhecimento sem exigir a mesma participação?",
+        "options": [
+          {
+            "id": "fazer-um-agradecimento-breve-e-oferecer-um-brinde-opcional-sem-tratar-a-saida-ou-o-silencio-como-falta-de-gratidao",
+            "label": "Fazer um agradecimento breve e oferecer um brinde opcional, sem tratar a saída ou o silêncio como falta de gratidão."
+          },
+          {
+            "id": "esperar-ate-que-todas-tenham-tempo-e-pedir-uma-fala-de-cada-uma",
+            "label": "Esperar até que todas tenham tempo e pedir uma fala de cada uma."
+          },
+          {
+            "id": "deixar-as-mais-animadas-celebrar-e-agradecer-apenas-a-quem-aparecer",
+            "label": "Deixar as mais animadas celebrar e agradecer apenas a quem aparecer."
+          }
+        ]
+      },
+      {
+        "id": "09-alegria-e-desconforto-podem-caber-no-mesmo-relato",
+        "title": "Alegria e desconforto podem caber no mesmo relato",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa gostou de ouvir as leituras, mas achou difícil encontrar um momento para contribuir. Outras dizem que a roda fluiu bem.",
+          "Descreva a experiência do grupo sem apagar nenhuma das duas informações. Sugira uma mudança ligada ao que foi relatado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma síntese",
+            "paragraphs": [
+              "A escuta funcionou para parte da roda, e uma pessoa não encontrou espaço para entrar na conversa. Podemos manter a leitura aberta e oferecer um momento opcional em dupla. Ouvir a dificuldade não obriga a dizer que o encontro inteiro falhou."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-apoio-concreto-em-vez-de-somos-todas-proximas",
+        "title": "Apoio concreto em vez de “somos todas próximas”",
+        "type": "study",
+        "paragraphs": [
+          "Imagine agradecer a um grupo pela maneira como recebeu uma participante nova. Descreva uma ação e seu efeito, sem afirmar que todas se tornaram amigas."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um agradecimento",
+            "paragraphs": [
+              "‘Quando vocês explicaram como escolher os trechos, ela conseguiu acompanhar a rodada sem adivinhar a regra.’ Isso reconhece um apoio observado, não atribui um vínculo que ninguém expressou."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-troca-a-dois-e-uma-experiencia-do-grupo",
+        "title": "Uma troca a dois e uma experiência do grupo",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas se ofereceram para comentar os textos uma da outra. Na roda maior, outras preferiram ouvir e guardar uma pergunta para o fim."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Dois de Copas",
+            "paragraphs": [
+              "O que as duas aceitaram oferecer entre si?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Três de Copas",
+            "paragraphs": [
+              "Que formas de participação fazem parte da experiência comum sem obrigar todo mundo a assumir a mesma troca a dois?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Pertencer a um grupo não significa aceitar todos os convites que circulam nele. A partilha pode ter limites diferentes."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-se-todos-gostam-voce-tambem-deveria-gostar",
+        "title": "Reformular “se todos gostam, você também deveria gostar”",
+        "type": "study",
+        "paragraphs": [
+          "O Três de Copas diz que este é seu grupo e que você deveria se sentir feliz por estar nele.",
+          "Reescreva para alguém que gostou da atividade mas ainda não sabe se quer voltar. Reconheça o que pôde ser partilhado e preserve a liberdade de sentir ou decidir outra coisa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A roda ofereceu uma experiência em comum. Vale notar quais gestos facilitaram sua participação e que parte não serviu tão bem para você. Não é preciso repetir a reação de outras pessoas para avaliar se quer voltar.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-gesto-e-o-entorno",
+        "title": "Lembre o gesto e o entorno",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de gesto compartilhado e uma pista do entorno. Qual delas faz pensar na ocasião? Qual faz pensar no que ajuda a sustentá-la?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que aparece nesta arte ou escolha outras pistas. Quem chama atenção primeiro não precisa representar toda a experiência do grupo."
+        ],
+        "cardId": "cups-three",
+        "imageAlt": "Três de Copas, baralho autoral do Luna. Três figuras erguem taças juntas, com flores e frutas no primeiro plano."
+      },
+      {
+        "id": "14-partilhar-um-momento-sem-cobrar-uma-reacao",
+        "title": "Partilhar um momento sem cobrar uma reação",
+        "type": "study",
+        "paragraphs": [
+          "Numa roda de histórias, uma pessoa leu, outra organizou os textos, e duas ouviram. O grupo tem cinco minutos para encerrar. Uma participante prefere não compartilhar nada pessoal.",
+          "Escolha uma pista da carta e complete: ‘O que pudemos partilhar foi… Um apoio que quero reconhecer é… Quem quiser pode… Quem preferir pode… Não vou usar… como prova de pertencimento.’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma prática possível",
+            "paragraphs": [
+              "As taças próximas na prancha clássica me lembram de reunir atenções, não de igualar reações. Compartilhamos a escuta e pudemos acompanhar porque os textos estavam na ordem certa. Agradeço por isso. Quem quiser pode indicar uma frase da história; quem preferir pode só ouvir. Não uso o número de falas para decidir quem fez parte."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-three",
+        "imageAlt": "Três de Copas, baralho autoral do Luna. Três figuras erguem taças juntas, com flores e frutas no primeiro plano."
+      },
+      {
+        "id": "15-ficha-do-tres-de-copas",
+        "title": "Ficha do Três de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Partilhar uma experiência e reconhecer os apoios que tornam possível estar nela."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Celebrar e acolher sem exigir exposição, unanimidade ou um sentimento igual para todas as pessoas."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Taças erguidas: gesto comum. Figuras reunidas: atenção compartilhada. Colheita ao redor: elementos que compõem e sustentam a ocasião."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que partilhamos? Que apoio merece ser nomeado? Como alguém pode entrar ou só observar? O que não devo presumir?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Todas estão felizes”, “Quem não celebra não pertence” e “A carta prevê uma festa”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Um gesto em comum não precisa virar um teste de entusiasmo."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-a-experiencia-nao-precisa-ser-igual-para-ser-compartilhada",
+          "02-como-a-imagem-aproxima-as-figuras",
+          "03-presenca-apoio-ou-imposicao",
+          "04-o-marco-e-a-maneira-de-partilha-lo"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-tres-tacas-voltadas-para-um-gesto-comum",
+          "06-o-primeiro-plano-nao-e-todo-o-encontro",
+          "07-um-centro-comum-com-mais-de-uma-entrada",
+          "08-celebrar-sem-transformar-gratidao-em-presenca-obrigatoria"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-alegria-e-desconforto-podem-caber-no-mesmo-relato",
+          "10-apoio-concreto-em-vez-de-somos-todas-proximas",
+          "11-uma-troca-a-dois-e-uma-experiencia-do-grupo",
+          "12-reformular-se-todos-gostam-voce-tambem-deveria-gostar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-gesto-e-o-entorno",
+          "14-partilhar-um-momento-sem-cobrar-uma-reacao",
+          "15-ficha-do-tres-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer o que um grupo partilhou e abrir mais de uma maneira de fazer parte.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-presenca-apoio-ou-imposicao": {
+      "items": {
+        "cinco-pessoas-ficaram-na-sala-durante-toda-a-leitura": {
+          "expectedCategoryId": "presenca-observada",
+          "feedback": {
+            "presenca-observada": "Diz quem permaneceu no espaço; não mostra como cada pessoa participou ou se sentiu.",
+            "apoio-concreto": "Diz quem permaneceu no espaço; não mostra como cada pessoa participou ou se sentiu.",
+            "participacao-imposta": "Diz quem permaneceu no espaço; não mostra como cada pessoa participou ou se sentiu."
+          }
+        },
+        "uma-participante-separou-as-copias-e-ajudou-quem-chegou-depois-a-encontrar-o-trecho": {
+          "expectedCategoryId": "apoio-concreto",
+          "feedback": {
+            "presenca-observada": "Nomeia uma contribuição que tornou possível acompanhar.",
+            "apoio-concreto": "Nomeia uma contribuição que tornou possível acompanhar.",
+            "participacao-imposta": "Nomeia uma contribuição que tornou possível acompanhar."
+          }
+        },
+        "para-provar-que-gostou-todo-mundo-vai-ter-de-contar-algo-pessoal-na-roda-de-encerramento": {
+          "expectedCategoryId": "participacao-imposta",
+          "feedback": {
+            "presenca-observada": "A fala transforma partilha em obrigação e usa exposição como prova de pertencimento.",
+            "apoio-concreto": "A fala transforma partilha em obrigação e usa exposição como prova de pertencimento.",
+            "participacao-imposta": "A fala transforma partilha em obrigação e usa exposição como prova de pertencimento."
+          }
+        }
+      }
+    },
+    "08-celebrar-sem-transformar-gratidao-em-presenca-obrigatoria": {
+      "expectedOptionId": "fazer-um-agradecimento-breve-e-oferecer-um-brinde-opcional-sem-tratar-a-saida-ou-o-silencio-como-falta-de-gratidao",
+      "feedback": {
+        "fazer-um-agradecimento-breve-e-oferecer-um-brinde-opcional-sem-tratar-a-saida-ou-o-silencio-como-falta-de-gratidao": "Existe um gesto comum acessível a quem fica, e a contribuição de ninguém depende de participar do brinde.",
+        "esperar-ate-que-todas-tenham-tempo-e-pedir-uma-fala-de-cada-uma": "Busca incluir as pessoas, mas torna a fala uma condição para participar.",
+        "deixar-as-mais-animadas-celebrar-e-agradecer-apenas-a-quem-aparecer": "Confunde visibilidade na celebração com contribuição ao encontro."
+      }
+    }
+  }
+}

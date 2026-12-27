@@ -129,9 +129,12 @@ const wandsLessons = {
   'wands-king': { id: 'wands-king-delegating-decisions', version: 1, steps: 15 },
 };
 
-export function isWandsLesson(id: string) {
-  return Object.values(wandsLessons).some(lesson => lesson.id === id);
-}
+const cupsLessons = {
+  'cups-ace': { id: 'cups-ace-making-room-for-a-response', version: 1, steps: 15 },
+  'cups-two': { id: 'cups-two-making-a-mutual-agreement', version: 1, steps: 15 },
+  'cups-three': { id: 'cups-three-sharing-an-experience', version: 1, steps: 15 },
+  'cups-four': { id: 'cups-four-considering-an-offer', version: 1, steps: 15 },
+};
 
 const lessonCatalog = {
   'major-00-fool': { id: foolLessonId, version: foolContentVersion, steps: foolStepCount },
@@ -157,6 +160,7 @@ const lessonCatalog = {
   'major-20-judgement': { id: 'judgement-reconsidering-without-condemnation', version: 1, steps: 15 },
   'major-21-world': { id: 'world-closing-without-perfection', version: 1, steps: 15 },
   ...wandsLessons,
+  ...cupsLessons,
 };
 export type StudyCardId = keyof typeof lessonCatalog;
 const studyCards = Object.keys(lessonCatalog) as StudyCardId[];
@@ -173,6 +177,12 @@ export function isStudyLessonPath(path: string) {
 
 export function studyCardId(lessonId: string) {
   return studyCards.find(card => lessonCatalog[card].id === lessonId);
+}
+
+export function minorArcanaLessonGroup(lessonId: string) {
+  const cardId = studyCardId(lessonId);
+  if (cardId?.startsWith('wands-')) return 'wands';
+  if (cardId?.startsWith('cups-')) return 'cups';
 }
 
 export function isLesson(value: unknown, id = foolLessonId): value is Lesson {

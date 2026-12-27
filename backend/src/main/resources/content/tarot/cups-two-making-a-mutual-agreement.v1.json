@@ -1,0 +1,458 @@
+{
+  "lesson": {
+    "id": "cups-two-making-a-mutual-agreement",
+    "contentVersion": 1,
+    "title": "Dois de Copas — A troca não se decide de um lado só",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir afinidade percebida, resposta expressa e acordo assumido.",
+      "Ler gestos voltados um para o outro sem inferir sentimentos iguais.",
+      "Formular um convite que admita aceitação, contraproposta ou recusa.",
+      "Delimitar o que foi combinado sem estender o acordo por suposição."
+    ],
+    "steps": [
+      {
+        "id": "01-o-que-aconteceu-entre-nos",
+        "title": "O que aconteceu entre nós?",
+        "type": "study",
+        "paragraphs": [
+          "O Dois de Copas pode destacar uma troca em que a resposta de cada pessoa importa. Afinidade percebida pode motivar um convite. Reciprocidade se observa no que foi efetivamente oferecido, respondido ou combinado. Não precisamos supor que os motivos, os sentimentos ou o grau de interesse sejam idênticos.",
+          "Compare ‘Acho que trabalhamos bem juntas’ com ‘Combinamos trabalhar juntas na quinta’. Qual frase você poderia confirmar com a outra pessoa relendo o combinado?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Eu posso gostar muito de uma conversa. Para dizer que combinamos outra, ainda falta a outra pessoa."
+        }
+      },
+      {
+        "id": "02-dois-gestos-nao-dois-pensamentos",
+        "title": "Dois gestos, não dois pensamentos",
+        "type": "study",
+        "paragraphs": [
+          "Localize duas figuras ou dois elementos em relação. Descreva distância, direção ou posição. Se houver taças, veja como cada uma ocupa a composição. Não atribua sentimentos a partir da semelhança entre os gestos."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘As duas figuras seguram taças voltadas uma para a outra’ descreve a cena clássica. ‘As duas querem a mesma coisa’ exigiria outra informação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-two",
+        "imageAlt": "Dois de Copas, baralho autoral do Luna. Duas figuras frente a frente seguram taças douradas; acima delas, há um emblema com serpentes entrelaçadas e uma cabeça de leão alada."
+      },
+      {
+        "id": "03-afinidade-resposta-ou-acordo",
+        "title": "Afinidade, resposta ou acordo?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Duas pessoas conversaram sobre trocar leituras de seus textos. Classifique cada frase.",
+        "items": [
+          {
+            "id": "senti-que-gostamos-de-discutir-o-mesmo-tipo-de-historia",
+            "label": "Senti que gostamos de discutir o mesmo tipo de história."
+          },
+          {
+            "id": "tenho-interesse-mas-so-consigo-ler-um-paragrafo-ela-respondeu",
+            "label": "‘Tenho interesse, mas só consigo ler um parágrafo’, ela respondeu."
+          },
+          {
+            "id": "combinamos-trocar-um-paragrafo-ate-quinta-cada-uma-comenta-uma-coisa",
+            "label": "Combinamos trocar um parágrafo até quinta; cada uma comenta uma coisa."
+          }
+        ],
+        "categories": [
+          {
+            "id": "afinidade-percebida",
+            "label": "Afinidade percebida"
+          },
+          {
+            "id": "resposta-expressa",
+            "label": "Resposta expressa"
+          },
+          {
+            "id": "acordo-assumido",
+            "label": "Acordo assumido"
+          }
+        ]
+      },
+      {
+        "id": "04-minha-abertura-e-a-nossa-troca",
+        "title": "Minha abertura e a nossa troca",
+        "type": "study",
+        "paragraphs": [
+          "Depois de uma conversa, você quer propor um encontro para ler dois poemas juntas."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Copas",
+            "paragraphs": [
+              "O que nessa conversa me tocou e despertou vontade de voltar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dois de Copas",
+            "paragraphs": [
+              "O que posso oferecer, o que a outra pessoa quer oferecer e qual encontro faria sentido para as duas?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma resposta sincera sobre mim não substitui uma resposta da outra pessoa. Um convite faz a passagem entre essas duas coisas."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-duas-tacas-nem-sempre-a-mesma-oferta",
+        "title": "Duas taças, nem sempre a mesma oferta",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, duas figuras se voltam uma para a outra, cada qual com uma taça. A composição pode sugerir uma troca. Ela não informa se o conteúdo é igual, se a disposição tem o mesmo tamanho ou se o acordo já foi feito.",
+          "Descreva uma semelhança e uma diferença entre duas partes da arte do Luna. Se os objetos não estiverem claros, compare as posições. Use a diferença para pensar em contribuições que podem ser recíprocas sem precisar ser idênticas."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-two",
+        "imageAlt": "Dois de Copas, baralho autoral do Luna. Duas figuras frente a frente seguram taças douradas; acima delas, há um emblema com serpentes entrelaçadas e uma cabeça de leão alada."
+      },
+      {
+        "id": "06-um-emblema-nao-firma-o-acordo",
+        "title": "Um emblema não firma o acordo",
+        "type": "study",
+        "paragraphs": [
+          "Acima das figuras clássicas, aparece um motivo com serpentes entrelaçadas e uma cabeça de leão alada. O emblema enquadra o encontro e chama atenção para o que ocorre entre as figuras. Não funciona, nesta leitura, como selo de compatibilidade ou de destino.",
+          "Se uma imagem dá destaque a um encontro, o que ainda precisamos ouvir das pessoas para falar de um acordo?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Precisamos saber o que cada uma aceitou, em que condições e por quanto tempo. Um gesto de aproximação não responde a essas perguntas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-reciproco-nao-significa-simetrico",
+        "title": "Recíproco não significa simétrico",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa lê o parágrafo da outra em voz alta. A outra prefere comentar por escrito. As duas querem receber uma devolutiva sobre clareza e concordam com os formatos."
+        ],
+        "blocks": [
+          {
+            "label": "Fazer o mesmo gesto",
+            "paragraphs": [
+              "As duas poderiam comentar em voz alta. Isso seria simétrico, mas não é requisito para que exista troca."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Entender o que cada uma oferece",
+            "paragraphs": [
+              "Uma oferece escuta em voz alta; a outra, comentário escrito. As duas sabem o que vão receber e aceitam."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Reciprocidade pede resposta e entendimento do acordo. Não é uma contabilidade de gestos idênticos."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-uma-contraproposta-ainda-merece-resposta",
+        "title": "Uma contraproposta ainda merece resposta",
+        "paragraphs": [
+          "Você propõe trocar textos inteiros. A outra pessoa diz: ‘Quero participar, mas só consigo ler uma página esta semana’. Uma página pode servir, se vocês delimitarem a pergunta."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta transforma o interesse em um acordo claro?",
+        "options": [
+          {
+            "id": "confirmar-a-troca-dos-textos-inteiros-ja-que-ela-disse-que-quer-participar",
+            "label": "Confirmar a troca dos textos inteiros, já que ela disse que quer participar."
+          },
+          {
+            "id": "tratar-a-contraproposta-como-recusa-e-desistir-sem-responder",
+            "label": "Tratar a contraproposta como recusa e desistir sem responder."
+          },
+          {
+            "id": "propor-uma-pagina-de-cada-texto-combinar-o-que-observar-e-confirmar-se-esse-recorte-serve-as-duas",
+            "label": "Propor uma página de cada texto, combinar o que observar e confirmar se esse recorte serve às duas."
+          }
+        ]
+      },
+      {
+        "id": "09-um-sim-tem-contorno",
+        "title": "Um sim tem contorno",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega aceitou ouvir você ler um trecho no ensaio. Você pensa em gravar a leitura e compartilhar a gravação depois.",
+          "Diga o que já foi aceito e o que ainda precisa de uma pergunta separada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Ela aceitou ouvir a leitura. Se for participar de uma gravação, é preciso combinar a gravação e seu uso. Um sim para a primeira atividade não autoriza a segunda."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-fazer-um-convite-que-admite-resposta",
+        "title": "Fazer um convite que admite resposta",
+        "type": "study",
+        "paragraphs": [
+          "Transforme ‘Você vem, né?’ num convite que diga o que você propõe e deixe espaço para a pessoa recusar ou sugerir outra condição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um convite",
+            "paragraphs": [
+              "‘Você gostaria de trocar comentários sobre um parágrafo nesta semana? Se estiver sem tempo, podemos deixar para outra hora.’ A pessoa sabe o tamanho do pedido e pode responder sem ter de adivinhar qual resposta você espera."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-quando-os-dois-lados-entenderam-coisas-diferentes",
+        "title": "Quando os dois lados entenderam coisas diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Depois de combinarem ‘olhar os textos’, uma pessoa espera sugestões de revisão; a outra entendeu que bastava dizer qual trecho ficou na memória.",
+          "Formule uma pergunta que esclareça a diferença antes de acusar alguém de descumprir o combinado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Quando falamos em olhar os textos, eu imaginei sugestões de revisão. O que você tinha entendido? Podemos combinar uma pergunta que caiba para nós duas?’ Há uma diferença de expectativa a resolver, não uma quebra de acordo já comprovada."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-carta-confirma-que-e-reciproco",
+        "title": "Reformular “a carta confirma que é recíproco”",
+        "type": "study",
+        "paragraphs": [
+          "O Dois de Copas confirma que a outra pessoa sente o mesmo que você.",
+          "Reescreva para uma pessoa que quer convidar uma conhecida para uma prática em dupla. Preserve a possibilidade de troca sem afirmar um sentimento que ainda não foi expresso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A carta pode orientar a atenção para o que vocês conseguem trocar. Diga o que gostaria de propor e escute o que ela quer ou pode oferecer. O que ainda não foi respondido não entra como parte do combinado.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-gesto-e-o-que-ele-deixa-aberto",
+        "title": "Lembre o gesto e o que ele deixa aberto",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre uma relação entre as figuras ou as taças da cena clássica. Diga uma coisa que pode descrever e outra que só as pessoas envolvidas poderiam responder."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a pista ou escolha outra relação nesta arte. Gestos voltados um para o outro podem sugerir troca. Não mostram, sozinhos, o conteúdo ou as condições do que foi aceito."
+        ],
+        "cardId": "cups-two",
+        "imageAlt": "Dois de Copas, baralho autoral do Luna. Duas figuras frente a frente seguram taças douradas; acima delas, há um emblema com serpentes entrelaçadas e uma cabeça de leão alada."
+      },
+      {
+        "id": "14-um-convite-duas-respostas-possiveis-um-acordo-com-limites",
+        "title": "Um convite, duas respostas possíveis, um acordo com limites",
+        "type": "study",
+        "paragraphs": [
+          "Você quer trocar uma leitura de Tarô com uma colega. Quer praticar explicar uma associação; não quer discutir assuntos pessoais. A colega disse que tem curiosidade, mas ainda não disse como gostaria de participar.",
+          "Escolha uma pista e complete: ‘Posso oferecer… Meu limite é… Vou perguntar… Se ela propuser outro formato, precisamos combinar…’. Inclua uma resposta que não seja ‘sim’ e que o convite permita receber sem pressão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma troca possível",
+            "paragraphs": [
+              "As duas taças clássicas me lembram que uma proposta tem dois lados. Posso oferecer uma leitura breve com pergunta fictícia e pedir um comentário sobre minha associação. Pergunto o que ela gostaria de praticar. Se ela preferir só observar hoje, não trato isso como acordo de troca: posso aceitar outro formato ou deixar para depois."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-two",
+        "imageAlt": "Dois de Copas, baralho autoral do Luna. Duas figuras frente a frente seguram taças douradas; acima delas, há um emblema com serpentes entrelaçadas e uma cabeça de leão alada."
+      },
+      {
+        "id": "15-ficha-do-dois-de-copas",
+        "title": "Ficha do Dois de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Construir uma troca a partir de respostas expressas."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Reconhecer afinidade sem usá-la como prova de reciprocidade ou como autorização para algo não combinado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figuras frente a frente e duas taças: relação e oferta de dois lados. Emblema acima: destaque do encontro, não garantia de compatibilidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que posso oferecer? O que a outra pessoa respondeu? O recorte foi aceito pelas duas? O que ainda não está combinado?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta confirma que sente o mesmo” e “Um sim vale para tudo.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "O bonito da troca é que a segunda voz pode dizer algo que você não teria escrito por ela."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-que-aconteceu-entre-nos",
+          "02-dois-gestos-nao-dois-pensamentos",
+          "03-afinidade-resposta-ou-acordo",
+          "04-minha-abertura-e-a-nossa-troca"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-duas-tacas-nem-sempre-a-mesma-oferta",
+          "06-um-emblema-nao-firma-o-acordo",
+          "07-reciproco-nao-significa-simetrico",
+          "08-uma-contraproposta-ainda-merece-resposta"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-um-sim-tem-contorno",
+          "10-fazer-um-convite-que-admite-resposta",
+          "11-quando-os-dois-lados-entenderam-coisas-diferentes",
+          "12-reformular-a-carta-confirma-que-e-reciproco"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-gesto-e-o-que-ele-deixa-aberto",
+          "14-um-convite-duas-respostas-possiveis-um-acordo-com-limites",
+          "15-ficha-do-dois-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou fazer um convite, ouvir uma resposta e delimitar um acordo sem falar no lugar de outra pessoa.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-afinidade-resposta-ou-acordo": {
+      "items": {
+        "senti-que-gostamos-de-discutir-o-mesmo-tipo-de-historia": {
+          "expectedCategoryId": "afinidade-percebida",
+          "feedback": {
+            "afinidade-percebida": "A frase descreve como uma pessoa percebeu a conversa. Não confirma o que a outra está disposta a fazer.",
+            "resposta-expressa": "A frase descreve como uma pessoa percebeu a conversa. Não confirma o que a outra está disposta a fazer.",
+            "acordo-assumido": "A frase descreve como uma pessoa percebeu a conversa. Não confirma o que a outra está disposta a fazer."
+          }
+        },
+        "tenho-interesse-mas-so-consigo-ler-um-paragrafo-ela-respondeu": {
+          "expectedCategoryId": "resposta-expressa",
+          "feedback": {
+            "afinidade-percebida": "A outra pessoa informou interesse e limite. Ainda falta saber se esse recorte serve a quem convidou.",
+            "resposta-expressa": "A outra pessoa informou interesse e limite. Ainda falta saber se esse recorte serve a quem convidou.",
+            "acordo-assumido": "A outra pessoa informou interesse e limite. Ainda falta saber se esse recorte serve a quem convidou."
+          }
+        },
+        "combinamos-trocar-um-paragrafo-ate-quinta-cada-uma-comenta-uma-coisa": {
+          "expectedCategoryId": "acordo-assumido",
+          "feedback": {
+            "afinidade-percebida": "As duas aceitaram um recorte comum e agora sabem o que esperar.",
+            "resposta-expressa": "As duas aceitaram um recorte comum e agora sabem o que esperar.",
+            "acordo-assumido": "As duas aceitaram um recorte comum e agora sabem o que esperar."
+          }
+        }
+      }
+    },
+    "08-uma-contraproposta-ainda-merece-resposta": {
+      "expectedOptionId": "propor-uma-pagina-de-cada-texto-combinar-o-que-observar-e-confirmar-se-esse-recorte-serve-as-duas",
+      "feedback": {
+        "confirmar-a-troca-dos-textos-inteiros-ja-que-ela-disse-que-quer-participar": "Isso usa o interesse para apagar o limite explícito.",
+        "tratar-a-contraproposta-como-recusa-e-desistir-sem-responder": "Ela não aceitou o recorte inicial, mas ofereceu outro. Você pode aceitar, negociar ou recusar esse novo recorte.",
+        "propor-uma-pagina-de-cada-texto-combinar-o-que-observar-e-confirmar-se-esse-recorte-serve-as-duas": "A resposta reconhece o limite e faz do novo recorte uma escolha compartilhada, em vez de uma obrigação implícita."
+      }
+    }
+  }
+}

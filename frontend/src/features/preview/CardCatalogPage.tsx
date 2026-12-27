@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { request } from '../learning/api';
-import { catalogLessonId, isLesson, isWandsLesson } from '../learning/contracts';
+import { catalogLessonId, isLesson, minorArcanaLessonGroup } from '../learning/contracts';
 import type { Lesson } from '../learning/contracts';
 import { lessonActionLabel, readStudyProgress, watchStudyProgress } from '../learning/studyProgress';
 import { catalogCards } from './cards';
@@ -62,7 +62,7 @@ function CardPresentation({ card, lessonId }: { card: (typeof catalogCards)[numb
   const trigger = useRef<HTMLButtonElement>(null);
   const [expanded, setExpanded] = useState(false);
   const [access, setAccess] = useState<{ kind: 'loading' | 'unavailable' } | { kind: 'available'; lesson: Lesson }>({ kind: 'loading' });
-  const progressLessonId = lessonId && !isWandsLesson(lessonId) ? lessonId : undefined;
+  const progressLessonId = lessonId && !minorArcanaLessonGroup(lessonId) ? lessonId : undefined;
   const [saved, setSaved] = useState(() => progressLessonId ? readStudyProgress(progressLessonId) : null);
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
