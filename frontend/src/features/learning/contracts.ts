@@ -117,6 +117,10 @@ const wandsLessons = {
   'wands-two': { id: 'wands-two-comparing-directions', version: 1, steps: 15 },
   'wands-three': { id: 'wands-three-following-up', version: 1, steps: 15 },
   'wands-four': { id: 'wands-four-recognizing-a-milestone', version: 1, steps: 15 },
+  'wands-five': { id: 'wands-five-comparing-proposals', version: 1, steps: 15 },
+  'wands-six': { id: 'wands-six-scoping-recognition', version: 1, steps: 15 },
+  'wands-seven': { id: 'wands-seven-defending-a-criterion', version: 1, steps: 15 },
+  'wands-eight': { id: 'wands-eight-ordering-actions', version: 1, steps: 15 },
 };
 
 export function isWandsLesson(id: string) {

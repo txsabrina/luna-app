@@ -20,7 +20,9 @@ public class LessonContent {
     public static final String WANDS = "wands";
     private static final List<String> WANDS_LESSON_IDS = List.of(
             "wands-ace-first-attempt", "wands-two-comparing-directions",
-            "wands-three-following-up", "wands-four-recognizing-a-milestone");
+            "wands-three-following-up", "wands-four-recognizing-a-milestone",
+            "wands-five-comparing-proposals", "wands-six-scoping-recognition",
+            "wands-seven-defending-a-criterion", "wands-eight-ordering-actions");
     private record Metadata(int version, int stepCount, String cardId, String moduleId) {
         Metadata(int version, int stepCount, String cardId) {
             this(version, stepCount, cardId, MAJOR_ARCANA);
@@ -57,7 +59,11 @@ public class LessonContent {
             Map.entry(WANDS_LESSON_IDS.get(0), new Metadata(1, 15, "wands-ace", WANDS)),
             Map.entry(WANDS_LESSON_IDS.get(1), new Metadata(1, 15, "wands-two", WANDS)),
             Map.entry(WANDS_LESSON_IDS.get(2), new Metadata(1, 15, "wands-three", WANDS)),
-            Map.entry(WANDS_LESSON_IDS.get(3), new Metadata(1, 15, "wands-four", WANDS)));
+            Map.entry(WANDS_LESSON_IDS.get(3), new Metadata(1, 15, "wands-four", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(4), new Metadata(1, 15, "wands-five", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(5), new Metadata(1, 15, "wands-six", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(6), new Metadata(1, 15, "wands-seven", WANDS)),
+            Map.entry(WANDS_LESSON_IDS.get(7), new Metadata(1, 15, "wands-eight", WANDS)));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {

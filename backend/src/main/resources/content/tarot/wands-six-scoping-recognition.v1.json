@@ -1,0 +1,468 @@
+{
+  "lesson": {
+    "id": "wands-six-scoping-recognition",
+    "contentVersion": 1,
+    "title": "Seis de Paus — Reconhecer uma conquista sem aumentar o que ela prova",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir realização observada, reconhecimento e domínio demonstrado.",
+      "Ler sinais públicos de destaque sem presumir aprovação unânime.",
+      "Dar crédito específico sem apagar quem aparece menos.",
+      "Usar o reconhecimento para orientar a próxima prática, não como medida única do próprio valor."
+    ],
+    "steps": [
+      {
+        "id": "01-o-que-o-elogio-reconhece",
+        "title": "O que o elogio reconhece?",
+        "type": "study",
+        "paragraphs": [
+          "O Seis de Paus pode destacar uma realização que recebeu reconhecimento. Um elogio é um acontecimento: alguém reconheceu alguma coisa. Para usá-lo sem exagerar, vale perguntar quem o fez, a que parte se referiu e o que ainda não foi avaliado.",
+          "Pense na diferença entre ‘Gostei’ e ‘Agora consegui entender quem está falando’. Qual frase ajuda mais a descobrir o que funcionou numa cena?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se disseram que sua abertura ficou clara, guarde o elogio. Só não precisa colocá-lo como parecer sobre todos os capítulos."
+        }
+      },
+      {
+        "id": "02-quem-ocupa-o-centro-da-cena",
+        "title": "Quem ocupa o centro da cena?",
+        "type": "study",
+        "paragraphs": [
+          "Localize o elemento que recebe mais destaque e outro que ficou atrás ou à margem. Se não houver várias figuras claras, compare tamanho, contraste ou altura entre dois elementos."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma figura montada se destaca entre outras’ descreve a cena clássica. ‘Todos concordam que ela é a melhor’ vai além da posição das figuras e daquilo que a imagem permite ver."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-six",
+        "imageAlt": "Seis de Paus, baralho autoral do Luna. Uma figura a cavalo segura um bastão com uma coroa de folhas; outras pessoas erguem bastões ao redor."
+      },
+      {
+        "id": "03-realizacao-reconhecimento-ou-generalizacao",
+        "title": "Realização, reconhecimento ou generalização?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma equipe mostrou a abertura de um conto numa leitura de teste. Classifique o que cada frase pode sustentar.",
+        "items": [
+          {
+            "id": "a-abertura-foi-lida-inteira-nos-tres-minutos-combinados",
+            "label": "A abertura foi lida inteira nos três minutos combinados."
+          },
+          {
+            "id": "duas-leitoras-disseram-que-a-primeira-fala-ajudou-a-identificar-a-narradora",
+            "label": "Duas leitoras disseram que a primeira fala ajudou a identificar a narradora."
+          },
+          {
+            "id": "agora-a-equipe-domina-qualquer-leitura-publica",
+            "label": "Agora a equipe domina qualquer leitura pública."
+          }
+        ],
+        "categories": [
+          {
+            "id": "realizacao-observada",
+            "label": "Realização observada"
+          },
+          {
+            "id": "reconhecimento-recebido",
+            "label": "Reconhecimento recebido"
+          },
+          {
+            "id": "generalizacao-sem-apoio",
+            "label": "Generalização sem apoio"
+          }
+        ]
+      },
+      {
+        "id": "04-um-encontro-realizado-e-um-trabalho-reconhecido",
+        "title": "Um encontro realizado e um trabalho reconhecido",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda de leitura aconteceu. Depois, uma visitante disse que o modo de apresentar as autoras a ajudou a acompanhar os textos."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Quatro de Paus",
+            "paragraphs": [
+              "Que marco aconteceu e que apoios tornaram o encontro possível?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Seis de Paus",
+            "paragraphs": [
+              "O que a visitante reconheceu? Que parte do reconhecimento podemos atribuir à forma como a apresentação foi preparada?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O encontro pode merecer celebração sem que alguém elogie uma parte específica. O elogio acrescenta informação sobre o que ficou visível para quem observou."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-marca-de-reconhecimento",
+        "title": "A marca de reconhecimento",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica Waite–Smith, uma figura montada carrega um bastão adornado com uma coroa. A coroa pode funcionar como marca visível de distinção. Ela não informa o critério pelo qual o reconhecimento foi concedido.",
+          "Encontre na arte do Luna uma pista que destaque um elemento dos demais. Depois imagine uma mostra em que um trabalho recebe um selo. Que pergunta você faria antes de concluir o que o selo reconhece?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "Foi destaque pela clareza, pelo tema, pela escolha do público ou por outro motivo? Saber o motivo ajuda a entender o alcance do reconhecimento."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-six",
+        "imageAlt": "Seis de Paus, baralho autoral do Luna. Uma figura a cavalo segura um bastão com uma coroa de folhas; outras pessoas erguem bastões ao redor."
+      },
+      {
+        "id": "06-o-primeiro-plano-nao-mostra-todo-o-trabalho",
+        "title": "O primeiro plano não mostra todo o trabalho",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, a figura montada aparece em destaque entre outras figuras. Essa diferença pode ajudar a pensar em quem recebe atenção e quem aparece menos. A carta não conta o que cada pessoa contribuiu.",
+          "Uma autora recebe elogios pela leitura. Outra pessoa ajudou a marcar as pausas e não estava no palco.",
+          "Como aceitar o elogio sem usar a visibilidade para repartir todo o mérito?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta possível",
+            "paragraphs": [
+              "‘Obrigada. Fiquei feliz que a leitura ficou fácil de acompanhar. A organização das pausas no ensaio também ajudou muito.’ Você não precisa negar sua contribuição para reconhecer a outra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-atencao-preferencia-e-compreensao",
+        "title": "Atenção, preferência e compreensão",
+        "type": "study",
+        "paragraphs": [
+          "Um desenho recebe muitos comentários sobre a cor. Você queria descobrir se a imagem torna clara a ordem de uma história."
+        ],
+        "blocks": [
+          {
+            "label": "O que os comentários mostram",
+            "paragraphs": [
+              "A cor chamou atenção e algumas pessoas quiseram falar dela."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "O que ainda precisa de outra pergunta",
+            "paragraphs": [
+              "Para entender a ordem da história, vale pedir que alguém conte o que aconteceu primeiro e o que mudou no quadro seguinte."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma reação forte pode ser importante sem responder à pergunta pela qual você queria avaliar o trabalho."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-receber-o-reconhecimento-sem-exagerar-o-alcance",
+        "title": "Receber o reconhecimento sem exagerar o alcance",
+        "paragraphs": [
+          "Uma leitora elogiou o tamanho das letras numa exposição: disse que pôde ler de pé, sem se aproximar. Você também quer saber se as legendas explicam bem as obras."
+        ],
+        "type": "single-choice",
+        "question": "O que vale registrar a partir desse retorno?",
+        "options": [
+          {
+            "id": "o-tamanho-funcionou-para-essa-leitora-vou-manter-esse-dado-e-verificar-separadamente-como-o-texto-foi-entendido",
+            "label": "O tamanho funcionou para essa leitora. Vou manter esse dado e verificar separadamente como o texto foi entendido."
+          },
+          {
+            "id": "as-legendas-estao-resolvidas-porque-a-leitora-conseguiu-le-las",
+            "label": "As legendas estão resolvidas, porque a leitora conseguiu lê-las."
+          },
+          {
+            "id": "o-comentario-nao-vale-ate-que-a-leitora-avalie-tambem-o-conteudo",
+            "label": "O comentário não vale até que a leitora avalie também o conteúdo."
+          }
+        ]
+      },
+      {
+        "id": "09-credito-que-diz-o-que-alguem-fez",
+        "title": "Crédito que diz o que alguém fez",
+        "type": "study",
+        "paragraphs": [
+          "O grupo recebeu comentários positivos sobre o ritmo da apresentação. Uma pessoa cortou repetições; outra preparou a ordem dos trechos; uma terceira fez a leitura.",
+          "Formule um reconhecimento que relacione contribuições ao resultado sem precisar eleger uma pessoa como responsável por tudo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um reconhecimento",
+            "paragraphs": [
+              "‘A leitura teve um ritmo fácil de acompanhar. Cortar as repetições deu espaço às pausas; a ordem ajudou a ligar as cenas; a leitura fez essas escolhas aparecerem para o público.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-silencio-nao-mede-desvalor",
+        "title": "Silêncio não mede desvalor",
+        "type": "study",
+        "paragraphs": [
+          "Você mostra outra página do mesmo trabalho e recebe menos reações. Não sabe quantas pessoas a viram nem em que condições foi compartilhada.",
+          "Diga o que pode afirmar e que comparação ajudaria a avaliar a página sem usar o número de reações como único critério."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação",
+            "paragraphs": [
+              "Posso dizer que recebi menos reações. Para saber se essa página ficou menos clara, posso mostrá-la e pedir que alguém indique a sequência da cena. Menos resposta não prova menos qualidade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-fazer-do-elogio-uma-pista-para-a-pratica",
+        "title": "Fazer do elogio uma pista para a prática",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas dizem que o exemplo inicial de sua oficina as ajudou a começar. O exemplo ocupa pouco tempo, mas você considerava cortá-lo para incluir mais conteúdo.",
+          "Diga o que vale preservar e o que ainda precisa ser conferido. Não trate duas devolutivas como obrigação de repetir o encontro inteiro sem mudanças."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano",
+            "paragraphs": [
+              "Mantenho a função do exemplo inicial: mostrar o primeiro gesto. Posso testar uma versão mais curta e observar se as pessoas ainda conseguem começar. Preservo o que ajudou, não necessariamente cada palavra do exemplo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-vitoria-esta-garantida",
+        "title": "Reformular “a vitória está garantida”",
+        "type": "study",
+        "paragraphs": [
+          "O Seis de Paus garante que todos vão admirar seu trabalho.",
+          "Reescreva para alguém que já recebeu um elogio concreto. Nomeie o que foi visto e uma decisão futura que o elogio não resolve."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A leitora reconheceu que a abertura ficou clara. Você pode preservar o gesto que ajudou a apresentar a narradora e pedir uma leitura separada do final. O comentário não garante a recepção da obra inteira.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-marca-e-o-que-ficou-fora-dela",
+        "title": "Lembre a marca e o que ficou fora dela",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre uma pista clássica de reconhecimento. Diga algo que ela destaca e algo que ela não permite avaliar."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a pista ou escolha outro elemento em destaque. Visibilidade faz uma contribuição aparecer, mas não torna invisíveis as demais nem informa, sozinha, por que houve reconhecimento."
+        ],
+        "cardId": "wands-six",
+        "imageAlt": "Seis de Paus, baralho autoral do Luna. Uma figura a cavalo segura um bastão com uma coroa de folhas; outras pessoas erguem bastões ao redor."
+      },
+      {
+        "id": "14-um-reconhecimento-com-alcance-e-credito",
+        "title": "Um reconhecimento com alcance e crédito",
+        "type": "study",
+        "paragraphs": [
+          "Você apresentou uma leitura de uma carta numa oficina. Uma participante disse que conseguiu distinguir observação de associação quando você mostrou as duas frases lado a lado. Uma colega ajudou a preparar o exemplo. Ninguém avaliou ainda se a turma consegue aplicar o método sem sua orientação.",
+          "Escolha uma pista visual e complete: ‘O que foi reconhecido foi… Sei disso porque… Uma contribuição que merece crédito é… Ainda não posso afirmar… Para aprender mais, eu…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A coroa no bastão clássico me lembra que o elogio tem um foco. Uma participante reconheceu a diferença entre as frases no exemplo. Minha colega ajudou a escolher duas que podiam ser comparadas. Ainda não sei se a turma consegue fazer isso sem ajuda. Na próxima prática, peço uma descrição e uma associação com outra pista da carta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-six",
+        "imageAlt": "Seis de Paus, baralho autoral do Luna. Uma figura a cavalo segura um bastão com uma coroa de folhas; outras pessoas erguem bastões ao redor."
+      },
+      {
+        "id": "15-ficha-do-seis-de-paus",
+        "title": "Ficha do Seis de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer uma realização que se tornou visível para alguém."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Receber reconhecimento sem ignorar contribuições menos visíveis nem confundir atenção com domínio."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figura montada: destaque. Coroa no bastão: marca de reconhecimento. Outras figuras: uma cena compartilhada, que não estabelece unanimidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Quem reconheceu o quê? Que evidência sustenta isso? A quem cabe crédito? O que continua por avaliar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta garante vitória, fama ou aprovação de todos."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Aceitar o aplauso é diferente de pedir que ele diga tudo sobre o que você fez."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-que-o-elogio-reconhece",
+          "02-quem-ocupa-o-centro-da-cena",
+          "03-realizacao-reconhecimento-ou-generalizacao",
+          "04-um-encontro-realizado-e-um-trabalho-reconhecido"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-marca-de-reconhecimento",
+          "06-o-primeiro-plano-nao-mostra-todo-o-trabalho",
+          "07-atencao-preferencia-e-compreensao",
+          "08-receber-o-reconhecimento-sem-exagerar-o-alcance"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-credito-que-diz-o-que-alguem-fez",
+          "10-silencio-nao-mede-desvalor",
+          "11-fazer-do-elogio-uma-pista-para-a-pratica",
+          "12-reformular-a-vitoria-esta-garantida"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-marca-e-o-que-ficou-fora-dela",
+          "14-um-reconhecimento-com-alcance-e-credito",
+          "15-ficha-do-seis-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou receber um reconhecimento, dar crédito específico e dizer o que ainda vale aprender.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-realizacao-reconhecimento-ou-generalizacao": {
+      "items": {
+        "a-abertura-foi-lida-inteira-nos-tres-minutos-combinados": {
+          "expectedCategoryId": "realizacao-observada",
+          "feedback": {
+            "realizacao-observada": "Diz o que aconteceu e qual condição foi atendida.",
+            "reconhecimento-recebido": "Diz o que aconteceu e qual condição foi atendida.",
+            "generalizacao-sem-apoio": "Diz o que aconteceu e qual condição foi atendida."
+          }
+        },
+        "duas-leitoras-disseram-que-a-primeira-fala-ajudou-a-identificar-a-narradora": {
+          "expectedCategoryId": "reconhecimento-recebido",
+          "feedback": {
+            "realizacao-observada": "Nomeia quem comentou e que parte do trabalho funcionou para essas pessoas.",
+            "reconhecimento-recebido": "Nomeia quem comentou e que parte do trabalho funcionou para essas pessoas.",
+            "generalizacao-sem-apoio": "Nomeia quem comentou e que parte do trabalho funcionou para essas pessoas."
+          }
+        },
+        "agora-a-equipe-domina-qualquer-leitura-publica": {
+          "expectedCategoryId": "generalizacao-sem-apoio",
+          "feedback": {
+            "realizacao-observada": "Uma tentativa e duas devolutivas não avaliam todo contexto nem todas as habilidades de apresentação.",
+            "reconhecimento-recebido": "Uma tentativa e duas devolutivas não avaliam todo contexto nem todas as habilidades de apresentação.",
+            "generalizacao-sem-apoio": "Uma tentativa e duas devolutivas não avaliam todo contexto nem todas as habilidades de apresentação."
+          }
+        }
+      }
+    },
+    "08-receber-o-reconhecimento-sem-exagerar-o-alcance": {
+      "expectedOptionId": "o-tamanho-funcionou-para-essa-leitora-vou-manter-esse-dado-e-verificar-separadamente-como-o-texto-foi-entendido",
+      "feedback": {
+        "o-tamanho-funcionou-para-essa-leitora-vou-manter-esse-dado-e-verificar-separadamente-como-o-texto-foi-entendido": "A resposta honra o que foi reconhecido e não pede que a legibilidade prove a compreensão.",
+        "as-legendas-estao-resolvidas-porque-a-leitora-conseguiu-le-las": "Conseguir ler é uma condição importante. Ainda não diz o que o texto ajudou a compreender.",
+        "o-comentario-nao-vale-ate-que-a-leitora-avalie-tambem-o-conteudo": "O comentário tem valor no recorte que observou. A outra pergunta pode ser investigada sem descartar a primeira."
+      }
+    }
+  }
+}
