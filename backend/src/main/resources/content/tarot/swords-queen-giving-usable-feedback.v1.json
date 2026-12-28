@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "swords-queen-giving-usable-feedback",
+    "contentVersion": 1,
+    "title": "Rainha de Espadas — Uma devolutiva que a pessoa consegue usar",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir observação do trabalho, efeito sobre a leitura e julgamento pessoal.",
+      "Formular uma devolutiva localizada e ligada ao pedido de quem a recebe.",
+      "Explicitar um limite sem apresentar preferência como regra universal.",
+      "Preservar a autoria: indicar um problema sem assumir a solução pela outra pessoa."
+    ],
+    "steps": [
+      {
+        "id": "01-franqueza-nao-precisa-de-adjetivo-sobre-a-pessoa",
+        "title": "Franqueza não precisa de adjetivo sobre a pessoa",
+        "type": "study",
+        "paragraphs": [
+          "A Rainha de Espadas pode destacar uma palavra que separa o que se quer avaliar daquilo que não cabe julgar. Uma devolutiva útil aponta uma passagem ou gesto, explica seu efeito e, se for o caso, propõe uma pergunta ou pedido. Ela não precisa concluir quem a pessoa é.",
+          "Você prefere receber ‘o texto é cansativo’ ou saber em qual passagem a leitora perdeu a ligação? O que cada frase permite revisar?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Dizer ‘me perdi na segunda fala’ dá uma pista. Dizer ‘você é confusa’ dá trabalho para a pessoa que recebeu a frase."
+        }
+      },
+      {
+        "id": "02-a-mao-e-a-espada-nao-escrevem-uma-personalidade",
+        "title": "A mão e a espada não escrevem uma personalidade",
+        "type": "study",
+        "paragraphs": [
+          "Descreva dois gestos ou dois elementos próximos da figura. Se as mãos não estiverem claras, escolha a direção de um objeto e a posição da figura em relação a ele."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma mão sustenta a espada e a outra se estende’ descreve a prancha clássica. ‘A figura é fria e impaciente’ acrescenta um perfil que a imagem não demonstra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-queen",
+        "imageAlt": "Rainha de Espadas, baralho autoral do Luna. Uma figura coroada está sentada de perfil, com uma espada erguida numa mão e a outra mão aberta. Nuvens e montanhas aparecem ao fundo."
+      },
+      {
+        "id": "03-passagem-efeito-ou-julgamento",
+        "title": "Passagem, efeito ou julgamento?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma leitora comenta o rascunho de um conto. Classifique o trabalho de cada frase.",
+        "items": [
+          {
+            "id": "no-terceiro-paragrafo-a-voz-muda-sem-que-o-nome-apareca",
+            "label": "No terceiro parágrafo, a voz muda sem que o nome apareça."
+          },
+          {
+            "id": "nesse-ponto-eu-ja-nao-sabia-quem-estava-falando",
+            "label": "Nesse ponto, eu já não sabia quem estava falando."
+          },
+          {
+            "id": "voce-nao-sabe-conduzir-uma-historia",
+            "label": "Você não sabe conduzir uma história."
+          }
+        ],
+        "categories": [
+          {
+            "id": "observacao-localizada",
+            "label": "Observação localizada"
+          },
+          {
+            "id": "efeito-na-leitura",
+            "label": "Efeito na leitura"
+          },
+          {
+            "id": "julgamento-pessoal",
+            "label": "Julgamento pessoal"
+          }
+        ]
+      },
+      {
+        "id": "04-escutar-o-pedido-e-tornar-a-devolutiva-utilizavel",
+        "title": "Escutar o pedido e tornar a devolutiva utilizável",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa diz que ficou insegura sobre o começo do texto. Você notou uma troca de voz pouco indicada."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Rainha de Copas",
+            "paragraphs": [
+              "Ela quer só contar como foi escrever, quer ser ouvida ou pediu uma devolutiva sobre o texto?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta da Rainha de Espadas",
+            "paragraphs": [
+              "Se a devolutiva foi pedida, qual passagem aponto e que efeito consigo descrever sem falar pela autora?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Escutar esclarece que ajuda foi pedida. A precisão faz com que essa ajuda possa ser usada."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-lamina-erguida-uma-mao-aberta",
+        "title": "Uma lâmina erguida, uma mão aberta",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura sentada sustenta uma espada erguida e estende a outra mão. A combinação pode sugerir distinção e abertura à resposta. Essa é uma associação; a pose não informa o que a figura diria nem como escutaria.",
+          "Escolha uma relação entre gesto, objeto e espaço na arte do Luna. Use-a para pensar numa devolutiva que seja precisa e ainda permita que a autora explique o que pretendia."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-queen",
+        "imageAlt": "Rainha de Espadas, baralho autoral do Luna. Uma figura coroada está sentada de perfil, com uma espada erguida numa mão e a outra mão aberta. Nuvens e montanhas aparecem ao fundo."
+      },
+      {
+        "id": "06-o-recorte-do-pedido-vem-antes-da-sua-lista",
+        "title": "O recorte do pedido vem antes da sua lista",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega pediu um comentário sobre a clareza da abertura. Você também tem sugestões para o título, o fim e a fonte do texto.",
+          "O que pertence à devolutiva pedida? Como tratar as outras ideias sem impor outra revisão?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Responda à dúvida sobre a abertura. Se as demais ideias puderem ajudar, pergunte se a colega quer ouvi-las. Ter sugestões não é o mesmo que receber autorização para revisar o trabalho inteiro."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-reformule-um-adjetivo-como-informacao-utilizavel",
+        "title": "Reformule um adjetivo como informação utilizável",
+        "type": "study",
+        "paragraphs": [
+          "Este cartaz está poluído.",
+          "Localize uma dificuldade e descreva seu efeito. Depois faça uma pergunta que a pessoa possa experimentar em outra versão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma devolutiva",
+            "paragraphs": [
+              "‘O título e o horário têm o mesmo tamanho e ficam muito próximos. De longe, encontrei o horário primeiro. Que diferença faria dar mais espaço ao título?’ A autora pode testar isso sem aceitar um rótulo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-ser-clara-sem-assumir-a-autoria",
+        "title": "Ser clara sem assumir a autoria",
+        "paragraphs": [
+          "A autora quer saber em que momento você parou de acompanhar uma cena. Você se perdeu na troca de voz no terceiro parágrafo."
+        ],
+        "type": "single-choice",
+        "question": "Qual devolutiva atende melhor ao pedido?",
+        "options": [
+          {
+            "id": "no-terceiro-paragrafo-li-a-primeira-fala-como-se-ainda-fosse-da-narradora-uma-marca-de-quem-entra-ali-me-ajudaria-a-acompanhar",
+            "label": "‘No terceiro parágrafo, li a primeira fala como se ainda fosse da narradora. Uma marca de quem entra ali me ajudaria a acompanhar.’"
+          },
+          {
+            "id": "a-cena-e-confusa-eu-escreveria-tudo-em-primeira-pessoa",
+            "label": "‘A cena é confusa. Eu escreveria tudo em primeira pessoa.’"
+          },
+          {
+            "id": "esta-boa-nao-quero-interferir-no-seu-estilo",
+            "label": "‘Está boa; não quero interferir no seu estilo.’"
+          }
+        ]
+      },
+      {
+        "id": "09-preferencia-nao-e-defeito-do-trabalho",
+        "title": "Preferência não é defeito do trabalho",
+        "type": "study",
+        "paragraphs": [
+          "Você prefere finais explícitos. O texto usa uma abertura deliberada para deixar a pergunta com a leitora.",
+          "Formule uma devolutiva que diferencie seu gosto de uma dificuldade concreta de acompanhar o final."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma formulação",
+            "paragraphs": [
+              "‘Eu gosto de finais mais fechados. Aqui, entendi que a dúvida foi proposital. Minha dificuldade foi outra: não consegui identificar a quem a última fala se dirigia.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-diga-o-limite-e-proponha-o-que-ainda-cabe",
+        "title": "Diga o limite e proponha o que ainda cabe",
+        "type": "study",
+        "paragraphs": [
+          "Uma equipe quer que você comente vinte páginas até amanhã. Você só consegue ler a primeira cena com atenção.",
+          "Responda com um limite claro e um recorte que a equipe possa aceitar ou recusar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Até amanhã, consigo ler a primeira cena e comentar a entrada. Não consigo revisar as vinte páginas nesse prazo. Esse recorte ajudaria ou preferem combinar outra pessoa?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-devolutiva-e-uma-decisao-tem-alcances-diferentes",
+        "title": "Uma devolutiva e uma decisão têm alcances diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Você observou que uma legenda ficou difícil de ler à distância. A equipe precisa decidir quais legendas entram na mostra."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Rainha de Espadas",
+            "paragraphs": [
+              "Em qual trecho a leitura falhou e em que condição eu percebi isso?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei de Espadas",
+            "paragraphs": [
+              "Que medida de legibilidade vale para todas as legendas, e como será aplicada antes de decidir?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma boa observação alimenta uma decisão. Não precisa tomar o lugar do critério que será usado para todo o conjunto."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-seja-brutalmente-honesta",
+        "title": "Reformular “seja brutalmente honesta”",
+        "type": "study",
+        "paragraphs": [
+          "A Rainha de Espadas manda dizer a verdade sem se importar com quem vai ouvir.",
+          "Reescreva para uma pessoa que quer comentar um rascunho sem esconder onde se perdeu nem definir a autora pelo texto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Diga onde a leitura perdeu o fio e o que faltou para você acompanhar. Pergunte se era esse o efeito buscado. A observação pode ser franca sem virar sentença sobre quem escreveu.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-os-dois-gestos",
+        "title": "Lembre os dois gestos",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica que associe à precisão e outra que possa evocar abertura. Diga por que uma devolutiva pode precisar das duas."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira as pistas ou escolha outras. Você pode nomear um ponto com clareza e ainda deixar espaço para a autora dizer o que pretendia."
+        ],
+        "cardId": "swords-queen",
+        "imageAlt": "Rainha de Espadas, baralho autoral do Luna. Uma figura coroada está sentada de perfil, com uma espada erguida numa mão e a outra mão aberta. Nuvens e montanhas aparecem ao fundo."
+      },
+      {
+        "id": "14-passagem-efeito-pedido-e-espaco-para-resposta",
+        "title": "Passagem, efeito, pedido e espaço para resposta",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega pediu que você lesse a abertura de uma história. Na segunda fala, você achou que a narradora mudou. Só mais tarde entendeu que a mesma pessoa continuava falando. Sua tarefa é comentar a abertura, não escolher o novo estilo do texto.",
+          "Escolha uma pista visual e complete: ‘A passagem é… O efeito na minha leitura foi… Meu pedido ou pergunta é… A escolha que deixo com a autora é…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma devolutiva possível",
+            "paragraphs": [
+              "A espada e a mão estendida da figura clássica me lembram de separar a dificuldade e deixar espaço para resposta. Na segunda fala, pensei que outra pessoa tinha entrado. Você queria que eu duvidasse de quem fala ou que acompanhasse a mesma voz? Se a segunda opção era o objetivo, uma marca discreta pode ajudar. Você escolhe qual marca cabe na cena."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-queen",
+        "imageAlt": "Rainha de Espadas, baralho autoral do Luna. Uma figura coroada está sentada de perfil, com uma espada erguida numa mão e a outra mão aberta. Nuvens e montanhas aparecem ao fundo."
+      },
+      {
+        "id": "15-ficha-da-rainha-de-espadas",
+        "title": "Ficha da Rainha de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Dizer com precisão o que foi observado, que efeito teve e o que pode ser revisto ou perguntado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Ser franca sem usar clareza como licença para diminuir; ser cuidadosa sem esconder o ponto que foi pedido."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Espada erguida: distinção possível. Mão estendida: abertura à resposta, não prova de caráter."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Que ajuda foi pedida? Onde aconteceu? Qual foi o efeito? Que decisão ainda é da outra pessoa?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Franqueza exige dureza” e “Meu gosto é a regra”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma devolutiva corta melhor quando separa o problema da pessoa."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-franqueza-nao-precisa-de-adjetivo-sobre-a-pessoa",
+          "02-a-mao-e-a-espada-nao-escrevem-uma-personalidade",
+          "03-passagem-efeito-ou-julgamento",
+          "04-escutar-o-pedido-e-tornar-a-devolutiva-utilizavel"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-lamina-erguida-uma-mao-aberta",
+          "06-o-recorte-do-pedido-vem-antes-da-sua-lista",
+          "07-reformule-um-adjetivo-como-informacao-utilizavel",
+          "08-ser-clara-sem-assumir-a-autoria"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-preferencia-nao-e-defeito-do-trabalho",
+          "10-diga-o-limite-e-proponha-o-que-ainda-cabe",
+          "11-uma-devolutiva-e-uma-decisao-tem-alcances-diferentes",
+          "12-reformular-seja-brutalmente-honesta"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-os-dois-gestos",
+          "14-passagem-efeito-pedido-e-espaco-para-resposta",
+          "15-ficha-da-rainha-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou oferecer uma devolutiva localizada que preserva a clareza, o limite e a autoria da outra pessoa.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-passagem-efeito-ou-julgamento": {
+      "items": {
+        "no-terceiro-paragrafo-a-voz-muda-sem-que-o-nome-apareca": {
+          "expectedCategoryId": "observacao-localizada",
+          "feedback": {
+            "observacao-localizada": "Indica uma passagem que a autora pode encontrar.",
+            "efeito-na-leitura": "Indica uma passagem que a autora pode encontrar.",
+            "julgamento-pessoal": "Indica uma passagem que a autora pode encontrar."
+          }
+        },
+        "nesse-ponto-eu-ja-nao-sabia-quem-estava-falando": {
+          "expectedCategoryId": "efeito-na-leitura",
+          "feedback": {
+            "observacao-localizada": "Informa o que aconteceu para esta leitora, sem falar por todas as pessoas.",
+            "efeito-na-leitura": "Informa o que aconteceu para esta leitora, sem falar por todas as pessoas.",
+            "julgamento-pessoal": "Informa o que aconteceu para esta leitora, sem falar por todas as pessoas."
+          }
+        },
+        "voce-nao-sabe-conduzir-uma-historia": {
+          "expectedCategoryId": "julgamento-pessoal",
+          "feedback": {
+            "observacao-localizada": "Amplia uma dificuldade de leitura para uma afirmação sobre a capacidade da autora.",
+            "efeito-na-leitura": "Amplia uma dificuldade de leitura para uma afirmação sobre a capacidade da autora.",
+            "julgamento-pessoal": "Amplia uma dificuldade de leitura para uma afirmação sobre a capacidade da autora."
+          }
+        }
+      }
+    },
+    "08-ser-clara-sem-assumir-a-autoria": {
+      "expectedOptionId": "no-terceiro-paragrafo-li-a-primeira-fala-como-se-ainda-fosse-da-narradora-uma-marca-de-quem-entra-ali-me-ajudaria-a-acompanhar",
+      "feedback": {
+        "no-terceiro-paragrafo-li-a-primeira-fala-como-se-ainda-fosse-da-narradora-uma-marca-de-quem-entra-ali-me-ajudaria-a-acompanhar": "Você localiza a passagem, descreve o efeito e indica a função da mudança. A autora ainda escolhe como resolver.",
+        "a-cena-e-confusa-eu-escreveria-tudo-em-primeira-pessoa": "Dá uma avaliação ampla e oferece uma solução antes de localizar a dificuldade.",
+        "esta-boa-nao-quero-interferir-no-seu-estilo": "Respeitar a autoria não exige omitir a informação que a autora pediu."
+      }
+    }
+  }
+}

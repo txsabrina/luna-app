@@ -158,6 +158,9 @@ const swordsLessons = {
   'swords-nine': { id: 'swords-nine-separating-fact-from-fear', version: 1, steps: 15 },
   'swords-ten': { id: 'swords-ten-closing-an-attempt', version: 1, steps: 15 },
   'swords-page': { id: 'swords-page-checking-the-source', version: 1, steps: 15 },
+  'swords-knight': { id: 'swords-knight-giving-a-timely-notice', version: 1, steps: 15 },
+  'swords-queen': { id: 'swords-queen-giving-usable-feedback', version: 1, steps: 15 },
+  'swords-king': { id: 'swords-king-explaining-a-decision', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {

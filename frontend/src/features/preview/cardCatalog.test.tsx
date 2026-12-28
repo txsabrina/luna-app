@@ -58,7 +58,7 @@ describe('Catálogo local', () => {
     expect(screen.getByText('Imagem de Ás de Copas indisponível.')).toBeTruthy();
     expect(screen.getByRole('link', { name: /Ás de Copas/ }).getAttribute('href')).toBe(cardHref('cups-ace'));
   });
-  it.each(['major-00-fool', 'swords-knight'])('apresenta %s sem API e com disponibilidade precisa', id => {
+  it.each(['major-00-fool', 'pentacles-ace'])('apresenta %s sem API e com disponibilidade precisa', id => {
     const fetch = vi.fn(); vi.stubGlobal('fetch', fetch);
     open(cardHref(id));
     expect(fetch).not.toHaveBeenCalled();
