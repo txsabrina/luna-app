@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "pentacles-king-managing-a-shared-resource",
+    "contentVersion": 1,
+    "title": "Rei de Ouros — Responder pelo uso de hoje e pelo recurso de amanhã",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir uso imediato, manutenção e reserva de um recurso comum.",
+      "Perceber custos de acesso, desgaste e reposição que não aparecem na quantidade total disponível.",
+      "Definir um critério de distribuição que possa ser explicado.",
+      "Combinar quem acompanha o recurso e que evidência pede outra decisão."
+    ],
+    "steps": [
+      {
+        "id": "01-um-recurso-comum-nao-se-administra-so-olhando-o-que-sobrou",
+        "title": "Um recurso comum não se administra só olhando o que sobrou",
+        "type": "study",
+        "paragraphs": [
+          "O Rei de Ouros pode chamar atenção para a responsabilidade por um recurso ao longo do tempo. Que parte pode ser usada agora? O que precisa de manutenção? Há razão para manter uma reserva? Não basta dizer que tudo pertence ao grupo. É preciso combinar como o grupo pode contar com isso hoje e nas próximas rodadas.",
+          "Imagine seis suportes compartilhados. Que informação faz diferença além de saber que existem seis?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se emprestamos todos os apoios hoje, ainda vale perguntar quem vai conferir os que voltarem com parafuso frouxo."
+        }
+      },
+      {
+        "id": "02-posse-representada-nao-demonstra-responsabilidade",
+        "title": "Posse representada não demonstra responsabilidade",
+        "type": "study",
+        "paragraphs": [
+          "Escolha algo que a figura sustenta e algo que compõe o espaço ao redor. Descreva distâncias, apoios ou repetições. Se os objetos não estiverem claros, observe como o espaço distribui a atenção."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura segura um pentáculo junto ao assento’ descreve uma relação na cena clássica. ‘Ela administra bem tudo o que possui’ exigiria observar decisões e seus efeitos."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-king",
+        "imageAlt": "Rei de Ouros, baralho autoral do Luna. Uma figura coroada senta-se num trono com cabeças de touro e segura um pentáculo dourado e um cetro. Há videiras ao redor e um castelo ao fundo."
+      },
+      {
+        "id": "03-uso-manutencao-ou-reserva",
+        "title": "Uso, manutenção ou reserva?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo usa suportes para mostrar cartas e imagens. Classifique a função principal de cada proposta.",
+        "items": [
+          {
+            "id": "destinar-quatro-suportes-a-roda-desta-tarde",
+            "label": "Destinar quatro suportes à roda desta tarde."
+          },
+          {
+            "id": "retirar-o-apoio-instavel-e-combinar-seu-conserto-antes-de-repo-lo",
+            "label": "Retirar o apoio instável e combinar seu conserto antes de repô-lo."
+          },
+          {
+            "id": "manter-um-apoio-em-bom-estado-separado-para-substituir-outro-que-nao-funcione-durante-a-demonstracao",
+            "label": "Manter um apoio em bom estado separado para substituir outro que não funcione durante a demonstração."
+          }
+        ],
+        "categories": [
+          {
+            "id": "uso-atual",
+            "label": "Uso atual"
+          },
+          {
+            "id": "manutencao",
+            "label": "Manutenção"
+          },
+          {
+            "id": "reserva-com-finalidade",
+            "label": "Reserva com finalidade"
+          }
+        ]
+      },
+      {
+        "id": "04-proteger-uma-reserva-e-responder-pelo-conjunto",
+        "title": "Proteger uma reserva e responder pelo conjunto",
+        "type": "study",
+        "paragraphs": [
+          "O grupo deixou dois apoios de lado para substituir os que apresentarem problema. Agora precisa decidir como os demais serão usados durante várias oficinas."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Quatro de Ouros",
+            "paragraphs": [
+              "O que esta reserva protege e em que condição vale abrir uma parte?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei de Ouros",
+            "paragraphs": [
+              "Como o conjunto vai circular, quem confere seu estado e quando revemos a quantidade em uso e a quantidade reservada?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma regra de reserva resolve uma parte do cuidado. Responder pelo conjunto inclui acesso, manutenção e revisão."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-pentaculo-o-cetro-e-o-entorno",
+        "title": "O pentáculo, o cetro e o entorno",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura sentada segura um pentáculo e um cetro. Vegetação e construções fazem parte do entorno. Podemos usar essa composição para perguntar pelo vínculo entre ter recursos e responder por seu uso. A cena não comprova prosperidade, competência ou direito de decidir sem ouvir ninguém.",
+          "Escolha uma pista de destaque, apoio ou abundância na arte do Luna. Diga o que seria preciso saber para distinguir um recurso presente de um recurso em condição de uso."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-king",
+        "imageAlt": "Rei de Ouros, baralho autoral do Luna. Uma figura coroada senta-se num trono com cabeças de touro e segura um pentáculo dourado e um cetro. Há videiras ao redor e um castelo ao fundo."
+      },
+      {
+        "id": "06-contar-objetos-nao-basta-para-contar-disponibilidade",
+        "title": "Contar objetos não basta para contar disponibilidade",
+        "type": "study",
+        "paragraphs": [
+          "Há oito suportes no armário. Dois estão instáveis e um foi emprestado para outra sala no mesmo horário.",
+          "Que quantidade pode ser considerada no plano de hoje? O que fazer com o restante da informação?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Cinco estão disponíveis nas condições descritas. Os dois instáveis precisam de manutenção; o emprestado volta a contar quando for devolvido. O total continua sendo oito, mas não é o número que permite organizar a sessão de hoje."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-um-criterio-que-nao-muda-com-a-pessoa",
+        "title": "Um critério que não muda com a pessoa",
+        "type": "study",
+        "paragraphs": [
+          "Duas atividades pedem os mesmos suportes. Uma precisa deles para que as pessoas consigam comparar imagens; a outra pode usar a tela sem perder sua finalidade.",
+          "Formule um critério que sirva aos dois pedidos. Diga como explicaria a decisão a quem não recebeu o material."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um critério",
+            "paragraphs": [
+              "Priorizo a atividade que não tem alternativa utilizável para a prática. A outra usa a tela desta vez. Se a tela também falhar ou não servir para o objetivo, reabro a distribuição. Não distribuo pela proximidade com quem fez o pedido."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-decidir-sem-esconder-o-custo-de-amanha",
+        "title": "Decidir sem esconder o custo de amanhã",
+        "paragraphs": [
+          "Sete apoios estão utilizáveis. A prática de hoje exige cinco. Um apoio extra está reservado para substituir falhas. Pedem dois para uma demonstração em que a tela funciona. Há outro apoio em reparo, mas ele não estará pronto hoje."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão protege a prática e explica o uso do restante?",
+        "options": [
+          {
+            "id": "entregar-os-dois-excedentes-a-demonstracao-e-contar-com-o-apoio-em-reparo-se-algum-falhar",
+            "label": "Entregar os dois excedentes à demonstração e contar com o apoio em reparo se algum falhar."
+          },
+          {
+            "id": "destinar-cinco-a-pratica-manter-a-reserva-e-oferecer-se-for-util-o-apoio-restante-a-demonstracao-junto-da-tela",
+            "label": "Destinar cinco à prática, manter a reserva e oferecer, se for útil, o apoio restante à demonstração junto da tela."
+          },
+          {
+            "id": "manter-todos-os-apoios-no-armario-ate-os-oito-estarem-utilizaveis-de-novo",
+            "label": "Manter todos os apoios no armário até os oito estarem utilizáveis de novo."
+          }
+        ]
+      },
+      {
+        "id": "09-manutencao-precisa-de-nome-condicao-e-retorno",
+        "title": "Manutenção precisa de nome, condição e retorno",
+        "type": "study",
+        "paragraphs": [
+          "Os suportes voltam para a caixa no fim da roda. Ninguém registra se algum precisa de reparo.",
+          "Defina quem confere, o que precisa observar e como indicar que um suporte ainda não voltou ao uso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma rotina de manutenção",
+            "paragraphs": [
+              "Quem recolhe confere se cada apoio fica firme. Marca o que não está utilizável e encaminha o conserto a quem combinou assumi-lo. No próximo encontro, planejamos com os que estão em condição de uso, não com o total da caixa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-responder-pelo-recurso-nao-e-decidir-cada-uso-sozinho",
+        "title": "Responder pelo recurso não é decidir cada uso sozinho",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Controle concentrado",
+            "paragraphs": [
+              "Só uma pessoa pode autorizar a retirada, até nos casos que o grupo já previu."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Regra compartilhada",
+            "paragraphs": [
+              "Quem conduz pode usar a quantidade combinada e abrir a reserva quando houver uma falha prevista; alterações de finalidade voltam ao grupo."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual arranjo dá responsabilidade sem manter o recurso inacessível quando quem coordena não está?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Assumir a responsabilidade pelo critério não exige manter todas as decisões no mesmo par de mãos."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-rever-a-reserva-quando-o-uso-muda",
+        "title": "Rever a reserva quando o uso muda",
+        "type": "study",
+        "paragraphs": [
+          "Durante três encontros, faltaram mais apoios do que a reserva permitia substituir. Guardar mais um resolveria o uso de hoje, mas os mesmos apoios continuam voltando instáveis.",
+          "Separe o ajuste imediato da decisão que precisa ser tomada para os próximos encontros."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma revisão",
+            "paragraphs": [
+              "Posso manter um apoio a mais de reserva nesta rodada se o conjunto permitir. Mas a repetição pede investigar o desgaste e combinar manutenção ou outro modo de uso. Uma reserva maior não conserta o que está voltando indisponível."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-quem-possui-decide",
+        "title": "Reformular “quem possui decide”",
+        "type": "study",
+        "paragraphs": [
+          "O Rei de Ouros diz que quem controla o material deve escolher quem o merece.",
+          "Reescreva para uma pessoa responsável por um acervo comum. Inclua um critério ligado ao propósito e uma forma de ouvir quem depende dele."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Explique que materiais ficam disponíveis para consulta e o que será reservado para preservação. Pergunte quais práticas ficam impedidas por essa divisão. Se o limite não proteger o acervo ou deixar alguém sem alternativa de uso, reveja o critério.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-recurso-a-figura-e-o-que-nao-esta-em-sua-mao",
+        "title": "Lembre o recurso, a figura e o que não está em sua mão",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de recurso em destaque e outra do entorno. Diga o que elas ajudam a perguntar sobre uso, manutenção ou acesso."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira as pistas ou escolha outras. Ter um objeto na mão não explica como o conjunto vai servir a quem chega depois. A leitura pode perguntar pela decisão, pelo cuidado e por quem poderá rever esse arranjo."
+        ],
+        "cardId": "pentacles-king",
+        "imageAlt": "Rei de Ouros, baralho autoral do Luna. Uma figura coroada senta-se num trono com cabeças de touro e segura um pentáculo dourado e um cetro. Há videiras ao redor e um castelo ao fundo."
+      },
+      {
+        "id": "14-um-recurso-comum-tres-destinos-e-uma-regra-revisavel",
+        "title": "Um recurso comum, três destinos e uma regra revisável",
+        "type": "study",
+        "paragraphs": [
+          "Oito suportes pertencem à roda de estudo. Dois precisam de reparo. Cinco pessoas necessitam de apoio para consultar suas cartas durante a primeira atividade. A demonstração coletiva pode usar a tela. Houve falhas de suporte nos dois encontros anteriores.",
+          "Escolha uma pista visual e complete: ‘Hoje, destino… Reservo… Retiro para manutenção… O critério é… Quem responde pela próxima conferência é… Depois de observar…, vou propor rever…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distribuição possível",
+            "paragraphs": [
+              "O pentáculo e o entorno da prancha clássica me lembram de olhar para além do recurso que está na mão. Dos seis suportes em condição de uso, destino cinco à prática e guardo um para falha. Uso a tela na demonstração. Os dois instáveis ficam marcados para reparo, fora da contagem. Combino quem verifica o conserto e registra os problemas ao recolher o material. Se continuarem ocorrendo falhas, revejo com o grupo a manutenção e a quantidade reservada, em vez de contar com os mesmos oito no papel."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-king",
+        "imageAlt": "Rei de Ouros, baralho autoral do Luna. Uma figura coroada senta-se num trono com cabeças de touro e segura um pentáculo dourado e um cetro. Há videiras ao redor e um castelo ao fundo."
+      },
+      {
+        "id": "15-ficha-do-rei-de-ouros",
+        "title": "Ficha do Rei de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Dar destino, cuidado e continuidade a recursos de que outras pessoas dependem."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Usar sem esgotar, proteger sem concentrar e manter sem tornar o critério invisível."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Pentáculo e cetro: recurso e responsabilidade representados. Vegetação e construções: condições que vão além da decisão imediata."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que está utilizável agora? O que precisa de cuidado? Para que existe a reserva? Quem acompanha e quando revemos?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta garante estabilidade material” e “Administrar é decidir tudo sozinho.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Responder por um recurso é dizer como ele serve hoje e deixar alguém capaz de encontrá-lo em condições amanhã."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-um-recurso-comum-nao-se-administra-so-olhando-o-que-sobrou",
+          "02-posse-representada-nao-demonstra-responsabilidade",
+          "03-uso-manutencao-ou-reserva",
+          "04-proteger-uma-reserva-e-responder-pelo-conjunto"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-pentaculo-o-cetro-e-o-entorno",
+          "06-contar-objetos-nao-basta-para-contar-disponibilidade",
+          "07-um-criterio-que-nao-muda-com-a-pessoa",
+          "08-decidir-sem-esconder-o-custo-de-amanha"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-manutencao-precisa-de-nome-condicao-e-retorno",
+          "10-responder-pelo-recurso-nao-e-decidir-cada-uso-sozinho",
+          "11-rever-a-reserva-quando-o-uso-muda",
+          "12-reformular-quem-possui-decide"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-recurso-a-figura-e-o-que-nao-esta-em-sua-mao",
+          "14-um-recurso-comum-tres-destinos-e-uma-regra-revisavel",
+          "15-ficha-do-rei-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou distribuir um recurso comum, preservar sua função no futuro e explicar o critério a quem depende dele.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-uso-manutencao-ou-reserva": {
+      "items": {
+        "destinar-quatro-suportes-a-roda-desta-tarde": {
+          "expectedCategoryId": "uso-atual",
+          "feedback": {
+            "uso-atual": "Responde ao que será feito nesta sessão.",
+            "manutencao": "Responde ao que será feito nesta sessão.",
+            "reserva-com-finalidade": "Responde ao que será feito nesta sessão."
+          }
+        },
+        "retirar-o-apoio-instavel-e-combinar-seu-conserto-antes-de-repo-lo": {
+          "expectedCategoryId": "manutencao",
+          "feedback": {
+            "uso-atual": "Cuida da condição do recurso para que ele possa voltar ao uso. Não basta contá-lo no total.",
+            "manutencao": "Cuida da condição do recurso para que ele possa voltar ao uso. Não basta contá-lo no total.",
+            "reserva-com-finalidade": "Cuida da condição do recurso para que ele possa voltar ao uso. Não basta contá-lo no total."
+          }
+        },
+        "manter-um-apoio-em-bom-estado-separado-para-substituir-outro-que-nao-funcione-durante-a-demonstracao": {
+          "expectedCategoryId": "reserva-com-finalidade",
+          "feedback": {
+            "uso-atual": "Protege uma necessidade definida. Pode ser usado quando essa condição ocorrer.",
+            "manutencao": "Protege uma necessidade definida. Pode ser usado quando essa condição ocorrer.",
+            "reserva-com-finalidade": "Protege uma necessidade definida. Pode ser usado quando essa condição ocorrer."
+          }
+        }
+      }
+    },
+    "08-decidir-sem-esconder-o-custo-de-amanha": {
+      "expectedOptionId": "destinar-cinco-a-pratica-manter-a-reserva-e-oferecer-se-for-util-o-apoio-restante-a-demonstracao-junto-da-tela",
+      "feedback": {
+        "entregar-os-dois-excedentes-a-demonstracao-e-contar-com-o-apoio-em-reparo-se-algum-falhar": "Isso usa como disponível um recurso que não volta hoje e elimina a reserva prevista.",
+        "destinar-cinco-a-pratica-manter-a-reserva-e-oferecer-se-for-util-o-apoio-restante-a-demonstracao-junto-da-tela": "A decisão atende à necessidade confirmada, respeita a finalidade da reserva e explicita a alternativa.",
+        "manter-todos-os-apoios-no-armario-ate-os-oito-estarem-utilizaveis-de-novo": "Preserva o conjunto fechado, mas impede um uso que os recursos já disponíveis conseguem sustentar."
+      }
+    }
+  }
+}

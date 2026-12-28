@@ -58,18 +58,13 @@ describe('Catálogo local', () => {
     expect(screen.getByText('Imagem de Ás de Copas indisponível.')).toBeTruthy();
     expect(screen.getByRole('link', { name: /Ás de Copas/ }).getAttribute('href')).toBe(cardHref('cups-ace'));
   });
-  it.each(['major-00-fool', 'pentacles-knight'])('apresenta %s sem API e com disponibilidade precisa', id => {
+  it('apresenta O Louco e oferece a aula sem consultar a API', () => {
     const fetch = vi.fn(); vi.stubGlobal('fetch', fetch);
-    open(cardHref(id));
+    open(cardHref('major-00-fool'));
     expect(fetch).not.toHaveBeenCalled();
     expect(screen.getByText('Baralho autoral do Luna, inspirado no Waite–Smith.')).toBeTruthy();
-    if (id === 'major-00-fool') {
-      expect(screen.getByRole('link', { name: 'Abrir aula' }).getAttribute('href')).toBe('/lessons/fool-first-step');
-      expect(screen.getByText('A aula precisa da API em execução.')).toBeTruthy();
-    } else {
-      expect(screen.queryByRole('link', { name: 'Abrir aula' })).toBeNull();
-      expect(screen.getByText(/A aula desta carta está em preparação/)).toBeTruthy();
-    }
+    expect(screen.getByRole('link', { name: 'Abrir aula' }).getAttribute('href')).toBe('/lessons/fool-first-step');
+    expect(screen.getByText('A aula precisa da API em execução.')).toBeTruthy();
   });
   it('amplia e fecha pelo botão e cancelamento, devolvendo foco (API de dialog simulada)', () => {
     const { container } = open(cardHref('cups-ace'));

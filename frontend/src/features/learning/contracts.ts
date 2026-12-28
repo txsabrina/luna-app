@@ -175,6 +175,9 @@ const pentaclesLessons = {
   'pentacles-nine': { id: 'pentacles-nine-choosing-with-autonomy', version: 1, steps: 15 },
   'pentacles-ten': { id: 'pentacles-ten-passing-on-a-practice', version: 1, steps: 15 },
   'pentacles-page': { id: 'pentacles-page-preparing-a-first-attempt', version: 1, steps: 15 },
+  'pentacles-knight': { id: 'pentacles-knight-maintaining-an-adaptable-routine', version: 1, steps: 15 },
+  'pentacles-queen': { id: 'pentacles-queen-making-care-usable', version: 1, steps: 15 },
+  'pentacles-king': { id: 'pentacles-king-managing-a-shared-resource', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {
