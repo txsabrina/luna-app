@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: luna
+    runtime: docker
+    plan: free
+    autoDeployTrigger: "off"
+    healthCheckPath: /q/health/live
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_USERNAME
+        sync: false
+      - key: DATABASE_PASSWORD
+        sync: false
+      - key: LUNA_LOGIN_HASH
+        sync: false
