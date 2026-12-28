@@ -48,7 +48,9 @@ public class LessonContent {
             "pentacles-ace-testing-an-available-resource", "pentacles-two-reorganizing-demands",
             "pentacles-three-fitting-contributions-together", "pentacles-four-using-a-reserve",
             "pentacles-five-removing-an-access-barrier", "pentacles-six-offering-help-with-boundaries",
-            "pentacles-seven-deciding-when-to-reassess", "pentacles-eight-refining-a-skill");
+            "pentacles-seven-deciding-when-to-reassess", "pentacles-eight-refining-a-skill",
+            "pentacles-nine-choosing-with-autonomy", "pentacles-ten-passing-on-a-practice",
+            "pentacles-page-preparing-a-first-attempt");
     private record Metadata(int version, int stepCount, String cardId, String moduleId) {
         Metadata(int version, int stepCount, String cardId) {
             this(version, stepCount, cardId, MAJOR_ARCANA);
@@ -131,7 +133,10 @@ public class LessonContent {
             Map.entry(PENTACLES_LESSON_IDS.get(4), new Metadata(1, 15, "pentacles-five", PENTACLES)),
             Map.entry(PENTACLES_LESSON_IDS.get(5), new Metadata(1, 15, "pentacles-six", PENTACLES)),
             Map.entry(PENTACLES_LESSON_IDS.get(6), new Metadata(1, 15, "pentacles-seven", PENTACLES)),
-            Map.entry(PENTACLES_LESSON_IDS.get(7), new Metadata(1, 15, "pentacles-eight", PENTACLES)));
+            Map.entry(PENTACLES_LESSON_IDS.get(7), new Metadata(1, 15, "pentacles-eight", PENTACLES)),
+            Map.entry(PENTACLES_LESSON_IDS.get(8), new Metadata(1, 15, "pentacles-nine", PENTACLES)),
+            Map.entry(PENTACLES_LESSON_IDS.get(9), new Metadata(1, 15, "pentacles-ten", PENTACLES)),
+            Map.entry(PENTACLES_LESSON_IDS.get(10), new Metadata(1, 15, "pentacles-page", PENTACLES)));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {

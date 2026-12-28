@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "pentacles-nine-choosing-with-autonomy",
+    "contentVersion": 1,
+    "title": "Nove de Ouros — Autonomia é poder escolher, não ter de fazer tudo só",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir uma decisão própria, um apoio escolhido e uma tarefa assumida por falta de alternativa.",
+      "Reconhecer as condições concretas que sustentam a autonomia.",
+      "Decidir o que vale conduzir, compartilhar ou pedir.",
+      "Ler a cena sem inferir riqueza, isolamento ou autossuficiência."
+    ],
+    "steps": [
+      {
+        "id": "01-o-que-agora-voce-consegue-decidir",
+        "title": "O que agora você consegue decidir?",
+        "type": "study",
+        "paragraphs": [
+          "O Nove de Ouros pode chamar atenção para a margem de escolha que uma prática conquistou. Você pode saber usar o material, ter um lugar em que ele fica acessível e escolher quando trabalhar. Nenhuma dessas condições exige fazer tudo sem apoio. O ponto é saber quais decisões estão de fato ao seu alcance.",
+          "Pense num estudo que você consegue iniciar sem esperar instruções. Que condição tornou essa liberdade possível?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Escolher quando desenhar é uma liberdade. Ter de consertar a mesa toda vez que quer desenhar já é outra coisa."
+        }
+      },
+      {
+        "id": "02-o-espaco-em-volta-da-figura",
+        "title": "O espaço em volta da figura",
+        "type": "study",
+        "paragraphs": [
+          "Descreva uma relação entre a figura e o entorno. O que está ao alcance de suas mãos? O que ocupa as bordas da cena? Se a figura não estiver clara, descreva como dois elementos se organizam no mesmo espaço."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura aparece entre plantas’ localiza uma relação na prancha clássica. ‘Ela construiu este lugar sem ajuda’ inventa a história de como chegou ali."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-nine",
+        "imageAlt": "Nove de Ouros, baralho autoral do Luna. Uma figura segura uma ave de rapina sobre a mão enluvada, entre videiras e pentáculos dourados. Há um caracol nas folhas e uma construção ao fundo."
+      },
+      {
+        "id": "03-escolha-propria-apoio-ou-obrigacao-disfarcada",
+        "title": "Escolha própria, apoio ou obrigação disfarçada?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa prepara uma sessão de estudo. Classifique o que cada frase informa sobre sua autonomia.",
+        "items": [
+          {
+            "id": "posso-escolher-se-estudo-pela-manha-ou-no-fim-do-dia",
+            "label": "Posso escolher se estudo pela manhã ou no fim do dia."
+          },
+          {
+            "id": "pedi-uma-demonstracao-da-primeira-dobra-e-depois-escolhi-como-montar-meu-caderno",
+            "label": "Pedi uma demonstração da primeira dobra e depois escolhi como montar meu caderno."
+          },
+          {
+            "id": "so-consigo-abrir-o-espaco-se-tambem-fizer-a-arrumacao-de-todo-o-grupo-embora-nao-possa-escolher-outra-divisao",
+            "label": "Só consigo abrir o espaço se também fizer a arrumação de todo o grupo, embora não possa escolher outra divisão."
+          }
+        ],
+        "categories": [
+          {
+            "id": "decisao-propria",
+            "label": "Decisão própria"
+          },
+          {
+            "id": "apoio-escolhido",
+            "label": "Apoio escolhido"
+          },
+          {
+            "id": "sobrecarga-sem-escolha",
+            "label": "Sobrecarga sem escolha"
+          }
+        ]
+      },
+      {
+        "id": "04-autonomia-hoje-e-continuidade-depois",
+        "title": "Autonomia hoje e continuidade depois",
+        "type": "study",
+        "paragraphs": [
+          "Você consegue consultar suas fichas sem ajuda. Uma colega recebe uma cópia, mas não sabe o que os seus códigos querem dizer."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Nove de Ouros",
+            "paragraphs": [
+              "O que me permite conduzir esta consulta por minha conta?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dez de Ouros",
+            "paragraphs": [
+              "O que outra pessoa precisaria receber para usar este material sem depender de uma explicação minha a cada busca?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um formato pode dar autonomia a quem o criou e ainda não estar preparado para circular."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-jardim-cultivado-nao-conta-quem-o-cultivou",
+        "title": "Um jardim cultivado não conta quem o cultivou",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura aparece entre videiras e pentáculos. O entorno pode lembrar condições cultivadas ao longo do tempo. Não vemos quem cuidou de cada parte, quem pode entrar ou se a figura é dona do lugar.",
+          "Escolha uma pista do entorno na carta do Luna. Use-a para nomear uma condição que sustenta uma prática. Diga por que essa condição não é idêntica à habilidade de quem pratica."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-nine",
+        "imageAlt": "Nove de Ouros, baralho autoral do Luna. Uma figura segura uma ave de rapina sobre a mão enluvada, entre videiras e pentáculos dourados. Há um caracol nas folhas e uma construção ao fundo."
+      },
+      {
+        "id": "06-um-apoio-pode-ser-parte-da-liberdade",
+        "title": "Um apoio pode ser parte da liberdade",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica, uma ave pousa sobre a mão enluvada da figura. Podemos partir da relação entre mão, proteção e ave para pensar em apoios específicos, sem afirmar o que a figura sente ou quem controla a cena.",
+          "Você consegue estudar no horário que escolhe porque tem uma mesa compartilhada com regras de uso conhecidas.",
+          "A existência de um acordo diminui sua autonomia ou ajuda a explicar em que condições ela existe?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A mesa não deixa de ser compartilhada. O acordo torna o acesso previsível e permite escolher como usar o tempo disponível. Depender de uma condição não elimina toda escolha."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-fazer-so-porque-prefere-e-fazer-so-porque-nao-pode-pedir",
+        "title": "Fazer só porque prefere e fazer só porque não pode pedir",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Escolhi trabalhar sozinha hoje",
+            "paragraphs": [
+              "Quero testar meu ritmo e tenho como pedir uma leitura depois."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Não consigo obter apoio",
+            "paragraphs": [
+              "A atividade exige duas vozes, mas ninguém me diz como encontrar uma parceira de prática."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Que diferença existe no que cada pessoa pode escolher?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "As duas estão sozinhas naquele momento. Só isso não diz se a situação foi escolhida nem se existem alternativas."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-que-apoio-preserva-a-escolha",
+        "title": "Que apoio preserva a escolha?",
+        "paragraphs": [
+          "Você quer decidir a sequência de um caderno de estudos. Não sabe fazer a encadernação e uma colega pode demonstrar a técnica usando uma folha de teste."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão mantém com você o que deseja conduzir?",
+        "options": [
+          {
+            "id": "recusar-a-demonstracao-para-nao-depender-de-ninguem-mesmo-sem-conseguir-avancar-na-montagem",
+            "label": "Recusar a demonstração para não depender de ninguém, mesmo sem conseguir avançar na montagem."
+          },
+          {
+            "id": "pedir-que-a-colega-encaderne-tudo-e-escolha-a-ordem-das-folhas",
+            "label": "Pedir que a colega encaderne tudo e escolha a ordem das folhas."
+          },
+          {
+            "id": "pedir-a-demonstracao-numa-amostra-e-escolher-a-sequencia-antes-de-aplicar-a-tecnica-ao-caderno",
+            "label": "Pedir a demonstração numa amostra e escolher a sequência antes de aplicar a técnica ao caderno."
+          }
+        ]
+      },
+      {
+        "id": "09-que-liberdade-ja-esta-disponivel",
+        "title": "Que liberdade já está disponível?",
+        "type": "study",
+        "paragraphs": [
+          "Você ganhou acesso a um ateliê em dois horários. Pode escolher a tarefa, mas precisa combinar o uso da prensa.",
+          "Separe uma decisão que pode tomar agora, uma condição já conhecida e uma escolha que depende de acordo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um inventário",
+            "paragraphs": [
+              "Posso escolher o que quero desenhar. Sei em quais horários posso entrar. Para usar a prensa, confirmo o turno. Não preciso dizer que sou totalmente livre nem que nada depende de mim."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-uma-parte-do-trabalho-pode-ficar-com-outra-pessoa",
+        "title": "Uma parte do trabalho pode ficar com outra pessoa",
+        "type": "study",
+        "paragraphs": [
+          "Você gosta de preparar suas próprias leituras, mas não quer ficar responsável por agendar todas as sessões da roda.",
+          "Nomeie a decisão que quer manter e a responsabilidade que pode compartilhar ou devolver ao grupo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma proposta",
+            "paragraphs": [
+              "Quero escolher a carta e a pergunta das minhas leituras. O calendário é uma decisão do grupo; proponho um rodízio para organizar os horários."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-o-que-muda-quando-a-condicao-muda",
+        "title": "O que muda quando a condição muda?",
+        "type": "study",
+        "paragraphs": [
+          "Você consegue estudar sozinha com o material na mesa. Por uma semana, precisará guardá-lo entre as sessões.",
+          "Identifique uma adaptação que conserve sua margem de escolha. Diga o que não vale exigir se a condição mudar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ajuste",
+            "paragraphs": [
+              "Separo numa pasta só o necessário para uma leitura curta. Continuo escolhendo o momento, mas não espero manter o mesmo volume de estudo quando a preparação tomar mais tempo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-voce-nao-precisa-de-ninguem",
+        "title": "Reformular “você não precisa de ninguém”",
+        "type": "study",
+        "paragraphs": [
+          "O Nove de Ouros diz que você deve fazer tudo sozinha.",
+          "Reescreva para alguém que quer escolher o próprio ritmo e ainda se beneficia de uma devolutiva. Diga o que ela pode decidir e que apoio pode fazer sentido."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Você pode escolher o ritmo e o recorte da prática. Se precisar saber se sua descrição localiza um detalhe, peça a alguém que aponte onde olhou. A resposta não precisa decidir o resto da leitura.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-figura-e-uma-condicao-ao-redor",
+        "title": "Lembre a figura e uma condição ao redor",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica da figura e outra do ambiente. Qual delas ajuda a perguntar pelo apoio de que uma escolha depende?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira as pistas ou escolha outras. O que uma pessoa pode fazer não se explica apenas pela pose da figura. O entorno também faz parte da pergunta."
+        ],
+        "cardId": "pentacles-nine",
+        "imageAlt": "Nove de Ouros, baralho autoral do Luna. Uma figura segura uma ave de rapina sobre a mão enluvada, entre videiras e pentáculos dourados. Há um caracol nas folhas e uma construção ao fundo."
+      },
+      {
+        "id": "14-um-mapa-da-minha-margem-de-escolha",
+        "title": "Um mapa da minha margem de escolha",
+        "type": "study",
+        "paragraphs": [
+          "Você já consegue organizar uma sessão de estudo e interpretar uma carta com suas palavras. O local onde estuda é compartilhado. Você também quer receber comentário sobre uma associação, sem entregar a condução da sessão à colega.",
+          "Use uma pista visual. Complete: ‘Hoje consigo escolher… Isso é possível porque… Quero pedir apoio para… Continuo decidindo… Se a condição mudar, adapto…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "As videiras clássicas me lembram de olhar para o que sustenta a cena. Posso escolher a carta, a pergunta e o ritmo porque tenho acesso à mesa num horário combinado. Peço à colega que diga qual ligação conseguiu acompanhar. A decisão de como reescrever a leitura fica comigo. Se a mesa não estiver livre, reduzo o material e faço a prática em outro lugar em vez de prometer a mesma sessão."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-nine",
+        "imageAlt": "Nove de Ouros, baralho autoral do Luna. Uma figura segura uma ave de rapina sobre a mão enluvada, entre videiras e pentáculos dourados. Há um caracol nas folhas e uma construção ao fundo."
+      },
+      {
+        "id": "15-ficha-do-nove-de-ouros",
+        "title": "Ficha do Nove de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer o que consigo conduzir e as condições que tornam essa escolha real."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Valorizar autonomia sem convertê-la em obrigação de não precisar de ninguém."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Videiras e pentáculos: entorno cultivado. Ave e mão enluvada: relação que admite perguntas sobre apoio e cuidado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que posso decidir? O que sustenta essa liberdade? Que ajuda escolheria? Que condição preciso renegociar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Possuir prova mérito”, “A carta garante riqueza” e “Se pedi ajuda, não tenho autonomia.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Pedir apoio pode ser uma das escolhas que a autonomia permite."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-que-agora-voce-consegue-decidir",
+          "02-o-espaco-em-volta-da-figura",
+          "03-escolha-propria-apoio-ou-obrigacao-disfarcada",
+          "04-autonomia-hoje-e-continuidade-depois"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-jardim-cultivado-nao-conta-quem-o-cultivou",
+          "06-um-apoio-pode-ser-parte-da-liberdade",
+          "07-fazer-so-porque-prefere-e-fazer-so-porque-nao-pode-pedir",
+          "08-que-apoio-preserva-a-escolha"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-que-liberdade-ja-esta-disponivel",
+          "10-uma-parte-do-trabalho-pode-ficar-com-outra-pessoa",
+          "11-o-que-muda-quando-a-condicao-muda",
+          "12-reformular-voce-nao-precisa-de-ninguem"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-figura-e-uma-condicao-ao-redor",
+          "14-um-mapa-da-minha-margem-de-escolha",
+          "15-ficha-do-nove-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer uma liberdade concreta e escolher os apoios que permitem exercê-la.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-escolha-propria-apoio-ou-obrigacao-disfarcada": {
+      "items": {
+        "posso-escolher-se-estudo-pela-manha-ou-no-fim-do-dia": {
+          "expectedCategoryId": "decisao-propria",
+          "feedback": {
+            "decisao-propria": "As duas possibilidades estão abertas, e a escolha cabe à pessoa.",
+            "apoio-escolhido": "As duas possibilidades estão abertas, e a escolha cabe à pessoa.",
+            "sobrecarga-sem-escolha": "As duas possibilidades estão abertas, e a escolha cabe à pessoa."
+          }
+        },
+        "pedi-uma-demonstracao-da-primeira-dobra-e-depois-escolhi-como-montar-meu-caderno": {
+          "expectedCategoryId": "apoio-escolhido",
+          "feedback": {
+            "decisao-propria": "A ajuda ampliou o que ela podia fazer sem tomar sua decisão sobre o caderno.",
+            "apoio-escolhido": "A ajuda ampliou o que ela podia fazer sem tomar sua decisão sobre o caderno.",
+            "sobrecarga-sem-escolha": "A ajuda ampliou o que ela podia fazer sem tomar sua decisão sobre o caderno."
+          }
+        },
+        "so-consigo-abrir-o-espaco-se-tambem-fizer-a-arrumacao-de-todo-o-grupo-embora-nao-possa-escolher-outra-divisao": {
+          "expectedCategoryId": "sobrecarga-sem-escolha",
+          "feedback": {
+            "decisao-propria": "A pessoa faz mais coisas sozinha, mas isso não prova que tenha mais liberdade para decidir.",
+            "apoio-escolhido": "A pessoa faz mais coisas sozinha, mas isso não prova que tenha mais liberdade para decidir.",
+            "sobrecarga-sem-escolha": "A pessoa faz mais coisas sozinha, mas isso não prova que tenha mais liberdade para decidir."
+          }
+        }
+      }
+    },
+    "08-que-apoio-preserva-a-escolha": {
+      "expectedOptionId": "pedir-a-demonstracao-numa-amostra-e-escolher-a-sequencia-antes-de-aplicar-a-tecnica-ao-caderno",
+      "feedback": {
+        "recusar-a-demonstracao-para-nao-depender-de-ninguem-mesmo-sem-conseguir-avancar-na-montagem": "Recusar pode fazer sentido por outros motivos. Aqui, a demonstração não retira a escolha que você quer preservar.",
+        "pedir-que-a-colega-encaderne-tudo-e-escolha-a-ordem-das-folhas": "Resolveria a montagem, mas transferiria também a decisão que você quer tomar.",
+        "pedir-a-demonstracao-numa-amostra-e-escolher-a-sequencia-antes-de-aplicar-a-tecnica-ao-caderno": "O apoio responde à dificuldade concreta. A decisão sobre a ordem continua com você."
+      }
+    }
+  }
+}

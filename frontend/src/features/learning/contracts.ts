@@ -172,6 +172,9 @@ const pentaclesLessons = {
   'pentacles-six': { id: 'pentacles-six-offering-help-with-boundaries', version: 1, steps: 15 },
   'pentacles-seven': { id: 'pentacles-seven-deciding-when-to-reassess', version: 1, steps: 15 },
   'pentacles-eight': { id: 'pentacles-eight-refining-a-skill', version: 1, steps: 15 },
+  'pentacles-nine': { id: 'pentacles-nine-choosing-with-autonomy', version: 1, steps: 15 },
+  'pentacles-ten': { id: 'pentacles-ten-passing-on-a-practice', version: 1, steps: 15 },
+  'pentacles-page': { id: 'pentacles-page-preparing-a-first-attempt', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {
