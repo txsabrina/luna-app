@@ -1,0 +1,446 @@
+{
+  "lesson": {
+    "id": "swords-six-organizing-a-transition",
+    "contentVersion": 1,
+    "title": "Seis de Espadas — Atravessar sem exigir que tudo fique para trás",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir mudança iniciada, suporte para a travessia e chegada.",
+      "Ler a relação entre embarcação, pessoas e carga sem inventar destino.",
+      "Escolher o que precisa continuar funcional durante uma transição.",
+      "Dar nome a uma pendência que pode seguir adiante sem impedir a passagem."
+    ],
+    "steps": [
+      {
+        "id": "01-mudar-de-lugar-nao-resolve-tudo-de-uma-vez",
+        "title": "Mudar de lugar não resolve tudo de uma vez",
+        "type": "study",
+        "paragraphs": [
+          "O Seis de Espadas pode destacar o processo de passar de uma condição a outra. Uma atividade pode mudar de sala sem que todos os materiais estejam reorganizados. A questão é o que permite atravessar, o que precisa ser levado e o que só fará sentido ajustar depois.",
+          "Imagine que sua roda vai mudar de local. Que parte do encontro precisa continuar reconhecível durante a mudança?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "A mudança pode começar com uma caixa de coisas ainda sem lugar. Isso não quer dizer que a caixa precise ficar para trás."
+        }
+      },
+      {
+        "id": "02-o-que-parece-seguir-junto",
+        "title": "O que parece seguir junto?",
+        "type": "study",
+        "paragraphs": [
+          "Descreva dois elementos que parecem compartilhar um apoio ou um espaço. Se a embarcação não estiver clara, compare o que se agrupa no primeiro plano com o que se estende ao fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘As espadas aparecem dentro da embarcação’ descreve a prancha clássica. ‘Todas as dificuldades acabaram na margem anterior’ afirma algo que a imagem não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-six",
+        "imageAlt": "Seis de Espadas, baralho autoral do Luna. Uma figura conduz um barco com uma vara. Duas pessoas estão sentadas junto às espadas, e há uma margem ao longe."
+      },
+      {
+        "id": "03-transicao-apoio-ou-pendencia",
+        "title": "Transição, apoio ou pendência?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma roda está mudando de sala. Classifique a função principal de cada frase.",
+        "items": [
+          {
+            "id": "a-proxima-roda-ja-esta-marcada-na-sala-nova",
+            "label": "A próxima roda já está marcada na sala nova."
+          },
+          {
+            "id": "uma-participante-pode-orientar-quem-chegar-pela-entrada-antiga",
+            "label": "Uma participante pode orientar quem chegar pela entrada antiga."
+          },
+          {
+            "id": "ainda-precisamos-conferir-de-onde-as-pessoas-conseguem-ouvir-na-sala-nova",
+            "label": "Ainda precisamos conferir de onde as pessoas conseguem ouvir na sala nova."
+          }
+        ],
+        "categories": [
+          {
+            "id": "mudanca-iniciada",
+            "label": "Mudança iniciada"
+          },
+          {
+            "id": "apoio-a-passagem",
+            "label": "Apoio à passagem"
+          },
+          {
+            "id": "pendencia-na-chegada",
+            "label": "Pendência na chegada"
+          }
+        ]
+      },
+      {
+        "id": "04-decidir-sair-e-preparar-a-travessia",
+        "title": "Decidir sair e preparar a travessia",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda decidiu deixar um espaço que já não comporta sua atividade. O novo local foi escolhido."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Oito de Copas",
+            "paragraphs": [
+              "O que o local anterior já ofereceu, e por que deixou de servir ao formato que o grupo quer manter?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Seis de Espadas",
+            "paragraphs": [
+              "Com a mudança em curso, o que precisa seguir com o grupo? Que apoio evita que alguém se perca entre um local e outro?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma leitura esclarece a decisão de sair. A outra examina como fazer a passagem depois que a decisão começou a produzir efeitos."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-travessia-leva-coisas-consigo",
+        "title": "A travessia leva coisas consigo",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma pessoa conduz uma embarcação que leva duas figuras e seis espadas. As espadas fazem parte da cena da passagem; não ficaram todas em terra. Isso pode ajudar a pensar em assuntos que seguem conosco, mesmo quando o lugar ou o modo de agir muda.",
+          "Encontre na arte do Luna uma relação entre deslocamento e algo que permanece junto à figura. Se a direção não estiver nítida, descreva o que a composição reúne no mesmo espaço."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-six",
+        "imageAlt": "Seis de Espadas, baralho autoral do Luna. Uma figura conduz um barco com uma vara. Duas pessoas estão sentadas junto às espadas, e há uma margem ao longe."
+      },
+      {
+        "id": "06-apoio-nao-e-decidir-pela-pessoa",
+        "title": "Apoio não é decidir pela pessoa",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, uma figura conduz a embarcação enquanto outras estão sentadas. A diferença entre as posições pode sugerir formas distintas de contribuir. Não confirma o que foi combinado entre elas.",
+          "Como alguém pode ajudar uma colega a chegar ao novo local sem presumir que pode decidir toda a participação dela?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Pode explicar o trajeto, perguntar se ela quer companhia e confirmar se a entrada serve às suas necessidades. Ajudar na chegada não obriga a colega a participar da atividade inteira."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-duas-superficies-de-agua-nenhum-roteiro-do-futuro",
+        "title": "Duas superfícies de água, nenhum roteiro do futuro",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica, a água é representada com texturas diferentes. Podemos usar o contraste para notar que uma passagem tem trechos com exigências distintas. Ele não promete que o lugar de chegada será melhor.",
+          "Imagine uma mudança que facilite encontrar o material, mas deixe dúvidas sobre a nova forma de pedir ajuda. Diga o que ficou mais simples e o que ainda precisa ser descoberto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Os textos agora estão reunidos. Ainda não sei a quem perguntar se faltar uma página. Um ganho específico não resolve automaticamente cada condição do lugar novo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-precisa-atravessar-nesta-primeira-rodada",
+        "title": "O que precisa atravessar nesta primeira rodada?",
+        "paragraphs": [
+          "A roda se muda amanhã para outra sala. Para fazer a primeira leitura, precisa da sequência dos textos e de uma forma de orientar quem chega. A organização definitiva do acervo ainda está sendo discutida."
+        ],
+        "type": "single-choice",
+        "question": "Qual plano permite a passagem sem fingir que tudo está pronto?",
+        "options": [
+          {
+            "id": "cancelar-o-encontro-ate-que-todo-o-acervo-esteja-reorganizado",
+            "label": "Cancelar o encontro até que todo o acervo esteja reorganizado."
+          },
+          {
+            "id": "levar-a-sequencia-da-primeira-leitura-combinar-quem-orienta-a-chegada-e-registrar-a-organizacao-restante-como-pendencia",
+            "label": "Levar a sequência da primeira leitura, combinar quem orienta a chegada e registrar a organização restante como pendência."
+          },
+          {
+            "id": "manter-a-leitura-e-avisar-que-todo-o-novo-arranjo-ja-funciona",
+            "label": "Manter a leitura e avisar que todo o novo arranjo já funciona."
+          }
+        ]
+      },
+      {
+        "id": "09-escolha-uma-condicao-minima-de-chegada",
+        "title": "Escolha uma condição mínima de chegada",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo vai passar de encontros presenciais para uma troca escrita de leituras. As antigas discussões eram feitas em voz alta.",
+          "Diga o que ainda precisa acontecer para a primeira troca ser útil. Não exija que ela reproduza o encontro todo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma condição",
+            "paragraphs": [
+              "Cada pessoa precisa receber a carta e a pergunta, conseguir enviar uma leitura e receber um comentário sobre ela. Uma conversa inteira pode ficar para outro formato."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-levar-a-duvida-sem-deixa-la-dirigir-tudo",
+        "title": "Levar a dúvida sem deixá-la dirigir tudo",
+        "type": "study",
+        "paragraphs": [
+          "Você vai começar a usar um caderno novo. Há anotações antigas que ainda não sabe como classificar.",
+          "Proponha uma maneira de preservar essas notas sem exigir que a classificação venha antes da primeira página nova."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma passagem",
+            "paragraphs": [
+              "Reúno as notas não classificadas num envelope marcado. Começo a usar o novo caderno com o estudo de hoje. Quando precisar de uma nota antiga, posso perguntar onde ela cabe. Não confundo conservar uma dúvida com ter de resolvê-la agora."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-como-saber-se-a-mudanca-comecou-a-servir",
+        "title": "Como saber se a mudança começou a servir?",
+        "type": "study",
+        "paragraphs": [
+          "O primeiro encontro na sala nova aconteceu. Você quer saber se as pessoas conseguiram se orientar.",
+          "Escolha um sinal observável. Diga também o que esse sinal não comprova sobre os encontros futuros."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um sinal",
+            "paragraphs": [
+              "Pergunto se encontraram a entrada e se puderam ouvir do lugar onde se sentaram. Mesmo que as duas coisas tenham funcionado nesta vez, ainda vale conferir quando a sala estiver mais cheia."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-o-pior-ja-ficou-para-tras",
+        "title": "Reformular “o pior já ficou para trás”",
+        "type": "study",
+        "paragraphs": [
+          "O Seis de Espadas confirma que você está saindo de todos os problemas e que daqui em diante tudo será mais fácil.",
+          "Reescreva para alguém que começou a usar outro espaço de estudo. Nomeie um apoio e uma dificuldade que ainda pode seguir junto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Você já tem um local para a próxima prática. Vale combinar como levar os textos e quem pode orientar a chegada. A acústica ainda não foi testada; a mudança não precisa ser perfeita para que essa pergunta possa ser examinada no novo espaço.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-embarcacao-e-uma-coisa-que-ela-leva",
+        "title": "Lembre a embarcação e uma coisa que ela leva",
+        "type": "study",
+        "paragraphs": [
+          "Lembre duas pistas clássicas: uma do movimento e outra do que viaja junto. Diga por que atravessar não é o mesmo que chegar com todos os assuntos resolvidos."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras desta arte. Um elemento pode ajudar a pensar em apoio; outro, em continuidade. A imagem não garante o que estará disponível quando a passagem terminar."
+        ],
+        "cardId": "swords-six",
+        "imageAlt": "Seis de Espadas, baralho autoral do Luna. Uma figura conduz um barco com uma vara. Duas pessoas estão sentadas junto às espadas, e há uma margem ao longe."
+      },
+      {
+        "id": "14-o-que-levo-quem-ajuda-e-o-que-confiro-na-chegada",
+        "title": "O que levo, quem ajuda e o que confiro na chegada",
+        "type": "study",
+        "paragraphs": [
+          "Sua turma passa a estudar num espaço menor. A primeira aula no local novo já está marcada. Os textos estão prontos, mas o mobiliário ainda não foi organizado. Uma colega pode orientar quem chega.",
+          "Escolha uma pista visual. Complete: ‘A mudança já começou quando… Para atravessar, precisamos levar… O apoio que podemos combinar é… Na chegada, ainda vamos conferir…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A embarcação clássica me lembra que a atividade e algumas questões viajam juntas. A próxima aula já tem local. Levamos os textos e a sequência; uma colega fica disponível na entrada para orientar quem quiser ajuda. Na chegada, conferimos se há lugar para ler e circular. Se não houver, começamos com uma disposição menor em vez de declarar o novo espaço pronto para qualquer turma."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-six",
+        "imageAlt": "Seis de Espadas, baralho autoral do Luna. Uma figura conduz um barco com uma vara. Duas pessoas estão sentadas junto às espadas, e há uma margem ao longe."
+      },
+      {
+        "id": "15-ficha-do-seis-de-espadas",
+        "title": "Ficha do Seis de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Sustentar uma passagem sem confundi-la com resolução total."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Mudar de condição preservando apoios e reconhecendo o que ainda segue em aberto."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Embarcação: passagem. Figuras em posições diferentes: apoios possíveis. Espadas a bordo: algo acompanha a mudança. Texturas da água: condições distintas no percurso."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que já mudou? O que precisa seguir? Quem pode ajudar? O que só poderei conferir depois?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A chegada está garantida” e “Mudar exige abandonar tudo”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode chegar a outro lugar ainda carregando uma pergunta."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-mudar-de-lugar-nao-resolve-tudo-de-uma-vez",
+          "02-o-que-parece-seguir-junto",
+          "03-transicao-apoio-ou-pendencia",
+          "04-decidir-sair-e-preparar-a-travessia"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-travessia-leva-coisas-consigo",
+          "06-apoio-nao-e-decidir-pela-pessoa",
+          "07-duas-superficies-de-agua-nenhum-roteiro-do-futuro",
+          "08-o-que-precisa-atravessar-nesta-primeira-rodada"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-escolha-uma-condicao-minima-de-chegada",
+          "10-levar-a-duvida-sem-deixa-la-dirigir-tudo",
+          "11-como-saber-se-a-mudanca-comecou-a-servir",
+          "12-reformular-o-pior-ja-ficou-para-tras"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-embarcacao-e-uma-coisa-que-ela-leva",
+          "14-o-que-levo-quem-ajuda-e-o-que-confiro-na-chegada",
+          "15-ficha-do-seis-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou planejar uma travessia com o que precisa seguir, com apoio real e sem prometer que a chegada resolverá tudo.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-transicao-apoio-ou-pendencia": {
+      "items": {
+        "a-proxima-roda-ja-esta-marcada-na-sala-nova": {
+          "expectedCategoryId": "mudanca-iniciada",
+          "feedback": {
+            "mudanca-iniciada": "A transição deixou de ser apenas uma possibilidade. O novo local já faz parte do próximo encontro.",
+            "apoio-a-passagem": "A transição deixou de ser apenas uma possibilidade. O novo local já faz parte do próximo encontro.",
+            "pendencia-na-chegada": "A transição deixou de ser apenas uma possibilidade. O novo local já faz parte do próximo encontro."
+          }
+        },
+        "uma-participante-pode-orientar-quem-chegar-pela-entrada-antiga": {
+          "expectedCategoryId": "apoio-a-passagem",
+          "feedback": {
+            "mudanca-iniciada": "Há alguém disponível para ajudar durante a mudança. Isso não comprova que toda a adaptação foi resolvida.",
+            "apoio-a-passagem": "Há alguém disponível para ajudar durante a mudança. Isso não comprova que toda a adaptação foi resolvida.",
+            "pendencia-na-chegada": "Há alguém disponível para ajudar durante a mudança. Isso não comprova que toda a adaptação foi resolvida."
+          }
+        },
+        "ainda-precisamos-conferir-de-onde-as-pessoas-conseguem-ouvir-na-sala-nova": {
+          "expectedCategoryId": "pendencia-na-chegada",
+          "feedback": {
+            "mudanca-iniciada": "É uma condição a observar no espaço novo. Ela não é o mesmo que a decisão de mudar de sala.",
+            "apoio-a-passagem": "É uma condição a observar no espaço novo. Ela não é o mesmo que a decisão de mudar de sala.",
+            "pendencia-na-chegada": "É uma condição a observar no espaço novo. Ela não é o mesmo que a decisão de mudar de sala."
+          }
+        }
+      }
+    },
+    "08-o-que-precisa-atravessar-nesta-primeira-rodada": {
+      "expectedOptionId": "levar-a-sequencia-da-primeira-leitura-combinar-quem-orienta-a-chegada-e-registrar-a-organizacao-restante-como-pendencia",
+      "feedback": {
+        "cancelar-o-encontro-ate-que-todo-o-acervo-esteja-reorganizado": "Seria necessário esperar se a leitura dependesse de todo o acervo. O cenário já delimita o material da primeira rodada.",
+        "levar-a-sequencia-da-primeira-leitura-combinar-quem-orienta-a-chegada-e-registrar-a-organizacao-restante-como-pendencia": "O encontro mantém o que precisa para funcionar. A pendência segue visível sem atrasar uma atividade que não depende dela.",
+        "manter-a-leitura-e-avisar-que-todo-o-novo-arranjo-ja-funciona": "A disposição de começar não demonstra que o acervo, a escuta e os demais recursos já estejam resolvidos."
+      }
+    }
+  }
+}

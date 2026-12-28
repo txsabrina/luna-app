@@ -151,6 +151,10 @@ const swordsLessons = {
   'swords-two': { id: 'swords-two-keeping-a-decision-open', version: 1, steps: 15 },
   'swords-three': { id: 'swords-three-naming-the-impact', version: 1, steps: 15 },
   'swords-four': { id: 'swords-four-pausing-the-effort', version: 1, steps: 15 },
+  'swords-five': { id: 'swords-five-naming-the-cost-of-a-dispute', version: 1, steps: 15 },
+  'swords-six': { id: 'swords-six-organizing-a-transition', version: 1, steps: 15 },
+  'swords-seven': { id: 'swords-seven-sharing-what-affects-an-agreement', version: 1, steps: 15 },
+  'swords-eight': { id: 'swords-eight-checking-a-possible-barrier', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {

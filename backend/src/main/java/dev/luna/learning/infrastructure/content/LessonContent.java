@@ -38,7 +38,9 @@ public class LessonContent {
             "cups-queen-checking-understanding", "cups-king-owning-a-decision");
     private static final List<String> SWORDS_LESSON_IDS = List.of(
             "swords-ace-framing-a-question", "swords-two-keeping-a-decision-open",
-            "swords-three-naming-the-impact", "swords-four-pausing-the-effort");
+            "swords-three-naming-the-impact", "swords-four-pausing-the-effort",
+            "swords-five-naming-the-cost-of-a-dispute", "swords-six-organizing-a-transition",
+            "swords-seven-sharing-what-affects-an-agreement", "swords-eight-checking-a-possible-barrier");
     private record Metadata(int version, int stepCount, String cardId, String moduleId) {
         Metadata(int version, int stepCount, String cardId) {
             this(version, stepCount, cardId, MAJOR_ARCANA);
@@ -103,7 +105,11 @@ public class LessonContent {
             Map.entry(SWORDS_LESSON_IDS.get(0), new Metadata(1, 15, "swords-ace", SWORDS)),
             Map.entry(SWORDS_LESSON_IDS.get(1), new Metadata(1, 15, "swords-two", SWORDS)),
             Map.entry(SWORDS_LESSON_IDS.get(2), new Metadata(1, 15, "swords-three", SWORDS)),
-            Map.entry(SWORDS_LESSON_IDS.get(3), new Metadata(1, 15, "swords-four", SWORDS)));
+            Map.entry(SWORDS_LESSON_IDS.get(3), new Metadata(1, 15, "swords-four", SWORDS)),
+            Map.entry(SWORDS_LESSON_IDS.get(4), new Metadata(1, 15, "swords-five", SWORDS)),
+            Map.entry(SWORDS_LESSON_IDS.get(5), new Metadata(1, 15, "swords-six", SWORDS)),
+            Map.entry(SWORDS_LESSON_IDS.get(6), new Metadata(1, 15, "swords-seven", SWORDS)),
+            Map.entry(SWORDS_LESSON_IDS.get(7), new Metadata(1, 15, "swords-eight", SWORDS)));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {

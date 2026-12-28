@@ -1,0 +1,466 @@
+{
+  "lesson": {
+    "id": "swords-eight-checking-a-possible-barrier",
+    "contentVersion": 1,
+    "title": "Oito de Espadas — Onde o limite está, e o que ainda dá para verificar?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir restrição confirmada, condição incerta e margem de ação.",
+      "Observar uma limitação representada sem presumir que seja fácil removê-la.",
+      "Reconhecer quais mudanças dependem de outras pessoas ou recursos.",
+      "Escolher uma verificação pequena, sem culpar quem encontra uma barreira."
+    ],
+    "steps": [
+      {
+        "id": "01-um-limite-pode-ser-real-antes-de-ser-totalmente-conhecido",
+        "title": "Um limite pode ser real antes de ser totalmente conhecido",
+        "type": "study",
+        "paragraphs": [
+          "O Oito de Espadas pode ajudar a examinar uma situação em que as opções parecem estreitas. Algumas restrições são concretas: falta acesso, tempo, autorização ou material. Outras condições ainda não foram verificadas. Separar as duas coisas não faz o limite sumir; ajuda a escolher qual pergunta tem chance de produzir informação.",
+          "Imagine que uma oficina pede um material que você não tem. O que já está confirmado? O que precisaria perguntar antes de concluir que não pode participar?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Antes de dizer ‘é só entrar por outro lado’, vamos conferir se existe outro lado, se está aberto e se a pessoa consegue chegar lá."
+        }
+      },
+      {
+        "id": "02-uma-abertura-no-desenho-nao-e-uma-rota-comprovada",
+        "title": "Uma abertura no desenho não é uma rota comprovada",
+        "type": "study",
+        "paragraphs": [
+          "Procure uma área mais cercada e outra com mais espaço. Se não perceber um contorno claro, descreva a distância entre a figura e dois elementos próximos. Não suponha que um espaço visível para você esteja ao alcance da figura."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Há espaço entre duas espadas’ descreve a composição, se o espaço estiver visível. ‘A figura poderia sair sem dificuldade’ exige conhecer condições que a imagem não oferece."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-eight",
+        "imageAlt": "Oito de Espadas, baralho autoral do Luna. Uma figura vendada, de vestido vermelho e com as mãos atadas, está entre espadas fincadas num chão com poças. Há um castelo ao fundo."
+      },
+      {
+        "id": "03-barreira-condicao-em-aberto-ou-margem-de-acao",
+        "title": "Barreira, condição em aberto ou margem de ação?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa quer fazer um exercício, mas o material da oficina é distribuído num horário em que não pode ir.",
+        "items": [
+          {
+            "id": "nao-consigo-ir-no-horario-em-que-o-material-e-distribuido",
+            "label": "Não consigo ir no horário em que o material é distribuído."
+          },
+          {
+            "id": "ainda-nao-sei-se-alguem-pode-retirar-o-material-por-mim",
+            "label": "Ainda não sei se alguém pode retirar o material por mim."
+          },
+          {
+            "id": "posso-perguntar-a-organizacao-quais-formas-de-retirada-sao-aceitas",
+            "label": "Posso perguntar à organização quais formas de retirada são aceitas."
+          }
+        ],
+        "categories": [
+          {
+            "id": "restricao-confirmada",
+            "label": "Restrição confirmada"
+          },
+          {
+            "id": "condicao-a-verificar",
+            "label": "Condição a verificar"
+          },
+          {
+            "id": "acao-ja-ao-alcance",
+            "label": "Ação já ao alcance"
+          }
+        ]
+      },
+      {
+        "id": "04-escolher-entre-duas-opcoes-ou-descobrir-se-ha-uma",
+        "title": "Escolher entre duas opções ou descobrir se há uma?",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa tem duas datas e precisa escolher uma. Outra só recebeu uma data incompatível com seu horário."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Dois de Espadas",
+            "paragraphs": [
+              "O que mantém a escolha entre as duas datas em aberto: informação faltante, critérios diferentes ou um custo comum?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Oito de Espadas",
+            "paragraphs": [
+              "Que restrição já está confirmada? Existe outro modo de participar ou ainda precisamos verificar se essa opção existe?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Pesar duas alternativas não é o mesmo que investigar se alguma delas está realmente disponível."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-venda-as-amarras-e-o-espaco-ao-redor",
+        "title": "A venda, as amarras e o espaço ao redor",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura aparece vendada e atada, cercada em parte por espadas. As pistas permitem distinguir uma limitação do que se vê de uma limitação do que se consegue fazer. A imagem não diz quem criou essas condições nem o que a figura poderia fazer sem ajuda.",
+          "Escolha na carta do Luna uma pista de limite, posição ou alcance. Depois dê dois exemplos: algo que você ainda não sabe e algo que já sabe que não está ao seu alcance nas condições atuais."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-eight",
+        "imageAlt": "Oito de Espadas, baralho autoral do Luna. Uma figura vendada, de vestido vermelho e com as mãos atadas, está entre espadas fincadas num chão com poças. Há um castelo ao fundo."
+      },
+      {
+        "id": "06-a-ajuda-precisa-resolver-a-barreira-certa",
+        "title": "A ajuda precisa resolver a barreira certa",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa tem instruções claras para uma atividade, mas não consegue acessar o arquivo de que precisa. A equipe oferece explicar melhor o exercício.",
+          "O que esse apoio melhora? Que condição continua impedindo a tentativa?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Uma explicação pode tornar a tarefa mais clara. Não substitui o arquivo. Para que a pessoa tente, alguém com acesso precisa oferecer uma forma de obter o material ou um exercício equivalente."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-pergunta-nao-precisa-prometer-uma-saida",
+        "title": "Uma pergunta não precisa prometer uma saída",
+        "type": "study",
+        "paragraphs": [
+          "A roda só divulgou um horário presencial. Você não tem como comparecer, mas quer praticar a mesma atividade.",
+          "Formule uma pergunta pequena. Diga o que faria se a resposta fosse sim e o que continua válido se for não."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘É possível receber a pergunta do exercício e praticar fora do encontro?’ Se for, confirmo como obtenho o material. Se não, reconheço que esse formato não está acessível para mim agora. A resposta negativa não vira evidência de falta de vontade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-testar-antes-de-chamar-de-opcao",
+        "title": "O que testar antes de chamar de opção?",
+        "paragraphs": [
+          "O único acesso confirmado a uma sala é por escada. Uma participante informa que não consegue usá-la. Alguém ouviu falar numa entrada lateral, mas não sabe se ela abre no horário da oficina nem se oferece um trajeto utilizável."
+        ],
+        "type": "single-choice",
+        "question": "Que resposta leva a restrição a sério e investiga a possibilidade sem transferir o problema à participante?",
+        "options": [
+          {
+            "id": "confirmar-a-inscricao-e-pedir-que-ela-descubra-no-dia-se-consegue-usar-a-entrada-lateral",
+            "label": "Confirmar a inscrição e pedir que ela descubra no dia se consegue usar a entrada lateral."
+          },
+          {
+            "id": "repetir-o-mapa-do-local-com-mais-detalhes-e-manter-a-sala-sem-perguntar-sobre-a-entrada",
+            "label": "Repetir o mapa do local com mais detalhes e manter a sala sem perguntar sobre a entrada."
+          },
+          {
+            "id": "pedir-a-organizacao-que-confirme-a-entrada-e-seu-trajeto-no-horario-se-nao-houver-acesso-adequado-examinar-outro-local-ou-formato-antes-de-prometer-participacao",
+            "label": "Pedir à organização que confirme a entrada e seu trajeto no horário; se não houver acesso adequado, examinar outro local ou formato antes de prometer participação."
+          }
+        ]
+      },
+      {
+        "id": "09-o-que-depende-de-quem",
+        "title": "O que depende de quem?",
+        "type": "study",
+        "paragraphs": [
+          "Uma participante quer abrir o material, mas somente a pessoa que organiza a pasta pode conceder acesso.",
+          "Separe uma ação da participante, uma responsabilidade da organização e uma condição que continua pendente."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma divisão",
+            "paragraphs": [
+              "Ela pode informar que recebeu um link sem acesso. A organização precisa liberar o arquivo ou oferecer uma cópia. Até haver uma dessas respostas, a tarefa não está disponível nas condições combinadas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-teste-pode-confirmar-que-a-barreira-continua",
+        "title": "Um teste pode confirmar que a barreira continua",
+        "type": "study",
+        "paragraphs": [
+          "Você perguntou se poderia receber os materiais fora do horário. A organização confirmou que não tem como disponibilizá-los.",
+          "Diga o que descobriu e indique uma escolha que respeite essa resposta, sem transformar o teste num fracasso pessoal."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma conclusão limitada",
+            "paragraphs": [
+              "Confirmei que não há outro modo de retirada nesta edição. Posso procurar outra atividade ou esperar uma edição que tenha outra entrega. A pergunta serviu para saber que aquela opção, nas condições atuais, não estava ao meu alcance."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-abrir-uma-excecao-para-uma-pessoa-nao-e-mudar-a-condicao",
+        "title": "Abrir uma exceção para uma pessoa não é mudar a condição",
+        "type": "study",
+        "paragraphs": [
+          "Uma equipe permitiu que uma pessoa recebesse o material mais tarde, mas só porque ela conhecia quem guardava a chave."
+        ],
+        "blocks": [
+          {
+            "label": "Uma solução para este caso",
+            "paragraphs": [
+              "A pessoa conseguiu praticar desta vez."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Uma condição que outras pessoas podem usar",
+            "paragraphs": [
+              "O grupo combina uma segunda janela de retirada e informa a regra a quem precisa dela."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que a primeira solução resolve agora? O que ainda seria necessário para resolver a barreira no formato?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma margem encontrada num caso é útil. Não prova que o acesso esteja resolvido para quem enfrentar o mesmo limite."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-voce-so-esta-se-prendendo",
+        "title": "Reformular “você só está se prendendo”",
+        "type": "study",
+        "paragraphs": [
+          "O Oito de Espadas diz que o único obstáculo é sua maneira de pensar.",
+          "Reescreva para alguém que quer praticar um exercício e ainda não recebeu o material. Separe a condição externa e uma pergunta que possa esclarecer a situação."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Sem acesso ao material, essa tentativa ainda não pode acontecer. Você pode perguntar se existe uma cópia acessível ou uma prática equivalente. Se nenhuma estiver disponível, a barreira continua; isso não diz nada sobre sua disposição para aprender.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-limite-sem-desenhar-a-saida-de-memoria",
+        "title": "Lembre o limite, sem desenhar a saída de memória",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica ligada ao que a figura não consegue ver ou fazer. Nomeie uma coisa que você ainda não pode afirmar sobre o que ela poderia fazer em seguida."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a pista ou escolha outra. É possível que a composição sugira uma abertura a quem olha. Para falar de uma saída real, ainda seria preciso saber se ela é alcançável nas condições da figura."
+        ],
+        "cardId": "swords-eight",
+        "imageAlt": "Oito de Espadas, baralho autoral do Luna. Uma figura vendada, de vestido vermelho e com as mãos atadas, está entre espadas fincadas num chão com poças. Há um castelo ao fundo."
+      },
+      {
+        "id": "14-um-limite-real-uma-condicao-incerta-um-pedido-possivel",
+        "title": "Um limite real, uma condição incerta, um pedido possível",
+        "type": "study",
+        "paragraphs": [
+          "Você quer praticar com uma turma, mas o arquivo do exercício não abre sem uma permissão que ainda não recebeu. Uma colega menciona que talvez exista uma versão alternativa. A organização não a confirmou, e a oficina já vai começar.",
+          "Escolha uma pista visual e complete: ‘A barreira confirmada é… Ainda não sei se… Quem pode verificar ou mudar isso é… Posso pedir… Se a condição não mudar, vou considerar…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A diferença entre a venda e as amarras na prancha clássica me lembra de separar informação de possibilidade de ação. Não tenho a permissão necessária para abrir o arquivo. Ainda não sei se existe outra versão. Peço à organização a liberação ou a confirmação de um exercício equivalente. Se nenhum estiver disponível, pergunto se posso observar sem fazer a tentativa ou escolho praticar em outro momento. Não chamo de acessível uma opção que alguém apenas mencionou."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-eight",
+        "imageAlt": "Oito de Espadas, baralho autoral do Luna. Uma figura vendada, de vestido vermelho e com as mãos atadas, está entre espadas fincadas num chão com poças. Há um castelo ao fundo."
+      },
+      {
+        "id": "15-ficha-do-oito-de-espadas",
+        "title": "Ficha do Oito de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Mapear uma restrição e investigar uma margem real de ação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Procurar possibilidades sem negar barreiras nem tornar a pessoa responsável por removê-las sozinha."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Venda: limite de visibilidade. Amarras: restrição de ação representada. Disposição das espadas: contorno parcial, não demonstração de uma rota utilizável."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que já sei que limita? O que ainda posso verificar? Quem tem poder para mudar a condição? O que faço se ela permanecer?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Está tudo na sua cabeça”, “É só querer sair” e “Uma abertura no desenho garante uma saída na situação”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Encontrar uma pergunta não significa que a porta abriu. Significa que você sabe o que precisa conferir."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-um-limite-pode-ser-real-antes-de-ser-totalmente-conhecido",
+          "02-uma-abertura-no-desenho-nao-e-uma-rota-comprovada",
+          "03-barreira-condicao-em-aberto-ou-margem-de-acao",
+          "04-escolher-entre-duas-opcoes-ou-descobrir-se-ha-uma"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-venda-as-amarras-e-o-espaco-ao-redor",
+          "06-a-ajuda-precisa-resolver-a-barreira-certa",
+          "07-uma-pergunta-nao-precisa-prometer-uma-saida",
+          "08-o-que-testar-antes-de-chamar-de-opcao"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-o-que-depende-de-quem",
+          "10-um-teste-pode-confirmar-que-a-barreira-continua",
+          "11-abrir-uma-excecao-para-uma-pessoa-nao-e-mudar-a-condicao",
+          "12-reformular-voce-so-esta-se-prendendo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-limite-sem-desenhar-a-saida-de-memoria",
+          "14-um-limite-real-uma-condicao-incerta-um-pedido-possivel",
+          "15-ficha-do-oito-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer um limite concreto, verificar uma possibilidade e pedir o apoio certo sem prometer que a barreira sumiria.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-barreira-condicao-em-aberto-ou-margem-de-acao": {
+      "items": {
+        "nao-consigo-ir-no-horario-em-que-o-material-e-distribuido": {
+          "expectedCategoryId": "restricao-confirmada",
+          "feedback": {
+            "restricao-confirmada": "O conflito de horário é real no cenário. Não se resolve só pedindo que a pessoa se esforce mais.",
+            "condicao-a-verificar": "O conflito de horário é real no cenário. Não se resolve só pedindo que a pessoa se esforce mais.",
+            "acao-ja-ao-alcance": "O conflito de horário é real no cenário. Não se resolve só pedindo que a pessoa se esforce mais."
+          }
+        },
+        "ainda-nao-sei-se-alguem-pode-retirar-o-material-por-mim": {
+          "expectedCategoryId": "condicao-a-verificar",
+          "feedback": {
+            "restricao-confirmada": "Existe uma hipótese de apoio. Ela ainda não é uma possibilidade confirmada.",
+            "condicao-a-verificar": "Existe uma hipótese de apoio. Ela ainda não é uma possibilidade confirmada.",
+            "acao-ja-ao-alcance": "Existe uma hipótese de apoio. Ela ainda não é uma possibilidade confirmada."
+          }
+        },
+        "posso-perguntar-a-organizacao-quais-formas-de-retirada-sao-aceitas": {
+          "expectedCategoryId": "acao-ja-ao-alcance",
+          "feedback": {
+            "restricao-confirmada": "A pergunta pode ser feita agora. Ela não garante que a organização tenha outra forma de entrega.",
+            "condicao-a-verificar": "A pergunta pode ser feita agora. Ela não garante que a organização tenha outra forma de entrega.",
+            "acao-ja-ao-alcance": "A pergunta pode ser feita agora. Ela não garante que a organização tenha outra forma de entrega."
+          }
+        }
+      }
+    },
+    "08-o-que-testar-antes-de-chamar-de-opcao": {
+      "expectedOptionId": "pedir-a-organizacao-que-confirme-a-entrada-e-seu-trajeto-no-horario-se-nao-houver-acesso-adequado-examinar-outro-local-ou-formato-antes-de-prometer-participacao",
+      "feedback": {
+        "confirmar-a-inscricao-e-pedir-que-ela-descubra-no-dia-se-consegue-usar-a-entrada-lateral": "Isso apresenta como opção um trajeto não confirmado e deixa à participante o custo de descobrir se ele funciona.",
+        "repetir-o-mapa-do-local-com-mais-detalhes-e-manter-a-sala-sem-perguntar-sobre-a-entrada": "O mapa pode ajudar a localizar o prédio, mas não muda a condição física nem confirma o acesso.",
+        "pedir-a-organizacao-que-confirme-a-entrada-e-seu-trajeto-no-horario-se-nao-houver-acesso-adequado-examinar-outro-local-ou-formato-antes-de-prometer-participacao": "A verificação fica com quem pode confirmar a condição. Se a barreira permanecer, a decisão recai sobre o formato, não sobre o esforço da participante."
+      }
+    }
+  }
+}
