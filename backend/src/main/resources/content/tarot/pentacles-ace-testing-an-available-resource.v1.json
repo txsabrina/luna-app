@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "pentacles-ace-testing-an-available-resource",
+    "contentVersion": 1,
+    "title": "Ás de Ouros — Um recurso à mão, uma possibilidade para testar",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir recurso disponível, condição de uso e resultado observado.",
+      "Ler o pentáculo apresentado como possibilidade concreta, não garantia.",
+      "Escolher um teste pequeno que mostre se o recurso serve à tarefa.",
+      "Reconhecer que algo útil num contexto pode não servir em outro."
+    ],
+    "steps": [
+      {
+        "id": "01-ter-a-mao-nao-e-ter-resolvido",
+        "title": "Ter à mão não é ter resolvido",
+        "type": "study",
+        "paragraphs": [
+          "O Ás de Ouros pode chamar atenção para algo concreto que se tornou disponível: um material, um lugar para trabalhar, um horário livre. Isso muda o que pode ser tentado, mas não garante que a tentativa funcione. Um recurso ganha valor nesta leitura pelo que permite fazer em determinadas condições.",
+          "Pense numa mesa livre por meia hora. Que tarefa caberia ali? O que a mesa, sozinha, não resolve?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Ganhar uma caixa de papéis é ótimo. A caixa ainda não sabe qual deles dobra sem rasgar."
+        }
+      },
+      {
+        "id": "02-o-que-a-imagem-coloca-ao-alcance-do-olhar",
+        "title": "O que a imagem coloca ao alcance do olhar?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um objeto em destaque. Descreva seu tamanho, posição ou relação com o entorno. Se houver uma mão visível, observe como ela sustenta o objeto. Se não houver, descreva o que separa esse detalhe do fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma mão sustenta um pentáculo’ descreve a prancha clássica. ‘Alguém recebeu algo de que precisava’ acrescenta uma pessoa, uma necessidade e um recebimento que a cena não confirma."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-ace",
+        "imageAlt": "Ás de Ouros, baralho autoral do Luna. Uma mão sai de uma nuvem e sustenta um pentáculo dourado. Abaixo, um caminho atravessa um arco de folhagem num jardim florido."
+      },
+      {
+        "id": "03-o-que-tenho-o-que-falta-o-que-aconteceu",
+        "title": "O que tenho, o que falta, o que aconteceu?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa quer fazer uma pequena impressão. Classifique o trabalho de cada frase.",
+        "items": [
+          {
+            "id": "tenho-duas-folhas-mais-grossas-para-experimentar",
+            "label": "Tenho duas folhas mais grossas para experimentar."
+          },
+          {
+            "id": "para-usar-a-mesa-emprestada-preciso-protege-la-da-tinta",
+            "label": "Para usar a mesa emprestada, preciso protegê-la da tinta."
+          },
+          {
+            "id": "na-primeira-impressao-o-contorno-ficou-legivel-e-a-folha-nao-rasgou",
+            "label": "Na primeira impressão, o contorno ficou legível e a folha não rasgou."
+          }
+        ],
+        "categories": [
+          {
+            "id": "recurso-disponivel",
+            "label": "Recurso disponível"
+          },
+          {
+            "id": "condicao-de-uso",
+            "label": "Condição de uso"
+          },
+          {
+            "id": "resultado-observado",
+            "label": "Resultado observado"
+          }
+        ]
+      },
+      {
+        "id": "04-o-que-desperta-vontade-e-o-que-torna-a-tentativa-possivel",
+        "title": "O que desperta vontade e o que torna a tentativa possível?",
+        "type": "study",
+        "paragraphs": [
+          "Você tem vontade de montar um livreto. Uma colega oferece papel mais encorpado que sobrou de outro trabalho."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Paus",
+            "paragraphs": [
+              "O que na ideia me dá vontade de experimentar: desenhar, narrar em quadros ou descobrir como a folha vira um objeto?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Ás de Ouros",
+            "paragraphs": [
+              "Com o papel que apareceu, o que dá para testar? Ele cabe no formato desejado e suporta a dobra?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A curiosidade orienta a experiência. O material muda as condições em que ela pode acontecer. Uma coisa não substitui a outra."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-pentaculo-apresentado-nao-uma-entrega-pronta",
+        "title": "Um pentáculo apresentado, não uma entrega pronta",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma mão emerge de uma nuvem sustentando um pentáculo. O objeto já está em destaque, mas a imagem não mostra o que alguém fará com ele. A composição pode sugerir uma oportunidade concreta sem prometer seu uso.",
+          "Escolha uma pista que torne um objeto fácil de localizar na arte do Luna. Associe-a a algo que ficou disponível para uma tarefa. O que precisaria acontecer entre receber e usar esse recurso?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-ace",
+        "imageAlt": "Ás de Ouros, baralho autoral do Luna. Uma mão sai de uma nuvem e sustenta um pentáculo dourado. Abaixo, um caminho atravessa um arco de folhagem num jardim florido."
+      },
+      {
+        "id": "06-o-jardim-e-a-passagem-nao-sao-o-mesmo-lugar",
+        "title": "O jardim e a passagem não são o mesmo lugar",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, há um jardim com uma passagem arqueada e montanhas mais distantes. Podemos usar essa relação para separar a condição presente do que ainda exige percurso.",
+          "Uma sala foi oferecida para uma prática de desenho. O que já ficou mais fácil? O que ainda precisa ser conferido antes de convidar alguém?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Já existe um lugar possível. Ainda vale conferir o horário, o acesso e se a mesa comporta os materiais. O espaço não precisa resolver a tarefa inteira para ser uma oportunidade real."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-recurso-emprestado-tambem-tem-contorno",
+        "title": "Recurso emprestado também tem contorno",
+        "type": "study",
+        "paragraphs": [
+          "Você pode usar uma prensa emprestada durante uma tarde. A pessoa que emprestou pediu que você faça apenas testes com papel, sem usar tecido.",
+          "Diga o que está disponível e qual condição permanece. Que tentativa respeita as duas informações?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Posso comparar duas folhas de papel nesta tarde. Se o que eu quiser descobrir depender de tecido, preciso combinar outro uso. O empréstimo permite um recorte; não autoriza mudar o combinado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-um-teste-do-tamanho-da-duvida",
+        "title": "Um teste do tamanho da dúvida",
+        "paragraphs": [
+          "Você tem seis folhas de um papel reaproveitado. Quer desenhar um cartão com tinta e dobrá-lo. Não sabe se, depois de seca, a tinta trinca na dobra."
+        ],
+        "type": "single-choice",
+        "question": "Qual tentativa verifica essa condição sem comprometer as seis folhas?",
+        "options": [
+          {
+            "id": "desenhar-e-dobrar-todos-os-cartoes-de-uma-vez-para-saber-se-consigo-produzir-o-conjunto",
+            "label": "Desenhar e dobrar todos os cartões de uma vez para saber se consigo produzir o conjunto."
+          },
+          {
+            "id": "observar-a-espessura-e-escolher-pela-aparencia-do-papel",
+            "label": "Observar a espessura e escolher pela aparência do papel."
+          },
+          {
+            "id": "pintar-uma-faixa-numa-sobra-do-mesmo-papel-esperar-secar-e-dobrar-sobre-a-faixa",
+            "label": "Pintar uma faixa numa sobra do mesmo papel, esperar secar e dobrar sobre a faixa."
+          }
+        ]
+      },
+      {
+        "id": "09-disponivel-para-quem-e-em-que-momento",
+        "title": "Disponível para quem, e em que momento?",
+        "type": "study",
+        "paragraphs": [
+          "Uma mesa de trabalho está livre às quartas. Você só pode usá-la às sextas. Alguém diz que o problema de espaço foi resolvido.",
+          "Separe o recurso que existe da condição que impede seu uso. Faça uma pergunta que possa mudar a situação."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "Existe uma mesa livre, mas não no horário em que posso trabalhar. Pergunto se há outro período ou se posso usar uma parte da mesa na sexta. Até confirmar, não conto com esse espaço no plano."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-o-recurso-nao-precisa-salvar-o-projeto-inteiro",
+        "title": "O recurso não precisa salvar o projeto inteiro",
+        "type": "study",
+        "paragraphs": [
+          "Você ganhou uma tarde livre para trabalhar num caderno que ainda está longe de terminar.",
+          "Escolha uma parte que a tarde permitiria testar. Diga o que observaria ao fim, sem usar a conclusão do caderno como única medida de utilidade."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um uso possível",
+            "paragraphs": [
+              "Posso montar a primeira página e conferir se o formato deixa espaço para texto e desenho. Se isso funcionar, decido depois quantas páginas quero fazer. A tarde serve mesmo sem fechar o caderno."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-recurso-e-habilidade-nao-fazem-o-mesmo-trabalho",
+        "title": "Recurso e habilidade não fazem o mesmo trabalho",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa tem um cortador disponível, mas nunca fez a dobra que o projeto exige."
+        ],
+        "blocks": [
+          {
+            "label": "Pelo olhar do Ás de Ouros",
+            "paragraphs": [
+              "O material e a ferramenta podem ser usados neste espaço? Que condição falta conferir?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pelo olhar de O Mago",
+            "paragraphs": [
+              "Que habilidade vou precisar praticar ou pedir que alguém demonstre para transformar esse material numa tentativa?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Ter como acessar uma ferramenta e saber conduzir um gesto são condições diferentes. Identificar qual falta evita procurar mais material quando o que falta é prática."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-oportunidade-ja-deu-certo",
+        "title": "Reformular “a oportunidade já deu certo”",
+        "type": "study",
+        "paragraphs": [
+          "O Ás de Ouros garante que a oportunidade vai dar frutos.",
+          "Reescreva para alguém que recebeu materiais para testar uma técnica nova. Inclua o que já está disponível, uma condição de uso e algo que só poderá ser conhecido depois da tentativa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Agora você tem material para testar uma parte da técnica. Confira se pode usá-lo do modo que imaginou e faça uma amostra. A amostra vai ajudar a decidir se esse recurso serve ao trabalho.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-aparece-e-o-que-ainda-nao-foi-feito",
+        "title": "Lembre o que aparece e o que ainda não foi feito",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um elemento oferecido ou destacado na prancha clássica e outro que sugira um espaço ao redor. O que cada um ajuda a pensar sem garantir que uma ação tenha acontecido?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras. Algo pode estar presente e ainda exigir um gesto, uma permissão ou uma verificação para se tornar utilizável."
+        ],
+        "cardId": "pentacles-ace",
+        "imageAlt": "Ás de Ouros, baralho autoral do Luna. Uma mão sai de uma nuvem e sustenta um pentáculo dourado. Abaixo, um caminho atravessa um arco de folhagem num jardim florido."
+      },
+      {
+        "id": "14-um-recurso-uma-condicao-um-teste",
+        "title": "Um recurso, uma condição, um teste",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega oferece uma moldura usada para sua mostra. O desenho parece caber, mas você ainda não sabe se a moldura permite ler a legenda sem cobrir parte da imagem.",
+          "Use uma pista da carta e complete: ‘Tenho à disposição… Para servir à tarefa, precisa… Posso testar sem comprometer o desenho fazendo… Vou considerar que serviu se…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um uso possível",
+            "paragraphs": [
+              "O pentáculo apresentado na cena clássica me lembra de começar pelo que apareceu: uma moldura. Para servir à mostra, ela precisa deixar imagem e legenda legíveis. Coloco uma cópia do tamanho exato no lugar do original e observo de onde a visitante vai olhar. Se a borda esconder parte do desenho, a moldura pode servir a outra peça, mas não confirmo seu uso nesta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-ace",
+        "imageAlt": "Ás de Ouros, baralho autoral do Luna. Uma mão sai de uma nuvem e sustenta um pentáculo dourado. Abaixo, um caminho atravessa um arco de folhagem num jardim florido."
+      },
+      {
+        "id": "15-ficha-do-as-de-ouros",
+        "title": "Ficha do Ás de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer um recurso disponível e testar se ele serve a uma tarefa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Valorizar o que chegou sem ignorar condições de uso nem antecipar o resultado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Mão e pentáculo: algo apresentado à atenção. Jardim e passagem: condições presentes e percurso ainda em aberto."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que tenho à mão? Em que condições posso usar? Que amostra responde à minha dúvida? O que ela não comprova?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta garante ganho ou sucesso” e “Se recebi, tenho de usar.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma possibilidade concreta já é bastante para começar um teste. Não precisa chamar isso de garantia."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-ter-a-mao-nao-e-ter-resolvido",
+          "02-o-que-a-imagem-coloca-ao-alcance-do-olhar",
+          "03-o-que-tenho-o-que-falta-o-que-aconteceu",
+          "04-o-que-desperta-vontade-e-o-que-torna-a-tentativa-possivel"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-pentaculo-apresentado-nao-uma-entrega-pronta",
+          "06-o-jardim-e-a-passagem-nao-sao-o-mesmo-lugar",
+          "07-recurso-emprestado-tambem-tem-contorno",
+          "08-um-teste-do-tamanho-da-duvida"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-disponivel-para-quem-e-em-que-momento",
+          "10-o-recurso-nao-precisa-salvar-o-projeto-inteiro",
+          "11-recurso-e-habilidade-nao-fazem-o-mesmo-trabalho",
+          "12-reformular-a-oportunidade-ja-deu-certo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-aparece-e-o-que-ainda-nao-foi-feito",
+          "14-um-recurso-uma-condicao-um-teste",
+          "15-ficha-do-as-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer um recurso, conferir suas condições e testar seu uso sem tratar a oportunidade como resultado.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-o-que-tenho-o-que-falta-o-que-aconteceu": {
+      "items": {
+        "tenho-duas-folhas-mais-grossas-para-experimentar": {
+          "expectedCategoryId": "recurso-disponivel",
+          "feedback": {
+            "recurso-disponivel": "O material já existe e está ao alcance. Sua adequação à impressão ainda não foi testada.",
+            "condicao-de-uso": "O material já existe e está ao alcance. Sua adequação à impressão ainda não foi testada.",
+            "resultado-observado": "O material já existe e está ao alcance. Sua adequação à impressão ainda não foi testada."
+          }
+        },
+        "para-usar-a-mesa-emprestada-preciso-protege-la-da-tinta": {
+          "expectedCategoryId": "condicao-de-uso",
+          "feedback": {
+            "recurso-disponivel": "A mesa existe, mas seu uso depende de uma condição concreta. Ter acesso ao espaço não dispensa o cuidado combinado.",
+            "condicao-de-uso": "A mesa existe, mas seu uso depende de uma condição concreta. Ter acesso ao espaço não dispensa o cuidado combinado.",
+            "resultado-observado": "A mesa existe, mas seu uso depende de uma condição concreta. Ter acesso ao espaço não dispensa o cuidado combinado."
+          }
+        },
+        "na-primeira-impressao-o-contorno-ficou-legivel-e-a-folha-nao-rasgou": {
+          "expectedCategoryId": "resultado-observado",
+          "feedback": {
+            "recurso-disponivel": "A frase descreve o que aquela combinação produziu. Não garante o mesmo efeito com outro papel ou outra tinta.",
+            "condicao-de-uso": "A frase descreve o que aquela combinação produziu. Não garante o mesmo efeito com outro papel ou outra tinta.",
+            "resultado-observado": "A frase descreve o que aquela combinação produziu. Não garante o mesmo efeito com outro papel ou outra tinta."
+          }
+        }
+      }
+    },
+    "08-um-teste-do-tamanho-da-duvida": {
+      "expectedOptionId": "pintar-uma-faixa-numa-sobra-do-mesmo-papel-esperar-secar-e-dobrar-sobre-a-faixa",
+      "feedback": {
+        "desenhar-e-dobrar-todos-os-cartoes-de-uma-vez-para-saber-se-consigo-produzir-o-conjunto": "Mostraria o resultado do conjunto tarde demais para ajustar o uso do papel sem perder as folhas.",
+        "observar-a-espessura-e-escolher-pela-aparencia-do-papel": "A espessura ajuda a formular uma hipótese. Não mostra como essa tinta seca se comporta na dobra.",
+        "pintar-uma-faixa-numa-sobra-do-mesmo-papel-esperar-secar-e-dobrar-sobre-a-faixa": "O teste reúne o papel, a tinta e a dobra no ponto que interessa. O resultado orienta o próximo cartão, não todos os usos possíveis desse material."
+      }
+    }
+  }
+}

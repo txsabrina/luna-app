@@ -148,7 +148,7 @@ export default function App() {
     </div></ContentShell>;
   }
 
-  const suitModule = (['wands', 'cups', 'swords'] as const).find(group => path === `/modules/${group}`);
+  const suitModule = (['wands', 'cups', 'swords', 'pentacles'] as const).find(group => path === `/modules/${group}`);
   if (suitModule) {
     return <PreviewPage path={groupHref(suitModule) as PreviewPath} />;
   }

@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "pentacles-four-using-a-reserve",
+    "contentVersion": 1,
+    "title": "Quatro de Ouros — O que a reserva protege?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir reserva com função, uso combinado e retenção sem revisão.",
+      "Observar proximidade e contenção sem rotular a figura de avarenta.",
+      "Definir o que proteger, em que condições liberar e quando revisar.",
+      "Identificar quem precisa participar da decisão sobre um recurso comum."
+    ],
+    "steps": [
+      {
+        "id": "01-guardar-para-que",
+        "title": "Guardar para quê?",
+        "type": "study",
+        "paragraphs": [
+          "O Quatro de Ouros pode chamar atenção para a forma como mantemos um recurso próximo ou protegido. Guardar pode ser um cuidado: mantém uma cópia disponível quando outra se perde, por exemplo. Mas uma reserva precisa ter relação com o que pretende proteger. Sem essa relação, é difícil distinguir cuidado de retenção automática.",
+          "Pense em algo que você guardaria durante uma atividade. Em qual situação faria sentido finalmente usá-lo?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Duas folhas guardadas para substituir as que estragarem têm um trabalho. Duas folhas que ninguém pode usar, nem quando uma estraga, estão esperando outra explicação."
+        }
+      },
+      {
+        "id": "02-junto-ao-corpo-sob-os-pes-fora-do-alcance",
+        "title": "Junto ao corpo, sob os pés, fora do alcance",
+        "type": "study",
+        "paragraphs": [
+          "Escolha dois elementos em distâncias diferentes da figura. Descreva o que está próximo, apoiado ou separado. Se não houver uma figura clara, compare o que a composição reúne e o que deixa fora desse agrupamento."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura segura um pentáculo junto ao peito’ descreve a prancha clássica. ‘Ela nunca dividiria o que tem’ inventa um comportamento."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-four",
+        "imageAlt": "Quatro de Ouros, baralho autoral do Luna. Uma figura coroada está sentada, segurando um pentáculo contra o peito, com outro sobre a coroa e um sob cada pé. Há construções ao fundo."
+      },
+      {
+        "id": "03-reserva-uso-combinado-ou-retencao-sem-revisao",
+        "title": "Reserva, uso combinado ou retenção sem revisão?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo tem poucas cópias extras para uma roda. Classifique o que cada prática faz com elas.",
+        "items": [
+          {
+            "id": "guardamos-duas-copias-para-que-ninguem-fique-sem-texto-se-uma-folha-rasgar-ou-faltar-no-conjunto",
+            "label": "Guardamos duas cópias para que ninguém fique sem texto se uma folha rasgar ou faltar no conjunto."
+          },
+          {
+            "id": "uma-copia-veio-incompleta-usamos-uma-das-extras-conforme-o-combinado-e-anotamos-que-resta-uma",
+            "label": "Uma cópia veio incompleta. Usamos uma das extras conforme o combinado e anotamos que resta uma."
+          },
+          {
+            "id": "uma-participante-ficou-sem-texto-mas-ninguem-pode-usar-as-copias-extras-porque-sempre-foram-guardadas",
+            "label": "Uma participante ficou sem texto, mas ninguém pode usar as cópias extras porque sempre foram guardadas."
+          }
+        ],
+        "categories": [
+          {
+            "id": "reserva-com-funcao",
+            "label": "Reserva com função"
+          },
+          {
+            "id": "uso-combinado",
+            "label": "Uso combinado"
+          },
+          {
+            "id": "retencao-sem-revisao",
+            "label": "Retenção sem revisão"
+          }
+        ]
+      },
+      {
+        "id": "04-variar-a-distribuicao-ou-manter-algo-protegido",
+        "title": "Variar a distribuição ou manter algo protegido?",
+        "type": "study",
+        "paragraphs": [
+          "Duas bancadas compartilham papel. Uma delas recebeu mais participantes do que o previsto. Algumas folhas foram separadas para substituir amostras que possam estragar."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Dois de Ouros",
+            "paragraphs": [
+              "Como redistribuir as folhas já em uso entre as bancadas?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Quatro de Ouros",
+            "paragraphs": [
+              "Qual necessidade a reserva protege? O que teria de ocorrer para usar parte dela, e quem participa dessa decisão?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Redistribuir responde a uma mudança nas demandas. Abrir a reserva pede entender o que ainda depende dela."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-quatro-pentaculos-em-lugares-diferentes",
+        "title": "Quatro pentáculos em lugares diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, um pentáculo aparece sobre a cabeça da figura, outro junto ao peito e dois sob os pés. A composição concentra os objetos perto do corpo. Podemos lê-la como atenção ao que se mantém sob controle. A posição não explica por que a figura os guarda ou de quem são.",
+          "Escolha na arte do Luna uma pista de concentração, proximidade ou limite. Use-a para pensar em algo que vale manter separado. Depois diga que informação faltaria para saber se essa separação ainda ajuda."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-four",
+        "imageAlt": "Quatro de Ouros, baralho autoral do Luna. Uma figura coroada está sentada, segurando um pentáculo contra o peito, com outro sobre a coroa e um sob cada pé. Há construções ao fundo."
+      },
+      {
+        "id": "06-preservar-o-original-nao-exige-impedir-o-uso",
+        "title": "Preservar o original não exige impedir o uso",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo mantém o único caderno com estudos antigos. As páginas não devem ser recortadas, mas pessoas novas gostariam de usar os exemplos numa oficina.",
+          "Como proteger o original sem impedir a consulta que dá sentido ao acervo?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Podemos consultar o caderno numa mesa ou preparar cópias dos exemplos que temos permissão para reproduzir. Protegemos as páginas e ainda permitimos o estudo. Se a reprodução não estiver autorizada, a consulta pode seguir por outra forma combinada."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-reserva-comum-precisa-de-acesso-combinado",
+        "title": "Uma reserva comum precisa de acesso combinado",
+        "type": "study",
+        "paragraphs": [
+          "Há um conjunto de lápis extras para a oficina. Só uma pessoa sabe onde ele está, e ela não vai ao próximo encontro.",
+          "Diga que informação precisa ser compartilhada, com quem e sob qual condição de uso. Não torne público o que só diz respeito a quem vai cuidar dos materiais."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um acordo",
+            "paragraphs": [
+              "Quem organiza a próxima rodada precisa saber onde está a caixa e quando pode abri-la: se faltar material a alguém. Registrar o que foi usado ajuda a recompor a reserva depois. Não é necessário dar a cada visitante acesso a todo o armário."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-usar-agora-ou-preservar-para-outra-necessidade",
+        "title": "Usar agora ou preservar para outra necessidade?",
+        "paragraphs": [
+          "Há duas cópias extras reservadas para substituir folhas ilegíveis. Uma participante recebeu uma cópia sem a última página. Alguém sugere usar as duas extras para decorar a parede."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão respeita a função da reserva?",
+        "options": [
+          {
+            "id": "nao-usar-nenhuma-copia-uma-reserva-so-e-segura-enquanto-permanece-intocada",
+            "label": "Não usar nenhuma cópia; uma reserva só é segura enquanto permanece intocada."
+          },
+          {
+            "id": "usar-as-duas-na-parede-porque-material-parado-nao-tem-valor",
+            "label": "Usar as duas na parede, porque material parado não tem valor."
+          },
+          {
+            "id": "usar-uma-copia-para-substituir-a-incompleta-e-manter-a-outra-para-uma-necessidade-equivalente",
+            "label": "Usar uma cópia para substituir a incompleta e manter a outra para uma necessidade equivalente."
+          }
+        ]
+      },
+      {
+        "id": "09-que-risco-a-reserva-ainda-cobre",
+        "title": "Que risco a reserva ainda cobre?",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo guardou exemplares impressos porque o material só existia em papel. Agora há uma versão digital consultável, mas parte do grupo continua preferindo ler no papel.",
+          "Diga que razão original mudou e qual necessidade ainda pode justificar conservar parte dos exemplares."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma revisão",
+            "paragraphs": [
+              "O papel já não é a única forma de preservar o texto. Ainda pode ser importante para quem acompanha melhor com uma cópia na mão. Ajusto a quantidade pelo uso observado, sem confundir outra forma de acesso com acesso igual para todas as pessoas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-o-que-e-meu-o-que-e-comum-e-o-que-foi-emprestado",
+        "title": "O que é meu, o que é comum e o que foi emprestado?",
+        "type": "study",
+        "paragraphs": [
+          "Uma caixa tem seus marcadores, cartões comprados pelo grupo e uma régua emprestada até amanhã.",
+          "Escolha uma regra de uso para cada conjunto. Explique por que não basta olhar onde os materiais estão guardados."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma divisão",
+            "paragraphs": [
+              "Posso decidir se empresto meus marcadores. O uso dos cartões comuns precisa seguir o acordo do grupo. A régua tem uma data de devolução e condições combinadas. Estar na mesma caixa não dá aos três o mesmo regime de uso."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-proteger-uma-funcao-ou-preservar-um-habito",
+        "title": "Proteger uma função ou preservar um hábito?",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Proteger uma função",
+            "paragraphs": [
+              "Guardamos uma amostra sem manuseio para que ainda seja possível comparar sua cor com a de uma amostra exposta."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Preservar um hábito",
+            "paragraphs": [
+              "Guardamos todas as amostras fora de alcance, mas já não sabemos qual comparação pretendíamos fazer."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que você conseguiria rever na primeira prática? Que conversa precisaria acontecer antes de mudar a segunda?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma proteção explicável pode ser ajustada quando sua finalidade muda. Quando a finalidade se perdeu, vale recuperá-la antes de decidir entre manter ou liberar tudo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-guardar-e-egoismo",
+        "title": "Reformular “guardar é egoísmo”",
+        "type": "study",
+        "paragraphs": [
+          "O Quatro de Ouros mostra que a pessoa é avarenta e precisa soltar o que guardou.",
+          "Reescreva para quem reservou material de um grupo. Pergunte que necessidade a reserva atende e qual informação permitiria revê-la, sem julgar a pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Antes de liberar o material, vamos conferir por que foi separado. Se protege a participação de quem ainda não recebeu uma cópia, essa função importa. Se a necessidade já foi atendida, o grupo pode decidir que outro uso faz sentido.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-onde-os-objetos-ficaram-nao-a-personalidade-da-figura",
+        "title": "Lembre onde os objetos ficaram, não a personalidade da figura",
+        "type": "study",
+        "paragraphs": [
+          "Lembre dois lugares ocupados pelos pentáculos na prancha clássica. Use a disposição para pensar em algo protegido. Diga uma coisa que ela não revela sobre a razão de guardá-lo."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira as posições ou escolha outra pista. Proximidade pode sugerir cuidado, controle ou necessidade de ter algo à mão. Para saber se o limite serve, pergunte o que ele protege."
+        ],
+        "cardId": "pentacles-four",
+        "imageAlt": "Quatro de Ouros, baralho autoral do Luna. Uma figura coroada está sentada, segurando um pentáculo contra o peito, com outro sobre a coroa e um sob cada pé. Há construções ao fundo."
+      },
+      {
+        "id": "14-o-que-protejo-quando-libero-e-quando-revejo",
+        "title": "O que protejo, quando libero e quando revejo",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo tem poucas cópias de um conjunto de cartas de estudo. Separou duas para permitir que quem chegar sem material ainda consiga praticar. Uma pessoa quer usar as extras numa demonstração; outra avisou que virá sem a própria cópia. A demonstração pode ser feita com a imagem na tela.",
+          "Escolha uma pista visual e complete: ‘A reserva protege… Agora, libero… Mantenho separado… A decisão deve ser combinada com… Vou rever o limite se…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reserva em uso",
+            "paragraphs": [
+              "Os pentáculos reunidos perto da figura clássica me fazem perguntar por que algo ficou separado. A reserva protege a tentativa de quem não tem material. Entrego uma cópia a quem avisou que precisará dela. Conservo a outra enquanto ainda houver gente por chegar. Para demonstrar, uso a imagem na tela. Combino a regra com quem organiza a prática. Se as próximas rodadas mostrarem que sobra material ou que sempre falta, o grupo revê a quantidade protegida."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-four",
+        "imageAlt": "Quatro de Ouros, baralho autoral do Luna. Uma figura coroada está sentada, segurando um pentáculo contra o peito, com outro sobre a coroa e um sob cada pé. Há construções ao fundo."
+      },
+      {
+        "id": "15-ficha-do-quatro-de-ouros",
+        "title": "Ficha do Quatro de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Proteger um recurso com finalidade, condições de uso e possibilidade de revisão."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Conservar o que sustenta a prática sem transformar proteção em retenção automática."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Pentáculos junto à figura: concentração e controle possíveis. Posições no corpo e sob os pés: relações de proximidade, não prova de medo ou avareza."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que a reserva protege? De quem é o recurso? Quando vale liberá-lo? Que mudança pede rever a regra?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Guardar é sempre egoísmo”, “Compartilhar é sempre liberar tudo” e “A carta manda fazer uma escolha financeira.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Guardar pode ser cuidado. A pergunta é se alguém ainda consegue usar a reserva para o que ela existe."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-guardar-para-que",
+          "02-junto-ao-corpo-sob-os-pes-fora-do-alcance",
+          "03-reserva-uso-combinado-ou-retencao-sem-revisao",
+          "04-variar-a-distribuicao-ou-manter-algo-protegido"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-quatro-pentaculos-em-lugares-diferentes",
+          "06-preservar-o-original-nao-exige-impedir-o-uso",
+          "07-uma-reserva-comum-precisa-de-acesso-combinado",
+          "08-usar-agora-ou-preservar-para-outra-necessidade"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-que-risco-a-reserva-ainda-cobre",
+          "10-o-que-e-meu-o-que-e-comum-e-o-que-foi-emprestado",
+          "11-proteger-uma-funcao-ou-preservar-um-habito",
+          "12-reformular-guardar-e-egoismo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-onde-os-objetos-ficaram-nao-a-personalidade-da-figura",
+          "14-o-que-protejo-quando-libero-e-quando-revejo",
+          "15-ficha-do-quatro-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou dar uma função à reserva, definir quando ela pode ser usada e combinar em que condições vale rever o limite.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-reserva-uso-combinado-ou-retencao-sem-revisao": {
+      "items": {
+        "guardamos-duas-copias-para-que-ninguem-fique-sem-texto-se-uma-folha-rasgar-ou-faltar-no-conjunto": {
+          "expectedCategoryId": "reserva-com-funcao",
+          "feedback": {
+            "reserva-com-funcao": "A quantidade protegida responde a uma necessidade do encontro. É possível dizer quando a reserva deve servir.",
+            "uso-combinado": "A quantidade protegida responde a uma necessidade do encontro. É possível dizer quando a reserva deve servir.",
+            "retencao-sem-revisao": "A quantidade protegida responde a uma necessidade do encontro. É possível dizer quando a reserva deve servir."
+          }
+        },
+        "uma-copia-veio-incompleta-usamos-uma-das-extras-conforme-o-combinado-e-anotamos-que-resta-uma": {
+          "expectedCategoryId": "uso-combinado",
+          "feedback": {
+            "reserva-com-funcao": "A condição prevista ocorreu. Usar a cópia cumpre, em vez de contrariar, a função da reserva.",
+            "uso-combinado": "A condição prevista ocorreu. Usar a cópia cumpre, em vez de contrariar, a função da reserva.",
+            "retencao-sem-revisao": "A condição prevista ocorreu. Usar a cópia cumpre, em vez de contrariar, a função da reserva."
+          }
+        },
+        "uma-participante-ficou-sem-texto-mas-ninguem-pode-usar-as-copias-extras-porque-sempre-foram-guardadas": {
+          "expectedCategoryId": "retencao-sem-revisao",
+          "feedback": {
+            "reserva-com-funcao": "A regra continua, mas impede o uso que daria sentido à reserva. Vale rever sua função antes de repetir o hábito.",
+            "uso-combinado": "A regra continua, mas impede o uso que daria sentido à reserva. Vale rever sua função antes de repetir o hábito.",
+            "retencao-sem-revisao": "A regra continua, mas impede o uso que daria sentido à reserva. Vale rever sua função antes de repetir o hábito."
+          }
+        }
+      }
+    },
+    "08-usar-agora-ou-preservar-para-outra-necessidade": {
+      "expectedOptionId": "usar-uma-copia-para-substituir-a-incompleta-e-manter-a-outra-para-uma-necessidade-equivalente",
+      "feedback": {
+        "nao-usar-nenhuma-copia-uma-reserva-so-e-segura-enquanto-permanece-intocada": "A reserva protege a possibilidade de ler. Mantê-la fechada diante de uma cópia incompleta impede sua função.",
+        "usar-as-duas-na-parede-porque-material-parado-nao-tem-valor": "O material tem uma função definida. A decoração não resolve a falta da página nem substitui essa função.",
+        "usar-uma-copia-para-substituir-a-incompleta-e-manter-a-outra-para-uma-necessidade-equivalente": "Você libera o que a situação exige e conserva o restante enquanto sua função continua válida."
+      }
+    }
+  }
+}
