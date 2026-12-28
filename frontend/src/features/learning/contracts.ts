@@ -168,6 +168,10 @@ const pentaclesLessons = {
   'pentacles-two': { id: 'pentacles-two-reorganizing-demands', version: 1, steps: 15 },
   'pentacles-three': { id: 'pentacles-three-fitting-contributions-together', version: 1, steps: 15 },
   'pentacles-four': { id: 'pentacles-four-using-a-reserve', version: 1, steps: 15 },
+  'pentacles-five': { id: 'pentacles-five-removing-an-access-barrier', version: 1, steps: 15 },
+  'pentacles-six': { id: 'pentacles-six-offering-help-with-boundaries', version: 1, steps: 15 },
+  'pentacles-seven': { id: 'pentacles-seven-deciding-when-to-reassess', version: 1, steps: 15 },
+  'pentacles-eight': { id: 'pentacles-eight-refining-a-skill', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {

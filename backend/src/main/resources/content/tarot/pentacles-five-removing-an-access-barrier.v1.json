@@ -1,0 +1,478 @@
+{
+  "lesson": {
+    "id": "pentacles-five-removing-an-access-barrier",
+    "contentVersion": 1,
+    "title": "Cinco de Ouros — Um recurso existe. Quem consegue usá-lo?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir a existência de um recurso da possibilidade de usá-lo.",
+      "Descrever contraste e distância sem culpar quem encontra uma barreira.",
+      "Identificar quem pode verificar ou alterar uma condição de acesso.",
+      "Reconhecer quando uma alternativa mantém a finalidade da atividade e quando oferece apenas uma presença sem possibilidade de praticar."
+    ],
+    "steps": [
+      {
+        "id": "01-disponivel-precisa-querer-dizer-alguma-coisa",
+        "title": "Disponível precisa querer dizer alguma coisa",
+        "type": "study",
+        "paragraphs": [
+          "O Cinco de Ouros pode pôr em foco a diferença entre haver um recurso e poder contar com ele. Uma sala pode estar aberta e não ter um trajeto utilizável para todas as pessoas. Uma folha pode estar na mesa e ser difícil de ler nas condições da atividade. Nomear a barreira permite perguntar onde a mudança precisa acontecer, em vez de medir quanto esforço alguém fez para contorná-la.",
+          "Imagine uma oficina anunciada como aberta a iniciantes. Que condição concreta ajudaria a verificar se alguém que chega pela primeira vez consegue fazer a atividade?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Um aviso pode dizer ‘material disponível’ e esquecer de dizer que ele está num armário cuja chave nunca chega ao encontro."
+        }
+      },
+      {
+        "id": "02-perto-nao-quer-dizer-ao-alcance",
+        "title": "Perto não quer dizer ao alcance",
+        "type": "study",
+        "paragraphs": [
+          "Escolha dois elementos próximos e descreva o que os separa ou reúne. Se houver uma janela ou diferença de luz, localize-a. Se não houver, observe uma borda ou mudança de espaço. Não suponha que a figura possa atravessar a distância que você vê."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘O vitral está acima das figuras’ localiza um elemento na cena clássica. ‘Era só entrar’ pressupõe uma porta, um caminho e uma permissão que a imagem não confirma."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-five",
+        "imageAlt": "Cinco de Ouros, baralho autoral do Luna. Duas figuras caminham na neve junto a uma parede de pedra. Uma usa muletas. Acima delas, um vitral iluminado contém cinco pentáculos dourados."
+      },
+      {
+        "id": "03-recurso-barreira-ou-ajuste",
+        "title": "Recurso, barreira ou ajuste?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma roda usa um texto impresso em letras pequenas. Uma participante diz que não consegue lê-lo do lugar em que precisa ficar. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "ha-um-exemplar-do-texto-para-cada-pessoa",
+            "label": "Há um exemplar do texto para cada pessoa."
+          },
+          {
+            "id": "mesmo-com-a-folha-em-maos-ela-nao-distingue-as-linhas-no-tamanho-em-que-foram-impressas",
+            "label": "Mesmo com a folha em mãos, ela não distingue as linhas no tamanho em que foram impressas."
+          },
+          {
+            "id": "a-organizacao-prepara-uma-versao-ampliada-e-confere-com-ela-se-a-nova-folha-pode-ser-lida-antes-da-atividade",
+            "label": "A organização prepara uma versão ampliada e confere com ela se a nova folha pode ser lida antes da atividade."
+          }
+        ],
+        "categories": [
+          {
+            "id": "recurso-existente",
+            "label": "Recurso existente"
+          },
+          {
+            "id": "barreira-de-uso",
+            "label": "Barreira de uso"
+          },
+          {
+            "id": "ajuste-de-acesso",
+            "label": "Ajuste de acesso"
+          }
+        ]
+      },
+      {
+        "id": "04-perguntar-pela-margem-de-acao-e-examinar-a-oferta-real",
+        "title": "Perguntar pela margem de ação e examinar a oferta real",
+        "type": "study",
+        "paragraphs": [
+          "O material da oficina existe, mas só é retirado num horário incompatível com o de uma participante."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Oito de Espadas",
+            "paragraphs": [
+              "O que já sei que me limita? Existe outra forma de retirada ou ainda preciso confirmar se essa possibilidade existe?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Cinco de Ouros",
+            "paragraphs": [
+              "Por que o material anunciado como disponível não chega a quem precisa dele? Que condição a organização poderia mudar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "As perguntas podem levar à mesma conversa. Uma examina a margem de ação de quem encontra o limite. A outra olha para a forma como o recurso foi oferecido. Não precisamos deixar toda a adaptação com quem já encontrou a barreira."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-luz-do-vitral-nao-demonstra-uma-entrada",
+        "title": "A luz do vitral não demonstra uma entrada",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, duas figuras aparecem do lado de fora, na neve, e cinco pentáculos compõem um vitral iluminado. Podemos ler esse contraste como a proximidade entre um recurso visível e uma necessidade que a cena não resolve. Não vemos se há entrada acessível, se houve um pedido ou qual seria a resposta.",
+          "Escolha uma diferença de luz, altura ou posição na arte do Luna. Use-a para pensar numa situação em que saber que algo existe não basta para poder usá-lo."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-five",
+        "imageAlt": "Cinco de Ouros, baralho autoral do Luna. Duas figuras caminham na neve junto a uma parede de pedra. Uma usa muletas. Acima delas, um vitral iluminado contém cinco pentáculos dourados."
+      },
+      {
+        "id": "06-a-figura-nao-precisa-justificar-sua-necessidade",
+        "title": "A figura não precisa justificar sua necessidade",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, uma das figuras usa muletas. Podemos descrever esse detalhe sem inferir diagnóstico, biografia ou merecimento. Para organizar acesso numa situação real, a informação útil pode ser muito mais simples do que a história inteira da pessoa.",
+          "Uma participante avisa que não pode usar a escada.",
+          "Diga o que já basta saber para conferir o trajeto. Que pergunta ajudaria sem exigir uma explicação pessoal?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘A entrada pela rampa atende ao trajeto de que você precisa, se confirmarmos que está aberta?’ Não preciso saber por que ela não usa escadas para verificar a entrada."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-alternativa-precisa-permitir-a-mesma-tarefa",
+        "title": "Uma alternativa precisa permitir a mesma tarefa?",
+        "type": "study",
+        "paragraphs": [
+          "A atividade pede comparar duas texturas pelo toque. Uma pessoa não recebeu os materiais enviados ao grupo."
+        ],
+        "blocks": [
+          {
+            "label": "Receber uma descrição",
+            "paragraphs": [
+              "Uma colega conta como as duas texturas são. A pessoa acompanha a conversa, mas não faz a comparação proposta."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Receber materiais equivalentes",
+            "paragraphs": [
+              "A organização identifica materiais que a pessoa já tem e que permitem comparar uma diferença semelhante pelo toque."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Que parte da atividade cada resposta mantém?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Acompanhar pode ser uma opção legítima, se a pessoa quiser. Não devemos chamar isso de acesso à prática se a prática continua indisponível."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-recurso-existe-mas-a-pratica-ainda-nao-comecou",
+        "title": "O recurso existe, mas a prática ainda não começou",
+        "paragraphs": [
+          "Uma oficina distribui exemplos num arquivo que só pode ser aberto por quem tem acesso à pasta interna. Duas pessoas novas avisam que o link pede autorização. A organizadora pode fornecer uma cópia aprovada em outro endereço."
+        ],
+        "type": "single-choice",
+        "question": "Qual ação resolve a barreira que foi relatada?",
+        "options": [
+          {
+            "id": "enviar-novamente-o-mesmo-link-com-instrucoes-mais-detalhadas-sobre-como-encontrar-a-primeira-pagina",
+            "label": "Enviar novamente o mesmo link com instruções mais detalhadas sobre como encontrar a primeira página."
+          },
+          {
+            "id": "oferecer-a-copia-aprovada-por-um-meio-que-as-duas-pessoas-possam-abrir-e-confirmar-o-acesso-antes-da-pratica",
+            "label": "Oferecer a cópia aprovada por um meio que as duas pessoas possam abrir e confirmar o acesso antes da prática."
+          },
+          {
+            "id": "pedir-que-as-duas-pessoas-acompanhem-olhando-a-tela-de-outra-sem-perguntar-se-isso-permite-fazer-a-atividade",
+            "label": "Pedir que as duas pessoas acompanhem olhando a tela de outra, sem perguntar se isso permite fazer a atividade."
+          }
+        ]
+      },
+      {
+        "id": "09-quem-pode-mudar-a-condicao",
+        "title": "Quem pode mudar a condição?",
+        "type": "study",
+        "paragraphs": [
+          "Uma participante só consegue retirar o material depois das 18h. Quem coordena a roda não tem a chave do armário, mas pode falar com a pessoa responsável pelo espaço.",
+          "Separe o que a participante pode informar, o que a coordenação pode encaminhar e o que só se confirma depois."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma divisão",
+            "paragraphs": [
+              "Ela informa o horário em que pode chegar. A coordenação verifica se é possível combinar outra retirada ou deixar uma cópia autorizada com alguém. Até confirmar, não anuncia o material como acessível nesse horário."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-uma-solucao-de-hoje-pode-revelar-um-problema-que-se-repete",
+        "title": "Uma solução de hoje pode revelar um problema que se repete",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega emprestou uma folha ampliada e a leitura de hoje funcionou. A próxima atividade voltará a usar cópias pequenas.",
+          "Reconheça o que foi resolvido desta vez e proponha uma mudança que não dependa de repetir o favor."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma mudança",
+            "paragraphs": [
+              "O empréstimo permitiu acompanhar esta leitura. Para a próxima, a organização pode oferecer uma versão ampliada desde o início. A solução improvisada ajudou, mas não tornou o formato original acessível."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-perguntar-pelo-acesso-nao-e-oferecer-qualquer-ajuda",
+        "title": "Perguntar pelo acesso não é oferecer qualquer ajuda",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Pergunta do Cinco de Ouros",
+            "paragraphs": [
+              "O recurso de que a pessoa precisa existe em condições que ela consiga usar? Quem pode alterar a barreira?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Seis de Ouros",
+            "paragraphs": [
+              "Se tenho algo que pode ajudar, como faço uma oferta clara, pertinente e que a pessoa possa recusar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma barreira pode exigir mudança na organização, não um favor individual. E uma oferta bem-intencionada não resolve um problema diferente daquele que a pessoa relatou."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-ajuda-estava-bem-ali",
+        "title": "Reformular “a ajuda estava bem ali”",
+        "type": "study",
+        "paragraphs": [
+          "O Cinco de Ouros mostra que a pessoa ficou de fora porque não reparou que havia ajuda.",
+          "Reescreva para alguém que não conseguiu usar o material de uma oficina. Nomeie uma condição que vale verificar sem atribuir a dificuldade a distração ou falta de esforço."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘O material existia, mas ainda não sabemos se você conseguia acessá-lo no formato e no horário da prática. Que condição falhou? Quem pode oferecer um meio utilizável?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-contraste-nao-a-culpa",
+        "title": "Lembre o contraste, não a culpa",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de contraste entre as figuras e seu entorno. Diga o que ela ajuda a perguntar sobre acesso e o que não permite afirmar sobre as pessoas."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra. A proximidade entre elementos pode orientar uma pergunta. Para saber se um recurso está ao alcance, ainda precisamos da condição real de uso."
+        ],
+        "cardId": "pentacles-five",
+        "imageAlt": "Cinco de Ouros, baralho autoral do Luna. Duas figuras caminham na neve junto a uma parede de pedra. Uma usa muletas. Acima delas, um vitral iluminado contém cinco pentáculos dourados."
+      },
+      {
+        "id": "14-do-recurso-anunciado-a-tentativa-possivel",
+        "title": "Do recurso anunciado à tentativa possível",
+        "type": "study",
+        "paragraphs": [
+          "A roda oferece um modelo de leitura por escrito. Uma pessoa consegue abrir a página, mas o modelo está numa imagem cujo texto não consegue ler. A organização tem o mesmo texto digitado.",
+          "Use uma pista da carta e complete: ‘O recurso existe como… A barreira é… Quem pode mudar isso é… Uma alternativa que preserva a prática é… Vou saber se bastou quando…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O contraste entre o vitral e as figuras clássicas me lembra que ver onde está o recurso não é poder usá-lo. A página abre, mas o texto da imagem não permite acompanhar o modelo. A organização pode compartilhar a versão digitada, com a mesma sequência. Confirmo com a pessoa se ela consegue localizar a pergunta, a pista e a associação antes de dizer que a prática ficou acessível."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-five",
+        "imageAlt": "Cinco de Ouros, baralho autoral do Luna. Duas figuras caminham na neve junto a uma parede de pedra. Uma usa muletas. Acima delas, um vitral iluminado contém cinco pentáculos dourados."
+      },
+      {
+        "id": "15-ficha-do-cinco-de-ouros",
+        "title": "Ficha do Cinco de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer a diferença entre um recurso existente e um recurso utilizável."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Buscar alternativas sem negar a barreira nem transformar acesso em prova de esforço."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figuras do lado de fora, neve e vitral: contraste de condições. Proximidade visual: não comprova passagem ou acolhimento."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que existe? O que impede o uso? Quem pode mudar essa condição? A alternativa permite fazer a atividade ou só acompanhá-la?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta prevê privação” e “Se quisesse, a pessoa daria um jeito.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a pessoa recebeu a folha e ainda não pode ler, não é outra folha igual que falta."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-disponivel-precisa-querer-dizer-alguma-coisa",
+          "02-perto-nao-quer-dizer-ao-alcance",
+          "03-recurso-barreira-ou-ajuste",
+          "04-perguntar-pela-margem-de-acao-e-examinar-a-oferta-real"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-luz-do-vitral-nao-demonstra-uma-entrada",
+          "06-a-figura-nao-precisa-justificar-sua-necessidade",
+          "07-uma-alternativa-precisa-permitir-a-mesma-tarefa",
+          "08-o-recurso-existe-mas-a-pratica-ainda-nao-comecou"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-quem-pode-mudar-a-condicao",
+          "10-uma-solucao-de-hoje-pode-revelar-um-problema-que-se-repete",
+          "11-perguntar-pelo-acesso-nao-e-oferecer-qualquer-ajuda",
+          "12-reformular-a-ajuda-estava-bem-ali"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-contraste-nao-a-culpa",
+          "14-do-recurso-anunciado-a-tentativa-possivel",
+          "15-ficha-do-cinco-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou identificar uma barreira, localizar quem pode alterá-la e conferir se a alternativa torna a prática possível.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-recurso-barreira-ou-ajuste": {
+      "items": {
+        "ha-um-exemplar-do-texto-para-cada-pessoa": {
+          "expectedCategoryId": "recurso-existente",
+          "feedback": {
+            "recurso-existente": "A quantidade está garantida. Isso não informa se cada pessoa consegue ler o exemplar.",
+            "barreira-de-uso": "A quantidade está garantida. Isso não informa se cada pessoa consegue ler o exemplar.",
+            "ajuste-de-acesso": "A quantidade está garantida. Isso não informa se cada pessoa consegue ler o exemplar."
+          }
+        },
+        "mesmo-com-a-folha-em-maos-ela-nao-distingue-as-linhas-no-tamanho-em-que-foram-impressas": {
+          "expectedCategoryId": "barreira-de-uso",
+          "feedback": {
+            "recurso-existente": "O problema está na possibilidade de usar o recurso, não na disposição de acompanhar a leitura.",
+            "barreira-de-uso": "O problema está na possibilidade de usar o recurso, não na disposição de acompanhar a leitura.",
+            "ajuste-de-acesso": "O problema está na possibilidade de usar o recurso, não na disposição de acompanhar a leitura."
+          }
+        },
+        "a-organizacao-prepara-uma-versao-ampliada-e-confere-com-ela-se-a-nova-folha-pode-ser-lida-antes-da-atividade": {
+          "expectedCategoryId": "ajuste-de-acesso",
+          "feedback": {
+            "recurso-existente": "A mudança responde à dificuldade relatada e sua utilidade é conferida com quem vai usar o material.",
+            "barreira-de-uso": "A mudança responde à dificuldade relatada e sua utilidade é conferida com quem vai usar o material.",
+            "ajuste-de-acesso": "A mudança responde à dificuldade relatada e sua utilidade é conferida com quem vai usar o material."
+          }
+        }
+      }
+    },
+    "08-o-recurso-existe-mas-a-pratica-ainda-nao-comecou": {
+      "expectedOptionId": "oferecer-a-copia-aprovada-por-um-meio-que-as-duas-pessoas-possam-abrir-e-confirmar-o-acesso-antes-da-pratica",
+      "feedback": {
+        "enviar-novamente-o-mesmo-link-com-instrucoes-mais-detalhadas-sobre-como-encontrar-a-primeira-pagina": "As instruções podem orientar quem já abriu o arquivo. Elas não mudam a permissão de quem ficou fora.",
+        "oferecer-a-copia-aprovada-por-um-meio-que-as-duas-pessoas-possam-abrir-e-confirmar-o-acesso-antes-da-pratica": "O material chega em condição de uso. A conferência mostra se o meio escolhido resolveu a barreira.",
+        "pedir-que-as-duas-pessoas-acompanhem-olhando-a-tela-de-outra-sem-perguntar-se-isso-permite-fazer-a-atividade": "Olhar junto pode ajudar, mas essa resposta não confere se cada pessoa consegue comparar os exemplos como a prática pede."
+      }
+    }
+  }
+}

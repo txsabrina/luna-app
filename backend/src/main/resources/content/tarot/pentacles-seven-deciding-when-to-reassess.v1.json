@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "pentacles-seven-deciding-when-to-reassess",
+    "contentVersion": 1,
+    "title": "Sete de Ouros — O que o trabalho já mostra, e quando volto a avaliar?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir esforço investido, mudança observada e avaliação provisória.",
+      "Reconhecer quando o efeito esperado ainda não pode ser medido.",
+      "Definir um momento de revisão e um sinal que justifique mudar o rumo.",
+      "Decidir entre manter, ajustar ou interromper sem exigir retorno só porque já houve investimento de tempo."
+    ],
+    "steps": [
+      {
+        "id": "01-o-tempo-gasto-ja-passou-o-proximo-ainda-pode-ser-escolhido",
+        "title": "O tempo gasto já passou; o próximo ainda pode ser escolhido",
+        "type": "study",
+        "paragraphs": [
+          "O Sete de Ouros pode destacar o momento de olhar para um trabalho que já recebeu cuidado. O esforço conta como parte da história, mas não prova que o resultado apareceu. Observar o que mudou ajuda a decidir se vale manter as condições por mais um tempo, alterar uma parte ou fechar essa tentativa.",
+          "Imagine ter usado um novo formato de estudo por uma semana. Que mudança você esperava perceber? Como distinguir essa mudança da simples contagem de sessões?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Ter passado três tardes montando um caderno é motivo para olhar o que você fez. Não é motivo, por si só, para gastar a quarta."
+        }
+      },
+      {
+        "id": "02-o-instrumento-e-o-que-cresceu-ficam-na-mesma-cena",
+        "title": "O instrumento e o que cresceu ficam na mesma cena",
+        "type": "study",
+        "paragraphs": [
+          "Localize algo que pareça ligado ao trabalho e outro elemento para o qual a cena dirija a atenção. Se não identificar um instrumento, descreva a relação entre a figura e o conjunto mais próximo dela."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura se apoia num instrumento junto à vegetação’ descreve a cena clássica. ‘Ela está arrependida de ter investido todo esse tempo’ inventa uma avaliação que a postura não confirma."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-seven",
+        "imageAlt": "Sete de Ouros, baralho autoral do Luna. Uma figura de chapéu apoia as mãos sobre o cabo de uma ferramenta e olha para uma planta com pentáculos dourados. Há fileiras de cultivo ao fundo."
+      },
+      {
+        "id": "03-esforco-mudanca-ou-avaliacao",
+        "title": "Esforço, mudança ou avaliação?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa vem testando um jeito de identificar seus estudos de Tarô. Classifique o que cada frase informa.",
+        "items": [
+          {
+            "id": "usei-o-novo-indice-em-tres-sessoes-e-marquei-as-fichas-de-todas-elas",
+            "label": "Usei o novo índice em três sessões e marquei as fichas de todas elas."
+          },
+          {
+            "id": "hoje-encontrei-a-ficha-anterior-sem-precisar-reler-as-outras-duas",
+            "label": "Hoje encontrei a ficha anterior sem precisar reler as outras duas."
+          },
+          {
+            "id": "o-indice-parece-suficiente-para-as-fichas-recentes-vou-conferir-a-proxima-busca-por-uma-ficha-antiga-antes-de-ampliar-o-sistema",
+            "label": "O índice parece suficiente para as fichas recentes; vou conferir a próxima busca por uma ficha antiga antes de ampliar o sistema."
+          }
+        ],
+        "categories": [
+          {
+            "id": "esforco-investido",
+            "label": "Esforço investido"
+          },
+          {
+            "id": "mudanca-observada",
+            "label": "Mudança observada"
+          },
+          {
+            "id": "avaliacao-provisoria",
+            "label": "Avaliação provisória"
+          }
+        ]
+      },
+      {
+        "id": "04-primeiro-teste-e-avaliacao-de-um-trabalho-em-curso",
+        "title": "Primeiro teste e avaliação de um trabalho em curso",
+        "type": "study",
+        "paragraphs": [
+          "Você encontrou um tipo de papel para fazer fichas. Começou com uma amostra e já usa as fichas há algumas sessões."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Ouros",
+            "paragraphs": [
+              "O papel serve a uma primeira ficha? Posso escrever e consultá-la sem que a tinta borre?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Sete de Ouros",
+            "paragraphs": [
+              "Depois de usar esse formato, o que ficou mais fácil? O tempo para preparar as fichas ainda faz sentido pelo uso que tiveram?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma amostra ajuda a decidir se dá para começar. Avaliar o trabalho em curso pergunta o que aconteceu depois que a escolha passou a ser usada."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-parar-para-olhar-tambem-faz-parte-do-trabalho",
+        "title": "Parar para olhar também faz parte do trabalho",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura se apoia num instrumento diante de vegetação com pentáculos. A composição pode sugerir um momento de avaliação entre o cuidado e o que resulta dele. Ela não informa o que amadureceu ou se a espera será recompensada.",
+          "Escolha na arte do Luna uma pista de pausa, posição ou agrupamento. Use-a para pensar num sinal que você só consegue notar quando deixa de acrescentar trabalho por um momento e olha para o que já existe."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-seven",
+        "imageAlt": "Sete de Ouros, baralho autoral do Luna. Uma figura de chapéu apoia as mãos sobre o cabo de uma ferramenta e olha para uma planta com pentáculos dourados. Há fileiras de cultivo ao fundo."
+      },
+      {
+        "id": "06-o-sinal-pode-nao-estar-disponivel-ainda",
+        "title": "O sinal pode não estar disponível ainda",
+        "type": "study",
+        "paragraphs": [
+          "Você quer saber se as etiquetas ajudam a localizar uma ficha depois de algum tempo. Testou a primeira busca logo após organizar a caixa, quando ainda lembrava onde tinha guardado tudo.",
+          "O que essa busca permite observar? Que outra situação ajudaria a conferir a utilidade das etiquetas?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Já pode notar se as etiquetas são legíveis e estão no lugar certo. Para saber se ajudam a recuperar a ficha quando você não lembra da posição, use-as na próxima sessão em que precisar de um estudo anterior. Esperar tem função quando muda o que será possível observar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-nem-todo-indicador-vale-para-o-mesmo-objetivo",
+        "title": "Nem todo indicador vale para o mesmo objetivo",
+        "type": "study",
+        "paragraphs": [
+          "Você fez doze fichas num mês. Seu objetivo era conseguir reencontrar uma associação útil quando precisasse preparar uma leitura.",
+          "Diga o que a quantidade informa e proponha um sinal que responda ao objetivo de uso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Doze fichas mostram quanto material foi registrado. Localizar uma ficha pertinente e aproveitar uma associação num caso novo mostra algo diferente: que o material está servindo à leitura."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-manter-ajustar-ou-encerrar-a-tentativa",
+        "title": "Manter, ajustar ou encerrar a tentativa?",
+        "paragraphs": [
+          "Você passou três sessões preparando fichas. O índice permite localizar a carta, mas as anotações não guardam a pergunta que motivou cada associação. Você precisa disso para aproveitar as fichas quando volta a estudar."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão usa o que já funcionou e testa o que falta?",
+        "options": [
+          {
+            "id": "manter-o-indice-acrescentar-a-pergunta-a-duas-fichas-e-verificar-na-proxima-consulta-se-isso-ajuda-a-reconstruir-a-leitura",
+            "label": "Manter o índice, acrescentar a pergunta a duas fichas e verificar na próxima consulta se isso ajuda a reconstruir a leitura."
+          },
+          {
+            "id": "continuar-produzindo-fichas-do-mesmo-jeito-ate-o-volume-justificar-a-primeira-avaliacao",
+            "label": "Continuar produzindo fichas do mesmo jeito até o volume justificar a primeira avaliação."
+          },
+          {
+            "id": "abandonar-todo-o-acervo-porque-ele-ainda-nao-contem-o-contexto-completo-das-leituras",
+            "label": "Abandonar todo o acervo porque ele ainda não contém o contexto completo das leituras."
+          }
+        ]
+      },
+      {
+        "id": "09-quando-manter-e-uma-escolha-nao-um-habito",
+        "title": "Quando manter é uma escolha, não um hábito",
+        "type": "study",
+        "paragraphs": [
+          "A nova ordem de um caderno ajudou a encontrar duas anotações. Na próxima sessão, você vai precisar consultar dois assuntos parecidos que antes se confundiam.",
+          "Defina o que manter nessa sessão e que observação faria você ajustar a ordem."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano",
+            "paragraphs": [
+              "Mantenho a ordem para testar se consigo identificar os dois assuntos sem abrir a seção errada. Se os nomes continuarem ambíguos, ajusto os rótulos antes de mudar todo o caderno."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-o-que-ja-foi-feito-pode-continuar-util-mesmo-se-voce-parar",
+        "title": "O que já foi feito pode continuar útil mesmo se você parar",
+        "type": "study",
+        "paragraphs": [
+          "Você criou um painel para consultar leituras. Percebeu que ele é bom para mostrar exemplos, mas sua montagem demora demais para servir a toda sessão.",
+          "Proponha uma decisão que não trate o trabalho anterior como perdido nem obrigue a produzir outro painel."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma decisão",
+            "paragraphs": [
+              "Posso guardar este painel como referência pronta e interromper a produção de outros para o estudo cotidiano. Para as próximas sessões, testo uma lista mais simples. O uso anterior não precisa desaparecer para que o plano futuro mude."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-sete-e-oito-revisar-o-caminho-ou-ajustar-o-gesto",
+        "title": "Sete e Oito: revisar o caminho ou ajustar o gesto?",
+        "type": "study",
+        "paragraphs": [
+          "Você pratica descrever cartas. A descrição ficou mais localizável, mas preparar uma ficha cheia para cada tentativa toma quase todo o tempo."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Sete de Ouros",
+            "paragraphs": [
+              "Esse formato de estudo continua valendo pelo resultado que oferece? O que mantenho, reduzo ou deixo de fazer?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Oito de Ouros",
+            "paragraphs": [
+              "Na tentativa seguinte, que parte da descrição vou praticar e como vou comparar o resultado?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O Sete avalia se o arranjo de trabalho ainda serve. O Oito melhora um gesto dentro de uma prática que você escolheu fazer."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-se-esperar-mais-o-retorno-vem",
+        "title": "Reformular “se esperar mais, o retorno vem”",
+        "type": "study",
+        "paragraphs": [
+          "O Sete de Ouros diz que você será recompensada se apenas tiver paciência.",
+          "Reescreva para alguém que já testou duas sessões de uma prática. Diga qual resultado ainda não pôde ser observado e quando vale rever o formato. Não prometa que o esforço vai dar retorno."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘As sessões já permitem dizer que você consegue começar com o material disponível. Para saber se o formato ajuda a recuperar uma leitura depois, teste isso na próxima vez que voltar à ficha. Se a ficha não servir, ajuste o registro; não precisa aumentar o número de sessões só por esperar um efeito.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-apoio-e-o-que-merece-ser-observado",
+        "title": "Lembre o apoio e o que merece ser observado",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica ligada ao instrumento e outra ligada ao conjunto diante da figura. Qual ajuda a pensar no esforço? Qual provoca uma pergunta sobre o resultado?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a relação ou escolha outras pistas. Não trate o que está visível como prova de que todo esforço compensou. Use a imagem para lembrar que olhar o resultado é uma tarefa diferente de produzi-lo."
+        ],
+        "cardId": "pentacles-seven",
+        "imageAlt": "Sete de Ouros, baralho autoral do Luna. Uma figura de chapéu apoia as mãos sobre o cabo de uma ferramenta e olha para uma planta com pentáculos dourados. Há fileiras de cultivo ao fundo."
+      },
+      {
+        "id": "14-uma-avaliacao-que-pode-mudar-o-plano",
+        "title": "Uma avaliação que pode mudar o plano",
+        "type": "study",
+        "paragraphs": [
+          "Você dedicou três encontros a um caderno de estudos com cartões por símbolo. Já localiza os símbolos rapidamente, mas as fichas ainda não ajudam a lembrar para qual pergunta cada associação foi usada. No próximo encontro você retomará uma leitura antiga.",
+          "Escolha uma pista da carta e complete: ‘O que eu esperava era… O que mudou foi… O que ainda não consigo afirmar é… Até a próxima conferência, mantenho… Vou testar… Se o sinal não aparecer, ajusto ou interrompo…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma avaliação possível",
+            "paragraphs": [
+              "A figura junto ao conjunto de pentáculos clássicos me lembra de olhar o que já reuni. Esperava reencontrar uma leitura, não só um símbolo. A busca já melhorou; o contexto ainda falta. Mantenho o índice e acrescento a pergunta a uma ficha. No próximo encontro, tento reconstruir a leitura usando aquela ficha. Se o novo campo não ajudar, não amplio o sistema: testo uma forma mais simples ou paro de usar esse formato para guardar interpretações."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-seven",
+        "imageAlt": "Sete de Ouros, baralho autoral do Luna. Uma figura de chapéu apoia as mãos sobre o cabo de uma ferramenta e olha para uma planta com pentáculos dourados. Há fileiras de cultivo ao fundo."
+      },
+      {
+        "id": "15-ficha-do-sete-de-ouros",
+        "title": "Ficha do Sete de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Examinar o que um trabalho já produziu e decidir se vale manter, ajustar ou interromper."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Dar tempo ao que precisa de tempo sem tornar o esforço passado uma obrigação de continuar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figura apoiada no instrumento: pausa possível. Vegetação e pentáculos: algo acumulado que pode ser observado, sem resultado garantido."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que eu esperava? O que já mudou? Quando o próximo sinal poderá aparecer? O que faria manter ou mudar o plano?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Trabalho sempre traz recompensa” e “Se já fiz muito, preciso continuar.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma pausa para avaliar não precisa terminar com ‘continue’."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-tempo-gasto-ja-passou-o-proximo-ainda-pode-ser-escolhido",
+          "02-o-instrumento-e-o-que-cresceu-ficam-na-mesma-cena",
+          "03-esforco-mudanca-ou-avaliacao",
+          "04-primeiro-teste-e-avaliacao-de-um-trabalho-em-curso"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-parar-para-olhar-tambem-faz-parte-do-trabalho",
+          "06-o-sinal-pode-nao-estar-disponivel-ainda",
+          "07-nem-todo-indicador-vale-para-o-mesmo-objetivo",
+          "08-manter-ajustar-ou-encerrar-a-tentativa"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-quando-manter-e-uma-escolha-nao-um-habito",
+          "10-o-que-ja-foi-feito-pode-continuar-util-mesmo-se-voce-parar",
+          "11-sete-e-oito-revisar-o-caminho-ou-ajustar-o-gesto",
+          "12-reformular-se-esperar-mais-o-retorno-vem"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-apoio-e-o-que-merece-ser-observado",
+          "14-uma-avaliacao-que-pode-mudar-o-plano",
+          "15-ficha-do-sete-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou avaliar um trabalho em curso, escolher uma próxima observação e decidir o que merece ou não mais esforço.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-esforco-mudanca-ou-avaliacao": {
+      "items": {
+        "usei-o-novo-indice-em-tres-sessoes-e-marquei-as-fichas-de-todas-elas": {
+          "expectedCategoryId": "esforco-investido",
+          "feedback": {
+            "esforco-investido": "Diz o que foi feito. Ainda não informa se ficou mais fácil reencontrar uma ficha.",
+            "mudanca-observada": "Diz o que foi feito. Ainda não informa se ficou mais fácil reencontrar uma ficha.",
+            "avaliacao-provisoria": "Diz o que foi feito. Ainda não informa se ficou mais fácil reencontrar uma ficha."
+          }
+        },
+        "hoje-encontrei-a-ficha-anterior-sem-precisar-reler-as-outras-duas": {
+          "expectedCategoryId": "mudanca-observada",
+          "feedback": {
+            "esforco-investido": "Mostra um efeito ligado ao uso. É um dado desta sessão, não uma conclusão sobre todos os casos.",
+            "mudanca-observada": "Mostra um efeito ligado ao uso. É um dado desta sessão, não uma conclusão sobre todos os casos.",
+            "avaliacao-provisoria": "Mostra um efeito ligado ao uso. É um dado desta sessão, não uma conclusão sobre todos os casos."
+          }
+        },
+        "o-indice-parece-suficiente-para-as-fichas-recentes-vou-conferir-a-proxima-busca-por-uma-ficha-antiga-antes-de-ampliar-o-sistema": {
+          "expectedCategoryId": "avaliacao-provisoria",
+          "feedback": {
+            "esforco-investido": "A frase interpreta o dado disponível e delimita o que precisa ser conferido antes de investir mais.",
+            "mudanca-observada": "A frase interpreta o dado disponível e delimita o que precisa ser conferido antes de investir mais.",
+            "avaliacao-provisoria": "A frase interpreta o dado disponível e delimita o que precisa ser conferido antes de investir mais."
+          }
+        }
+      }
+    },
+    "08-manter-ajustar-ou-encerrar-a-tentativa": {
+      "expectedOptionId": "manter-o-indice-acrescentar-a-pergunta-a-duas-fichas-e-verificar-na-proxima-consulta-se-isso-ajuda-a-reconstruir-a-leitura",
+      "feedback": {
+        "manter-o-indice-acrescentar-a-pergunta-a-duas-fichas-e-verificar-na-proxima-consulta-se-isso-ajuda-a-reconstruir-a-leitura": "Você protege a localização, ajusta a parte que ficou vaga e escolhe uma situação concreta para avaliar o efeito.",
+        "continuar-produzindo-fichas-do-mesmo-jeito-ate-o-volume-justificar-a-primeira-avaliacao": "A dificuldade já apareceu no uso. Fazer mais fichas iguais aumenta o material, mas não testa a informação que falta.",
+        "abandonar-todo-o-acervo-porque-ele-ainda-nao-contem-o-contexto-completo-das-leituras": "O formato tem uma limitação real, mas já cumpre a função de localizar as cartas. Há um ajuste menor para testar antes de descartar essa parte."
+      }
+    }
+  }
+}

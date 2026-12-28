@@ -1,0 +1,472 @@
+{
+  "lesson": {
+    "id": "pentacles-six-offering-help-with-boundaries",
+    "contentVersion": 1,
+    "title": "Seis de Ouros — Oferecer ajuda sem transformar apoio em dívida",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir o pedido recebido da ajuda que alguém imaginou oferecer.",
+      "Ler a distribuição de recursos sem presumir justiça ou merecimento.",
+      "Explicitar o que pode ser compartilhado e em quais condições.",
+      "Fazer uma oferta que possa ser ajustada, aceita ou recusada sem criar uma obrigação implícita."
+    ],
+    "steps": [
+      {
+        "id": "01-antes-de-ajudar-escute-o-tamanho-do-pedido",
+        "title": "Antes de ajudar, escute o tamanho do pedido",
+        "type": "study",
+        "paragraphs": [
+          "O Seis de Ouros pode chamar atenção para quem tem um recurso, quem pode oferecê-lo e em que termos. Uma ajuda funciona melhor quando responde à necessidade informada. Também pode ter limite: emprestar por uma tarde é diferente de oferecer sem prazo ou esperar outro favor em troca.",
+          "Imagine que alguém lhe peça para ouvir uma leitura de dois minutos. O que você pode oferecer sem assumir uma revisão inteira?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se pediram uma régua emprestada, talvez você não precise reorganizar o ateliê inteiro."
+        }
+      },
+      {
+        "id": "02-distribuicao-e-visivel-o-acordo-nao",
+        "title": "Distribuição é visível; o acordo não",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma relação entre figura, objeto e direção. Se houver um gesto de entrega, descreva de onde ele parte e para onde se volta. Se o gesto não estiver claro, compare as posições das figuras ou dos objetos."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma figura estende a mão em direção a outra’ descreve um gesto. ‘Quem recebe concordou com as condições’ exige informação que o gesto, sozinho, não fornece."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-six",
+        "imageAlt": "Seis de Ouros, baralho autoral do Luna. Uma figura em pé segura uma balança e estende moedas em direção a uma das duas figuras ajoelhadas. Seis pentáculos dourados aparecem na parte superior da cena."
+      },
+      {
+        "id": "03-pedido-oferta-ou-condicao",
+        "title": "Pedido, oferta ou condição?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa precisa de uma ferramenta para fazer um teste. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "voce-pode-me-emprestar-a-regua-para-conferir-duas-medidas",
+            "label": "Você pode me emprestar a régua para conferir duas medidas?"
+          },
+          {
+            "id": "tenho-uma-regua-que-posso-emprestar-durante-a-oficina",
+            "label": "Tenho uma régua que posso emprestar durante a oficina."
+          },
+          {
+            "id": "preciso-dela-na-bancada-antes-de-comecar-minha-propria-montagem",
+            "label": "Preciso dela na bancada antes de começar minha própria montagem."
+          }
+        ],
+        "categories": [
+          {
+            "id": "pedido-delimitado",
+            "label": "Pedido delimitado"
+          },
+          {
+            "id": "oferta-possivel",
+            "label": "Oferta possível"
+          },
+          {
+            "id": "condicao-de-uso",
+            "label": "Condição de uso"
+          }
+        ]
+      },
+      {
+        "id": "04-abrir-acesso-ou-combinar-uma-oferta",
+        "title": "Abrir acesso ou combinar uma oferta?",
+        "type": "study",
+        "paragraphs": [
+          "O grupo não tem cópias legíveis para todos. Uma pessoa tem um exemplar extra e pode emprestá-lo até o fim da sessão."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Cinco de Ouros",
+            "paragraphs": [
+              "Que falha no formato deixou alguém sem texto utilizável? Como a organização pode evitar repetir essa barreira?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Seis de Ouros",
+            "paragraphs": [
+              "Este exemplar ajuda agora? Quem precisa dele pode aceitar ou preferir outra forma, sabendo quando deve devolvê-lo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O empréstimo pode resolver a sessão de hoje. Ele não substitui a responsabilidade de tornar a próxima sessão acessível."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-mao-distribui-a-outra-sustenta-uma-balanca",
+        "title": "Uma mão distribui; a outra sustenta uma balança",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura em pé segura uma balança e distribui moedas; duas figuras se ajoelham diante dela. A cena pode ajudar a perguntar quem controla a distribuição e quem tem voz sobre ela. A balança não comprova que a medida seja justa.",
+          "Encontre na arte do Luna uma relação de posição ou de distribuição entre elementos. Depois imagine um grupo com pouco material extra. Que pergunta faria antes de decidir a quem oferecer a primeira cópia?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Quem ainda não consegue fazer a prática com o material que tem?’ A pergunta procura uma necessidade ligada à tarefa, não uma pessoa que pareça mais merecedora pela aparência."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-six",
+        "imageAlt": "Seis de Ouros, baralho autoral do Luna. Uma figura em pé segura uma balança e estende moedas em direção a uma das duas figuras ajoelhadas. Seis pentáculos dourados aparecem na parte superior da cena."
+      },
+      {
+        "id": "06-dar-o-mesmo-nao-e-sempre-atender-a-mesma-necessidade",
+        "title": "Dar o mesmo não é sempre atender à mesma necessidade",
+        "type": "study",
+        "paragraphs": [
+          "Há duas cópias extras. Uma pessoa não tem texto. Outra consegue abrir a versão digital, mas prefere uma folha impressa.",
+          "Que diferença importa se o objetivo é permitir que ambas acompanhem? O que você ainda não deve presumir?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Primeiro, confirme quem consegue usar o formato que já tem. Se o digital serve e a outra pessoa está sem texto, a primeira cópia pode atender a quem não tem alternativa. Uma preferência também pode encobrir uma dificuldade de uso: vale perguntar sem exigir que a pessoa revele um motivo privado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-diga-a-condicao-antes-que-a-pessoa-aceite",
+        "title": "Diga a condição antes que a pessoa aceite",
+        "type": "study",
+        "paragraphs": [
+          "Você oferece emprestar material para uma colagem, mas precisa recuperá-lo antes do fim da tarde.",
+          "Formule uma oferta em que o prazo já apareça. Se a pessoa precisar do material amanhã, sua recusa deve caber na conversa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma oferta",
+            "paragraphs": [
+              "‘Posso emprestar estes recortes e a régua até as quatro. Se você precisar deles por mais tempo, este empréstimo pode não servir.’ A pessoa pode escolher sem descobrir o limite só depois."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-ajuda-responde-ao-pedido-sem-cobrar-outro-gesto",
+        "title": "Qual ajuda responde ao pedido sem cobrar outro gesto?",
+        "paragraphs": [
+          "Uma colega pede que você ouça a abertura de um texto e diga se ficou claro quem fala. Você tem dez minutos. Não pode reescrever o texto nem assumir uma troca regular de revisões."
+        ],
+        "type": "single-choice",
+        "question": "Qual oferta corresponde ao pedido e ao que você pode dar?",
+        "options": [
+          {
+            "id": "oferecer-se-para-reescrever-a-abertura-em-casa-e-enviar-outra-versao-sem-combinar-se-ela-quer-esse-tipo-de-ajuda",
+            "label": "Oferecer-se para reescrever a abertura em casa e enviar outra versão, sem combinar se ela quer esse tipo de ajuda."
+          },
+          {
+            "id": "aceitar-ouvir-agora-com-a-condicao-de-que-ela-revise-o-seu-proximo-texto-sem-combinar-qual-trabalho-isso-envolvera",
+            "label": "Aceitar ouvir agora com a condição de que ela revise o seu próximo texto, sem combinar qual trabalho isso envolverá."
+          },
+          {
+            "id": "dizer-que-pode-ouvir-por-dez-minutos-e-comentar-so-onde-reconheceu-a-voz-se-esse-recorte-ainda-servir",
+            "label": "Dizer que pode ouvir por dez minutos e comentar só onde reconheceu a voz, se esse recorte ainda servir."
+          }
+        ]
+      },
+      {
+        "id": "09-uma-contraproposta-pode-melhorar-a-ajuda",
+        "title": "Uma contraproposta pode melhorar a ajuda",
+        "type": "study",
+        "paragraphs": [
+          "Você oferece explicar o exercício em voz alta. A pessoa diz que prefere receber o primeiro passo por escrito para poder consultá-lo enquanto tenta.",
+          "Diga o que muda na oferta depois dessa resposta. Se não puder dar o apoio solicitado, diga o que ainda cabe."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Entendi: você quer uma referência para usar durante a tentativa. Posso escrever o primeiro passo. Não consigo preparar o roteiro inteiro hoje; esse recorte ajuda?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-agradecimento-nao-e-um-novo-acordo",
+        "title": "Um agradecimento não é um novo acordo",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "O combinado",
+            "paragraphs": [
+              "Emprestei o material até o fim da roda. A pessoa devolveu e agradeceu."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Uma expectativa não combinada",
+            "paragraphs": [
+              "Como emprestei o material, ela deveria se oferecer para preparar a próxima reunião."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Em qual momento a ajuda foi transformada numa dívida que a outra pessoa não aceitou?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A gratidão pode fazer parte da troca. Ela não obriga a pessoa a assumir outra tarefa. Se quiser propor colaboração, faça um novo convite."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-negar-uma-parte-sem-prometer-o-todo",
+        "title": "Negar uma parte, sem prometer o todo",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa pede todas as cópias extras para levar a outro grupo. Você só pode liberar uma, porque as demais ainda servem à atividade atual.",
+          "Formule uma resposta que diga o que pode ser oferecido, o que precisa ficar e se a outra pessoa pode decidir sem pressão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Posso separar uma cópia para você. As outras continuam aqui para quem ainda vai participar. Se uma cópia não servir ao seu grupo, podemos conversar sobre outra possibilidade, sem prometer que existe.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-quem-recebe-deve-retribuir",
+        "title": "Reformular “quem recebe deve retribuir”",
+        "type": "study",
+        "paragraphs": [
+          "O Seis de Ouros diz que, se você ajudou alguém, essa pessoa tem de devolver o favor.",
+          "Reescreva distinguindo um limite combinado de uma contrapartida que ninguém aceitou."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘É justo esperar a devolução do material no horário combinado. Se você gostaria de pedir ajuda em outro trabalho, apresente o pedido separadamente. O empréstimo não decidiu a resposta.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-gesto-e-pergunte-pelo-acordo",
+        "title": "Lembre o gesto e pergunte pelo acordo",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de entrega e outra de distribuição ou medida. Diga o que cada uma ajuda a perceber sem informar por que alguém recebeu algo."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira as pistas ou escolha outras. Ver quem oferece e quem recebe não revela as condições da oferta. Uma boa leitura pode perguntar quais condições deixam a troca compreensível."
+        ],
+        "cardId": "pentacles-six",
+        "imageAlt": "Seis de Ouros, baralho autoral do Luna. Uma figura em pé segura uma balança e estende moedas em direção a uma das duas figuras ajoelhadas. Seis pentáculos dourados aparecem na parte superior da cena."
+      },
+      {
+        "id": "14-uma-oferta-clara-com-espaco-para-um-nao",
+        "title": "Uma oferta clara, com espaço para um não",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa pede ajuda para localizar o primeiro gesto de uma técnica de desenho. Você pode mostrar uma vez e emprestar um lápis enquanto estiver na sala. Ela não pediu que você corrija o desenho nem disse que quer seu material.",
+          "Escolha uma pista da carta e complete: ‘O pedido foi… Posso oferecer… O limite é… Para confirmar se serve, pergunto… Se a pessoa preferir outra coisa, posso… Sem outro acordo, não vou esperar que ela…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma oferta possível",
+            "paragraphs": [
+              "A balança clássica me lembra de ajustar a oferta ao pedido. Posso mostrar como faço o primeiro traço e oferecer o lápis durante a atividade. Pergunto se ela quer ver o gesto ou prefere uma indicação escrita. Se preferir usar o próprio lápis, o exemplo ainda cabe. Não trato a ajuda como autorização para corrigir o desenho ou como compromisso de retribuir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-six",
+        "imageAlt": "Seis de Ouros, baralho autoral do Luna. Uma figura em pé segura uma balança e estende moedas em direção a uma das duas figuras ajoelhadas. Seis pentáculos dourados aparecem na parte superior da cena."
+      },
+      {
+        "id": "15-ficha-do-seis-de-ouros",
+        "title": "Ficha do Seis de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Compartilhar um recurso de modo pertinente, explícito e aberto à resposta."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Ajudar sem controlar a decisão nem criar uma dívida implícita."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Moedas e gesto de entrega: distribuição. Balança: medida que merece ser examinada. Posições das figuras: diferença de poder possível, não mérito comprovado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que foi pedido? O que posso oferecer? Que condição precisa ficar clara? A pessoa pode recusar sem perder outra coisa?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Quem dá sempre sabe do que o outro precisa” e “Receber ajuda obriga a aceitar o próximo pedido.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma boa oferta deixa a outra pessoa escolher, inclusive se prefere não receber."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-antes-de-ajudar-escute-o-tamanho-do-pedido",
+          "02-distribuicao-e-visivel-o-acordo-nao",
+          "03-pedido-oferta-ou-condicao",
+          "04-abrir-acesso-ou-combinar-uma-oferta"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-mao-distribui-a-outra-sustenta-uma-balanca",
+          "06-dar-o-mesmo-nao-e-sempre-atender-a-mesma-necessidade",
+          "07-diga-a-condicao-antes-que-a-pessoa-aceite",
+          "08-qual-ajuda-responde-ao-pedido-sem-cobrar-outro-gesto"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-uma-contraproposta-pode-melhorar-a-ajuda",
+          "10-um-agradecimento-nao-e-um-novo-acordo",
+          "11-negar-uma-parte-sem-prometer-o-todo",
+          "12-reformular-quem-recebe-deve-retribuir"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-gesto-e-pergunte-pelo-acordo",
+          "14-uma-oferta-clara-com-espaco-para-um-nao",
+          "15-ficha-do-seis-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou oferecer um apoio com contorno claro, verificar se ele serve e deixar a resposta com quem vai recebê-lo.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-pedido-oferta-ou-condicao": {
+      "items": {
+        "voce-pode-me-emprestar-a-regua-para-conferir-duas-medidas": {
+          "expectedCategoryId": "pedido-delimitado",
+          "feedback": {
+            "pedido-delimitado": "A pessoa explica de que precisa e para qual tarefa. Ainda não há resposta.",
+            "oferta-possivel": "A pessoa explica de que precisa e para qual tarefa. Ainda não há resposta.",
+            "condicao-de-uso": "A pessoa explica de que precisa e para qual tarefa. Ainda não há resposta."
+          }
+        },
+        "tenho-uma-regua-que-posso-emprestar-durante-a-oficina": {
+          "expectedCategoryId": "oferta-possivel",
+          "feedback": {
+            "pedido-delimitado": "Apresenta o recurso e o tempo disponível, sem presumir que o empréstimo já foi aceito.",
+            "oferta-possivel": "Apresenta o recurso e o tempo disponível, sem presumir que o empréstimo já foi aceito.",
+            "condicao-de-uso": "Apresenta o recurso e o tempo disponível, sem presumir que o empréstimo já foi aceito."
+          }
+        },
+        "preciso-dela-na-bancada-antes-de-comecar-minha-propria-montagem": {
+          "expectedCategoryId": "condicao-de-uso",
+          "feedback": {
+            "pedido-delimitado": "A frase indica o limite que precisa ser combinado para que o empréstimo caiba para as duas pessoas.",
+            "oferta-possivel": "A frase indica o limite que precisa ser combinado para que o empréstimo caiba para as duas pessoas.",
+            "condicao-de-uso": "A frase indica o limite que precisa ser combinado para que o empréstimo caiba para as duas pessoas."
+          }
+        }
+      }
+    },
+    "08-qual-ajuda-responde-ao-pedido-sem-cobrar-outro-gesto": {
+      "expectedOptionId": "dizer-que-pode-ouvir-por-dez-minutos-e-comentar-so-onde-reconheceu-a-voz-se-esse-recorte-ainda-servir",
+      "feedback": {
+        "oferecer-se-para-reescrever-a-abertura-em-casa-e-enviar-outra-versao-sem-combinar-se-ela-quer-esse-tipo-de-ajuda": "Pode parecer generoso, mas troca uma escuta pedida por intervenção na autoria.",
+        "aceitar-ouvir-agora-com-a-condicao-de-que-ela-revise-o-seu-proximo-texto-sem-combinar-qual-trabalho-isso-envolvera": "Uma troca pode ser explicitamente combinada, mas aqui o retorno fica vago e cria um compromisso que não foi examinado.",
+        "dizer-que-pode-ouvir-por-dez-minutos-e-comentar-so-onde-reconheceu-a-voz-se-esse-recorte-ainda-servir": "A oferta responde à dúvida, tem limite claro e permite que a colega aceite ou peça outra forma de apoio."
+      }
+    }
+  }
+}
