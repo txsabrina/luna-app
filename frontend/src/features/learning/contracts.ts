@@ -138,6 +138,9 @@ const cupsLessons = {
   'cups-six': { id: 'cups-six-adapting-a-remembered-practice', version: 1, steps: 15 },
   'cups-seven': { id: 'cups-seven-checking-possibilities', version: 1, steps: 15 },
   'cups-eight': { id: 'cups-eight-deciding-whether-to-continue', version: 1, steps: 15 },
+  'cups-nine': { id: 'cups-nine-naming-what-satisfied', version: 1, steps: 15 },
+  'cups-ten': { id: 'cups-ten-making-room-for-different-experiences', version: 1, steps: 15 },
+  'cups-page': { id: 'cups-page-experimenting-with-surprise', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {

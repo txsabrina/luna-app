@@ -1,0 +1,463 @@
+{
+  "lesson": {
+    "id": "cups-page-experimenting-with-surprise",
+    "contentVersion": 1,
+    "title": "Pajem de Copas — Dar forma a uma surpresa sem torná-la um fato",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir detalhe visto, impressão e pergunta criativa.",
+      "Usar algo inesperado para abrir uma exploração, sem decifrá-lo como mensagem literal.",
+      "Criar duas possibilidades a partir da mesma imagem.",
+      "Escolher uma experiência que permita perceber o que a surpresa acrescenta."
+    ],
+    "steps": [
+      {
+        "id": "01-algo-inesperado-chamou-atencao",
+        "title": "Algo inesperado chamou atenção",
+        "type": "study",
+        "paragraphs": [
+          "O Pajem de Copas pode destacar uma impressão que chega de um jeito inesperado. Você pode achar uma imagem engraçada, estranha ou comovente. A reação não precisa virar profecia nem ser descartada. Pode se tornar uma pergunta ou o começo de uma experiência criativa.",
+          "Imagine ouvir uma frase de que gosta sem entender bem por quê. Que coisa pequena você poderia fazer com ela além de tentar explicá-la?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se um peixe aparece numa taça, eu posso fazer uma pergunta antes de abrir um serviço de tradução de peixes."
+        }
+      },
+      {
+        "id": "02-separe-a-forma-do-espanto",
+        "title": "Separe a forma do espanto",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um detalhe que surpreendeu você. Descreva sua forma ou posição antes de dizer que impressão causou. Se nada parecer estranho, escolha um detalhe que só percebeu na segunda olhada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Um peixe aparece na abertura da taça’ descreve a prancha clássica. ‘Achei a cena engraçada’ descreve minha reação. Nenhuma das duas frases diz o que o peixe estaria anunciando."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-page",
+        "imageAlt": "Pajem de Copas, baralho autoral do Luna. Uma figura com chapéu de pluma olha para um peixe que sai de uma taça dourada; ao fundo há ondas."
+      },
+      {
+        "id": "03-detalhe-impressao-ou-pergunta-criativa",
+        "title": "Detalhe, impressão ou pergunta criativa?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa observa a prancha clássica. Classifique o trabalho de cada frase.",
+        "items": [
+          {
+            "id": "a-cabeca-do-peixe-aparece-acima-da-borda-da-taca",
+            "label": "A cabeça do peixe aparece acima da borda da taça."
+          },
+          {
+            "id": "a-combinacao-da-taca-com-o-peixe-me-pareceu-delicada-e-estranha",
+            "label": "A combinação da taça com o peixe me pareceu delicada e estranha."
+          },
+          {
+            "id": "e-se-uma-personagem-encontrasse-algo-conhecido-num-lugar-improvavel",
+            "label": "E se uma personagem encontrasse algo conhecido num lugar improvável?"
+          }
+        ],
+        "categories": [
+          {
+            "id": "detalhe-observado",
+            "label": "Detalhe observado"
+          },
+          {
+            "id": "impressao",
+            "label": "Impressão"
+          },
+          {
+            "id": "pergunta-criativa",
+            "label": "Pergunta criativa"
+          }
+        ]
+      },
+      {
+        "id": "04-duas-curiosidades-um-efeito-e-uma-impressao",
+        "title": "Duas curiosidades: um efeito e uma impressão",
+        "type": "study",
+        "paragraphs": [
+          "Ao fazer uma impressão com tinta, surge uma mancha que lembra um pássaro."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Pajem de Paus",
+            "paragraphs": [
+              "Que condição produziu a mancha? Posso variar a quantidade de tinta e comparar as impressões?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Pajem de Copas",
+            "paragraphs": [
+              "O que essa forma me fez imaginar? Como a surpresa mudaria uma cena se eu a tratasse como pássaro, sombra ou apenas mancha?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma investigação procura entender um efeito. A outra usa a impressão para explorar o que a imagem permite criar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-peixe-que-nao-precisava-estar-ali",
+        "title": "O peixe que não precisava estar ali",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura segura uma taça da qual emerge um peixe. A combinação aproxima elementos familiares num arranjo pouco usual. Isso pode sugerir surpresa ou imaginação, não uma mensagem com tradução obrigatória.",
+          "Procure na arte do Luna dois detalhes cuja proximidade chamou atenção. Se não houver um elemento inesperado, imagine deslocar um detalhe visível e diga o que mudaria na impressão."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-page",
+        "imageAlt": "Pajem de Copas, baralho autoral do Luna. Uma figura com chapéu de pluma olha para um peixe que sai de uma taça dourada; ao fundo há ondas."
+      },
+      {
+        "id": "06-o-detalhe-nao-escolhe-o-genero-da-historia",
+        "title": "O detalhe não escolhe o gênero da história",
+        "type": "study",
+        "paragraphs": [
+          "Uma personagem encontra uma folha seca dentro de um livro que esperava receber vazio.",
+          "O mesmo detalhe poderia abrir uma cena engraçada e uma cena contemplativa? O que teria de mudar além da folha?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver duas possibilidades",
+            "paragraphs": [
+              "Na cena engraçada, a personagem acha que é um marcador solene e descobre que era só a primeira coisa à mão. Na contemplativa, ela observa a forma da folha e lembra de um lugar. A reação e o contexto mudam o tom; o objeto não decide a história sozinho."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-criar-com-uma-impressao-sem-projeta-la-sobre-alguem",
+        "title": "Criar com uma impressão sem projetá-la sobre alguém",
+        "type": "study",
+        "paragraphs": [
+          "Um desenho de uma colega parece melancólico para você. Quer usar essa impressão para escrever uma cena.",
+          "Diga como aproveitar a impressão sem atribuir um sentimento à autora do desenho."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma formulação",
+            "paragraphs": [
+              "‘O contraste me sugeriu uma cena silenciosa.’ Posso escrever a partir dessa associação. Não preciso dizer que a colega estava triste quando fez o desenho."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-fazer-com-uma-imagem-que-ficou-na-cabeca",
+        "title": "O que fazer com uma imagem que ficou na cabeça?",
+        "paragraphs": [
+          "Você está escrevendo uma cena curta. A combinação de peixe e taça lhe deu vontade de trabalhar com uma surpresa discreta, mas ainda não sabe que efeito ela teria no texto."
+        ],
+        "type": "single-choice",
+        "question": "Qual tentativa ajuda a descobrir o efeito da surpresa?",
+        "options": [
+          {
+            "id": "escrever-duas-versoes-curtas-da-cena-numa-a-surpresa-aparece-logo-na-outra-so-depois-de-um-gesto-comum-comparar-o-tom",
+            "label": "Escrever duas versões curtas da cena: numa, a surpresa aparece logo; na outra, só depois de um gesto comum. Comparar o tom."
+          },
+          {
+            "id": "inserir-o-peixe-no-final-e-explicar-a-leitora-que-ela-deve-percebe-lo-como-uma-boa-noticia",
+            "label": "Inserir o peixe no final e explicar à leitora que ela deve percebê-lo como uma boa notícia."
+          },
+          {
+            "id": "procurar-primeiro-o-significado-correto-do-peixe-e-usar-apenas-o-que-combinar-com-ele",
+            "label": "Procurar primeiro o significado correto do peixe e usar apenas o que combinar com ele."
+          }
+        ]
+      },
+      {
+        "id": "09-acolher-uma-associacao-sem-se-prender-a-primeira",
+        "title": "Acolher uma associação sem se prender à primeira",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um detalhe da carta. Faça duas associações diferentes para ele. Em cada uma, diga que aspecto da imagem provocou a impressão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "O peixe junto à borda pode me lembrar uma aparição cômica, pela mudança súbita do esperado. Também pode lembrar curiosidade, pela proximidade entre o rosto da figura e a taça."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-quando-uma-surpresa-muda-a-pergunta",
+        "title": "Quando uma surpresa muda a pergunta",
+        "type": "study",
+        "paragraphs": [
+          "Você começou a escrever sobre uma conversa animada. Uma descrição que apareceu no rascunho deixou a cena mais quieta do que esperava. Você gosta desse efeito, mas não sabe se quer mudar o texto inteiro.",
+          "Proponha um teste que explore a mudança sem apagar a versão anterior."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma tentativa",
+            "paragraphs": [
+              "Guardo a primeira versão e escrevo só mais duas frases na direção mais quieta. Depois comparo que tipo de encontro cada abertura prepara."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-carta-de-estudo-e-uma-invencao-assumida",
+        "title": "Uma carta de estudo e uma invenção assumida",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Em uma leitura",
+            "paragraphs": [
+              "‘A combinação incomum me faz perguntar onde uma surpresa abriu curiosidade nesta situação.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Em uma história",
+            "paragraphs": [
+              "‘A taça falava com quem quisesse ouvi-la.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Por que a segunda frase pode funcionar numa ficção, mas não pode decidir o que aconteceu na situação de alguém?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Criar uma história e interpretar uma experiência podem compartilhar imagens. Não têm a mesma obrigação com o que é verificável."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-carta-trouxe-uma-mensagem-secreta",
+        "title": "Reformular “a carta trouxe uma mensagem secreta”",
+        "type": "study",
+        "paragraphs": [
+          "O Pajem de Copas confirma que você recebeu um sinal.",
+          "Reescreva para alguém que se surpreendeu com uma imagem. Troque a certeza por uma pergunta que acolha a impressão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘O que nesse detalhe despertou surpresa? Você pode experimentar usá-lo numa cena ou numa leitura e notar o que ele muda, sem precisar decidir que tem uma mensagem literal para você.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-combinacao-nao-a-traducao",
+        "title": "Lembre a combinação, não a tradução",
+        "type": "study",
+        "paragraphs": [
+          "Lembre dois elementos da cena clássica cuja combinação parece incomum. Diga uma impressão que ela lhe causa."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira os elementos ou escolha outros. Sua impressão pode mudar depois de voltar ao desenho. Isso é uma nova observação, não uma resposta a ser corrigida por um significado pronto."
+        ],
+        "cardId": "cups-page",
+        "imageAlt": "Pajem de Copas, baralho autoral do Luna. Uma figura com chapéu de pluma olha para um peixe que sai de uma taça dourada; ao fundo há ondas."
+      },
+      {
+        "id": "14-uma-surpresa-duas-cenas-uma-escolha",
+        "title": "Uma surpresa, duas cenas, uma escolha",
+        "type": "study",
+        "paragraphs": [
+          "Você quer abrir uma história com um objeto encontrado num lugar inesperado. Ainda não decidiu se o encontro vai soar divertido ou inquietante.",
+          "Escolha uma pista e complete: ‘O detalhe que me surpreendeu foi… Numa cena, ele poderia… Noutra, poderia… Vou testar… Vou perceber a diferença quando…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma exploração possível",
+            "paragraphs": [
+              "O peixe na taça clássica me faz pensar em algo que não combina com o recipiente. Numa cena, a personagem ri do objeto que encontra. Noutra, ela hesita antes de tocá-lo. Mantenho o mesmo objeto e mudo a reação. Depois releio para ver qual abertura desperta a curiosidade que quero, sem precisar explicar o objeto por inteiro."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-page",
+        "imageAlt": "Pajem de Copas, baralho autoral do Luna. Uma figura com chapéu de pluma olha para um peixe que sai de uma taça dourada; ao fundo há ondas."
+      },
+      {
+        "id": "15-ficha-do-pajem-de-copas",
+        "title": "Ficha do Pajem de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Transformar uma impressão inesperada em pergunta ou exploração criativa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Escutar a imaginação sem pedir que ela confirme fatos ou anuncie notícias."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Taça e peixe: encontro incomum. Relação da figura com a taça: atenção ao que apareceu, sem reação determinada."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que eu vi? Que impressão tive? Que duas possibilidades cabem? Que tentativa me ajuda a diferenciá-las?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta é uma mensagem literal” e “Imaginar torna verdadeiro”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode levar a surpresa a sério sem levá-la ao pé da letra."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-algo-inesperado-chamou-atencao",
+          "02-separe-a-forma-do-espanto",
+          "03-detalhe-impressao-ou-pergunta-criativa",
+          "04-duas-curiosidades-um-efeito-e-uma-impressao"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-peixe-que-nao-precisava-estar-ali",
+          "06-o-detalhe-nao-escolhe-o-genero-da-historia",
+          "07-criar-com-uma-impressao-sem-projeta-la-sobre-alguem",
+          "08-o-que-fazer-com-uma-imagem-que-ficou-na-cabeca"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-acolher-uma-associacao-sem-se-prender-a-primeira",
+          "10-quando-uma-surpresa-muda-a-pergunta",
+          "11-uma-carta-de-estudo-e-uma-invencao-assumida",
+          "12-reformular-a-carta-trouxe-uma-mensagem-secreta"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-combinacao-nao-a-traducao",
+          "14-uma-surpresa-duas-cenas-uma-escolha",
+          "15-ficha-do-pajem-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou aproveitar uma surpresa para criar possibilidades sem confundir o que imaginou com o que observou.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-detalhe-impressao-ou-pergunta-criativa": {
+      "items": {
+        "a-cabeca-do-peixe-aparece-acima-da-borda-da-taca": {
+          "expectedCategoryId": "detalhe-observado",
+          "feedback": {
+            "detalhe-observado": "A posição pode ser localizada na imagem.",
+            "impressao": "A posição pode ser localizada na imagem.",
+            "pergunta-criativa": "A posição pode ser localizada na imagem."
+          }
+        },
+        "a-combinacao-da-taca-com-o-peixe-me-pareceu-delicada-e-estranha": {
+          "expectedCategoryId": "impressao",
+          "feedback": {
+            "detalhe-observado": "A frase diz como a composição chegou à pessoa; não afirma que a imagem seja estranha para todas.",
+            "impressao": "A frase diz como a composição chegou à pessoa; não afirma que a imagem seja estranha para todas.",
+            "pergunta-criativa": "A frase diz como a composição chegou à pessoa; não afirma que a imagem seja estranha para todas."
+          }
+        },
+        "e-se-uma-personagem-encontrasse-algo-conhecido-num-lugar-improvavel": {
+          "expectedCategoryId": "pergunta-criativa",
+          "feedback": {
+            "detalhe-observado": "A imagem virou ponto de partida para inventar uma cena, não evidência de que um encontro desse tipo vai acontecer.",
+            "impressao": "A imagem virou ponto de partida para inventar uma cena, não evidência de que um encontro desse tipo vai acontecer.",
+            "pergunta-criativa": "A imagem virou ponto de partida para inventar uma cena, não evidência de que um encontro desse tipo vai acontecer."
+          }
+        }
+      }
+    },
+    "08-o-que-fazer-com-uma-imagem-que-ficou-na-cabeca": {
+      "expectedOptionId": "escrever-duas-versoes-curtas-da-cena-numa-a-surpresa-aparece-logo-na-outra-so-depois-de-um-gesto-comum-comparar-o-tom",
+      "feedback": {
+        "escrever-duas-versoes-curtas-da-cena-numa-a-surpresa-aparece-logo-na-outra-so-depois-de-um-gesto-comum-comparar-o-tom": "Você experimenta o efeito que quer observar sem exigir uma interpretação definitiva.",
+        "inserir-o-peixe-no-final-e-explicar-a-leitora-que-ela-deve-percebe-lo-como-uma-boa-noticia": "A explicação já prescreve o efeito antes de observar o que a cena produz.",
+        "procurar-primeiro-o-significado-correto-do-peixe-e-usar-apenas-o-que-combinar-com-ele": "Consultar uma tradição pode enriquecer o repertório, mas não é condição para testar o tom de uma cena sua."
+      }
+    }
+  }
+}

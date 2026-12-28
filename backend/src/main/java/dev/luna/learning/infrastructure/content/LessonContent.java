@@ -31,7 +31,9 @@ public class LessonContent {
             "cups-ace-making-room-for-a-response", "cups-two-making-a-mutual-agreement",
             "cups-three-sharing-an-experience", "cups-four-considering-an-offer",
             "cups-five-naming-loss-and-what-remains", "cups-six-adapting-a-remembered-practice",
-            "cups-seven-checking-possibilities", "cups-eight-deciding-whether-to-continue");
+            "cups-seven-checking-possibilities", "cups-eight-deciding-whether-to-continue",
+            "cups-nine-naming-what-satisfied", "cups-ten-making-room-for-different-experiences",
+            "cups-page-experimenting-with-surprise");
     private record Metadata(int version, int stepCount, String cardId, String moduleId) {
         Metadata(int version, int stepCount, String cardId) {
             this(version, stepCount, cardId, MAJOR_ARCANA);
@@ -86,7 +88,10 @@ public class LessonContent {
             Map.entry(CUPS_LESSON_IDS.get(4), new Metadata(1, 15, "cups-five", CUPS)),
             Map.entry(CUPS_LESSON_IDS.get(5), new Metadata(1, 15, "cups-six", CUPS)),
             Map.entry(CUPS_LESSON_IDS.get(6), new Metadata(1, 15, "cups-seven", CUPS)),
-            Map.entry(CUPS_LESSON_IDS.get(7), new Metadata(1, 15, "cups-eight", CUPS)));
+            Map.entry(CUPS_LESSON_IDS.get(7), new Metadata(1, 15, "cups-eight", CUPS)),
+            Map.entry(CUPS_LESSON_IDS.get(8), new Metadata(1, 15, "cups-nine", CUPS)),
+            Map.entry(CUPS_LESSON_IDS.get(9), new Metadata(1, 15, "cups-ten", CUPS)),
+            Map.entry(CUPS_LESSON_IDS.get(10), new Metadata(1, 15, "cups-page", CUPS)));
     private final Map<String, Document> documents;
 
     public LessonContent(ObjectMapper mapper) {
