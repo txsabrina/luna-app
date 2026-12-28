@@ -148,8 +148,9 @@ export default function App() {
     </div></ContentShell>;
   }
 
-  if (path === '/modules/wands' || path === '/modules/cups') {
-    return <PreviewPage path={groupHref(path === '/modules/wands' ? 'wands' : 'cups') as PreviewPath} />;
+  const suitModule = (['wands', 'cups', 'swords'] as const).find(group => path === `/modules/${group}`);
+  if (suitModule) {
+    return <PreviewPage path={groupHref(suitModule) as PreviewPath} />;
   }
 
   if (path === '/trails/tarot' || path.startsWith('/courses/') || path.startsWith('/modules/')) {

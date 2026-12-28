@@ -146,6 +146,13 @@ const cupsLessons = {
   'cups-king': { id: 'cups-king-owning-a-decision', version: 1, steps: 15 },
 };
 
+const swordsLessons = {
+  'swords-ace': { id: 'swords-ace-framing-a-question', version: 1, steps: 15 },
+  'swords-two': { id: 'swords-two-keeping-a-decision-open', version: 1, steps: 15 },
+  'swords-three': { id: 'swords-three-naming-the-impact', version: 1, steps: 15 },
+  'swords-four': { id: 'swords-four-pausing-the-effort', version: 1, steps: 15 },
+};
+
 const lessonCatalog = {
   'major-00-fool': { id: foolLessonId, version: foolContentVersion, steps: foolStepCount },
   [magicianCardId]: { id: magicianLessonId, version: 1, steps: 16 },
@@ -171,6 +178,7 @@ const lessonCatalog = {
   'major-21-world': { id: 'world-closing-without-perfection', version: 1, steps: 15 },
   ...wandsLessons,
   ...cupsLessons,
+  ...swordsLessons,
 };
 export type StudyCardId = keyof typeof lessonCatalog;
 const studyCards = Object.keys(lessonCatalog) as StudyCardId[];
@@ -193,6 +201,7 @@ export function minorArcanaLessonGroup(lessonId: string) {
   const cardId = studyCardId(lessonId);
   if (cardId?.startsWith('wands-')) return 'wands';
   if (cardId?.startsWith('cups-')) return 'cups';
+  if (cardId?.startsWith('swords-')) return 'swords';
 }
 
 export function isLesson(value: unknown, id = foolLessonId): value is Lesson {

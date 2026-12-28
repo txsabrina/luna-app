@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "swords-three-naming-the-impact",
+    "contentVersion": 1,
+    "title": "Três de Espadas — Nomear o que doeu sem presumir por quê",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir fala ou acontecimento, impacto vivido e intenção atribuída.",
+      "Usar a imagem para nomear um impacto, sem diagnosticar ou prever dor.",
+      "Decidir se vale pedir esclarecimento, fazer um pedido ou deixar a conversa.",
+      "Reconhecer um efeito sem condicionar seu reconhecimento à prova de intenção."
+    ],
+    "steps": [
+      {
+        "id": "01-isso-me-atingiu-ja-e-uma-afirmacao-completa",
+        "title": "“Isso me atingiu” já é uma afirmação completa",
+        "type": "study",
+        "paragraphs": [
+          "O Três de Espadas pode destacar uma fala, notícia ou descoberta que atinge diretamente. Neste estudo, vamos separar três coisas: o que foi dito, o efeito que teve e o motivo de quem falou. O efeito merece ser nomeado. O motivo não precisa ser inventado para torná-lo válido.",
+          "Imagine ouvir ‘Não vamos usar esta versão’. Que parte da frase você pode repetir literalmente? O que só você pode dizer sobre o efeito?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você não precisa provar por que uma frase foi dita para poder dizer que ela doeu."
+        }
+      },
+      {
+        "id": "02-um-coracao-nao-conta-a-historia-toda",
+        "title": "Um coração não conta a história toda",
+        "type": "study",
+        "paragraphs": [
+          "Escolha o elemento central e descreva sua relação com uma linha, um objeto ou o fundo. Se o coração e as espadas estiverem claros, diga como se cruzam. Se não, use outro contraste visível. Não invente quem produziu a cena nem o que aconteceu antes."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Três espadas atravessam um coração’ descreve a prancha clássica. ‘Uma amiga traiu a confiança de alguém’ acrescenta uma história que a composição não identifica."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-three",
+        "imageAlt": "Três de Espadas, baralho autoral do Luna. Três espadas atravessam um coração vermelho diante de nuvens escuras e chuva."
+      },
+      {
+        "id": "03-fala-efeito-ou-intencao-atribuida",
+        "title": "Fala, efeito ou intenção atribuída?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Numa oficina, uma colega comentou um rascunho. Classifique o papel de cada frase no relato.",
+        "items": [
+          {
+            "id": "ela-disse-nao-consegui-acompanhar-a-mudanca-de-narradora",
+            "label": "Ela disse: ‘Não consegui acompanhar a mudança de narradora’."
+          },
+          {
+            "id": "ouvir-isso-diante-do-grupo-me-deixou-sem-vontade-de-mostrar-o-restante",
+            "label": "Ouvir isso diante do grupo me deixou sem vontade de mostrar o restante."
+          },
+          {
+            "id": "ela-falou-na-frente-de-todo-mundo-para-me-constranger",
+            "label": "Ela falou na frente de todo mundo para me constranger."
+          }
+        ],
+        "categories": [
+          {
+            "id": "fala-observada",
+            "label": "Fala observada"
+          },
+          {
+            "id": "impacto-relatado",
+            "label": "Impacto relatado"
+          },
+          {
+            "id": "intencao-atribuida",
+            "label": "Intenção atribuída"
+          }
+        ]
+      },
+      {
+        "id": "04-uma-perda-e-uma-fala-que-atinge",
+        "title": "Uma perda e uma fala que atinge",
+        "type": "study",
+        "paragraphs": [
+          "A gravação de uma leitura se perdeu. Ao saber, alguém diz: ‘Nem valia a pena guardar’. A autora queria ouvir depois como a abertura tinha soado."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Cinco de Copas",
+            "paragraphs": [
+              "O que se perdeu? O que ainda existe sem substituir aquela gravação?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Três de Espadas",
+            "paragraphs": [
+              "O que foi dito e como isso atingiu a autora? O comentário precisa ser esclarecido, ou ela prefere não conversar agora?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A gravação perdida e a frase que doeu não são o mesmo problema. Podem pedir cuidados diferentes."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-imagem-da-forma-ao-impacto",
+        "title": "A imagem dá forma ao impacto",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, três espadas atravessam um coração em primeiro plano. A composição é direta. Podemos associá-la a algo que nos atinge, sem transformar o número de espadas em número de pessoas nem a carta num anúncio de traição.",
+          "Escolha uma pista de cruzamento, posição ou contraste nesta arte. Use-a para formular uma frase sobre o impacto de uma notícia fictícia, sem inventar quem a causou."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-three",
+        "imageAlt": "Três de Espadas, baralho autoral do Luna. Três espadas atravessam um coração vermelho diante de nuvens escuras e chuva."
+      },
+      {
+        "id": "06-o-fundo-nao-marca-a-duracao-da-dor",
+        "title": "O fundo não marca a duração da dor",
+        "type": "study",
+        "paragraphs": [
+          "Nuvens e traços de chuva aparecem na versão clássica. O clima participa da cena, mas não informa quanto tempo dura uma experiência nem como alguém deveria reagir a ela.",
+          "Que diferença há entre dizer ‘Isso doeu quando ouvi’ e ‘Depois disso, nada mais vai ser bom’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase nomeia uma experiência. A segunda usa o impacto para prever todo o futuro. Não é preciso negar a primeira para deixar a segunda em aberto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-informacao-util-pode-chegar-de-um-jeito-ruim",
+        "title": "Uma informação útil pode chegar de um jeito ruim",
+        "type": "study",
+        "paragraphs": [
+          "Uma participante disse, diante do grupo, que não entendeu sua explicação. Você percebe que faltava um exemplo, mas preferia conversar sobre o rascunho em particular.",
+          "Separe o que vale aprender sobre a explicação do que gostaria de pedir sobre a forma de receber comentários."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Posso acrescentar um exemplo e pedir que, na próxima vez, comentemos meu rascunho em particular. Aproveitar a informação não me obriga a gostar da maneira como ela chegou."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-resposta-nomeia-o-efeito-sem-inventar-o-motivo",
+        "title": "Qual resposta nomeia o efeito sem inventar o motivo?",
+        "paragraphs": [
+          "Durante um ensaio, alguém disse ‘Corta essa parte’ sem explicar. Você ficou abalada e ainda precisa saber o que revisar. É possível conversar depois do ensaio."
+        ],
+        "type": "single-choice",
+        "question": "Qual fala expressa o efeito e permite esclarecer o corte?",
+        "options": [
+          {
+            "id": "voce-quis-me-diminuir-quando-pediu-o-corte",
+            "label": "‘Você quis me diminuir quando pediu o corte.’"
+          },
+          {
+            "id": "quando-ouvi-corta-essa-parte-sem-explicacao-fiquei-sem-saber-como-revisar-podemos-falar-depois-sobre-o-que-motivou-o-corte",
+            "label": "‘Quando ouvi “corta essa parte” sem explicação, fiquei sem saber como revisar. Podemos falar depois sobre o que motivou o corte?’"
+          },
+          {
+            "id": "nao-aconteceu-nada-vou-cortar-para-nao-causar-problema",
+            "label": "‘Não aconteceu nada; vou cortar para não causar problema.’"
+          }
+        ]
+      },
+      {
+        "id": "09-um-esclarecimento-nao-apaga-o-que-aconteceu",
+        "title": "Um esclarecimento não apaga o que aconteceu",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa explica que interrompeu a leitura porque o tempo estava acabando. Você entende a razão, mas a interrupção ainda fez você perder o fio.",
+          "Formule duas frases que possam coexistir: uma sobre a explicação recebida e outra sobre o efeito vivido."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Entendi que você precisava fechar no horário. Quando a fala foi interrompida, perdi a conclusão. Na próxima, podemos usar um sinal antes de encerrar?’ Entender a razão não exige negar o efeito."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-voce-nao-precisa-abrir-a-conversa-agora",
+        "title": "Você não precisa abrir a conversa agora",
+        "type": "study",
+        "paragraphs": [
+          "Você recebeu uma devolutiva e ainda não quer conversar. A equipe precisa saber apenas se a revisão será entregue hoje.",
+          "Responda ao que precisa ser combinado sem explicar sua experiência inteira nem prometer uma conversa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta possível",
+            "paragraphs": [
+              "‘Li a devolutiva. Não vou conseguir revisar hoje. Preciso conferir se posso enviar amanhã e aviso depois.’ O prazo pode ser tratado sem exigir que você discuta a fala neste momento."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-um-pedido-nao-depende-de-um-veredito-sobre-a-pessoa",
+        "title": "Um pedido não depende de um veredito sobre a pessoa",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Veredito sobre quem falou",
+            "paragraphs": [
+              "Você é uma pessoa que não respeita meu trabalho."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pedido sobre o que precisa mudar",
+            "paragraphs": [
+              "Quando eu estiver lendo, guarde a pergunta até eu terminar o parágrafo."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual frase descreve uma mudança que a outra pessoa pode entender, aceitar ou negociar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Nomear um limite concreto não impede uma conversa mais ampla. Também não exige decidir, de antemão, quem a pessoa é."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-se-doeu-foi-de-proposito",
+        "title": "Reformular “se doeu, foi de propósito”",
+        "type": "study",
+        "paragraphs": [
+          "O Três de Espadas confirma que a pessoa quis ferir você.",
+          "Reescreva para alguém que recebeu um comentário cortante sobre um texto. Reconheça o efeito e deixe a intenção em aberto. Não obrigue a pessoa a pedir esclarecimento."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘O comentário atingiu você e pode valer a pena dar nome a esse efeito. Se quiser esclarecer o que foi criticado, pergunte sobre o trecho. Se não quiser conversar agora, pode decidir só o que precisa para continuar ou pausar a revisão.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-imagem-nao-um-enredo",
+        "title": "Lembre a imagem, não um enredo",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma relação entre coração, lâminas e fundo na prancha clássica. Diga o que ela permite descrever sem contar uma história sobre quem fez o quê."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua lembrança ou descreva outro contraste. Uma imagem pode dar forma a um impacto reconhecível. Para falar de uma situação real, ainda precisamos do que foi dito ou aconteceu."
+        ],
+        "cardId": "swords-three",
+        "imageAlt": "Três de Espadas, baralho autoral do Luna. Três espadas atravessam um coração vermelho diante de nuvens escuras e chuva."
+      },
+      {
+        "id": "14-o-que-foi-dito-o-que-doeu-e-o-que-posso-pedir",
+        "title": "O que foi dito, o que doeu e o que posso pedir",
+        "type": "study",
+        "paragraphs": [
+          "Depois de ensaiar uma leitura, você ouviu: ‘Esse começo ficou pesado’. Perdeu a vontade de ler o restante. Não sabe se a pessoa falava do tema, do ritmo ou da duração.",
+          "Escolha uma pista visual e complete: ‘O que ouvi foi… Isso me atingiu porque… O que ainda não sei é… Se eu quiser conversar, posso perguntar ou pedir… Se não quiser agora, posso…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O coração atravessado na prancha clássica me lembra que posso nomear o efeito. Ouvi que o começo ficou pesado e parei de querer ler. Não sei a que parte o comentário se referia. Posso perguntar: ‘Você está falando do ritmo ou do assunto?’. Também posso anotar a dúvida e escolher depois se quero outra devolutiva."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-three",
+        "imageAlt": "Três de Espadas, baralho autoral do Luna. Três espadas atravessam um coração vermelho diante de nuvens escuras e chuva."
+      },
+      {
+        "id": "15-ficha-do-tres-de-espadas",
+        "title": "Ficha do Três de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Dar nome ao impacto de uma fala ou acontecimento sem confundi-lo com prova de intenção."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Reconhecer o efeito sem negar a dor nem entregar a ela a tarefa de explicar toda a situação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Coração e lâminas: encontro visual que pode evocar impacto. Chuva e nuvens: atmosfera da cena, não prazo ou previsão."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que aconteceu? Como me atingiu? O que ainda não sei? Quero esclarecer, pedir algo ou não conversar agora?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta confirma traição”, “Se doeu, foi intencional” e “Se não houve intenção, não deveria doer”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Nomear o que doeu não obriga você a explicar o coração de quem falou."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-isso-me-atingiu-ja-e-uma-afirmacao-completa",
+          "02-um-coracao-nao-conta-a-historia-toda",
+          "03-fala-efeito-ou-intencao-atribuida",
+          "04-uma-perda-e-uma-fala-que-atinge"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-imagem-da-forma-ao-impacto",
+          "06-o-fundo-nao-marca-a-duracao-da-dor",
+          "07-uma-informacao-util-pode-chegar-de-um-jeito-ruim",
+          "08-qual-resposta-nomeia-o-efeito-sem-inventar-o-motivo"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-um-esclarecimento-nao-apaga-o-que-aconteceu",
+          "10-voce-nao-precisa-abrir-a-conversa-agora",
+          "11-um-pedido-nao-depende-de-um-veredito-sobre-a-pessoa",
+          "12-reformular-se-doeu-foi-de-proposito"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-imagem-nao-um-enredo",
+          "14-o-que-foi-dito-o-que-doeu-e-o-que-posso-pedir",
+          "15-ficha-do-tres-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer um impacto e escolher uma resposta sem transformar o que sentiu em uma certeza sobre outra pessoa.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-fala-efeito-ou-intencao-atribuida": {
+      "items": {
+        "ela-disse-nao-consegui-acompanhar-a-mudanca-de-narradora": {
+          "expectedCategoryId": "fala-observada",
+          "feedback": {
+            "fala-observada": "A frase recupera o comentário que foi feito.",
+            "impacto-relatado": "A frase recupera o comentário que foi feito.",
+            "intencao-atribuida": "A frase recupera o comentário que foi feito."
+          }
+        },
+        "ouvir-isso-diante-do-grupo-me-deixou-sem-vontade-de-mostrar-o-restante": {
+          "expectedCategoryId": "impacto-relatado",
+          "feedback": {
+            "fala-observada": "Nomeia como o comentário atingiu quem o ouviu, sem precisar explicar o motivo da colega.",
+            "impacto-relatado": "Nomeia como o comentário atingiu quem o ouviu, sem precisar explicar o motivo da colega.",
+            "intencao-atribuida": "Nomeia como o comentário atingiu quem o ouviu, sem precisar explicar o motivo da colega."
+          }
+        },
+        "ela-falou-na-frente-de-todo-mundo-para-me-constranger": {
+          "expectedCategoryId": "intencao-atribuida",
+          "feedback": {
+            "fala-observada": "O momento e o efeito podem ser descritos. A finalidade atribuída não foi confirmada pelo cenário.",
+            "impacto-relatado": "O momento e o efeito podem ser descritos. A finalidade atribuída não foi confirmada pelo cenário.",
+            "intencao-atribuida": "O momento e o efeito podem ser descritos. A finalidade atribuída não foi confirmada pelo cenário."
+          }
+        }
+      }
+    },
+    "08-qual-resposta-nomeia-o-efeito-sem-inventar-o-motivo": {
+      "expectedOptionId": "quando-ouvi-corta-essa-parte-sem-explicacao-fiquei-sem-saber-como-revisar-podemos-falar-depois-sobre-o-que-motivou-o-corte",
+      "feedback": {
+        "voce-quis-me-diminuir-quando-pediu-o-corte": "A fala afirma uma intenção que o cenário não confirma. O efeito sobre você pode ser dito sem essa conclusão.",
+        "quando-ouvi-corta-essa-parte-sem-explicacao-fiquei-sem-saber-como-revisar-podemos-falar-depois-sobre-o-que-motivou-o-corte": "Nomeia a fala e seu efeito, e faz uma pergunta que permite ouvir a razão em vez de decidir por quem falou.",
+        "nao-aconteceu-nada-vou-cortar-para-nao-causar-problema": "É possível adiar a conversa. Isso não exige negar o impacto nem tratar como clara uma instrução que ainda não é."
+      }
+    }
+  }
+}

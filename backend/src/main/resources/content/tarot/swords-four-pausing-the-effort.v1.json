@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "swords-four-pausing-the-effort",
+    "contentVersion": 1,
+    "title": "Quatro de Espadas — Fazer uma pausa que não vire trabalho escondido",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir pausa, troca de tarefa e abandono de um compromisso.",
+      "Observar repouso na imagem sem presumir sua causa ou duração.",
+      "Comunicar o que precisa ser combinado antes de interromper o esforço.",
+      "Preparar uma volta pequena, sem converter o intervalo em nova obrigação."
+    ],
+    "steps": [
+      {
+        "id": "01-o-intervalo-nao-precisa-produzir-uma-solucao",
+        "title": "O intervalo não precisa produzir uma solução",
+        "type": "study",
+        "paragraphs": [
+          "O Quatro de Espadas pode destacar uma interrupção no esforço, não necessariamente uma dúvida a resolver. Você pode saber exatamente o que fará no próximo ensaio e ainda assim decidir parar por hoje. Uma pausa pode existir sem ser usada para revisar mentalmente tudo o que ficou pendente.",
+          "Imagine fechar um rascunho por hoje. O que pode esperar sem que você precise continuar cuidando dele durante o intervalo?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a pausa tem sete itens de tarefa, talvez você só tenha trocado de lista."
+        }
+      },
+      {
+        "id": "02-uma-postura-de-repouso-nao-explica-sua-causa",
+        "title": "Uma postura de repouso não explica sua causa",
+        "type": "study",
+        "paragraphs": [
+          "Observe a posição da figura e a relação entre ela e um elemento ao redor. Se não houver uma figura reclinada clara, escolha uma linha horizontal ou outra pista que pareça contrastar com movimento."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Há uma figura reclinada’ descreve a composição clássica. ‘Ela está dormindo porque ficou doente’ atribui um estado e uma causa que a cena não estabelece."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-four",
+        "imageAlt": "Quatro de Espadas, baralho autoral do Luna. Uma figura de armadura está deitada com as mãos juntas. Três espadas horizontais estão acima de um vitral e uma quarta aparece abaixo da figura."
+      },
+      {
+        "id": "03-pausa-tarefa-disfarcada-ou-encerramento",
+        "title": "Pausa, tarefa disfarçada ou encerramento?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo interrompe a edição de um texto. Classifique o que cada proposta de fato faz.",
+        "items": [
+          {
+            "id": "fechamos-o-texto-por-hoje-na-proxima-sessao-vemos-se-vamos-continuar-a-partir-da-abertura",
+            "label": "Fechamos o texto por hoje. Na próxima sessão, vemos se vamos continuar a partir da abertura."
+          },
+          {
+            "id": "paramos-de-editar-mas-cada-pessoa-continua-revisando-mentalmente-a-propria-parte-e-traz-uma-solucao-amanha",
+            "label": "Paramos de editar, mas cada pessoa continua revisando mentalmente a própria parte e traz uma solução amanhã."
+          },
+          {
+            "id": "decidimos-que-essa-versao-nao-tera-outra-rodada-de-edicao",
+            "label": "Decidimos que essa versão não terá outra rodada de edição."
+          }
+        ],
+        "categories": [
+          {
+            "id": "pausa-do-esforco",
+            "label": "Pausa do esforço"
+          },
+          {
+            "id": "troca-de-tarefa",
+            "label": "Troca de tarefa"
+          },
+          {
+            "id": "encerramento",
+            "label": "Encerramento"
+          }
+        ]
+      },
+      {
+        "id": "04-quatro-de-espadas-e-enforcado-dois-usos-da-suspensao",
+        "title": "Quatro de Espadas e Enforcado: dois usos da suspensão",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa já sabe o que precisa editar, mas não quer continuar naquela noite. Outra precisa ouvir uma leitora nova antes de escolher entre duas aberturas."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Quatro de Espadas",
+            "paragraphs": [
+              "Que esforço posso interromper? O que precisa ficar combinado para não ter de administrá-lo durante a pausa?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Enforcado",
+            "paragraphs": [
+              "Que perspectiva vou experimentar enquanto a decisão está suspensa? O que espero enxergar de outro lugar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pausa pode abrir espaço para investigar. Também pode servir justamente para não investigar durante um tempo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-as-espadas-estao-na-cena-mas-nao-estao-em-uso",
+        "title": "As espadas estão na cena, mas não estão em uso",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma efígie reclinada aparece num espaço com um vitral. Três espadas estão dispostas acima dela e uma aparece abaixo. Nesta leitura, a distância entre pessoa e instrumentos ajuda a imaginar tarefas que continuam existindo sem precisar ser manejadas agora.",
+          "Na carta do Luna, escolha uma relação entre figura e objetos próximos. Se não distinguir esses elementos, use a separação entre duas áreas da cena. Associe a pista a algo que pode permanecer pendente sem ocupar o intervalo inteiro."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-four",
+        "imageAlt": "Quatro de Espadas, baralho autoral do Luna. Uma figura de armadura está deitada com as mãos juntas. Três espadas horizontais estão acima de um vitral e uma quarta aparece abaixo da figura."
+      },
+      {
+        "id": "06-o-espaco-tambem-pode-proteger-a-pausa",
+        "title": "O espaço também pode proteger a pausa",
+        "type": "study",
+        "paragraphs": [
+          "Você fechou o rascunho, mas deixou abertas as mensagens de revisão. A cada atualização, volta ao texto para conferir.",
+          "O que mudaria entre dizer ‘Estou em pausa’ e combinar quando voltará às mensagens?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Combinar um momento de retorno pode tirar de cada mensagem a função de chamar você de volta à tarefa. Se outra pessoa depende de um aviso, é possível dar o aviso antes, sem continuar de prontidão."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-que-de-fato-precisa-ser-comunicado",
+        "title": "O que de fato precisa ser comunicado?",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega espera suas observações antes de imprimir o texto. Você não vai revisar hoje. A impressão não pode sair com as duas versões misturadas.",
+          "Formule um aviso mínimo que permita à colega agir sem precisar esperar uma resposta sua a cada nova dúvida."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um aviso",
+            "paragraphs": [
+              "‘Não vou revisar hoje. Para imprimir agora, use a versão já combinada, sem as mudanças recentes. Se for possível esperar, conferimos na próxima sessão.’ Não preciso fazer a revisão para esclarecer o combinado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-plano-deixa-o-intervalo-livre",
+        "title": "Qual plano deixa o intervalo livre?",
+        "paragraphs": [
+          "A sequência da oficina já está decidida. Você vai parar por hoje. Uma colega espera saber se deve usar o roteiro atual no ensaio de amanhã cedo."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta preserva o combinado e permite interromper o esforço agora?",
+        "options": [
+          {
+            "id": "reler-todo-o-roteiro-antes-de-parar-para-garantir-que-nada-ficou-em-aberto",
+            "label": "Reler todo o roteiro antes de parar para garantir que nada ficou em aberto."
+          },
+          {
+            "id": "fechar-o-arquivo-sem-avisar-e-deixar-a-colega-descobrir-de-manha",
+            "label": "Fechar o arquivo sem avisar e deixar a colega descobrir de manhã."
+          },
+          {
+            "id": "confirmar-o-roteiro-que-ja-foi-combinado-deixar-o-restante-para-a-proxima-sessao-e-encerrar-as-mensagens-de-revisao-por-hoje",
+            "label": "Confirmar o roteiro que já foi combinado, deixar o restante para a próxima sessão e encerrar as mensagens de revisão por hoje."
+          }
+        ]
+      },
+      {
+        "id": "09-voltar-nao-precisa-comecar-por-tudo-o-que-faltou",
+        "title": "Voltar não precisa começar por tudo o que faltou",
+        "type": "study",
+        "paragraphs": [
+          "Você vai reabrir um texto que tem comentários espalhados por várias páginas. A próxima tarefa é conferir apenas se a abertura identifica quem está falando.",
+          "Escolha um primeiro gesto de retorno que não exija reconstruir o projeto inteiro antes de começar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma volta possível",
+            "paragraphs": [
+              "Abro a primeira página e localizo a fala que identifica a narradora. Os comentários do restante podem esperar até eu terminar essa primeira conferência."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-a-pausa-nao-fica-invalida-se-durar-mais-do-que-o-previsto",
+        "title": "A pausa não fica inválida se durar mais do que o previsto",
+        "type": "study",
+        "paragraphs": [
+          "Você marcou um momento para voltar ao ensaio. No dia, a pessoa que faria a leitura com você não pode participar.",
+          "Diga o que vale rever sem converter o atraso em dívida de esforço. Nomeie a comunicação que importa, se houver alguém esperando."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "Posso remarcar a leitura em dupla e dizer à equipe qual parte ficou sem teste. Não preciso dobrar o número de ensaios sozinha para compensar um teste que dependia de duas vozes."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-preparar-a-volta-nao-e-exigir-uma-volta-perfeita",
+        "title": "Preparar a volta não é exigir uma volta perfeita",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Um ponto de retorno",
+            "paragraphs": [
+              "Na próxima sessão, começo pela passagem marcada e vejo se posso seguir."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Uma cobrança antecipada",
+            "paragraphs": [
+              "Na próxima sessão, tenho de compensar a pausa e resolver todos os pontos de uma vez."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Em qual plano existe um primeiro gesto claro? Em qual o intervalo vira uma dívida?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma referência simples ajuda a voltar. Ela não precisa determinar o volume de trabalho que será possível no dia."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-pare-ate-se-recuperar-completamente",
+        "title": "Reformular “pare até se recuperar completamente”",
+        "type": "study",
+        "paragraphs": [
+          "O Quatro de Espadas manda parar até você voltar renovada.",
+          "Reescreva para um grupo que encerra o ensaio por hoje. Nomeie o que pode esperar e como retomarão a atividade, sem prometer como precisarão se sentir."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A abertura já está definida. As correções podem ficar para a próxima sessão. Quando voltarmos, testamos só a primeira passagem antes de decidir se ensaiamos o restante.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-repouso-e-o-que-permanece-ao-redor",
+        "title": "Lembre o repouso e o que permanece ao redor",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma linha ou posição que associe ao repouso na prancha clássica. Diga um elemento da cena que continua presente, mesmo sem estar sendo usado."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a relação ou escolha outro detalhe visível. A pista pode lembrar que interromper o esforço não apaga as tarefas. Também não obriga você a cuidar delas durante a interrupção."
+        ],
+        "cardId": "swords-four",
+        "imageAlt": "Quatro de Espadas, baralho autoral do Luna. Uma figura de armadura está deitada com as mãos juntas. Três espadas horizontais estão acima de um vitral e uma quarta aparece abaixo da figura."
+      },
+      {
+        "id": "14-antes-durante-e-na-volta",
+        "title": "Antes, durante e na volta",
+        "type": "study",
+        "paragraphs": [
+          "Você terminou um ensaio e precisa parar por hoje. A sequência está definida; duas correções podem esperar. Uma colega vai usar o roteiro amanhã e precisa saber qual versão vale.",
+          "Escolha uma pista visual e complete: ‘Antes de parar, vou avisar… Durante a pausa, não preciso… Na volta, começo por… Se não der para seguir, comunico…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pausa possível",
+            "paragraphs": [
+              "As espadas dispostas ao redor da figura clássica me lembram de deixar o trabalho onde posso encontrá-lo depois. Confirmo o arquivo válido para amanhã e marco a primeira correção. Durante a pausa, não confiro comentários nem tento resolver as duas falas de cabeça. Na volta, abro só a passagem marcada. Se o ensaio mudar, aviso qual parte ainda não foi conferida."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-four",
+        "imageAlt": "Quatro de Espadas, baralho autoral do Luna. Uma figura de armadura está deitada com as mãos juntas. Três espadas horizontais estão acima de um vitral e uma quarta aparece abaixo da figura."
+      },
+      {
+        "id": "15-ficha-do-quatro-de-espadas",
+        "title": "Ficha do Quatro de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Interromper o esforço por um tempo sem deixar indefinido o que alguém precisa saber."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Cuidar do retorno sem transformar a pausa em tarefa, dívida ou promessa de recuperação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Efígie reclinada: postura de repouso. Espadas dispostas ao redor: objetos presentes sem uso na cena. Vitral: parte da composição, não prova do motivo ou da duração da pausa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que posso interromper? Quem depende de um aviso? O que não farei no intervalo? Por onde posso voltar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Pausar é desistir”, “Só posso parar depois de resolver tudo” e “A carta garante que voltarei renovada”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Deixe uma pista para a volta, não uma lista de exigências para a pausa."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-intervalo-nao-precisa-produzir-uma-solucao",
+          "02-uma-postura-de-repouso-nao-explica-sua-causa",
+          "03-pausa-tarefa-disfarcada-ou-encerramento",
+          "04-quatro-de-espadas-e-enforcado-dois-usos-da-suspensao"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-as-espadas-estao-na-cena-mas-nao-estao-em-uso",
+          "06-o-espaco-tambem-pode-proteger-a-pausa",
+          "07-o-que-de-fato-precisa-ser-comunicado",
+          "08-qual-plano-deixa-o-intervalo-livre"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-voltar-nao-precisa-comecar-por-tudo-o-que-faltou",
+          "10-a-pausa-nao-fica-invalida-se-durar-mais-do-que-o-previsto",
+          "11-preparar-a-volta-nao-e-exigir-uma-volta-perfeita",
+          "12-reformular-pare-ate-se-recuperar-completamente"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-repouso-e-o-que-permanece-ao-redor",
+          "14-antes-durante-e-na-volta",
+          "15-ficha-do-quatro-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou interromper o esforço, esclarecer o que precisava ser comunicado e escolher um primeiro gesto para a volta.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-pausa-tarefa-disfarcada-ou-encerramento": {
+      "items": {
+        "fechamos-o-texto-por-hoje-na-proxima-sessao-vemos-se-vamos-continuar-a-partir-da-abertura": {
+          "expectedCategoryId": "pausa-do-esforco",
+          "feedback": {
+            "pausa-do-esforco": "O esforço para agora. A próxima sessão é um ponto de retorno, não um dever de trabalhar durante o intervalo.",
+            "troca-de-tarefa": "O esforço para agora. A próxima sessão é um ponto de retorno, não um dever de trabalhar durante o intervalo.",
+            "encerramento": "O esforço para agora. A próxima sessão é um ponto de retorno, não um dever de trabalhar durante o intervalo."
+          }
+        },
+        "paramos-de-editar-mas-cada-pessoa-continua-revisando-mentalmente-a-propria-parte-e-traz-uma-solucao-amanha": {
+          "expectedCategoryId": "troca-de-tarefa",
+          "feedback": {
+            "pausa-do-esforco": "Mudou o modo de trabalhar, não a exigência de produzir uma solução.",
+            "troca-de-tarefa": "Mudou o modo de trabalhar, não a exigência de produzir uma solução.",
+            "encerramento": "Mudou o modo de trabalhar, não a exigência de produzir uma solução."
+          }
+        },
+        "decidimos-que-essa-versao-nao-tera-outra-rodada-de-edicao": {
+          "expectedCategoryId": "encerramento",
+          "feedback": {
+            "pausa-do-esforco": "Não é um intervalo na mesma atividade. A edição dessa versão terminou.",
+            "troca-de-tarefa": "Não é um intervalo na mesma atividade. A edição dessa versão terminou.",
+            "encerramento": "Não é um intervalo na mesma atividade. A edição dessa versão terminou."
+          }
+        }
+      }
+    },
+    "08-qual-plano-deixa-o-intervalo-livre": {
+      "expectedOptionId": "confirmar-o-roteiro-que-ja-foi-combinado-deixar-o-restante-para-a-proxima-sessao-e-encerrar-as-mensagens-de-revisao-por-hoje",
+      "feedback": {
+        "reler-todo-o-roteiro-antes-de-parar-para-garantir-que-nada-ficou-em-aberto": "Isso transforma a pausa em prêmio por terminar outra rodada de trabalho, embora o roteiro já esteja definido.",
+        "fechar-o-arquivo-sem-avisar-e-deixar-a-colega-descobrir-de-manha": "Você interrompe o esforço, mas deixa sem resposta uma dependência que poderia resolver com um aviso curto.",
+        "confirmar-o-roteiro-que-ja-foi-combinado-deixar-o-restante-para-a-proxima-sessao-e-encerrar-as-mensagens-de-revisao-por-hoje": "O aviso resolve a dependência. O restante não precisa ocupar o intervalo."
+      }
+    }
+  }
+}
