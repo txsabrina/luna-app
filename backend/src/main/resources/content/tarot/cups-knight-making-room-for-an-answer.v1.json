@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "cups-knight-making-room-for-an-answer",
+    "contentVersion": 1,
+    "title": "Cavaleiro de Copas — Fazer um convite que deixe lugar para a resposta",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir intenção, gesto de aproximação, proposta e acordo.",
+      "Ler a taça levada pela figura sem presumir destinatário ou aceitação.",
+      "Formular um convite claro e proporcional ao que pode oferecer.",
+      "Receber uma contraproposta ou recusa sem insistir nem prometer o que não cabe."
+    ],
+    "steps": [
+      {
+        "id": "01-a-intencao-chega-melhor-quando-ganha-forma",
+        "title": "A intenção chega melhor quando ganha forma",
+        "type": "study",
+        "paragraphs": [
+          "O Cavaleiro de Copas pode chamar atenção para o gesto de levar uma intenção ao encontro de alguém. A proposta ganha forma quando diz o que você oferece, o que pede e quanto cabe. A maneira de dizer importa; o encanto do gesto não substitui a clareza.",
+          "Imagine convidar alguém para ler um poema. O que seria útil explicar para que a pessoa consiga responder?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se eu disser ‘vamos criar alguma coisa juntas’, a outra pessoa ainda precisa descobrir se convidei para um café ou para montar uma ópera."
+        }
+      },
+      {
+        "id": "02-observe-a-direcao-nao-a-destinataria",
+        "title": "Observe a direção, não a destinatária",
+        "type": "study",
+        "paragraphs": [
+          "Descreva a relação entre figura, objeto e direção. Se houver um cavalo visível, observe a posição de uma pata ou a orientação do corpo. Se não, escolha outra pista que sugira deslocamento."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura leva a taça à sua frente’ descreve uma relação na cena clássica. ‘Está indo pedir alguém em casamento’ inventa destinatário e finalidade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-knight",
+        "imageAlt": "Cavaleiro de Copas, baralho autoral do Luna. Uma figura de armadura leva uma taça à frente sobre um cavalo branco com uma pata dianteira levantada. Ao fundo correm as águas de um rio."
+      },
+      {
+        "id": "03-intencao-proposta-ou-acordo",
+        "title": "Intenção, proposta ou acordo?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa quer convidar uma colega para comentar um poema.",
+        "items": [
+          {
+            "id": "gostaria-de-saber-como-meu-poema-soa-para-outra-pessoa",
+            "label": "Gostaria de saber como meu poema soa para outra pessoa."
+          },
+          {
+            "id": "voce-gostaria-de-ouvir-um-poema-curto-e-comentar-so-a-abertura",
+            "label": "‘Você gostaria de ouvir um poema curto e comentar só a abertura?’"
+          },
+          {
+            "id": "ela-aceitou-ouvir-na-sexta-e-confirmei-que-sera-apenas-um-poema",
+            "label": "Ela aceitou ouvir na sexta, e confirmei que será apenas um poema."
+          }
+        ],
+        "categories": [
+          {
+            "id": "intencao",
+            "label": "Intenção"
+          },
+          {
+            "id": "proposta-expressa",
+            "label": "Proposta expressa"
+          },
+          {
+            "id": "acordo",
+            "label": "Acordo"
+          }
+        ]
+      },
+      {
+        "id": "04-fazer-o-gesto-e-construir-a-troca",
+        "title": "Fazer o gesto e construir a troca",
+        "type": "study",
+        "paragraphs": [
+          "Você quer oferecer uma leitura de Tarô a uma conhecida, mas ainda não sabe se ela quer receber uma leitura."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Cavaleiro de Copas",
+            "paragraphs": [
+              "Como apresentar o convite de modo claro, sem esconder a intenção atrás de uma frase vaga?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dois de Copas",
+            "paragraphs": [
+              "O que ela respondeu? O formato que eu ofereci é o formato que nós duas aceitamos?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O Cavaleiro põe o gesto em circulação. O Dois examina a troca que se forma, ou não, a partir da resposta."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-taca-viaja-mas-nao-sabemos-a-quem-chega",
+        "title": "A taça viaja, mas não sabemos a quem chega",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura montada leva uma taça. O cavalo não aparece na postura erguida do Cavaleiro de Paus. A cena pode sugerir aproximação deliberada. Não informa o prazo, o propósito da visita ou a resposta de quem a receberia.",
+          "Escolha uma pista de direção ou modo de apresentar um objeto na carta do Luna. O que seria uma aproximação cuidadosa numa situação em que a outra pessoa precisa decidir se quer participar?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-knight",
+        "imageAlt": "Cavaleiro de Copas, baralho autoral do Luna. Uma figura de armadura leva uma taça à frente sobre um cavalo branco com uma pata dianteira levantada. Ao fundo correm as águas de um rio."
+      },
+      {
+        "id": "06-bonito-nao-quer-dizer-claro",
+        "title": "Bonito não quer dizer claro",
+        "type": "study",
+        "paragraphs": [
+          "Duas mensagens chegam: ‘Adoraria dividir uma experiência especial com você’ e ‘Você quer ler um texto comigo por quinze minutos e comentar um trecho?’.",
+          "Qual informação a segunda mensagem acrescenta? A primeira precisa perder seu tom afetuoso para incluir essa informação?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Ela acrescenta ação, duração e tipo de comentário. A primeira pode manter o cuidado do tom e ainda dizer o que está propondo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-movimento-nao-substitui-permissao",
+        "title": "Movimento não substitui permissão",
+        "type": "study",
+        "paragraphs": [
+          "Você já preparou uma leitura para oferecer a uma amiga. Ainda não perguntou se ela quer que a pergunta da leitura seja sobre ela.",
+          "Separe o que você pôde preparar por conta própria do que depende de um convite e de uma resposta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Posso preparar meu exemplo com uma situação fictícia. Para falar de uma situação da minha amiga, primeiro pergunto se ela quer participar e deixo que escolha o assunto, ou que não escolha nenhum."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-um-convite-que-a-pessoa-pode-aceitar-de-verdade",
+        "title": "Um convite que a pessoa pode aceitar de verdade",
+        "paragraphs": [
+          "Você tem vinte minutos para conversar sobre uma colagem. Quer convidar uma colega a comentar apenas a ordem das imagens."
+        ],
+        "type": "single-choice",
+        "question": "Qual mensagem corresponde ao que você consegue oferecer?",
+        "options": [
+          {
+            "id": "vamos-revisar-a-colagem-inteira-vemos-na-hora-quanto-demora",
+            "label": "‘Vamos revisar a colagem inteira; vemos na hora quanto demora.’"
+          },
+          {
+            "id": "voce-quer-olhar-a-ordem-das-imagens-comigo-por-vinte-minutos-se-preferir-outro-dia-ou-nao-quiser-comentar-tudo-bem",
+            "label": "‘Você quer olhar a ordem das imagens comigo por vinte minutos? Se preferir outro dia ou não quiser comentar, tudo bem.’"
+          },
+          {
+            "id": "fiz-isso-pensando-em-voce-entao-ja-guardei-o-horario-para-nos",
+            "label": "‘Fiz isso pensando em você, então já guardei o horário para nós.’"
+          }
+        ]
+      },
+      {
+        "id": "09-a-contraproposta-mostra-o-que-precisa-mudar",
+        "title": "A contraproposta mostra o que precisa mudar",
+        "type": "study",
+        "paragraphs": [
+          "Você convida alguém para conversar sobre três imagens. A pessoa prefere responder por escrito sobre uma delas.",
+          "Diga se o formato oferecido ainda atende ao que procura. Formule uma resposta que aceite ou decline a alternativa sem punir a pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Uma imagem serve, porque minha dúvida é justamente sobre a abertura. Quer que eu envie essa com duas perguntas?’. Se eu precisasse de uma conversa ao vivo, poderia agradecer e não fechar a troca desta vez."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-gesto-proporcional-a-relacao",
+        "title": "Um gesto proporcional à relação",
+        "type": "study",
+        "paragraphs": [
+          "Você encontrou um poema que lembra uma conversa recente. A pessoa com quem conversou não pediu uma análise da própria vida.",
+          "Formule um gesto pequeno que compartilhe o poema sem apresentá-lo como explicação sobre a pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um gesto",
+            "paragraphs": [
+              "‘Este poema me lembrou daquela conversa sobre casas antigas. Se quiser, posso te mandar.’ Ofereço o texto sem dizer o que ele deveria significar para quem o recebe."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-escutar-um-nao-sem-reembalar-o-mesmo-pedido",
+        "title": "Escutar um não sem reembalar o mesmo pedido",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Responder ao que ouvi",
+            "paragraphs": [
+              "‘Entendi que você não quer participar desta leitura. Obrigada por dizer.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Tentar obter outra resposta",
+            "paragraphs": [
+              "‘Então vamos chamar de conversa, não de leitura. Assim você aceita?’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Em qual caso a resposta da pessoa tem efeito sobre o que você faz?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A reformulação é útil quando responde a uma condição que a outra pessoa quis negociar. Não serve para fazer uma recusa perder o efeito."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-alguem-vai-fazer-uma-declaracao",
+        "title": "Reformular “alguém vai fazer uma declaração”",
+        "type": "study",
+        "paragraphs": [
+          "O Cavaleiro de Copas anuncia que alguém vai se declarar.",
+          "Reescreva para alguém que quer se aproximar de uma colega de estudos. Troque a previsão por um convite que a pessoa possa apresentar, sem antecipar a resposta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Se você quer se aproximar, pode dizer o que gostaria de compartilhar: uma conversa curta sobre a aula, por exemplo. Deixe claro que ela pode escolher outro formato ou não participar.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-a-figura-leva",
+        "title": "Lembre o que a figura leva",
+        "type": "study",
+        "paragraphs": [
+          "Lembre a posição da taça na cena clássica. Diga uma coisa que pode associar ao transporte e outra que só uma resposta confirmaria."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a posição ou escolha outra pista de aproximação. Levar algo a alguém pode sustentar uma leitura de oferta, não de aceitação."
+        ],
+        "cardId": "cups-knight",
+        "imageAlt": "Cavaleiro de Copas, baralho autoral do Luna. Uma figura de armadura leva uma taça à frente sobre um cavalo branco com uma pata dianteira levantada. Ao fundo correm as águas de um rio."
+      },
+      {
+        "id": "14-da-intencao-ao-convite-que-cabe",
+        "title": "Da intenção ao convite que cabe",
+        "type": "study",
+        "paragraphs": [
+          "Você quer praticar uma leitura de uma carta com uma colega. Tem quinze minutos e prefere uma pergunta fictícia. Ela não disse se quer praticar, ouvir ou fazer outra coisa.",
+          "Escolha uma pista e complete: ‘Minha intenção é… O que ofereço é… Meu limite é… Vou convidar dizendo… Se ouvir uma contraproposta ou um não, posso responder…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um convite possível",
+            "paragraphs": [
+              "A taça levada na cena clássica me lembra de apresentar algo que a outra pessoa possa examinar. Posso dizer: ‘Você gostaria de praticar uma leitura fictícia comigo por quinze minutos? Quero experimentar explicar uma associação. Você pode comentar ou, se preferir, propor outra prática.’ Se ela quiser apenas ouvir, decido se isso ainda serve. Se recusar, não insisto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-knight",
+        "imageAlt": "Cavaleiro de Copas, baralho autoral do Luna. Uma figura de armadura leva uma taça à frente sobre um cavalo branco com uma pata dianteira levantada. Ao fundo correm as águas de um rio."
+      },
+      {
+        "id": "15-ficha-do-cavaleiro-de-copas",
+        "title": "Ficha do Cavaleiro de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Dar forma a uma intenção num gesto claro de aproximação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Cuidar do tom sem esconder o pedido nem idealizar a resposta."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figura montada: aproximação possível. Taça levada à frente: algo que a figura apresenta, sem destinatário ou desfecho confirmados."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que quero propor? O que consigo oferecer? Onde está o limite? A outra pessoa tem espaço para responder?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta anuncia uma declaração” e “Se a intenção é boa, a pessoa tem de aceitar.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "A melhor parte de um convite claro é que a resposta não vem escrita nele."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-a-intencao-chega-melhor-quando-ganha-forma",
+          "02-observe-a-direcao-nao-a-destinataria",
+          "03-intencao-proposta-ou-acordo",
+          "04-fazer-o-gesto-e-construir-a-troca"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-taca-viaja-mas-nao-sabemos-a-quem-chega",
+          "06-bonito-nao-quer-dizer-claro",
+          "07-movimento-nao-substitui-permissao",
+          "08-um-convite-que-a-pessoa-pode-aceitar-de-verdade"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-contraproposta-mostra-o-que-precisa-mudar",
+          "10-um-gesto-proporcional-a-relacao",
+          "11-escutar-um-nao-sem-reembalar-o-mesmo-pedido",
+          "12-reformular-alguem-vai-fazer-uma-declaracao"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-a-figura-leva",
+          "14-da-intencao-ao-convite-que-cabe",
+          "15-ficha-do-cavaleiro-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou dar forma a uma intenção, fazer um convite que cabe e deixar a resposta com quem o recebeu.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-intencao-proposta-ou-acordo": {
+      "items": {
+        "gostaria-de-saber-como-meu-poema-soa-para-outra-pessoa": {
+          "expectedCategoryId": "intencao",
+          "feedback": {
+            "intencao": "O desejo foi formulado. Ainda não foi apresentado como pedido.",
+            "proposta-expressa": "O desejo foi formulado. Ainda não foi apresentado como pedido.",
+            "acordo": "O desejo foi formulado. Ainda não foi apresentado como pedido."
+          }
+        },
+        "voce-gostaria-de-ouvir-um-poema-curto-e-comentar-so-a-abertura": {
+          "expectedCategoryId": "proposta-expressa",
+          "feedback": {
+            "intencao": "O convite dá à outra pessoa uma ação e um recorte a que ela pode responder.",
+            "proposta-expressa": "O convite dá à outra pessoa uma ação e um recorte a que ela pode responder.",
+            "acordo": "O convite dá à outra pessoa uma ação e um recorte a que ela pode responder."
+          }
+        },
+        "ela-aceitou-ouvir-na-sexta-e-confirmei-que-sera-apenas-um-poema": {
+          "expectedCategoryId": "acordo",
+          "feedback": {
+            "intencao": "A resposta e a confirmação delimitam o que as duas assumiram.",
+            "proposta-expressa": "A resposta e a confirmação delimitam o que as duas assumiram.",
+            "acordo": "A resposta e a confirmação delimitam o que as duas assumiram."
+          }
+        }
+      }
+    },
+    "08-um-convite-que-a-pessoa-pode-aceitar-de-verdade": {
+      "expectedOptionId": "voce-quer-olhar-a-ordem-das-imagens-comigo-por-vinte-minutos-se-preferir-outro-dia-ou-nao-quiser-comentar-tudo-bem",
+      "feedback": {
+        "vamos-revisar-a-colagem-inteira-vemos-na-hora-quanto-demora": "O recorte fica maior que o tempo disponível, e a pessoa não sabe o que está aceitando.",
+        "voce-quer-olhar-a-ordem-das-imagens-comigo-por-vinte-minutos-se-preferir-outro-dia-ou-nao-quiser-comentar-tudo-bem": "A mensagem explicita a proposta, o limite e a liberdade de responder de outro modo.",
+        "fiz-isso-pensando-em-voce-entao-ja-guardei-o-horario-para-nos": "O cuidado que motivou o gesto não substitui consultar a disponibilidade da outra pessoa."
+      }
+    }
+  }
+}

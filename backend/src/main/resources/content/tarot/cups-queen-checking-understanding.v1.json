@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "cups-queen-checking-understanding",
+    "contentVersion": 1,
+    "title": "Rainha de Copas — Escutar sem terminar a frase da outra pessoa",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir relato, interpretação de quem escuta e ajuda proposta.",
+      "Formular uma checagem de entendimento que admita correção.",
+      "Perguntar que tipo de apoio foi pedido antes de agir.",
+      "Oferecer ajuda com limite, sem tomar para si a experiência ou a decisão de outra pessoa."
+    ],
+    "steps": [
+      {
+        "id": "01-escutar-nao-e-adivinhar-por-dentro",
+        "title": "Escutar não é adivinhar por dentro",
+        "type": "study",
+        "paragraphs": [
+          "A Rainha de Copas pode destacar um modo de prestar atenção ao que outra pessoa relata. Escutar inclui perceber a própria interpretação e dar à outra pessoa espaço para corrigi-la. Só depois fica mais claro se ela quer companhia, uma sugestão ou simplesmente ser ouvida.",
+          "Compare ‘Você ficou com raiva’ e ‘Você disse que saiu cansada; quer falar do que mais pesou?’. Qual frase deixa aberta a possibilidade de você ter entendido apenas uma parte?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se alguém diz ‘a conversa me cansou’, ainda não pediu que eu processe a conversa inteira em seu nome."
+        }
+      },
+      {
+        "id": "02-uma-figura-atenta-a-um-objeto",
+        "title": "Uma figura atenta a um objeto",
+        "type": "study",
+        "paragraphs": [
+          "Localize um objeto que organize a atenção da figura, se estiver visível. Descreva como ele aparece em relação ao corpo. Se a direção do olhar não estiver clara, use a posição das mãos ou a distância entre os elementos."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura sustenta a taça diante de si’ pode ser localizado. ‘Ela sabe o que todas as pessoas ao redor sentem’ não decorre da posição da taça."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-queen",
+        "imageAlt": "Rainha de Copas, baralho autoral do Luna. Uma figura de roupa azul está sentada à beira-mar e segura com as duas mãos uma taça dourada, ornamentada e fechada."
+      },
+      {
+        "id": "03-relato-interpretacao-ou-ajuda-proposta",
+        "title": "Relato, interpretação ou ajuda proposta?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma colega contou como foi falar na roda. Classifique o que cada frase acrescenta.",
+        "items": [
+          {
+            "id": "ela-disse-que-se-perdeu-quando-recebeu-tres-perguntas-de-uma-vez",
+            "label": "Ela disse que se perdeu quando recebeu três perguntas de uma vez."
+          },
+          {
+            "id": "talvez-ela-prefira-responder-a-uma-pergunta-por-vez",
+            "label": "Talvez ela prefira responder a uma pergunta por vez."
+          },
+          {
+            "id": "posso-ajudar-a-separar-as-perguntas-se-for-util",
+            "label": "Posso ajudar a separar as perguntas se for útil."
+          }
+        ],
+        "categories": [
+          {
+            "id": "relato-da-pessoa",
+            "label": "Relato da pessoa"
+          },
+          {
+            "id": "interpretacao-de-quem-escuta",
+            "label": "Interpretação de quem escuta"
+          },
+          {
+            "id": "ajuda-proposta",
+            "label": "Ajuda proposta"
+          }
+        ]
+      },
+      {
+        "id": "04-acolher-meu-sentimento-e-escutar-o-de-outra-pessoa",
+        "title": "Acolher meu sentimento e escutar o de outra pessoa",
+        "type": "study",
+        "paragraphs": [
+          "Você se comoveu com uma cena. Depois, uma colega diz que ela a deixou desconfortável."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Copas",
+            "paragraphs": [
+              "O que a cena despertou em mim? Como posso dar espaço a essa reação?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta da Rainha de Copas",
+            "paragraphs": [
+              "O que minha colega quer que eu entenda sobre a experiência dela? Consigo ouvir sem responder com a minha reação como se fosse a medida?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Sua experiência não precisa desaparecer. Só não deve responder no lugar da experiência da outra pessoa."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-taca-que-nao-entrega-seu-conteudo-ao-olhar",
+        "title": "Uma taça que não entrega seu conteúdo ao olhar",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura sentada junto à água contempla uma taça elaborada e fechada. Podemos ler o recipiente como algo que merece atenção sem ficar inteiramente exposto. O desenho não autoriza abrir o que outra pessoa não quis compartilhar.",
+          "Escolha na carta do Luna uma pista de atenção ou resguardo. Use-a para pensar no que pode ser acolhido sem pedir mais detalhes."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-queen",
+        "imageAlt": "Rainha de Copas, baralho autoral do Luna. Uma figura de roupa azul está sentada à beira-mar e segura com as duas mãos uma taça dourada, ornamentada e fechada."
+      },
+      {
+        "id": "06-repetir-o-que-ouvi-nao-e-encaixar-num-rotulo",
+        "title": "Repetir o que ouvi não é encaixar num rótulo",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa disse: ‘Eu queria terminar a ideia, mas as perguntas chegaram antes’. Você pensou: ‘Ela não suporta crítica’.",
+          "Que formulação permitiria conferir o que entendeu sem acrescentar essa interpretação como conclusão?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma checagem",
+            "paragraphs": [
+              "‘Entendi que o momento das perguntas atrapalhou você a terminar. É isso ou faltou algo importante?’ A pessoa pode corrigir o resumo, sem precisar defender sua personalidade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-proximidade-nao-tira-o-limite",
+        "title": "Proximidade não tira o limite",
+        "type": "study",
+        "paragraphs": [
+          "O assento clássico fica junto à água. A proximidade pode sugerir atenção a uma experiência intensa, sem que a figura precise se confundir com tudo o que está ao redor.",
+          "Uma colega quer conversar agora. Você tem disponibilidade para ouvi-la por dez minutos, mas não para assumir a tarefa que a preocupa.",
+          "Formule uma oferta que seja útil sem esconder seu limite."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Posso ouvir por dez minutos e ajudar a identificar sua dúvida. Hoje não consigo assumir a revisão do texto.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-entender-antes-de-oferecer-uma-solucao",
+        "title": "Entender antes de oferecer uma solução",
+        "paragraphs": [
+          "Uma colega saiu frustrada de uma leitura. Ela diz que perdeu o fio quando foi interrompida, mas não pediu conselhos."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta confere o entendimento e deixa a ajuda em aberto?",
+        "options": [
+          {
+            "id": "voce-precisa-ler-por-ultimo-da-proxima-vez-vou-pedir-isso-agora",
+            "label": "‘Você precisa ler por último da próxima vez. Vou pedir isso agora.’"
+          },
+          {
+            "id": "entendi-voce-nao-gosta-de-receber-comentarios",
+            "label": "‘Entendi: você não gosta de receber comentários.’"
+          },
+          {
+            "id": "voce-perdeu-o-fio-quando-as-perguntas-chegaram-e-isso-quer-que-eu-so-ouca-ou-prefere-pensar-em-outro-formato",
+            "label": "‘Você perdeu o fio quando as perguntas chegaram, é isso? Quer que eu só ouça ou prefere pensar em outro formato?’"
+          }
+        ]
+      },
+      {
+        "id": "09-se-a-pessoa-corrigir-voce-o-que-muda",
+        "title": "Se a pessoa corrigir você, o que muda?",
+        "type": "study",
+        "paragraphs": [
+          "Você pergunta se uma colega queria apresentar antes. Ela responde: ‘A ordem estava boa; eu só precisava saber quanto tempo tinha para falar’.",
+          "Atualize seu entendimento e proponha uma ajuda que responda ao que ela acabou de esclarecer."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Entendi: não era a ordem, era ter uma referência de tempo. Quer que eu confirme qual será o tempo de cada fala no próximo encontro?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-quando-a-melhor-ajuda-e-nao-tomar-a-decisao",
+        "title": "Quando a melhor ajuda é não tomar a decisão",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa precisa escolher que trecho apresentar. Pede que você ouça as duas versões, não que selecione por ela.",
+          "Descreva que devolutiva você poderia dar sem escolher qual versão ela deve apresentar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma devolutiva",
+            "paragraphs": [
+              "‘Na primeira, entendi mais cedo quem estava falando. A segunda me deixou com uma pergunta sobre a personagem. Qual desses efeitos você quer para a abertura?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-cuidado-nao-exige-estar-sempre-disponivel",
+        "title": "Cuidado não exige estar sempre disponível",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Limite com presença",
+            "paragraphs": [
+              "‘Não consigo conversar hoje. Se ainda quiser, posso ouvir um trecho amanhã.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Disponibilidade prometida para evitar desconforto",
+            "paragraphs": [
+              "‘Pode me chamar a qualquer hora’, mesmo sabendo que não pode responder."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual resposta permite à outra pessoa decidir com informação real sobre o apoio disponível?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um limite não apaga o cuidado. Ele dá forma ao cuidado que você pode oferecer."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-voce-absorve-o-que-todos-sentem",
+        "title": "Reformular “você absorve o que todos sentem”",
+        "type": "study",
+        "paragraphs": [
+          "A Rainha de Copas confirma que você sabe o que a outra pessoa sente.",
+          "Reescreva para alguém que teve uma impressão durante uma conversa. Diferencie o relato, sua leitura e a pergunta que pode esclarecer."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Você percebeu uma pausa quando o assunto mudou. Isso chamou sua atenção, mas não confirma um sentimento. Se a conversa comportar, pergunte se ela quer continuar ou prefere outro assunto.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-atencao-sem-abrir-a-taca",
+        "title": "Lembre a atenção sem abrir a taça",
+        "type": "study",
+        "paragraphs": [
+          "Lembre a relação entre a figura e a taça clássica. Diga o que a cena deixa à vista e o que não lhe dá acesso."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra. Atenção é algo que podemos representar pela posição de uma figura. O conteúdo da experiência de outra pessoa precisa vir dela, na medida em que quiser contar."
+        ],
+        "cardId": "cups-queen",
+        "imageAlt": "Rainha de Copas, baralho autoral do Luna. Uma figura de roupa azul está sentada à beira-mar e segura com as duas mãos uma taça dourada, ornamentada e fechada."
+      },
+      {
+        "id": "14-ouvir-conferir-e-perguntar-que-ajuda-cabe",
+        "title": "Ouvir, conferir e perguntar que ajuda cabe",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega diz: ‘Eu tinha uma leitura pronta, mas quando me pediram para explicar uma palavra, perdi a vontade de continuar’. Você pensou que ela preferia outra pergunta, mas ainda não sabe.",
+          "Escolha uma pista e complete: ‘Ouvi você dizer… O que eu talvez tenha interpretado é… Entendi direito? Você quer que eu…? Hoje posso oferecer…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma escuta possível",
+            "paragraphs": [
+              "A taça fechada da cena clássica me lembra de não completar o relato. Ouvi que a interrupção mudou sua vontade de continuar. Não sei se a palavra foi o problema ou se foi o momento da pergunta. Entendi direito? Você quer que eu ouça o restante ou prefere pensar em como abrir espaço para perguntas? Posso ouvir um trecho agora."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-queen",
+        "imageAlt": "Rainha de Copas, baralho autoral do Luna. Uma figura de roupa azul está sentada à beira-mar e segura com as duas mãos uma taça dourada, ornamentada e fechada."
+      },
+      {
+        "id": "15-ficha-da-rainha-de-copas",
+        "title": "Ficha da Rainha de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Escutar com atenção, conferir o entendimento e oferecer apoio com limite."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Acolher sem presumir, absorver ou substituir a experiência alheia."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Taça elaborada e fechada: atenção sem acesso total. Assento junto à água: proximidade que ainda admite contorno."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que foi dito? O que acrescentei? Como posso conferir? Que ajuda foi pedida e qual consigo oferecer?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Eu sei o que você sente melhor que você” e “Cuidar é decidir pelo outro.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma pergunta bem feita deixa a outra pessoa corrigir até uma escuta carinhosa."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-escutar-nao-e-adivinhar-por-dentro",
+          "02-uma-figura-atenta-a-um-objeto",
+          "03-relato-interpretacao-ou-ajuda-proposta",
+          "04-acolher-meu-sentimento-e-escutar-o-de-outra-pessoa"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-taca-que-nao-entrega-seu-conteudo-ao-olhar",
+          "06-repetir-o-que-ouvi-nao-e-encaixar-num-rotulo",
+          "07-proximidade-nao-tira-o-limite",
+          "08-entender-antes-de-oferecer-uma-solucao"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-se-a-pessoa-corrigir-voce-o-que-muda",
+          "10-quando-a-melhor-ajuda-e-nao-tomar-a-decisao",
+          "11-cuidado-nao-exige-estar-sempre-disponivel",
+          "12-reformular-voce-absorve-o-que-todos-sentem"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-atencao-sem-abrir-a-taca",
+          "14-ouvir-conferir-e-perguntar-que-ajuda-cabe",
+          "15-ficha-da-rainha-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou conferir o que ouviu e oferecer apoio sem tomar a palavra ou a decisão da outra pessoa.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-relato-interpretacao-ou-ajuda-proposta": {
+      "items": {
+        "ela-disse-que-se-perdeu-quando-recebeu-tres-perguntas-de-uma-vez": {
+          "expectedCategoryId": "relato-da-pessoa",
+          "feedback": {
+            "relato-da-pessoa": "A frase retoma o que foi dito e mantém claro de quem é a experiência.",
+            "interpretacao-de-quem-escuta": "A frase retoma o que foi dito e mantém claro de quem é a experiência.",
+            "ajuda-proposta": "A frase retoma o que foi dito e mantém claro de quem é a experiência."
+          }
+        },
+        "talvez-ela-prefira-responder-a-uma-pergunta-por-vez": {
+          "expectedCategoryId": "interpretacao-de-quem-escuta",
+          "feedback": {
+            "relato-da-pessoa": "É uma leitura possível, mas a preferência ainda precisa ser conferida.",
+            "interpretacao-de-quem-escuta": "É uma leitura possível, mas a preferência ainda precisa ser conferida.",
+            "ajuda-proposta": "É uma leitura possível, mas a preferência ainda precisa ser conferida."
+          }
+        },
+        "posso-ajudar-a-separar-as-perguntas-se-for-util": {
+          "expectedCategoryId": "ajuda-proposta",
+          "feedback": {
+            "relato-da-pessoa": "Há uma oferta delimitada. A pessoa ainda pode dizer que não é disso que precisa.",
+            "interpretacao-de-quem-escuta": "Há uma oferta delimitada. A pessoa ainda pode dizer que não é disso que precisa.",
+            "ajuda-proposta": "Há uma oferta delimitada. A pessoa ainda pode dizer que não é disso que precisa."
+          }
+        }
+      }
+    },
+    "08-entender-antes-de-oferecer-uma-solucao": {
+      "expectedOptionId": "voce-perdeu-o-fio-quando-as-perguntas-chegaram-e-isso-quer-que-eu-so-ouca-ou-prefere-pensar-em-outro-formato",
+      "feedback": {
+        "voce-precisa-ler-por-ultimo-da-proxima-vez-vou-pedir-isso-agora": "A resposta decide a solução e age em nome da colega sem saber se ela quer mudar de ordem.",
+        "entendi-voce-nao-gosta-de-receber-comentarios": "Transforma a dificuldade com o momento da interrupção numa preferência geral que a colega não declarou.",
+        "voce-perdeu-o-fio-quando-as-perguntas-chegaram-e-isso-quer-que-eu-so-ouca-ou-prefere-pensar-em-outro-formato": "Resume o relato com espaço para correção e pergunta que tipo de apoio faria sentido."
+      }
+    }
+  }
+}

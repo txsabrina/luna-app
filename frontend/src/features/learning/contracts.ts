@@ -141,6 +141,9 @@ const cupsLessons = {
   'cups-nine': { id: 'cups-nine-naming-what-satisfied', version: 1, steps: 15 },
   'cups-ten': { id: 'cups-ten-making-room-for-different-experiences', version: 1, steps: 15 },
   'cups-page': { id: 'cups-page-experimenting-with-surprise', version: 1, steps: 15 },
+  'cups-knight': { id: 'cups-knight-making-room-for-an-answer', version: 1, steps: 15 },
+  'cups-queen': { id: 'cups-queen-checking-understanding', version: 1, steps: 15 },
+  'cups-king': { id: 'cups-king-owning-a-decision', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {
