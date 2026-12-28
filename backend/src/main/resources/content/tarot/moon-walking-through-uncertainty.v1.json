@@ -1,0 +1,495 @@
+{
+  "lesson": {
+    "id": "moon-walking-through-uncertainty",
+    "contentVersion": 1,
+    "title": "A Lua: caminhar sem transformar sombras em fatos",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir percepção relatada, reação, hipótese e conclusão sem apoio.",
+      "Usar a imaginação para formular alternativas, não para decidir fatos.",
+      "Escolher uma ação proporcional ao que já se consegue verificar.",
+      "Interpretar ambiguidade sem prever ameaças ou atribuir intenções."
+    ],
+    "steps": [
+      {
+        "id": "01-o-que-muda-quando-a-luz-e-pouca",
+        "title": "O que muda quando a luz é pouca?",
+        "type": "study",
+        "paragraphs": [
+          "A Lua pode ajudar a examinar como a percepção e a imaginação trabalham juntas. Quando não vemos bem, nossa mente completa a cena. Isso pode ser útil para levantar possibilidades. O problema começa quando deixamos de distinguir o que vimos da parte que acrescentamos.",
+          "Imagine reconhecer uma silhueta pela janela e descobrir, ao se aproximar, que era outra coisa. O que mudou: o objeto, a informação que você tinha ou a história que montou com ela?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "No escuro, um casaco na cadeira pode ganhar uma biografia inteira. A cadeira continua sem ter dado depoimento."
+        }
+      },
+      {
+        "id": "02-nitido-indistinto-ou-fora-do-quadro",
+        "title": "Nítido, indistinto ou fora do quadro?",
+        "type": "study",
+        "paragraphs": [
+          "Localize um detalhe que consegue descrever com confiança. Depois escolha outro que não consegue identificar bem. Se a arte estiver toda nítida, diga algo que fica fora do enquadramento e que você não conseguiria saber olhando a carta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘Há uma forma clara junto à água, mas não distingo o que é’ pode ser uma descrição mais precisa do que dar à forma um nome só para completar a frase."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-18-moon",
+        "imageAlt": "A Lua, baralho autoral do Luna. Uma lua com rosto ilumina duas torres, dois animais e um crustáceo junto à água."
+      },
+      {
+        "id": "03-o-que-ouvi-o-que-senti-o-que-imaginei",
+        "title": "O que ouvi, o que senti, o que imaginei",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Num ensaio fictício, uma pessoa ouve um ruído atrás da porta. Classifique o que cada frase acrescenta à situação.",
+        "items": [
+          {
+            "id": "ouvi-um-ruido-atras-da-porta",
+            "label": "Ouvi um ruído atrás da porta."
+          },
+          {
+            "id": "o-som-me-deixou-alerta",
+            "label": "O som me deixou alerta."
+          },
+          {
+            "id": "talvez-tenha-sido-uma-cadeira-se-arrastando",
+            "label": "Talvez tenha sido uma cadeira se arrastando."
+          },
+          {
+            "id": "alguem-fez-isso-de-proposito-para-me-assustar",
+            "label": "Alguém fez isso de propósito para me assustar."
+          }
+        ],
+        "categories": [
+          {
+            "id": "percepcao-relatada",
+            "label": "Percepção relatada"
+          },
+          {
+            "id": "reacao",
+            "label": "Reação"
+          },
+          {
+            "id": "hipotese",
+            "label": "Hipótese"
+          },
+          {
+            "id": "conclusao-sem-apoio",
+            "label": "Conclusão sem apoio"
+          }
+        ]
+      },
+      {
+        "id": "04-o-que-falta-ver-e-o-que-ja-comecei-a-completar",
+        "title": "O que falta ver e o que já comecei a completar?",
+        "type": "study",
+        "paragraphs": [
+          "Você recebeu uma foto mal iluminada da montagem de uma exposição. Não consegue distinguir se duas obras estão lado a lado."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Sacerdotisa",
+            "paragraphs": [
+              "Qual informação não está disponível nesta imagem? Talvez eu precise de uma foto feita de outro ponto."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta da Lua",
+            "paragraphs": [
+              "Como a iluminação e a minha expectativa já influenciaram o que achei ter reconhecido? Posso estar juntando duas sombras distintas."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pergunta reconhece o limite da informação. A outra observa o que a percepção fez dentro desse limite."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-antes-de-chamar-de-cao-ou-de-lobo",
+        "title": "Antes de chamar de cão ou de lobo",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica Waite–Smith, dois canídeos são comumente identificados como cão e lobo. Essa distinção pode ajudar a pensar no familiar e no desconhecido. Não obriga a tratar um como bom e o outro como ameaça.",
+          "Na carta do Luna, escolha duas formas que pareçam relacionadas. Se os animais não forem claros, use outros elementos. Descreva primeiro o que as aproxima ou distingue. Só depois diga se algum desses traços fez uma delas parecer mais familiar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘As duas figuras estão voltadas para o alto’ descreve uma relação. ‘A que eu não reconheço é perigosa’ converte estranheza em conclusão."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-18-moon",
+        "imageAlt": "A Lua, baralho autoral do Luna. Uma lua com rosto ilumina duas torres, dois animais e um crustáceo junto à água."
+      },
+      {
+        "id": "06-algo-emergiu-uma-ideia-ou-um-dado",
+        "title": "Algo emergiu: uma ideia ou um dado?",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica, um crustáceo emerge da água. Podemos associar essa passagem a algo que começa a ganhar forma na percepção. A imagem não confirma que uma verdade escondida foi descoberta.",
+          "Você imagina uma nova explicação para o final de um conto. Depois, encontra no texto uma frase que não tinha notado.",
+          "Qual é a diferença entre ter uma ideia e encontrar uma pista que outras pessoas também podem reler?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A explicação que surgiu é uma hipótese de leitura. A frase encontrada é um dado do conto. Mesmo que a frase favoreça a hipótese, ainda vale perguntar se também admite outra leitura."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-enxergar-um-trecho-nao-e-conhecer-o-caminho",
+        "title": "Enxergar um trecho não é conhecer o caminho",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, o caminho passa entre duas torres e segue ao fundo. Uma parte dele pode ser reconhecida antes de se conhecer o percurso todo.",
+          "Você recebe instruções para uma oficina, mas só o primeiro passo está claro. Para começar, há um rascunho que pode ser desfeito.",
+          "Diga o que já pode experimentar e o que vale deixar para depois de esclarecer a instrução."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Posso testar o primeiro passo no rascunho. Antes de cortar o material definitivo, peço um exemplo da etapa seguinte. A primeira ação não me obriga a imaginar tudo o que vem depois."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-uma-pergunta-que-verifica-sem-acusar",
+        "title": "Uma pergunta que verifica, sem acusar",
+        "paragraphs": [
+          "No grupo de uma oficina, alguém escreveu ‘Vamos mudar’. A mensagem pareceu fria a você. Você quer saber se o horário mudou ou se a pessoa se referia ao material do encontro."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta esclarece a situação sem presumir motivo?",
+        "options": [
+          {
+            "id": "entendi-que-voces-nao-querem-que-eu-participe-e-isso",
+            "label": "‘Entendi que vocês não querem que eu participe. É isso?’"
+          },
+          {
+            "id": "quando-voce-disse-que-vamos-mudar-era-o-horario-ou-o-material-o-outro-combinado-continua-igual",
+            "label": "‘Quando você disse que vamos mudar, era o horário ou o material? O outro combinado continua igual?’"
+          },
+          {
+            "id": "vou-reagir-a-mensagem-e-ver-se-alguem-faz-questao-de-me-explicar",
+            "label": "‘Vou reagir à mensagem e ver se alguém faz questão de me explicar.’"
+          }
+        ]
+      },
+      {
+        "id": "09-a-imaginacao-tem-trabalhos-diferentes",
+        "title": "A imaginação tem trabalhos diferentes",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Quando escrevo ficção",
+            "paragraphs": [
+              "Posso imaginar três motivos para uma personagem atravessar o caminho à noite. Explorar possibilidades é parte da criação."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Quando interpreto uma situação real",
+            "paragraphs": [
+              "Posso imaginar três motivos para uma mensagem breve. Nenhum vira fato só porque forma uma história convincente."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Em qual caso inventar uma possibilidade já é um resultado útil? Em qual ela ainda precisa de verificação?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A imaginação pode ampliar a leitura sem receber a responsabilidade de provar o que aconteceu."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-ajustar-a-decisao-ao-que-se-sabe",
+        "title": "Ajustar a decisão ao que se sabe",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo pensa em montar uma exposição. Ainda não sabe se terá o espaço por um dia ou por um mês.",
+          "Diga uma ação que faz sentido nas duas condições e um compromisso que vale adiar até saber a duração."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano",
+            "paragraphs": [
+              "Posso separar imagens que funcionem nos dois formatos. Antes de prometer uma programação semanal, preciso saber por quanto tempo o espaço estará disponível."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-terceira-resposta-sem-outra-certeza",
+        "title": "Uma terceira resposta, sem outra certeza",
+        "type": "study",
+        "paragraphs": [
+          "Numa prática de Tarô, alguém diz: ‘A Lua prova que há engano’. Outra pessoa responde: ‘Então posso garantir que não há nada errado’.",
+          "Formule uma terceira fala que não tenha de escolher entre acusar e garantir tranquilidade."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma fala possível",
+            "paragraphs": [
+              "‘A carta não confirma engano nem garante que tudo esteja bem. Qual parte da situação ficou ambígua? Vamos ver se podemos entender melhor essa parte.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-ha-algo-escondido-contra-voce",
+        "title": "Reformular “há algo escondido contra você”",
+        "type": "study",
+        "paragraphs": [
+          "A Lua confirma que tem alguém escondendo algo de você.",
+          "Uma pessoa recebeu duas versões da mesma orientação e não sabe qual vale para o trabalho de hoje.",
+          "Reescreva para nomear a informação que falta. Não acrescente ameaça, inimigo ou intenção."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "A Lua pode ajudar a reconhecer que as duas instruções deixam o próximo passo ambíguo. Confirme qual versão vale e peça um exemplo antes de preparar todo o trabalho."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-uma-pista-que-admite-duvida",
+        "title": "Lembre uma pista que admite dúvida",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um detalhe da cena clássica e diga se você recorda sua posição, sua forma ou apenas o nome que aprendeu."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que aparece nesta arte. Se lembrar do nome não ajudar a reconhecer a forma, volte à descrição. É válido dizer ‘parece isto, mas não consigo distinguir’ em vez de escolher pela memória."
+        ],
+        "cardId": "major-18-moon",
+        "imageAlt": "A Lua, baralho autoral do Luna. Uma lua com rosto ilumina duas torres, dois animais e um crustáceo junto à água."
+      },
+      {
+        "id": "14-duas-hipoteses-uma-pergunta-um-passo-provisorio",
+        "title": "Duas hipóteses, uma pergunta, um passo provisório",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo já estava conversando quando você chegou. Ao entrar, a conversa parou. Não sabe se estava terminando, se alguém esperava sua chegada ou se houve outra coisa.",
+          "Escolha uma pista da carta. Complete: ‘O que percebi foi… Duas explicações possíveis são… Posso perguntar… Enquanto não sei, um passo que não depende de adivinhar é…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O caminho parcialmente visível da Lua clássica me lembra que só notei a conversa parar. Talvez o assunto tivesse acabado; talvez estivessem esperando para começar. Posso perguntar: ‘Em que ponto vocês estão? Já vamos começar?’. Enquanto isso, separo o material do encontro sem tratar o silêncio como recusa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-18-moon",
+        "imageAlt": "A Lua, baralho autoral do Luna. Uma lua com rosto ilumina duas torres, dois animais e um crustáceo junto à água."
+      },
+      {
+        "id": "15-ficha-da-lua",
+        "title": "Ficha da Lua",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Examinar a percepção quando parte da situação permanece indistinta."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Usar sensibilidade e imaginação sem tomar intensidade por precisão."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Canídeos: familiar e desconhecido como contraste possível. Crustáceo emergindo: algo começa a ser percebido. Torres e caminho: distinguir o trecho visível do percurso que ainda não se conhece."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que percebi? O que completei? Que outra hipótese cabe? Qual ação é adequada enquanto não sei?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta confirma uma mentira, uma ameaça ou a intenção de alguém."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma hipótese pode ficar na mesa sem ocupar a cadeira de um fato."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-que-muda-quando-a-luz-e-pouca",
+          "02-nitido-indistinto-ou-fora-do-quadro",
+          "03-o-que-ouvi-o-que-senti-o-que-imaginei",
+          "04-o-que-falta-ver-e-o-que-ja-comecei-a-completar"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-antes-de-chamar-de-cao-ou-de-lobo",
+          "06-algo-emergiu-uma-ideia-ou-um-dado",
+          "07-enxergar-um-trecho-nao-e-conhecer-o-caminho",
+          "08-uma-pergunta-que-verifica-sem-acusar"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-imaginacao-tem-trabalhos-diferentes",
+          "10-ajustar-a-decisao-ao-que-se-sabe",
+          "11-uma-terceira-resposta-sem-outra-certeza",
+          "12-reformular-ha-algo-escondido-contra-voce"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-uma-pista-que-admite-duvida",
+          "14-duas-hipoteses-uma-pergunta-um-passo-provisorio",
+          "15-ficha-da-lua"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou avançar com a informação que tinha, sem declarar visível o caminho inteiro.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-o-que-ouvi-o-que-senti-o-que-imaginei": {
+      "items": {
+        "ouvi-um-ruido-atras-da-porta": {
+          "expectedCategoryId": "percepcao-relatada",
+          "feedback": {
+            "percepcao-relatada": "A frase relata o som e de onde ele parece ter vindo. Não identifica quem o produziu.",
+            "reacao": "A frase relata o som e de onde ele parece ter vindo. Não identifica quem o produziu.",
+            "hipotese": "A frase relata o som e de onde ele parece ter vindo. Não identifica quem o produziu.",
+            "conclusao-sem-apoio": "A frase relata o som e de onde ele parece ter vindo. Não identifica quem o produziu."
+          }
+        },
+        "o-som-me-deixou-alerta": {
+          "expectedCategoryId": "reacao",
+          "feedback": {
+            "percepcao-relatada": "A frase informa como a pessoa reagiu, não o que estava do outro lado da porta.",
+            "reacao": "A frase informa como a pessoa reagiu, não o que estava do outro lado da porta.",
+            "hipotese": "A frase informa como a pessoa reagiu, não o que estava do outro lado da porta.",
+            "conclusao-sem-apoio": "A frase informa como a pessoa reagiu, não o que estava do outro lado da porta."
+          }
+        },
+        "talvez-tenha-sido-uma-cadeira-se-arrastando": {
+          "expectedCategoryId": "hipotese",
+          "feedback": {
+            "percepcao-relatada": "É uma explicação possível, apresentada como algo que ainda pode ser verificado.",
+            "reacao": "É uma explicação possível, apresentada como algo que ainda pode ser verificado.",
+            "hipotese": "É uma explicação possível, apresentada como algo que ainda pode ser verificado.",
+            "conclusao-sem-apoio": "É uma explicação possível, apresentada como algo que ainda pode ser verificado."
+          }
+        },
+        "alguem-fez-isso-de-proposito-para-me-assustar": {
+          "expectedCategoryId": "conclusao-sem-apoio",
+          "feedback": {
+            "percepcao-relatada": "A frase toma como certas tanto a origem do som quanto a intenção de alguém. O que foi ouvido não estabelece nenhuma das duas.",
+            "reacao": "A frase toma como certas tanto a origem do som quanto a intenção de alguém. O que foi ouvido não estabelece nenhuma das duas.",
+            "hipotese": "A frase toma como certas tanto a origem do som quanto a intenção de alguém. O que foi ouvido não estabelece nenhuma das duas.",
+            "conclusao-sem-apoio": "A frase toma como certas tanto a origem do som quanto a intenção de alguém. O que foi ouvido não estabelece nenhuma das duas."
+          }
+        }
+      }
+    },
+    "08-uma-pergunta-que-verifica-sem-acusar": {
+      "expectedOptionId": "quando-voce-disse-que-vamos-mudar-era-o-horario-ou-o-material-o-outro-combinado-continua-igual",
+      "feedback": {
+        "entendi-que-voces-nao-querem-que-eu-participe-e-isso": "A pergunta já atribui à mensagem uma intenção que ela não expressa. Horário e material continuam sem resposta.",
+        "quando-voce-disse-que-vamos-mudar-era-o-horario-ou-o-material-o-outro-combinado-continua-igual": "A pergunta identifica a ambiguidade concreta e permite esclarecer o que permanece sem interpretar o tom como fato.",
+        "vou-reagir-a-mensagem-e-ver-se-alguem-faz-questao-de-me-explicar": "Isso deixa a dúvida à espera de um sinal indireto. Perguntar pelo combinado obtém informação mais útil."
+      }
+    }
+  }
+}

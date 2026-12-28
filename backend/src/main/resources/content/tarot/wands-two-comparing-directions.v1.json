@@ -1,0 +1,484 @@
+{
+  "lesson": {
+    "id": "wands-two-comparing-directions",
+    "contentVersion": 1,
+    "title": "Dois de Paus — Escolher um horizonte antes de assumir o caminho",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Comparar dois rumos por seus objetivos, exigências e custos.",
+      "Distinguir o que se imagina sobre uma opção do que já se sabe.",
+      "Encontrar uma informação que possa fazer diferença na escolha.",
+      "Formular um passo antes do compromisso, sem exigir certeza completa."
+    ],
+    "steps": [
+      {
+        "id": "01-ter-opcoes-nao-e-ter-escolhido",
+        "title": "Ter opções não é ter escolhido",
+        "type": "study",
+        "paragraphs": [
+          "O Dois de Paus pode falar da posição de quem olha além do ponto em que está e considera mais de um rumo. Não é preciso prever qual dará certo. É possível comparar o que cada caminho oferece e o que teria de ser assumido para escolhê-lo.",
+          "Imagine fazer um projeto sozinha ou em dupla. Que diferença importaria além de qual opção soa mais atraente?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma ideia pode ir longe na sua cabeça sem ainda ter reservado espaço no calendário."
+        }
+      },
+      {
+        "id": "02-perto-da-mao-longe-do-olhar",
+        "title": "Perto da mão, longe do olhar",
+        "type": "study",
+        "paragraphs": [
+          "Escolha algo próximo da figura e algo no fundo. Se não distinguir a direção do olhar, descreva apenas a relação entre primeiro plano e horizonte."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura segura um objeto e está voltada para a paisagem’ pode descrever a prancha clássica. ‘Ela já decidiu partir’ exige saber o que a posição não informa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-two",
+        "imageAlt": "Dois de Paus, baralho autoral do Luna. Uma figura de capa vermelha segura um globo e um bastão no alto de uma construção; o segundo bastão está preso ao muro, com o mar ao fundo."
+      },
+      {
+        "id": "03-possibilidade-condicao-ou-compromisso",
+        "title": "Possibilidade, condição ou compromisso?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa considera dois formatos para uma leitura pública.",
+        "items": [
+          {
+            "id": "posso-preparar-a-leitura-sozinha-ou-convidar-alguem-para-dividir-o-texto",
+            "label": "Posso preparar a leitura sozinha ou convidar alguém para dividir o texto."
+          },
+          {
+            "id": "se-for-em-dupla-precisamos-de-um-horario-em-comum-para-ensaiar",
+            "label": "Se for em dupla, precisamos de um horário em comum para ensaiar."
+          },
+          {
+            "id": "reservamos-a-quinta-e-dividimos-os-trechos-que-cada-uma-vai-preparar",
+            "label": "Reservamos a quinta e dividimos os trechos que cada uma vai preparar."
+          }
+        ],
+        "categories": [
+          {
+            "id": "possibilidade",
+            "label": "Possibilidade"
+          },
+          {
+            "id": "condicao",
+            "label": "Condição"
+          },
+          {
+            "id": "compromisso",
+            "label": "Compromisso"
+          }
+        ]
+      },
+      {
+        "id": "04-experimentar-uma-ideia-e-comparar-dois-rumos",
+        "title": "Experimentar uma ideia e comparar dois rumos",
+        "type": "study",
+        "paragraphs": [
+          "Você gostou de contar uma história com imagens. Agora considera fazer uma tira curta ou um livreto."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Paus",
+            "paragraphs": [
+              "O que ainda quero experimentar na ideia?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dois de Paus",
+            "paragraphs": [
+              "Qual formato permite fazer o que quero, e o que cada um exige antes de eu reservar tempo para ele?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O Ás pode ajudar a escolher o que testar. O Dois põe dois rumos lado a lado antes de assumir um."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-mundo-na-mao-nao-e-uma-viagem-feita",
+        "title": "Um mundo na mão não é uma viagem feita",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica, a figura segura um pequeno globo e olha a paisagem a partir de uma construção. Podemos ler o contraste como a diferença entre imaginar um alcance e percorrer uma distância.",
+          "Encontre na arte do Luna uma relação entre próximo e distante. Em seguida, dê um exemplo de algo que pode ser imaginado sobre um projeto e de algo que só poderia ser confirmado ao prepará-lo."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-two",
+        "imageAlt": "Dois de Paus, baralho autoral do Luna. Uma figura de capa vermelha segura um globo e um bastão no alto de uma construção; o segundo bastão está preso ao muro, com o mar ao fundo."
+      },
+      {
+        "id": "06-de-onde-parto-pode-mudar-a-escolha",
+        "title": "De onde parto pode mudar a escolha",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, um dos bastões está fixado à estrutura. A imagem pode ajudar a lembrar que comparar rumos não exige desconsiderar o ponto de partida.",
+          "Você quer compartilhar desenhos. Já tem três prontos e uma tarde livre; ainda não tem material para imprimir.",
+          "Que vantagem ou limite da situação atual importa ao comparar uma apresentação em tela e uma pequena mostra impressa?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Mostrar em tela aproveita os arquivos atuais. A mostra impressa pode ser desejável, mas exige conferir se impressão e montagem cabem na tarde disponível."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-mesmo-criterio-para-os-dois-lados",
+        "title": "O mesmo critério para os dois lados",
+        "type": "study",
+        "paragraphs": [
+          "Você precisa escolher um formato para receber comentários sobre três ilustrações antes do fim da semana."
+        ],
+        "blocks": [
+          {
+            "label": "Encontro curto",
+            "paragraphs": [
+              "Permite fazer perguntas na hora, mas depende de achar um horário comum."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Envio com duas perguntas",
+            "paragraphs": [
+              "Cada pessoa responde no próprio horário, mas talvez você não consiga esclarecer uma resposta a tempo."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Avalie os dois formatos pelo mesmo critério: receber comentários específicos dentro do prazo. Qual dado ainda falta?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Comparar não é listar qualidades em um lado e dificuldades no outro. É perguntar como cada opção responde ao mesmo objetivo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-que-informacao-mudaria-a-escolha",
+        "title": "Que informação mudaria a escolha?",
+        "paragraphs": [
+          "Você quer receber comentários até sexta. O encontro só é útil se duas pessoas-chave puderem participar; o envio escrito já cabe no prazo."
+        ],
+        "type": "single-choice",
+        "question": "O que vale verificar antes de assumir o encontro?",
+        "options": [
+          {
+            "id": "se-as-duas-pessoas-conseguem-participar-antes-de-sexta",
+            "label": "Se as duas pessoas conseguem participar antes de sexta."
+          },
+          {
+            "id": "qual-formato-foi-mais-elogiado-no-ultimo-projeto",
+            "label": "Qual formato foi mais elogiado no último projeto."
+          },
+          {
+            "id": "qual-modelo-de-convite-fica-mais-bonito",
+            "label": "Qual modelo de convite fica mais bonito."
+          }
+        ]
+      },
+      {
+        "id": "09-dois-caminhos-nao-precisam-custar-o-mesmo",
+        "title": "Dois caminhos não precisam custar o mesmo",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina em dupla oferece troca de ideias, mas exige ensaios em comum. Prepará-la sozinha dá flexibilidade, mas não oferece essa troca durante o preparo.",
+          "Nomeie um ganho e um custo de cada opção. Qual custo você aceita neste cenário e qual precisaria negociar?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação",
+            "paragraphs": [
+              "Posso escolher a dupla se houver um ensaio possível. Prefiro trabalhar sozinha se o horário fixo tirar todo o tempo de prática. Nenhuma opção fica melhor em tudo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-uma-pergunta-antes-de-um-compromisso",
+        "title": "Uma pergunta antes de um compromisso",
+        "type": "study",
+        "paragraphs": [
+          "Complete: ‘Se eu descobrir…, isso pode mudar minha escolha porque…’. Escolha uma informação que faça diferença, não só algo interessante de saber."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Posso mostrar os desenhos em tela ou a mostra exige impressões?’ Se a impressão for obrigatória e não couber no tempo, preciso considerar outro formato."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-decidir-sem-esperar-um-mapa-total",
+        "title": "Decidir sem esperar um mapa total",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Esperar uma certeza impossível",
+            "paragraphs": [
+              "Só escolho a leitura em dupla quando souber que o público vai gostar."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Conferir uma condição relevante",
+            "paragraphs": [
+              "Confirmo se conseguimos ensaiar e se a leitura cabe no tempo."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que a segunda atitude esclarece sem prometer o resultado?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma escolha pode ser bem sustentada sem controlar a recepção. Vale distinguir o dado que ainda falta do resultado que ninguém consegue garantir antes."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-o-caminho-certo-vai-aparecer",
+        "title": "Reformular “o caminho certo vai aparecer”",
+        "type": "study",
+        "paragraphs": [
+          "O Dois de Paus revela qual opção é seu destino.",
+          "Reescreva para alguém que considera duas propostas criativas. Inclua um critério comum e uma condição que possa confirmar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘As duas opções merecem ser comparadas pelo tempo que deixam para criar. Antes de escolher o projeto em dupla, confirme quantos encontros ele exige.’ Isso ajuda a decidir, mas não anuncia um destino."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-ponto-de-observacao",
+        "title": "Lembre o ponto de observação",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre uma pista clássica do que a figura tem por perto e outra do que está distante."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que aparece nesta arte. Perto e longe podem ajudar a separar condições conhecidas de possibilidades imaginadas. Nenhum dos dois planos da imagem informa por si só qual rumo foi escolhido."
+        ],
+        "cardId": "wands-two",
+        "imageAlt": "Dois de Paus, baralho autoral do Luna. Uma figura de capa vermelha segura um globo e um bastão no alto de uma construção; o segundo bastão está preso ao muro, com o mar ao fundo."
+      },
+      {
+        "id": "14-dois-rumos-sob-o-mesmo-criterio",
+        "title": "Dois rumos sob o mesmo critério",
+        "type": "study",
+        "paragraphs": [
+          "Você quer montar uma leitura de histórias e preservar tempo para revisar o texto. Pode organizar uma roda presencial ou preparar uma gravação curta. Ainda não sabe se alguém pode dividir com você a organização da roda.",
+          "Escolha uma pista visual. Complete: ‘Meu critério é… O primeiro rumo oferece… e exige… O segundo oferece… e exige… Antes de me comprometer, vou descobrir…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O globo clássico me lembra que consigo imaginar os dois formatos. Uso o tempo de revisão como critério. A roda oferece troca imediata, mas exige organizar espaço e participantes. A gravação exige edição, mas posso fazê-la no meu horário. Antes de escolher a roda, confirmo se alguém pode cuidar da organização enquanto reviso o texto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-two",
+        "imageAlt": "Dois de Paus, baralho autoral do Luna. Uma figura de capa vermelha segura um globo e um bastão no alto de uma construção; o segundo bastão está preso ao muro, com o mar ao fundo."
+      },
+      {
+        "id": "15-ficha-do-dois-de-paus",
+        "title": "Ficha do Dois de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Comparar possibilidades antes de assumir um rumo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Imaginar sem tratar possibilidade como plano confirmado; conferir o necessário sem exigir certeza total."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Globo: alcance imaginado. Paisagem vista da construção: horizonte a partir de um ponto de partida. Bastão fixado: uma relação possível com condições já existentes."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Que rumos tenho? Que critério vale para ambos? O que cada um exige? Que dado poderia mudar minha escolha?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta escolhe a opção por mim."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Olhar mais longe ajuda quando você também confere de onde está saindo."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-ter-opcoes-nao-e-ter-escolhido",
+          "02-perto-da-mao-longe-do-olhar",
+          "03-possibilidade-condicao-ou-compromisso",
+          "04-experimentar-uma-ideia-e-comparar-dois-rumos"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-mundo-na-mao-nao-e-uma-viagem-feita",
+          "06-de-onde-parto-pode-mudar-a-escolha",
+          "07-o-mesmo-criterio-para-os-dois-lados",
+          "08-que-informacao-mudaria-a-escolha"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-dois-caminhos-nao-precisam-custar-o-mesmo",
+          "10-uma-pergunta-antes-de-um-compromisso",
+          "11-decidir-sem-esperar-um-mapa-total",
+          "12-reformular-o-caminho-certo-vai-aparecer"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-ponto-de-observacao",
+          "14-dois-rumos-sob-o-mesmo-criterio",
+          "15-ficha-do-dois-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou comparar dois caminhos pelo mesmo critério e encontrar a informação que vale buscar antes do compromisso.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-possibilidade-condicao-ou-compromisso": {
+      "items": {
+        "posso-preparar-a-leitura-sozinha-ou-convidar-alguem-para-dividir-o-texto": {
+          "expectedCategoryId": "possibilidade",
+          "feedback": {
+            "possibilidade": "São rumos em consideração. Nenhum deles foi assumido.",
+            "condicao": "São rumos em consideração. Nenhum deles foi assumido.",
+            "compromisso": "São rumos em consideração. Nenhum deles foi assumido."
+          }
+        },
+        "se-for-em-dupla-precisamos-de-um-horario-em-comum-para-ensaiar": {
+          "expectedCategoryId": "condicao",
+          "feedback": {
+            "possibilidade": "A frase identifica algo necessário para um dos caminhos funcionar.",
+            "condicao": "A frase identifica algo necessário para um dos caminhos funcionar.",
+            "compromisso": "A frase identifica algo necessário para um dos caminhos funcionar."
+          }
+        },
+        "reservamos-a-quinta-e-dividimos-os-trechos-que-cada-uma-vai-preparar": {
+          "expectedCategoryId": "compromisso",
+          "feedback": {
+            "possibilidade": "As duas pessoas já tomaram uma decisão e organizaram suas ações em torno dela.",
+            "condicao": "As duas pessoas já tomaram uma decisão e organizaram suas ações em torno dela.",
+            "compromisso": "As duas pessoas já tomaram uma decisão e organizaram suas ações em torno dela."
+          }
+        }
+      }
+    },
+    "08-que-informacao-mudaria-a-escolha": {
+      "expectedOptionId": "se-as-duas-pessoas-conseguem-participar-antes-de-sexta",
+      "feedback": {
+        "se-as-duas-pessoas-conseguem-participar-antes-de-sexta": "A resposta pode tornar o encontro viável ou favorecer o envio. Ela muda a escolha pelo critério que você definiu.",
+        "qual-formato-foi-mais-elogiado-no-ultimo-projeto": "O elogio anterior não resolve a disponibilidade das pessoas de quem você precisa agora.",
+        "qual-modelo-de-convite-fica-mais-bonito": "O convite pode ser ajustado depois. Ele não resolve a condição que distingue os dois rumos."
+      }
+    }
+  }
+}

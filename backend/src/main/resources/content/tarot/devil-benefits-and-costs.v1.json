@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "devil-benefits-and-costs",
+    "contentVersion": 1,
+    "title": "O Diabo: uma ligação pode oferecer algo e cobrar algo",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Reconhecer benefício, custo e barreira sem rotular a pessoa.",
+      "Distinguir uma alternativa imaginável de uma alternativa viável.",
+      "Usar a imagem para perguntar sobre as condições de uma ligação.",
+      "Formular uma mudança limitada que preserve uma função útil, se possível."
+    ],
+    "steps": [
+      {
+        "id": "01-nomeie-a-troca-nao-a-pessoa",
+        "title": "Nomeie a troca, não a pessoa",
+        "type": "study",
+        "paragraphs": [
+          "O Diabo pode ajudar a examinar uma ligação que oferece algo e cobra algo. Buscar referências pode dar ideias e consumir o tempo de desenhar. Usar uma ferramenta antiga pode dar acesso ao acervo e dificultar organizar arquivos novos. Para entender por que uma ligação permanece, vale olhar para o ganho e para o custo.",
+          "Imagine uma ferramenta de que um grupo reclama, mas continua usando. Que razões diferentes poderiam sustentar essa escolha?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Antes de dizer ‘é só parar’, eu quero saber o que a pessoa perderia se parasse."
+        }
+      },
+      {
+        "id": "02-o-que-mostra-que-ha-uma-ligacao",
+        "title": "O que mostra que há uma ligação?",
+        "type": "study",
+        "paragraphs": [
+          "Procure um elemento que conecte partes da cena. Se não vir uma ligação física, observe o que reúne as figuras ou para onde suas posições levam o olhar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma corrente liga uma figura ao pedestal’ localiza uma ligação na cena clássica. ‘A figura pode sair sem custo’ exigiria saber mais do que o desenho mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-15-devil",
+        "imageAlt": "O Diabo, baralho autoral do Luna. Figura alada com chifres e uma tocha, acima de duas pessoas junto a um pedestal com correntes."
+      },
+      {
+        "id": "03-beneficio-custo-ou-barreira",
+        "title": "Benefício, custo ou barreira?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo guarda seu acervo numa ferramenta antiga. Classifique o papel de cada frase na situação.",
+        "items": [
+          {
+            "id": "todo-mundo-ja-sabe-onde-encontrar-as-versoes-antigas",
+            "label": "Todo mundo já sabe onde encontrar as versões antigas."
+          },
+          {
+            "id": "organizar-um-projeto-novo-ali-exige-corrigir-nomes-de-arquivos-repetidamente",
+            "label": "Organizar um projeto novo ali exige corrigir nomes de arquivos repetidamente."
+          },
+          {
+            "id": "a-alternativa-nao-consegue-importar-as-anotacoes-necessarias-para-o-proximo-trabalho",
+            "label": "A alternativa não consegue importar as anotações necessárias para o próximo trabalho."
+          }
+        ],
+        "categories": [
+          {
+            "id": "beneficio",
+            "label": "Benefício"
+          },
+          {
+            "id": "custo",
+            "label": "Custo"
+          },
+          {
+            "id": "barreira-a-mudanca",
+            "label": "Barreira à mudança"
+          }
+        ]
+      },
+      {
+        "id": "04-escolher-e-poder-escolher",
+        "title": "Escolher e poder escolher",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa gosta de colaborar num projeto, mas a divisão das tarefas não pode ser negociada sem ela perder o acesso ao acervo de que também precisa para outros trabalhos."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta dos Enamorados",
+            "paragraphs": [
+              "O que ela deseja assumir e em que condições daria seu acordo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta do Diabo",
+            "paragraphs": [
+              "O que limita a negociação? Qual seria o custo real de recusar uma tarefa ou de procurar outro arranjo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Gostar da colaboração não apaga a restrição, e notar a restrição não permite decidir o que a pessoa deveria sentir."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-corrente-nao-conta-toda-a-historia",
+        "title": "A corrente não conta toda a história",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, correntes ligam duas figuras a um pedestal. A ligação é visível; suas condições não são. A imagem não informa quanto custaria se afastar, se há alternativas ou o que cada figura deseja.",
+          "Na carta do Luna, descreva uma pista de ligação ou proximidade. Depois formule uma pergunta sobre liberdade de escolha que você não conseguiria responder olhando apenas a imagem."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-15-devil",
+        "imageAlt": "O Diabo, baralho autoral do Luna. Figura alada com chifres e uma tocha, acima de duas pessoas junto a um pedestal com correntes."
+      },
+      {
+        "id": "06-o-que-ocupa-o-centro",
+        "title": "O que ocupa o centro?",
+        "type": "study",
+        "paragraphs": [
+          "A figura central da cena clássica é maior e aparece acima das outras. Essa diferença de escala pode sugerir uma dinâmica que ocupa muito espaço na experiência. Não diagnostica ninguém.",
+          "Que diferença há entre dizer ‘Esta condição toma quase todo o meu tempo de trabalho’ e ‘Eu não tenho força de vontade’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase aponta uma relação que pode ser investigada. A segunda transforma uma dificuldade em rótulo e ainda deixa sem resposta a pergunta sobre o que mantém a situação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-prazer-nao-e-o-problema-por-definicao",
+        "title": "O prazer não é o problema por definição",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas gostam de reunir imagens. Uma faz isso como passatempo; a outra quer desenhar, mas a seleção ocupa todo o tempo que reservou para o desenho.",
+          "Diga por que a mesma atividade pode cumprir funções diferentes. Que pergunta ajuda a descobrir isso sem julgar o prazer?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Esse tempo está servindo ao que você queria fazer hoje?’ Para a primeira pessoa, reunir imagens pode ser a atividade desejada. Para a segunda, vale examinar quando a busca começou a substituir a prática."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-preserve-o-que-funciona-teste-o-que-custa",
+        "title": "Preserve o que funciona, teste o que custa",
+        "paragraphs": [
+          "Antes de desenhar, você busca referências. As três primeiras já dão ideias, mas procurar muitas outras ocupa toda a sessão."
+        ],
+        "type": "single-choice",
+        "question": "Qual tentativa reduz o custo sem perder a função da busca?",
+        "options": [
+          {
+            "id": "escolher-tres-referencias-e-iniciar-um-esboco-so-voltar-a-busca-se-surgir-uma-duvida-visual-concreta",
+            "label": "Escolher três referências e iniciar um esboço; só voltar à busca se surgir uma dúvida visual concreta."
+          },
+          {
+            "id": "excluir-todas-as-referencias-para-nao-correr-o-risco-de-passar-a-sessao-procurando",
+            "label": "Excluir todas as referências para não correr o risco de passar a sessão procurando."
+          },
+          {
+            "id": "criar-mais-categorias-para-organizar-as-imagens-antes-de-desenhar",
+            "label": "Criar mais categorias para organizar as imagens antes de desenhar."
+          }
+        ]
+      },
+      {
+        "id": "09-a-alternativa-tem-preco",
+        "title": "A alternativa tem preço?",
+        "type": "study",
+        "paragraphs": [
+          "Uma equipe quer trocar de ferramenta. Os arquivos podem ser levados para outra, mas ninguém confirmou se as anotações vão junto. Uma entrega próxima ainda depende delas.",
+          "Separe a preferência, a barreira e o que pode ser conferido antes de decidir. Não trate ficar ou sair como prova de coragem."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "Preferir outra ferramenta é uma escolha de trabalho. Preservar as anotações é uma condição. Posso testar a transferência com uma cópia pequena. Se as anotações se perderem, trocar durante esta entrega ainda tem um custo que precisamos considerar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-aceitar-nao-explica-todas-as-condicoes",
+        "title": "Aceitar não explica todas as condições",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Aceitou porque queria participar",
+            "paragraphs": [
+              "A personagem conhece a tarefa, pode recusar sem perder o acesso ao grupo e decidiu colaborar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Aceitou para não perder o acesso",
+            "paragraphs": [
+              "A personagem quer continuar no grupo e ouviu que seria excluída se não assumisse uma tarefa extra."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O comportamento visível é o mesmo. Que diferença as condições fazem para entender a escolha?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A leitura pode perguntar o que era possível recusar. A carta não prova que houve pressão numa situação em que isso não foi informado."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-encontre-uma-alternativa-que-alguem-possa-usar",
+        "title": "Encontre uma alternativa que alguém possa usar",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa usa uma ferramenta que gostaria de trocar. A alternativa indicada pelo grupo só está disponível num horário em que ela não pode participar.",
+          "Diga por que a alternativa existe no papel, mas não resolve a situação. Que condição teria de mudar para valer como opção?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Mostrar a ferramenta não resolve a falta de horário. Um acesso assíncrono ou outra forma de aprender a usá-la pode tornar o teste viável. Enquanto isso não estiver disponível, a barreira continua real."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-sem-demonizar",
+        "title": "Reformular sem demonizar",
+        "type": "study",
+        "paragraphs": [
+          "A carta confirmou que essa pessoa é tóxica.",
+          "Num projeto fictício, só quem aceita uma tarefa extra recebe acesso aos arquivos de que precisa para questionar a divisão.",
+          "Reescreva falando da condição descrita, não do caráter de quem a criou. Formule uma pergunta que ajude a examinar o acordo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "O acesso aos arquivos depende de aceitar outra tarefa. Isso pode dificultar discordar da divisão. O que acontece se alguém pedir acesso sem assumir trabalho extra?"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-ligacao-nao-invente-o-motivo",
+        "title": "Lembre a ligação, não invente o motivo",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de ligação. Complete: ‘O desenho mostra… Ele não permite saber…’."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua descrição ou escolha outra pista desta arte. Mostrar uma ligação não é explicar por que ela se mantém. Para essa segunda pergunta, procure função, custo e condições reais de escolha."
+        ],
+        "cardId": "major-15-devil",
+        "imageAlt": "O Diabo, baralho autoral do Luna. Figura alada com chifres e uma tocha, acima de duas pessoas junto a um pedestal com correntes."
+      },
+      {
+        "id": "14-o-que-mantem-o-que-custa-o-que-e-possivel",
+        "title": "O que mantém, o que custa, o que é possível?",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo guarda tudo num canal de mensagens porque encontrá-lo é fácil. O material novo se perde entre conversas. Na ferramenta alternativa, nem todas as pessoas conseguem acessar os arquivos.",
+          "Use uma pista da carta. Complete: ‘A ligação se mantém porque… Ela custa… A alternativa ainda depende de… O que posso testar sem perder o que funciona é…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "As correntes clássicas me lembram de olhar para o que sustenta a ligação. O canal reúne as pessoas e é fácil de abrir, mas dificulta achar versões novas. Migrar tudo só vale se o acesso for confirmado. Por enquanto, podemos testar um índice fixado no canal e observar se as pessoas encontram o próximo arquivo sem pedir o link de novo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-15-devil",
+        "imageAlt": "O Diabo, baralho autoral do Luna. Figura alada com chifres e uma tocha, acima de duas pessoas junto a um pedestal com correntes."
+      },
+      {
+        "id": "15-ficha-do-diabo",
+        "title": "Ficha do Diabo",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Examinar os benefícios, custos e condições de escolha que mantêm uma ligação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Um ganho real pode coexistir com uma restrição real."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Correntes e pedestal: ligação visível, condições não explicadas. Figura dominante: algo que concentra espaço e atenção."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que ganho? O que custa? O que torna a mudança viável? O que ainda preciso descobrir?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“É só querer sair”, diagnósticos e vereditos sobre pessoas."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Entender o que mantém uma ligação ajuda mais do que culpar quem ainda depende dela."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-nomeie-a-troca-nao-a-pessoa",
+          "02-o-que-mostra-que-ha-uma-ligacao",
+          "03-beneficio-custo-ou-barreira",
+          "04-escolher-e-poder-escolher"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-corrente-nao-conta-toda-a-historia",
+          "06-o-que-ocupa-o-centro",
+          "07-o-prazer-nao-e-o-problema-por-definicao",
+          "08-preserve-o-que-funciona-teste-o-que-custa"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-alternativa-tem-preco",
+          "10-aceitar-nao-explica-todas-as-condicoes",
+          "11-encontre-uma-alternativa-que-alguem-possa-usar",
+          "12-reformular-sem-demonizar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-ligacao-nao-invente-o-motivo",
+          "14-o-que-mantem-o-que-custa-o-que-e-possivel",
+          "15-ficha-do-diabo"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou examinar uma ligação, reconhecer o que a mantém e propor uma alternativa sem reduzir a dificuldade a culpa pessoal.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-beneficio-custo-ou-barreira": {
+      "items": {
+        "todo-mundo-ja-sabe-onde-encontrar-as-versoes-antigas": {
+          "expectedCategoryId": "beneficio",
+          "feedback": {
+            "beneficio": "A ferramenta presta um serviço real: facilita consultar o que já foi feito.",
+            "custo": "A ferramenta presta um serviço real: facilita consultar o que já foi feito.",
+            "barreira-a-mudanca": "A ferramenta presta um serviço real: facilita consultar o que já foi feito."
+          }
+        },
+        "organizar-um-projeto-novo-ali-exige-corrigir-nomes-de-arquivos-repetidamente": {
+          "expectedCategoryId": "custo",
+          "feedback": {
+            "beneficio": "É um esforço que o grupo paga para continuar naquele formato.",
+            "custo": "É um esforço que o grupo paga para continuar naquele formato.",
+            "barreira-a-mudanca": "É um esforço que o grupo paga para continuar naquele formato."
+          }
+        },
+        "a-alternativa-nao-consegue-importar-as-anotacoes-necessarias-para-o-proximo-trabalho": {
+          "expectedCategoryId": "barreira-a-mudanca",
+          "feedback": {
+            "beneficio": "Não basta preferir a alternativa. Há uma condição prática que dificulta usá-la.",
+            "custo": "Não basta preferir a alternativa. Há uma condição prática que dificulta usá-la.",
+            "barreira-a-mudanca": "Não basta preferir a alternativa. Há uma condição prática que dificulta usá-la."
+          }
+        }
+      }
+    },
+    "08-preserve-o-que-funciona-teste-o-que-custa": {
+      "expectedOptionId": "escolher-tres-referencias-e-iniciar-um-esboco-so-voltar-a-busca-se-surgir-uma-duvida-visual-concreta",
+      "feedback": {
+        "escolher-tres-referencias-e-iniciar-um-esboco-so-voltar-a-busca-se-surgir-uma-duvida-visual-concreta": "A busca continua ajudando, mas deixa de ser condição para começar cada parte do trabalho.",
+        "excluir-todas-as-referencias-para-nao-correr-o-risco-de-passar-a-sessao-procurando": "Remove o custo da busca, mas também a ajuda que as primeiras imagens ofereciam. Há um ajuste menor a testar.",
+        "criar-mais-categorias-para-organizar-as-imagens-antes-de-desenhar": "A organização pode facilitar consultas futuras. Ainda não protege o tempo desta sessão para fazer o esboço."
+      }
+    }
+  }
+}

@@ -1,6 +1,15 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 import { LearningPage } from './features/learning/LearningPage';
+import { FoolReview } from './features/learning/FoolReview';
+import { firstStepsModulePath, foolLessonPath, foolReviewPath, isFirstStepsLesson, isStudyLessonPath, minorArcanaLessonGroup } from './features/learning/contracts';
+import { getCardGroup, groupHref } from './features/preview/cardSelectors';
+import type { Lesson } from './features/learning/contracts';
+import { PreviewPage, type PreviewPath } from './features/preview/PreviewPage';
+
+import { ContentShell } from './components/ContentShell/ContentShell';
+import { remotePreview } from './features/preview/data';
+import './features/learning/study.css';
 
 type Status = 'PLANNED' | 'IN_PROGRESS' | 'AVAILABLE';
 
@@ -52,7 +61,17 @@ export default function App() {
   const [attempt, setAttempt] = useState(0);
   const [quiet, setQuiet] = useState(false);
   const [portraitAvailable, setPortraitAvailable] = useState(true);
-  const path = window.location.pathname.replace(/\/$/, '') || '/';
+  const [path, setPath] = useState(() => window.location.pathname.replace(/\/$/, '') || '/');
+  const [reviewLesson, setReviewLesson] = useState<Lesson>();
+  useEffect(() => {
+    function updatePath() {
+      const current = window.location.pathname.replace(/\/$/, '') || '/';
+      if (current !== foolReviewPath) setReviewLesson(undefined);
+      setPath(current);
+    }
+    window.addEventListener('popstate', updatePath);
+    return () => window.removeEventListener('popstate', updatePath);
+  }, []);
   const showCatalog = path === '/';
 
   useEffect(() => {
@@ -95,6 +114,52 @@ export default function App() {
     void load();
     return () => controller.abort();
   }, [attempt, showCatalog]);
+
+  if (path === '/preview' || path === '/preview/trilhas' ||
+      path === '/preview/taro' || path === '/preview/taro/cartas-e-fundamentos' ||
+      path.startsWith('/preview/taro/cartas-e-fundamentos/modulos/') || path.startsWith('/preview/taro/cartas/')) {
+    return <PreviewPage path={path as PreviewPath} />;
+  }
+
+  if (path === foolReviewPath || isStudyLessonPath(path)) {
+    const reviewing = path === foolReviewPath;
+    const lessonPath = reviewing ? foolLessonPath : path;
+    function openReview(lesson: Lesson) {
+      window.history.pushState(null, '', foolReviewPath);
+      setReviewLesson(lesson);
+      setPath(foolReviewPath);
+    }
+    // Keep the player mounted for browser Back from the in-session review.
+    const lessonId = lessonPath.slice('/lessons/'.length);
+    const groupId = minorArcanaLessonGroup(lessonId);
+    const group = groupId && getCardGroup(groupId);
+    const moduleLink = isFirstStepsLesson(lessonId) ? { href: firstStepsModulePath, label: 'Primeiros passos' }
+      : groupId && group ? { href: groupHref(groupId), label: group.name } : undefined;
+    return <ContentShell study review={reviewing} moduleLink={moduleLink}><div className={quiet ? 'quiet' : ''}>
+      {(!reviewing || reviewLesson) && <div hidden={reviewing}>
+        <LearningPage key={lessonPath} path={lessonPath} onReview={lessonPath === foolLessonPath ? openReview : undefined} />
+        <details className="study-preferences"><summary>Preferências da aula</summary>
+          <label className="content-motion"><input type="checkbox" checked={quiet} onChange={event => setQuiet(event.target.checked)} />
+            <span>Modo tranquilo: sem animações<small>{quiet ? 'Ativado nesta sessão' : 'Desativado · respeita a preferência do dispositivo'}</small></span>
+          </label>
+        </details>
+      </div>}
+      {reviewing && <FoolReview sessionLesson={reviewLesson} />}
+    </div></ContentShell>;
+  }
+
+  const suitModule = (['wands', 'cups', 'swords', 'pentacles'] as const).find(group => path === `/modules/${group}`);
+  if (suitModule) {
+    return <PreviewPage path={groupHref(suitModule) as PreviewPath} />;
+  }
+
+  if (path === '/trails/tarot' || path.startsWith('/courses/') || path.startsWith('/modules/')) {
+    return <ContentShell><div className={quiet ? 'quiet' : ''}><LearningPage path={path} />
+      <label className="content-motion"><input type="checkbox" checked={quiet} onChange={event => setQuiet(event.target.checked)} />
+        <span>Modo tranquilo: sem animações<small>{quiet ? 'Ativado nesta sessão' : 'Desativado · respeita a preferência do dispositivo'}</small></span>
+      </label>
+    </div></ContentShell>;
+  }
 
   return (
     <div className={`universe ${quiet ? 'quiet' : ''}`}>
@@ -166,7 +231,7 @@ export default function App() {
                   <p>{trail.description}</p>
                   <footer>{trail.plannedCourseCount} cursos planejados</footer>
                   {trail.id === 'tarot' ? <div className="preview-entry">
-                    <p id="fool-preview-description" className="preview-description">Prévia disponível · 4 etapas</p>
+                    <p id="fool-preview-description" className="preview-description">{remotePreview.description}</p>
                     <a className="primary-action" href="/lessons/fool-first-step"
                       aria-describedby="fool-preview-description">Conhecer O Louco</a>
                   </div> : <p className="preparation-note">Cursos em preparação</p>}
@@ -189,8 +254,8 @@ export default function App() {
         </label>
 
         <p className="scope-note">
-          Catálogo em planejamento e prévia de O Louco com quatro etapas.
-          A aula completa, progresso salvo e conquistas ainda não estão disponíveis.
+          Catálogo em planejamento. {remotePreview.description}: quatro caminhos.
+          Conquistas ainda não estão disponíveis.
         </p>
       </main>
     </div>

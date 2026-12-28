@@ -1,0 +1,460 @@
+{
+  "lesson": {
+    "id": "pentacles-queen-making-care-usable",
+    "contentVersion": 1,
+    "title": "Rainha de Ouros — Tornar o cuidado utilizável",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Traduzir uma intenção de cuidado em uma condição concreta de uso.",
+      "Distinguir preparar o espaço de executar a tarefa pela pessoa.",
+      "Oferecer uma adaptação que preserve escolha e autoria.",
+      "Conferir com quem usa se a condição realmente ajudou."
+    ],
+    "steps": [
+      {
+        "id": "01-o-cuidado-chega-onde-a-pratica-acontece",
+        "title": "O cuidado chega onde a prática acontece",
+        "type": "study",
+        "paragraphs": [
+          "A Rainha de Ouros pode destacar um cuidado que muda uma condição concreta: posição do material, tempo para tentar, lugar para apoiar o papel. O cuidado não precisa substituir a pessoa. Pode justamente deixar que ela faça aquilo que antes não conseguia fazer nas condições disponíveis.",
+          "Imagine alguém que quer testar uma técnica numa mesa ocupada. O que preparar antes de dar outra explicação?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a régua está guardada no lugar certo, mas ninguém consegue abrir a gaveta, ela foi muito bem cuidada e ajuda pouco."
+        }
+      },
+      {
+        "id": "02-descreva-como-os-elementos-se-apoiam",
+        "title": "Descreva como os elementos se apoiam",
+        "type": "study",
+        "paragraphs": [
+          "Procure um objeto apoiado ou sustentado. Descreva sua relação com a figura e o entorno. Se não houver esse gesto, observe onde a cena oferece espaço e onde concentra formas."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Um pentáculo está junto ao colo da figura’ descreve a prancha clássica. ‘Ela sabe do que todos precisam’ não está na posição do objeto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-queen",
+        "imageAlt": "Rainha de Ouros, baralho autoral do Luna. Uma figura coroada está sentada num trono entre flores e segura um pentáculo dourado junto ao colo. Um coelho está perto de seus pés."
+      },
+      {
+        "id": "03-cuidado-de-uso-substituicao-ou-apoio-generico",
+        "title": "Cuidado de uso, substituição ou apoio genérico?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma iniciante quer fazer a primeira impressão sozinha, mas o papel desliza quando ela posiciona o carimbo.",
+        "items": [
+          {
+            "id": "perguntar-se-um-apoio-para-firmar-o-papel-ajudaria-e-deixa-la-testar-outro-posicionamento",
+            "label": "Perguntar se um apoio para firmar o papel ajudaria e deixá-la testar outro posicionamento."
+          },
+          {
+            "id": "fazer-a-impressao-por-ela-para-entregar-uma-copia-sem-manchas",
+            "label": "Fazer a impressão por ela para entregar uma cópia sem manchas."
+          },
+          {
+            "id": "dizer-que-ela-precisa-confiar-mais-e-manter-o-papel-como-esta",
+            "label": "Dizer que ela precisa confiar mais e manter o papel como está."
+          }
+        ],
+        "categories": [
+          {
+            "id": "ajuste-que-permite-praticar",
+            "label": "Ajuste que permite praticar"
+          },
+          {
+            "id": "substituicao-da-pratica",
+            "label": "Substituição da prática"
+          },
+          {
+            "id": "incentivo-sem-ajuste",
+            "label": "Incentivo sem ajuste"
+          }
+        ]
+      },
+      {
+        "id": "04-escutar-o-pedido-e-preparar-a-condicao",
+        "title": "Escutar o pedido e preparar a condição",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega disse que não conseguiu comparar duas cartas porque precisava segurá-las e escrever ao mesmo tempo."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Rainha de Copas",
+            "paragraphs": [
+              "Entendi direito o que a impediu de tentar? Ela quer ajuda prática ou só está contando como foi?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta da Rainha de Ouros",
+            "paragraphs": [
+              "Se ela quer praticar, que apoio ou disposição da mesa deixa as cartas consultáveis enquanto escreve?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A escuta esclarece o pedido. O cuidado concreto modifica a condição em que ela vai fazer a tentativa."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-pentaculo-junto-ao-colo-o-jardim-ao-redor",
+        "title": "O pentáculo junto ao colo, o jardim ao redor",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura sentada sustenta um pentáculo junto ao colo e aparece cercada de vegetação. Podemos associar essa relação a cuidar de um recurso dentro de um ambiente de uso. Não é prova de generosidade, nem obrigação de cuidar de tudo ao redor.",
+          "Escolha na arte do Luna uma pista de apoio, proximidade ou espaço. Use-a para imaginar uma mudança concreta numa mesa de estudo que preserve a decisão de quem vai usar o material."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-queen",
+        "imageAlt": "Rainha de Ouros, baralho autoral do Luna. Uma figura coroada está sentada num trono entre flores e segura um pentáculo dourado junto ao colo. Um coelho está perto de seus pés."
+      },
+      {
+        "id": "06-o-entorno-faz-parte-da-experiencia",
+        "title": "O entorno faz parte da experiência",
+        "type": "study",
+        "paragraphs": [
+          "Na composição clássica, há vegetação perto do assento e um pequeno coelho no primeiro plano. Podemos usar esses detalhes para lembrar que a atenção à figura não precisa apagar o espaço em que o gesto acontece.",
+          "Os materiais são bons, mas ficam todos num único ponto onde duas pessoas precisam trabalhar ao mesmo tempo.",
+          "Proponha uma mudança no entorno antes de pedir que as pessoas mudem seu jeito de trabalhar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Deixo os materiais de consulta num ponto separado da mesa de criação. Confiro se ambas conseguem alcançá-los sem interromper a montagem da outra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-bom-preparo-oferece-opcao-nao-uma-forma-obrigatoria",
+        "title": "O bom preparo oferece opção, não uma forma obrigatória",
+        "type": "study",
+        "paragraphs": [
+          "Você preparou cartões com perguntas. Uma pessoa quer usá-los na mesa; outra prefere ver a pergunta ao lado da carta na tela.",
+          "Como manter a mesma prática sem exigir o mesmo manuseio de todo mundo?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Nos dois formatos, a pergunta precisa poder ser consultada durante a observação. Se isso funcionar, escolher cartão ou tela não precisa virar teste de empenho."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-que-ajuste-responde-a-dificuldade-relatada",
+        "title": "Que ajuste responde à dificuldade relatada?",
+        "paragraphs": [
+          "Uma pessoa quer comparar duas imagens, mas não tem como mantê-las visíveis enquanto anota. Ela não pediu que você faça a comparação por ela."
+        ],
+        "type": "single-choice",
+        "question": "Qual oferta dá suporte sem substituir a tentativa?",
+        "options": [
+          {
+            "id": "colocar-as-imagens-lado-a-lado-num-apoio-e-perguntar-se-a-posicao-permite-consulta-las-enquanto-escreve",
+            "label": "Colocar as imagens lado a lado num apoio e perguntar se a posição permite consultá-las enquanto escreve."
+          },
+          {
+            "id": "descrever-as-diferencas-e-entregar-a-comparacao-pronta",
+            "label": "Descrever as diferenças e entregar a comparação pronta."
+          },
+          {
+            "id": "oferecer-mais-imagens-para-que-ela-escolha-duas-mais-faceis",
+            "label": "Oferecer mais imagens para que ela escolha duas mais fáceis."
+          }
+        ]
+      },
+      {
+        "id": "09-perguntar-antes-de-reorganizar-tudo",
+        "title": "Perguntar antes de reorganizar tudo",
+        "type": "study",
+        "paragraphs": [
+          "Você notou que uma colega traz seus próprios materiais. Acha que os do grupo não servem, mas ela ainda não disse por quê.",
+          "Formule uma pergunta que permita descobrir se existe uma necessidade, uma preferência ou nada que precise mudar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Os materiais que você trouxe funcionam melhor de algum jeito para esta prática? Há algo que seria útil deixar disponível aqui?’ Ela pode dizer que prefere os próprios ou que não precisa de ajuste."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-receber-um-ainda-nao-serve",
+        "title": "Receber um “ainda não serve”",
+        "type": "study",
+        "paragraphs": [
+          "Você preparou uma folha maior. A pessoa diz que as letras agora estão legíveis, mas não encontra o começo da instrução.",
+          "Nomeie o que o primeiro ajuste resolveu e formule um segundo que responda ao dado novo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ajuste",
+            "paragraphs": [
+              "A ampliação ajudou a leitura. Posso destacar o primeiro gesto e manter o restante consultável abaixo. Depois confiro se ela encontra por onde começar. A segunda resposta não torna a primeira inútil; mostra que havia duas condições."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-rainha-e-rei-condicao-de-hoje-e-responsabilidade-continua",
+        "title": "Rainha e Rei: condição de hoje e responsabilidade contínua",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda precisa de dois apoios para que as imagens fiquem visíveis. Só há um em bom estado."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Rainha de Ouros",
+            "paragraphs": [
+              "Como preparar a sessão de hoje para que as duas pessoas consigam usar as imagens sem que eu faça a prática por elas?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei de Ouros",
+            "paragraphs": [
+              "Quem cuida dos apoios do grupo? Como reservar tempo para corrigir o que falhou antes das próximas sessões?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um ajuste de hoje e uma responsabilidade de manutenção podem coexistir. Um não deve esconder o outro."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-cuide-de-todos-e-de-tudo",
+        "title": "Reformular “cuide de todos e de tudo”",
+        "type": "study",
+        "paragraphs": [
+          "A Rainha de Ouros manda você assumir o que as outras pessoas não conseguem fazer.",
+          "Reescreva para alguém que prepara uma oficina. Inclua uma condição que pode mudar e uma decisão que fica com quem vai usar essa condição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Confira se os materiais podem ser usados do lugar previsto. Ofereça outra posição ou apoio se for útil. A pessoa escolhe como fazer a primeira tentativa; você não precisa corrigir a peça para provar que cuidou dela.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-cuidado-e-o-ambiente",
+        "title": "Lembre o cuidado e o ambiente",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica da relação entre figura e objeto e outra do entorno. Qual ajuda a pensar em apoio? Qual lembra que o gesto depende de um espaço real?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira as pistas ou escolha outras. Descrever um ambiente é só o começo. Para saber se ele ajuda, ainda precisa observar se a pessoa consegue fazer o que veio tentar."
+        ],
+        "cardId": "pentacles-queen",
+        "imageAlt": "Rainha de Ouros, baralho autoral do Luna. Uma figura coroada está sentada num trono entre flores e segura um pentáculo dourado junto ao colo. Um coelho está perto de seus pés."
+      },
+      {
+        "id": "14-preparar-para-a-pessoa-poder-fazer",
+        "title": "Preparar para a pessoa poder fazer",
+        "type": "study",
+        "paragraphs": [
+          "Uma participante quer descrever duas cartas e comparar o que vê. Ela precisa apoiar o caderno com as duas mãos e não consegue segurar as cartas ao mesmo tempo. A mesa tem espaço para um suporte, e as cartas também podem ser mostradas na tela.",
+          "Use uma pista da carta e complete: ‘A pessoa quer fazer… O que atrapalha é… Posso preparar… Vou perguntar… Ela ainda decide… Vou saber se o ajuste ajudou quando…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um cuidado possível",
+            "paragraphs": [
+              "O pentáculo apoiado na cena clássica me lembra de não tratar o suporte como detalhe. Pergunto se ela prefere as cartas no apoio ou na tela, lado a lado. Ela decide o que observar e como registrar. Se conseguir consultar as duas imagens enquanto escreve, o ajuste serviu. Se não, pergunto o que ainda precisa mudar, em vez de escrever por ela."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-queen",
+        "imageAlt": "Rainha de Ouros, baralho autoral do Luna. Uma figura coroada está sentada num trono entre flores e segura um pentáculo dourado junto ao colo. Um coelho está perto de seus pés."
+      },
+      {
+        "id": "15-ficha-da-rainha-de-ouros",
+        "title": "Ficha da Rainha de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Transformar cuidado em condições que tornam a prática utilizável."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Apoiar sem substituir, adaptar sem presumir e oferecer sem controlar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Pentáculo junto ao colo: recurso sustentado. Assento e vegetação: entorno do gesto. Pequenas figuras no primeiro plano: detalhes do ambiente que também merecem atenção."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que a pessoa quer fazer? Que condição impede? Que ajuste posso oferecer? Como ela diz se serviu?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Cuidado é fazer tudo pelo outro” e “A carta define quem deve cuidar.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Cuidar da mesa não obriga você a fazer o desenho de quem se senta nela."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-cuidado-chega-onde-a-pratica-acontece",
+          "02-descreva-como-os-elementos-se-apoiam",
+          "03-cuidado-de-uso-substituicao-ou-apoio-generico",
+          "04-escutar-o-pedido-e-preparar-a-condicao"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-pentaculo-junto-ao-colo-o-jardim-ao-redor",
+          "06-o-entorno-faz-parte-da-experiencia",
+          "07-o-bom-preparo-oferece-opcao-nao-uma-forma-obrigatoria",
+          "08-que-ajuste-responde-a-dificuldade-relatada"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-perguntar-antes-de-reorganizar-tudo",
+          "10-receber-um-ainda-nao-serve",
+          "11-rainha-e-rei-condicao-de-hoje-e-responsabilidade-continua",
+          "12-reformular-cuide-de-todos-e-de-tudo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-cuidado-e-o-ambiente",
+          "14-preparar-para-a-pessoa-poder-fazer",
+          "15-ficha-da-rainha-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou transformar um pedido em uma condição de uso, sem tomar para si a escolha nem a tarefa da outra pessoa.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-cuidado-de-uso-substituicao-ou-apoio-generico": {
+      "items": {
+        "perguntar-se-um-apoio-para-firmar-o-papel-ajudaria-e-deixa-la-testar-outro-posicionamento": {
+          "expectedCategoryId": "ajuste-que-permite-praticar",
+          "feedback": {
+            "ajuste-que-permite-praticar": "A condição muda, mas o gesto e a escolha continuam com quem quer praticar.",
+            "substituicao-da-pratica": "A condição muda, mas o gesto e a escolha continuam com quem quer praticar.",
+            "incentivo-sem-ajuste": "A condição muda, mas o gesto e a escolha continuam com quem quer praticar."
+          }
+        },
+        "fazer-a-impressao-por-ela-para-entregar-uma-copia-sem-manchas": {
+          "expectedCategoryId": "substituicao-da-pratica",
+          "feedback": {
+            "ajuste-que-permite-praticar": "O resultado pode ficar bom, mas ela não experimenta o gesto que veio aprender.",
+            "substituicao-da-pratica": "O resultado pode ficar bom, mas ela não experimenta o gesto que veio aprender.",
+            "incentivo-sem-ajuste": "O resultado pode ficar bom, mas ela não experimenta o gesto que veio aprender."
+          }
+        },
+        "dizer-que-ela-precisa-confiar-mais-e-manter-o-papel-como-esta": {
+          "expectedCategoryId": "incentivo-sem-ajuste",
+          "feedback": {
+            "ajuste-que-permite-praticar": "O encorajamento não responde à dificuldade concreta de firmar a folha.",
+            "substituicao-da-pratica": "O encorajamento não responde à dificuldade concreta de firmar a folha.",
+            "incentivo-sem-ajuste": "O encorajamento não responde à dificuldade concreta de firmar a folha."
+          }
+        }
+      }
+    },
+    "08-que-ajuste-responde-a-dificuldade-relatada": {
+      "expectedOptionId": "colocar-as-imagens-lado-a-lado-num-apoio-e-perguntar-se-a-posicao-permite-consulta-las-enquanto-escreve",
+      "feedback": {
+        "colocar-as-imagens-lado-a-lado-num-apoio-e-perguntar-se-a-posicao-permite-consulta-las-enquanto-escreve": "O ajuste trata a condição relatada e permite que a pessoa confira se realmente ajuda.",
+        "descrever-as-diferencas-e-entregar-a-comparacao-pronta": "Pode ser um apoio em outro exercício. Aqui, faz no lugar da pessoa a comparação que ela quer praticar.",
+        "oferecer-mais-imagens-para-que-ela-escolha-duas-mais-faceis": "A dificuldade não é a quantidade de opções. O problema é consultar duas imagens durante a anotação."
+      }
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "lesson": {
+    "id": "wands-king-delegating-decisions",
+    "contentVersion": 1,
+    "title": "Rei de Paus — Dar direção sem controlar cada gesto",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir propósito, limite compartilhado e decisão delegada.",
+      "Ler autoridade representada sem confundi-la com competência comprovada.",
+      "Formular uma orientação que permita escolhas locais coerentes.",
+      "Assumir responsabilidade pela direção e pelo que merece ser revisto."
+    ],
+    "steps": [
+      {
+        "id": "01-direcao-e-mais-do-que-distribuir-ordens",
+        "title": "Direção é mais do que distribuir ordens",
+        "type": "study",
+        "paragraphs": [
+          "O Rei de Paus pode destacar a responsabilidade de dar direção a um trabalho. Um propósito claro ajuda pessoas diferentes a fazer escolhas sem pedir permissão a cada gesto. Quem orienta ainda precisa dizer o que deve ser preservado e assumir a revisão quando a direção não ajuda o trabalho a chegar onde precisa.",
+          "Pense numa tarefa em grupo. Que decisão você poderia deixar com quem executa, desde que o propósito estivesse claro?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se cada decisão precisa voltar para você, talvez tenha distribuído as tarefas, mas ainda não as decisões."
+        }
+      },
+      {
+        "id": "02-a-cena-apresenta-autoridade-nao-demonstra-seu-uso",
+        "title": "A cena apresenta autoridade; não demonstra seu uso",
+        "type": "study",
+        "paragraphs": [
+          "Observe figura, assento ou bastão, se visíveis. Descreva como um elemento dá destaque à figura. Se algum objeto não estiver claro, use posição, contraste ou escala."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura segura um bastão ao lado do assento’ descreve uma relação. ‘Ela lidera bem’ exige ver como decide e como suas decisões funcionam."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-king",
+        "imageAlt": "Rei de Paus, baralho autoral do Luna. Uma figura coroada segura um bastão com folhas, sentada num trono com leões; uma salamandra aparece aos seus pés."
+      },
+      {
+        "id": "03-proposito-limite-ou-decisao-delegada",
+        "title": "Propósito, limite ou decisão delegada?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma equipe está montando uma mostra de estudos. Classifique a função de cada orientação.",
+        "items": [
+          {
+            "id": "queremos-que-quem-visita-perceba-como-os-trabalhos-mudaram-entre-o-primeiro-e-o-ultimo-estudo",
+            "label": "Queremos que quem visita perceba como os trabalhos mudaram entre o primeiro e o último estudo."
+          },
+          {
+            "id": "a-montagem-precisa-caber-nas-duas-mesas-disponiveis-e-deixar-as-legendas-legiveis",
+            "label": "A montagem precisa caber nas duas mesas disponíveis e deixar as legendas legíveis."
+          },
+          {
+            "id": "quem-monta-escolhe-a-ordem-das-pecas-dentro-de-cada-conjunto",
+            "label": "Quem monta escolhe a ordem das peças dentro de cada conjunto."
+          }
+        ],
+        "categories": [
+          {
+            "id": "proposito",
+            "label": "Propósito"
+          },
+          {
+            "id": "limite-compartilhado",
+            "label": "Limite compartilhado"
+          },
+          {
+            "id": "decisao-delegada",
+            "label": "Decisão delegada"
+          }
+        ]
+      },
+      {
+        "id": "04-rei-e-imperador-direcao-e-estrutura",
+        "title": "Rei e Imperador: direção e estrutura",
+        "type": "study",
+        "paragraphs": [
+          "Uma mostra tem horários, materiais e papéis bem definidos. Mesmo assim, todas as escolhas de montagem voltam para a coordenação."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Imperador",
+            "paragraphs": [
+              "Que estrutura permite prever como o trabalho é organizado? As responsabilidades e os limites estão claros?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei de Paus",
+            "paragraphs": [
+              "Que direção compartilhada permitiria à equipe de montagem decidir? O que precisa voltar à coordenação por alterar o propósito da mostra?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A estrutura organiza quem pode fazer o quê. A direção ajuda a escolher entre opções que cabem nessa estrutura."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-bastao-em-uma-figura-sentada",
+        "title": "O bastão em uma figura sentada",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura segura um bastão sentada num trono. Como pista, o contraste entre gesto e posição pode sugerir orientação sem deslocamento constante. Não é prova de que outras pessoas obedeçam ou concordem.",
+          "Escolha uma pista de postura ou direção nesta arte. Imagine orientar uma montagem sem mover pessoalmente cada peça. Que informação precisaria chegar a quem monta?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-king",
+        "imageAlt": "Rei de Paus, baralho autoral do Luna. Uma figura coroada segura um bastão com folhas, sentada num trono com leões; uma salamandra aparece aos seus pés."
+      },
+      {
+        "id": "06-motivos-que-se-repetem-nao-fazem-uma-ordem",
+        "title": "Motivos que se repetem não fazem uma ordem",
+        "type": "study",
+        "paragraphs": [
+          "Leões e salamandras aparecem na ornamentação da imagem clássica. A repetição de motivos pode ajudar a perceber uma linguagem visual comum. Aqui, usamos essa pista sem fixar uma correspondência obrigatória para cada figura.",
+          "Duas pessoas fazem cartazes diferentes para o mesmo encontro.",
+          "Escolha dois elementos que precisam ser coerentes entre os cartazes e uma escolha que pode ficar com cada autora."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma divisão possível",
+            "paragraphs": [
+              "O horário e o nome do encontro precisam coincidir. A composição das imagens pode variar. Uma direção comum não exige que todo resultado pareça feito pela mesma pessoa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-delegar-tambem-exige-condicoes",
+        "title": "Delegar também exige condições",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Delegação incompleta",
+            "paragraphs": [
+              "‘Escolha a ordem que quiser’, sem dizer o objetivo da visita nem entregar a lista das obras."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Delegação utilizável",
+            "paragraphs": [
+              "‘Queremos mostrar mudança entre três estudos. Aqui estão as obras, as duas mesas e os limites de leitura. Você escolhe a ordem dentro de cada conjunto.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que a segunda orientação oferece além de liberdade?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Oferece finalidade, informação e limites. A pessoa consegue tomar uma decisão e explicar por que ela serve ao conjunto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-orientar-sem-recuperar-cada-escolha",
+        "title": "Orientar sem recuperar cada escolha",
+        "paragraphs": [
+          "Uma colaboradora vai montar uma mostra sobre a evolução de três desenhos. Há duas mesas, e as legendas precisam ser legíveis. Ela pergunta se deve seguir um esquema aprovado peça por peça."
+        ],
+        "type": "single-choice",
+        "question": "Qual orientação dá direção e preserva uma decisão real para quem vai montar?",
+        "options": [
+          {
+            "id": "explique-o-proposito-e-os-limites-deixe-a-escolher-a-ordem-e-combine-conferir-se-uma-visitante-percebe-a-evolucao",
+            "label": "Explique o propósito e os limites; deixe-a escolher a ordem e combine conferir se uma visitante percebe a evolução."
+          },
+          {
+            "id": "escolha-posicao-altura-e-ordem-de-cada-peca-antes-de-ela-comecar",
+            "label": "Escolha posição, altura e ordem de cada peça antes de ela começar."
+          },
+          {
+            "id": "diga-apenas-faca-como-achar-melhor-e-examine-tudo-no-fim",
+            "label": "Diga apenas ‘faça como achar melhor’ e examine tudo no fim."
+          }
+        ]
+      },
+      {
+        "id": "09-decidir-o-que-volta-para-coordenacao",
+        "title": "Decidir o que volta para coordenação",
+        "type": "study",
+        "paragraphs": [
+          "Complete: ‘Você decide… Consulte o grupo se a escolha mudar… Eu continuo responsável por…’. Use limites ligados ao trabalho, não à preferência de controlar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um acordo",
+            "paragraphs": [
+              "‘Você decide a ordem dos três estudos. Consulte o grupo se quiser retirar um deles, porque isso muda a comparação prevista. Eu confirmo a disponibilidade das mesas e a finalidade do percurso.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-corrigir-a-direcao-antes-de-culpar-a-execucao",
+        "title": "Corrigir a direção antes de culpar a execução",
+        "type": "study",
+        "paragraphs": [
+          "As pessoas montaram os trabalhos de acordo com as instruções. Na visita de teste, ninguém percebeu a passagem do estudo inicial ao final. Faltou dizer como o percurso começa.",
+          "Diga o que quem orientou precisa assumir e o que pode ser testado sem retomar todas as decisões da equipe."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Eu não deixei claro como a visitante deveria encontrar o começo. Vamos tornar a entrada reconhecível. A equipe de montagem pode escolher entre uma marca inicial, outra posição ou uma legenda de orientação.’ O erro do briefing não vira culpa de quem o seguiu."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-coroa-nao-e-a-ultima-palavra",
+        "title": "Coroa não é a última palavra",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Defender a direção por sua função",
+            "paragraphs": [
+              "‘Queremos mostrar transformação. Se a nova ordem ajudar a perceber isso, vale testar mesmo que não seja a que imaginei.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Defender a direção por autoria",
+            "paragraphs": [
+              "‘Foi minha ideia desde o começo; mudá-la seria perder autoridade.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual fala consegue receber uma objeção sem perder o propósito? Que evidência faria você manter ou mudar a orientação?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Assumir responsabilidade não exige ser autora de todo arranjo. Exige responder por como as decisões servem ao trabalho."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-um-lider-de-verdade-controla-tudo",
+        "title": "Reformular “um líder de verdade controla tudo”",
+        "type": "study",
+        "paragraphs": [
+          "O Rei de Paus diz que, para o projeto funcionar, você deve tomar todas as decisões.",
+          "Reescreva para uma equipe em que as pessoas já sabem executar suas partes. Inclua um propósito e uma decisão delegada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Defina o que o público precisa conseguir perceber e compartilhe os limites do espaço. Deixe a equipe escolher a montagem e combine um teste. Você responde pela direção sem decidir cada posição de cada obra.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-da-presenca-a-direcao",
+        "title": "Lembre o que dá presença à direção",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um detalhe clássico ligado à postura, ao assento ou ao bastão. Diga como ele pode sugerir autoridade sem dizer que a figura sabe usá-la."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra. Autoridade pode ser representada num quadro. Para discutir como foi exercida, procure um critério, um acordo ou um efeito observado."
+        ],
+        "cardId": "wands-king",
+        "imageAlt": "Rei de Paus, baralho autoral do Luna. Uma figura coroada segura um bastão com folhas, sentada num trono com leões; uma salamandra aparece aos seus pés."
+      },
+      {
+        "id": "14-um-proposito-duas-decisoes-delegadas-uma-responsabilidade",
+        "title": "Um propósito, duas decisões delegadas, uma responsabilidade",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo quer apresentar quatro leituras curtas para iniciantes distinguirem observação de associação. Duas pessoas preparam os exemplos e outra organiza a sequência. Há vinte minutos, e ninguém precisa expor uma situação pessoal para praticar.",
+          "Escolha uma pista visual e complete: ‘Nosso propósito é… O limite comum é… Quem prepara os exemplos decide… Quem monta a sequência decide… Se o teste mostrar…, eu assumo…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma orientação possível",
+            "paragraphs": [
+              "O bastão junto ao trono clássico me lembra de indicar a direção, não de intervir em cada movimento. Queremos que as pessoas consigam dizer o que viram e o que associaram. Temos vinte minutos e usamos situações fictícias. Quem prepara escolhe os exemplos; quem organiza escolhe sua ordem. Se a prática mostrar que a turma repetiu interpretações sem localizar pistas, assumo a revisão da orientação e proponho um novo teste com a equipe."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-king",
+        "imageAlt": "Rei de Paus, baralho autoral do Luna. Uma figura coroada segura um bastão com folhas, sentada num trono com leões; uma salamandra aparece aos seus pés."
+      },
+      {
+        "id": "15-ficha-do-rei-de-paus",
+        "title": "Ficha do Rei de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Articular um propósito comum, distribuir decisões e responder pelo rumo do trabalho."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Dar direção sem controlar cada gesto; delegar sem abandonar a responsabilidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Trono e bastão: representação de autoridade e orientação. Motivos repetidos: coerência possível entre partes, sem obrigar uniformidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que queremos tornar possível? Qual limite vale para todos? Quem pode decidir o quê? O que eu ainda preciso assumir?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“O Rei é necessariamente um homem que manda” e “Liderar é decidir tudo ou deixar tudo sem critério”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma boa direção continua compreensível quando você sai por um momento da sala."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-direcao-e-mais-do-que-distribuir-ordens",
+          "02-a-cena-apresenta-autoridade-nao-demonstra-seu-uso",
+          "03-proposito-limite-ou-decisao-delegada",
+          "04-rei-e-imperador-direcao-e-estrutura"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-bastao-em-uma-figura-sentada",
+          "06-motivos-que-se-repetem-nao-fazem-uma-ordem",
+          "07-delegar-tambem-exige-condicoes",
+          "08-orientar-sem-recuperar-cada-escolha"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-decidir-o-que-volta-para-coordenacao",
+          "10-corrigir-a-direcao-antes-de-culpar-a-execucao",
+          "11-coroa-nao-e-a-ultima-palavra",
+          "12-reformular-um-lider-de-verdade-controla-tudo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-da-presenca-a-direcao",
+          "14-um-proposito-duas-decisoes-delegadas-uma-responsabilidade",
+          "15-ficha-do-rei-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou orientar um trabalho coletivo, delegar decisões reais e reconhecer pelo que ainda precisa responder.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-proposito-limite-ou-decisao-delegada": {
+      "items": {
+        "queremos-que-quem-visita-perceba-como-os-trabalhos-mudaram-entre-o-primeiro-e-o-ultimo-estudo": {
+          "expectedCategoryId": "proposito",
+          "feedback": {
+            "proposito": "Diz o que o conjunto precisa permitir ao público perceber.",
+            "limite-compartilhado": "Diz o que o conjunto precisa permitir ao público perceber.",
+            "decisao-delegada": "Diz o que o conjunto precisa permitir ao público perceber."
+          }
+        },
+        "a-montagem-precisa-caber-nas-duas-mesas-disponiveis-e-deixar-as-legendas-legiveis": {
+          "expectedCategoryId": "limite-compartilhado",
+          "feedback": {
+            "proposito": "Define condições que qualquer solução precisa respeitar.",
+            "limite-compartilhado": "Define condições que qualquer solução precisa respeitar.",
+            "decisao-delegada": "Define condições que qualquer solução precisa respeitar."
+          }
+        },
+        "quem-monta-escolhe-a-ordem-das-pecas-dentro-de-cada-conjunto": {
+          "expectedCategoryId": "decisao-delegada",
+          "feedback": {
+            "proposito": "Diz com clareza quem decide uma parte do trabalho, em vez de transferir só sua execução.",
+            "limite-compartilhado": "Diz com clareza quem decide uma parte do trabalho, em vez de transferir só sua execução.",
+            "decisao-delegada": "Diz com clareza quem decide uma parte do trabalho, em vez de transferir só sua execução."
+          }
+        }
+      }
+    },
+    "08-orientar-sem-recuperar-cada-escolha": {
+      "expectedOptionId": "explique-o-proposito-e-os-limites-deixe-a-escolher-a-ordem-e-combine-conferir-se-uma-visitante-percebe-a-evolucao",
+      "feedback": {
+        "explique-o-proposito-e-os-limites-deixe-a-escolher-a-ordem-e-combine-conferir-se-uma-visitante-percebe-a-evolucao": "Ela recebe um critério para decidir e um modo de verificar o resultado, sem depender de aprovação a cada peça.",
+        "escolha-posicao-altura-e-ordem-de-cada-peca-antes-de-ela-comecar": "Transfere a execução física, mas não a decisão que a colaboradora está em condições de tomar.",
+        "diga-apenas-faca-como-achar-melhor-e-examine-tudo-no-fim": "Há liberdade, mas falta a referência que diz que experiência o conjunto deveria produzir."
+      }
+    }
+  }
+}

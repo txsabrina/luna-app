@@ -1,0 +1,475 @@
+{
+  "lesson": {
+    "id": "pentacles-page-preparing-a-first-attempt",
+    "contentVersion": 1,
+    "title": "Pajem de Ouros — Preparar a primeira prática para descobrir o que falta aprender",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Escolher uma habilidade específica e um material que permita testá-la.",
+      "Distinguir material, referência e critério de prática.",
+      "Fazer uma primeira tentativa que revele uma lacuna real.",
+      "Preparar o próximo exercício a partir do que observou, sem ampliar por contagem ou por expectativa de domínio."
+    ],
+    "steps": [
+      {
+        "id": "01-comece-com-algo-que-voce-consiga-comparar",
+        "title": "Comece com algo que você consiga comparar",
+        "type": "study",
+        "paragraphs": [
+          "O Pajem de Ouros pode representar a disposição de aprender um gesto concreto. Para a primeira tentativa, vale saber que material usar, que referência consultar e que diferença observar. Não precisa preparar um curso inteiro. Precisa preparar uma tentativa que lhe mostre alguma coisa.",
+          "Escolha uma habilidade de estudo. Qual parte caberia num exercício pequeno que você pudesse repetir uma vez?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se quer aprender uma dobra, uma folha de teste e um exemplo claro ajudam mais que uma pilha pronta para dar errado ao mesmo tempo."
+        }
+      },
+      {
+        "id": "02-um-objeto-em-foco-uma-habilidade-ainda-desconhecida",
+        "title": "Um objeto em foco, uma habilidade ainda desconhecida",
+        "type": "study",
+        "paragraphs": [
+          "Localize um objeto próximo da figura e descreva como sua posição chama atenção. Se o objeto não estiver claro, observe mãos, direção ou contraste. Não use a postura para estimar a experiência da figura."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘O pentáculo está elevado diante da figura’ descreve uma relação clássica. ‘Ela já sabe usar o que tem’ vai além da imagem."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-page",
+        "imageAlt": "Pajem de Ouros, baralho autoral do Luna. Uma figura de chapéu com penas segura um pentáculo dourado com as duas mãos e olha para ele. Ao fundo há um campo, árvores e montanhas."
+      },
+      {
+        "id": "03-material-referencia-ou-criterio",
+        "title": "Material, referência ou critério?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa quer praticar dobrar papel com precisão. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "tenho-duas-tiras-do-mesmo-papel-para-tentar",
+            "label": "Tenho duas tiras do mesmo papel para tentar."
+          },
+          {
+            "id": "a-demonstracao-mostra-onde-alinhar-os-cantos-antes-de-pressionar",
+            "label": "A demonstração mostra onde alinhar os cantos antes de pressionar."
+          },
+          {
+            "id": "depois-de-dobrar-os-cantos-precisam-coincidir-sem-que-o-papel-rasgue",
+            "label": "Depois de dobrar, os cantos precisam coincidir sem que o papel rasgue."
+          }
+        ],
+        "categories": [
+          {
+            "id": "material-de-pratica",
+            "label": "Material de prática"
+          },
+          {
+            "id": "referencia",
+            "label": "Referência"
+          },
+          {
+            "id": "criterio-observavel",
+            "label": "Critério observável"
+          }
+        ]
+      },
+      {
+        "id": "04-encontrar-uma-pergunta-ou-preparar-a-aprendizagem-de-um-gesto",
+        "title": "Encontrar uma pergunta ou preparar a aprendizagem de um gesto?",
+        "type": "study",
+        "paragraphs": [
+          "Você viu uma marca no papel e quer experimentar produzi-la numa oficina."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Pajem de Paus",
+            "paragraphs": [
+              "Que diferença eu quero investigar? Posso variar o papel ou a pressão para entender como a marca aparece?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Pajem de Ouros",
+            "paragraphs": [
+              "Para aprender o gesto demonstrado, de que material, referência e critério preciso antes da primeira tentativa?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A investigação procura explicar uma diferença. A prática inicial prepara condições para experimentar um gesto. Uma pode alimentar a outra, mas não começam pela mesma pergunta."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-pentaculo-a-frente-e-o-campo-ao-redor",
+        "title": "O pentáculo à frente e o campo ao redor",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura ergue um pentáculo diante de si. Campos e elevações fazem parte do entorno. Podemos associar esse contraste entre objeto em foco e espaço amplo a escolher uma coisa para aprender de cada vez. A figura não precisa representar alguém de uma idade ou nível fixo.",
+          "Escolha na arte do Luna uma pista de foco. Use-a para separar uma habilidade pequena do projeto maior em que ela poderia ser usada."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-page",
+        "imageAlt": "Pajem de Ouros, baralho autoral do Luna. Uma figura de chapéu com penas segura um pentáculo dourado com as duas mãos e olha para ele. Ao fundo há um campo, árvores e montanhas."
+      },
+      {
+        "id": "06-uma-referencia-precisa-mostrar-a-parte-que-falta",
+        "title": "Uma referência precisa mostrar a parte que falta",
+        "type": "study",
+        "paragraphs": [
+          "Você vê um cartão pronto, mas não consegue saber onde os cantos foram alinhados durante a dobra.",
+          "O que o cartão terminado ajuda a conferir? Que referência seria mais útil para repetir o gesto?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "O cartão mostra o resultado desejado. Uma demonstração do alinhamento, um desenho intermediário ou um exemplo marcado mostra onde agir antes de pressionar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-tentativa-que-cabe-no-que-voce-tem",
+        "title": "Uma tentativa que cabe no que você tem",
+        "type": "study",
+        "paragraphs": [
+          "Você quer praticar uma montagem de três peças. Só tem material para testar uma junção.",
+          "Escolha o que dá para aprender numa única junção. Diga que resultado ainda não poderia afirmar sobre a montagem inteira."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um recorte",
+            "paragraphs": [
+              "Posso ver se duas abas se encaixam sem deformar a peça. Não posso dizer que a montagem inteira fica estável. Uma junção bem observada já prepara a próxima tentativa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-que-preparacao-torna-a-primeira-tentativa-util",
+        "title": "Que preparação torna a primeira tentativa útil?",
+        "paragraphs": [
+          "Você quer aprender a localizar e descrever uma pista antes de interpretar a carta. Tem a carta no app e um exemplo que distingue descrição de associação."
+        ],
+        "type": "single-choice",
+        "question": "Qual preparação permite praticar e conferir o gesto?",
+        "options": [
+          {
+            "id": "ler-todas-as-fichas-e-tentar-recordar-seus-nucleos-antes-de-olhar-para-a-carta",
+            "label": "Ler todas as fichas e tentar recordar seus núcleos antes de olhar para a carta."
+          },
+          {
+            "id": "escolher-um-detalhe-visivel-consultar-o-exemplo-descreve-lo-sem-interpretacao-e-conferir-se-a-frase-permite-aponta-lo",
+            "label": "Escolher um detalhe visível, consultar o exemplo, descrevê-lo sem interpretação e conferir se a frase permite apontá-lo."
+          },
+          {
+            "id": "escolher-varias-cartas-e-tentar-interpretar-cada-uma-em-menos-tempo-que-a-anterior",
+            "label": "Escolher várias cartas e tentar interpretar cada uma em menos tempo que a anterior."
+          }
+        ]
+      },
+      {
+        "id": "09-uma-tentativa-mostra-onde-pedir-demonstracao",
+        "title": "Uma tentativa mostra onde pedir demonstração",
+        "type": "study",
+        "paragraphs": [
+          "Você sabe escolher o detalhe, mas sua descrição usa ‘ali perto’ e outra pessoa aponta o objeto errado.",
+          "Escolha a parte a praticar de novo. Formule um pedido de exemplo que não devolva a tarefa inteira para quem ajuda."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um pedido",
+            "paragraphs": [
+              "‘Pode mostrar duas maneiras de indicar a posição de um objeto? Quero testar uma delas na descrição que já fiz.’ A dúvida está na localização; não preciso começar por outra interpretação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-uma-folha-de-teste-nao-e-uma-entrega-final",
+        "title": "Uma folha de teste não é uma entrega final",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Teste de gesto",
+            "paragraphs": [
+              "Faço uma dobra numa sobra e comparo onde as bordas se encontram."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Entrega",
+            "paragraphs": [
+              "Faço o cartão completo no material que será apresentado."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que o teste permite ajustar antes de comprometer o material da entrega?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma prática pequena não vale menos porque não será mostrada. Ela tem outra finalidade."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-pajem-e-oito-entrar-na-pratica-ou-refinar-uma-tentativa",
+        "title": "Pajem e Oito: entrar na prática ou refinar uma tentativa?",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Pergunta do Pajem de Ouros",
+            "paragraphs": [
+              "Qual é o gesto que ainda preciso conhecer? Que material e referência me deixam fazer uma primeira tentativa?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Oito de Ouros",
+            "paragraphs": [
+              "Já fiz uma tentativa. Que mudança específica vou testar mantendo o mesmo critério?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O Pajem organiza a entrada numa habilidade. O Oito trabalha a comparação entre tentativas. A primeira tentativa de hoje não precisa trazer o ajuste de amanhã pronto."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-compre-o-material-certo-e-voce-aprende",
+        "title": "Reformular “compre o material certo e você aprende”",
+        "type": "study",
+        "paragraphs": [
+          "O Pajem de Ouros mostra que só falta o material ideal para você dominar a técnica.",
+          "Reescreva para alguém que tem folhas simples e quer aprender a dobra inicial. Inclua o que vai conferir e o que pode ficar para depois."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Use uma folha disponível para observar se consegue alinhar os cantos. Consulte uma demonstração desse passo. Se depois quiser saber como a dobra se comporta em papel mais grosso, isso vira outro exercício.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-onde-comeca-a-atencao",
+        "title": "Lembre onde começa a atenção",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica do objeto em foco e outra do espaço ao redor. Use as duas para separar uma prática pequena do trabalho maior que ela pode preparar."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras. A paisagem não precisa virar todo o território da primeira tentativa. Escolha o que consegue fazer e observar agora."
+        ],
+        "cardId": "pentacles-page",
+        "imageAlt": "Pajem de Ouros, baralho autoral do Luna. Uma figura de chapéu com penas segura um pentáculo dourado com as duas mãos e olha para ele. Ao fundo há um campo, árvores e montanhas."
+      },
+      {
+        "id": "14-um-gesto-um-material-uma-referencia-um-criterio",
+        "title": "Um gesto, um material, uma referência, um critério",
+        "type": "study",
+        "paragraphs": [
+          "Você quer criar uma ficha de Tarô que outra pessoa consiga consultar. Ainda não sabe como escrever uma descrição que aponte um detalhe sem antecipar uma interpretação.",
+          "Escolha uma pista visual e complete: ‘Vou aprender… Uso como material… Minha referência é… Na primeira tentativa, confiro… Se ainda não conseguir, peço ou pratico…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma prática possível",
+            "paragraphs": [
+              "O pentáculo erguido na prancha clássica me lembra de trabalhar uma coisa de cada vez. Uso a carta no app e uma folha de teste. A referência é o exemplo que separa posição e associação. Escrevo uma frase e confiro se ela permite localizar o detalhe. Se a frase depender de um significado para fazer sentido, peço um exemplo que use só posição e contraste. Só depois penso no restante da ficha."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-page",
+        "imageAlt": "Pajem de Ouros, baralho autoral do Luna. Uma figura de chapéu com penas segura um pentáculo dourado com as duas mãos e olha para ele. Ao fundo há um campo, árvores e montanhas."
+      },
+      {
+        "id": "15-ficha-do-pajem-de-ouros",
+        "title": "Ficha do Pajem de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Dar condições concretas à entrada em uma habilidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Preparar o suficiente para aprender sem transformar todo o aprendizado em pré-requisito."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Pentáculo elevado: objeto em foco. Campo ao redor: contexto mais amplo que o primeiro gesto."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que quero aprender? Com que material? Qual referência mostra o gesto? Que resultado consigo conferir?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Ter material garante domínio” e “O Pajem só representa pessoas jovens.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Você não precisa estar pronta para o projeto inteiro. Prepare o que a primeira tentativa pede."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-comece-com-algo-que-voce-consiga-comparar",
+          "02-um-objeto-em-foco-uma-habilidade-ainda-desconhecida",
+          "03-material-referencia-ou-criterio",
+          "04-encontrar-uma-pergunta-ou-preparar-a-aprendizagem-de-um-gesto"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-pentaculo-a-frente-e-o-campo-ao-redor",
+          "06-uma-referencia-precisa-mostrar-a-parte-que-falta",
+          "07-uma-tentativa-que-cabe-no-que-voce-tem",
+          "08-que-preparacao-torna-a-primeira-tentativa-util"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-uma-tentativa-mostra-onde-pedir-demonstracao",
+          "10-uma-folha-de-teste-nao-e-uma-entrega-final",
+          "11-pajem-e-oito-entrar-na-pratica-ou-refinar-uma-tentativa",
+          "12-reformular-compre-o-material-certo-e-voce-aprende"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-onde-comeca-a-atencao",
+          "14-um-gesto-um-material-uma-referencia-um-criterio",
+          "15-ficha-do-pajem-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou preparar uma primeira tentativa e usar o que ela mostrou para escolher o próximo gesto de aprendizagem.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-material-referencia-ou-criterio": {
+      "items": {
+        "tenho-duas-tiras-do-mesmo-papel-para-tentar": {
+          "expectedCategoryId": "material-de-pratica",
+          "feedback": {
+            "material-de-pratica": "É o suporte do exercício. As tiras não explicam qual gesto deve acontecer.",
+            "referencia": "É o suporte do exercício. As tiras não explicam qual gesto deve acontecer.",
+            "criterio-observavel": "É o suporte do exercício. As tiras não explicam qual gesto deve acontecer."
+          }
+        },
+        "a-demonstracao-mostra-onde-alinhar-os-cantos-antes-de-pressionar": {
+          "expectedCategoryId": "referencia",
+          "feedback": {
+            "material-de-pratica": "Oferece um exemplo de como conduzir o gesto.",
+            "referencia": "Oferece um exemplo de como conduzir o gesto.",
+            "criterio-observavel": "Oferece um exemplo de como conduzir o gesto."
+          }
+        },
+        "depois-de-dobrar-os-cantos-precisam-coincidir-sem-que-o-papel-rasgue": {
+          "expectedCategoryId": "criterio-observavel",
+          "feedback": {
+            "material-de-pratica": "Diz o que será conferido no resultado.",
+            "referencia": "Diz o que será conferido no resultado.",
+            "criterio-observavel": "Diz o que será conferido no resultado."
+          }
+        }
+      }
+    },
+    "08-que-preparacao-torna-a-primeira-tentativa-util": {
+      "expectedOptionId": "escolher-um-detalhe-visivel-consultar-o-exemplo-descreve-lo-sem-interpretacao-e-conferir-se-a-frase-permite-aponta-lo",
+      "feedback": {
+        "ler-todas-as-fichas-e-tentar-recordar-seus-nucleos-antes-de-olhar-para-a-carta": "Isso pratica memória de significados. Não mostra se alguém consegue localizar uma pista pela sua descrição.",
+        "escolher-um-detalhe-visivel-consultar-o-exemplo-descreve-lo-sem-interpretacao-e-conferir-se-a-frase-permite-aponta-lo": "Você tem suporte, referência e medida para uma tentativa que não exige dominar toda a leitura.",
+        "escolher-varias-cartas-e-tentar-interpretar-cada-uma-em-menos-tempo-que-a-anterior": "Velocidade e variedade não respondem à pergunta sobre a qualidade da descrição inicial."
+      }
+    }
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "lesson": {
+    "id": "pentacles-ten-passing-on-a-practice",
+    "contentVersion": 1,
+    "title": "Dez de Ouros — Preparar algo para continuar em outras mãos",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir conservar, transmitir e exigir reprodução.",
+      "Identificar o conhecimento que precisa acompanhar um recurso.",
+      "Separar o que vale preservar do que quem recebe poderá adaptar.",
+      "Verificar se outra pessoa consegue usar o que foi transmitido."
+    ],
+    "steps": [
+      {
+        "id": "01-entregar-a-caixa-nao-e-entregar-o-modo-de-usar",
+        "title": "Entregar a caixa não é entregar o modo de usar",
+        "type": "study",
+        "paragraphs": [
+          "O Dez de Ouros pode destacar o que permanece disponível para outras pessoas ao longo do tempo. Um acervo guardado pode ter valor; para continuar em uso, precisa chegar com informação, acesso e espaço para adaptação. Preservar tudo do jeito antigo não é a única forma de preservar o que importa.",
+          "Imagine deixar suas fichas de leitura com uma colega. O que ela precisaria saber que não está no nome das cartas?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se só você sabe o que quer dizer ‘pasta final de verdade’, o nome ainda não passou a informação adiante."
+        }
+      },
+      {
+        "id": "02-mais-de-um-lugar-na-mesma-cena",
+        "title": "Mais de um lugar na mesma cena",
+        "type": "study",
+        "paragraphs": [
+          "Localize elementos em primeiro plano e mais ao fundo. Se houver várias figuras, descreva como ocupam o espaço sem atribuir parentesco. Se não houver, use a relação entre um elemento central e a estrutura que o enquadra."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Há figuras de idades aparentes diferentes sob uma passagem’ pode descrever a prancha clássica. ‘Todas são parentes e vão receber a mesma herança’ inventa relações e um desfecho."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-ten",
+        "imageAlt": "Dez de Ouros, baralho autoral do Luna. Sob um arco de pedra, uma figura idosa está sentada diante de duas pessoas com uma criança. Dois cães estão deitados, e pentáculos dourados aparecem ao redor da cena."
+      },
+      {
+        "id": "03-guardar-transmitir-ou-congelar",
+        "title": "Guardar, transmitir ou congelar?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo quer que seu conjunto de exercícios continue sendo usado depois da troca de coordenação.",
+        "items": [
+          {
+            "id": "guardamos-uma-copia-integra-dos-exercicios-com-a-data-da-versao",
+            "label": "Guardamos uma cópia íntegra dos exercícios, com a data da versão."
+          },
+          {
+            "id": "entregamos-os-arquivos-e-um-exemplo-de-como-preparar-uma-rodada-indicando-o-que-a-nova-equipe-pode-adaptar",
+            "label": "Entregamos os arquivos e um exemplo de como preparar uma rodada, indicando o que a nova equipe pode adaptar."
+          },
+          {
+            "id": "quem-assumir-devera-repetir-cada-encontro-ainda-que-o-espaco-e-as-necessidades-do-grupo-mudem",
+            "label": "Quem assumir deverá repetir cada encontro, ainda que o espaço e as necessidades do grupo mudem."
+          }
+        ],
+        "categories": [
+          {
+            "id": "conservacao",
+            "label": "Conservação"
+          },
+          {
+            "id": "transmissao-utilizavel",
+            "label": "Transmissão utilizável"
+          },
+          {
+            "id": "repeticao-imposta",
+            "label": "Repetição imposta"
+          }
+        ]
+      },
+      {
+        "id": "04-o-meu-sistema-e-o-sistema-que-continua",
+        "title": "O meu sistema e o sistema que continua",
+        "type": "study",
+        "paragraphs": [
+          "Você encontra qualquer ficha do próprio acervo. Quando empresta a caixa, alguém abre três divisórias erradas."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Nove de Ouros",
+            "paragraphs": [
+              "O que já me permite usar este recurso com autonomia?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dez de Ouros",
+            "paragraphs": [
+              "O que preciso tornar visível para que outra pessoa possa encontrar uma ficha sem pedir que eu volte para explicar a caixa?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma organização pessoal pode funcionar muito bem. Transmiti-la pede saber que parte dela só existe na memória de quem a criou."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-passagem-reune-cenas-em-escalas-diferentes",
+        "title": "Uma passagem reúne cenas em escalas diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a cena reúne figuras, cães e uma estrutura com arco. Os pentáculos se distribuem pela imagem. Podemos ler a composição como um contexto que abriga mais de uma presença ou momento de uso. A cena não certifica harmonia familiar, patrimônio ou continuidade garantida.",
+          "Escolha na arte do Luna algo que reúna partes da cena. Use essa pista para pensar em uma estrutura que possa servir a pessoas diferentes sem exigir que todas tenham o mesmo papel."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-ten",
+        "imageAlt": "Dez de Ouros, baralho autoral do Luna. Sob um arco de pedra, uma figura idosa está sentada diante de duas pessoas com uma criança. Dois cães estão deitados, e pentáculos dourados aparecem ao redor da cena."
+      },
+      {
+        "id": "06-o-que-precisa-acompanhar-a-primeira-entrega",
+        "title": "O que precisa acompanhar a primeira entrega?",
+        "type": "study",
+        "paragraphs": [
+          "Duas caixas contêm o mesmo material de uma oficina. Uma vem sem identificação. A outra inclui um exemplo montado, uma lista de peças e o propósito do exercício.",
+          "Qual informação reduz a dependência da pessoa que montou a primeira oficina? O que ainda vale testar?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "O exemplo e a lista ajudam a reconhecer as partes; o propósito ajuda a decidir quando uma adaptação ainda serve. Mesmo assim, vale observar se alguém consegue começar sem nova explicação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-nem-todo-detalhe-do-passado-precisa-ir-junto",
+        "title": "Nem todo detalhe do passado precisa ir junto",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda antiga usava cartões individuais para separar observação e associação. O novo grupo prefere trabalhar em duplas e tem menos material.",
+          "Nomeie o que vale transmitir e um detalhe que pode mudar sem perder a função da prática."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Vale manter a separação entre observar e interpretar. Uma dupla pode usar uma folha com dois campos em vez de dois cartões por pessoa. O formato mudou; o gesto de distinguir continua."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-como-saber-se-a-pratica-passou-adiante",
+        "title": "Como saber se a prática passou adiante?",
+        "paragraphs": [
+          "Você deixa um conjunto de estudos para uma nova coordenadora. Quer saber se ela consegue conduzir uma rodada sem depender da sua presença."
+        ],
+        "type": "single-choice",
+        "question": "Qual teste verifica a transmissão, não apenas a entrega?",
+        "options": [
+          {
+            "id": "pedir-que-ela-prepare-uma-rodada-com-o-material-e-observe-onde-ainda-precisa-de-orientacao",
+            "label": "Pedir que ela prepare uma rodada com o material e observe onde ainda precisa de orientação."
+          },
+          {
+            "id": "conferir-que-todos-os-arquivos-foram-copiados-e-declarar-que-a-roda-ja-pode-ser-conduzida",
+            "label": "Conferir que todos os arquivos foram copiados e declarar que a roda já pode ser conduzida."
+          },
+          {
+            "id": "conduzir-a-rodada-em-seu-lugar-e-entregar-a-gravacao",
+            "label": "Conduzir a rodada em seu lugar e entregar a gravação."
+          }
+        ]
+      },
+      {
+        "id": "09-escreva-para-quem-nao-ouviu-a-conversa",
+        "title": "Escreva para quem não ouviu a conversa",
+        "type": "study",
+        "paragraphs": [
+          "O roteiro diz ‘começar pelo modelo de sempre’. A pessoa que vai usá-lo nunca foi à roda.",
+          "Substitua a referência implícita por uma instrução utilizável. Acrescente o motivo do passo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma instrução",
+            "paragraphs": [
+              "‘Mostre uma frase que descreve a carta e outra que associa um sentido ao detalhe. Peça que o grupo localize a diferença antes de tentar.’ A ordem ajuda a não apresentar uma interpretação como se fosse o que qualquer pessoa veria na imagem."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-transmitir-nao-e-entregar-tudo-indiscriminadamente",
+        "title": "Transmitir não é entregar tudo indiscriminadamente",
+        "type": "study",
+        "paragraphs": [
+          "O acervo contém modelos de exercícios e rascunhos de pessoas que autorizaram comentário em aula, não redistribuição.",
+          "Diga o que pode seguir para a próxima coordenação e o que exige outro acordo ou um exemplo substituto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma divisão",
+            "paragraphs": [
+              "Passo os modelos de uso comum. Não incluo rascunhos pessoais só porque estão na mesma pasta. Posso usar exemplos fictícios ou perguntar separadamente se aquela pessoa quer ceder seu texto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-mudanca-precisa-ser-encontrada-depois",
+        "title": "Uma mudança precisa ser encontrada depois",
+        "type": "study",
+        "paragraphs": [
+          "A nova coordenação adaptou o exercício e quer guardar a versão anterior para consulta.",
+          "Diga como distinguir as versões e como explicar por que a mudança foi feita. Não exija um arquivo complexo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um registro curto",
+            "paragraphs": [
+              "Marco qual versão usamos hoje e escrevo: ‘A demonstração passou para o início porque as pessoas não sabiam por onde começar.’ A versão antiga fica identificada como referência, não como uma segunda instrução vigente."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-se-preservou-ninguem-deve-mudar",
+        "title": "Reformular “se preservou, ninguém deve mudar”",
+        "type": "study",
+        "paragraphs": [
+          "O Dez de Ouros diz que o que foi herdado deve continuar exatamente como antes.",
+          "Reescreva para um grupo que quer manter o objetivo de uma prática com outro horário e outros materiais."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Identifiquem o que fazia a prática funcionar. Se o essencial era comparar duas leituras da mesma pergunta, mantenham a comparação. Horário, formato e material podem mudar se o grupo ainda conseguir fazer esse trabalho.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-uma-estrutura-e-quem-pode-usa-la",
+        "title": "Lembre uma estrutura e quem pode usá-la",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica que reúne partes da cena. Que relação ela permite descrever? O que ela não confirma sobre as pessoas que aparecem?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra. Estar sob a mesma estrutura não mostra quem sabe usá-la. Para pensar em continuidade, procure o que pode passar de uma pessoa para outra e como isso acontece."
+        ],
+        "cardId": "pentacles-ten",
+        "imageAlt": "Dez de Ouros, baralho autoral do Luna. Sob um arco de pedra, uma figura idosa está sentada diante de duas pessoas com uma criança. Dois cães estão deitados, e pentáculos dourados aparecem ao redor da cena."
+      },
+      {
+        "id": "14-uma-passagem-de-bastao-que-funciona-sem-voce",
+        "title": "Uma passagem de bastão que funciona sem você",
+        "type": "study",
+        "paragraphs": [
+          "Você vai deixar a organização da roda de Tarô. Há dois roteiros aprovados, anotações pessoais e um exercício que a nova coordenadora quer adaptar para um encontro menor.",
+          "Use uma pista visual e complete: ‘Vale levar… Para usar, ela precisa saber… Não incluo… Ela pode adaptar… Vou verificar a passagem pedindo que…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma passagem possível",
+            "paragraphs": [
+              "O arco da prancha clássica me lembra de reunir o que precisa continuar em uso. Entrego os dois roteiros e indico a finalidade de cada um. Deixo de fora as anotações pessoais. Ela pode reduzir o número de exemplos, desde que mantenha uma tentativa de distinguir pista e associação. Peço que prepare a abertura sem minha ajuda. Se travar, completamos a instrução que faltou, não tomamos a atividade de volta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-ten",
+        "imageAlt": "Dez de Ouros, baralho autoral do Luna. Sob um arco de pedra, uma figura idosa está sentada diante de duas pessoas com uma criança. Dois cães estão deitados, e pentáculos dourados aparecem ao redor da cena."
+      },
+      {
+        "id": "15-ficha-do-dez-de-ouros",
+        "title": "Ficha do Dez de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Preparar recursos, práticas e critérios para continuarem utilizáveis em outras mãos."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Preservar o que sustenta a prática sem congelar sua forma."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Arco e estrutura: contexto compartilhado. Figuras e cães em planos diferentes: presenças distintas. Pentáculos distribuídos: elementos reunidos, não herança garantida."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que vale preservar? Que informação precisa ir junto? O que pode ser adaptado? Como conferir se a passagem funcionou?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta prevê herança” e “Continuar é copiar tudo.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "O que você preservou ganha outra vida quando alguém consegue usar sem ter de fazer tudo do seu jeito."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-entregar-a-caixa-nao-e-entregar-o-modo-de-usar",
+          "02-mais-de-um-lugar-na-mesma-cena",
+          "03-guardar-transmitir-ou-congelar",
+          "04-o-meu-sistema-e-o-sistema-que-continua"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-passagem-reune-cenas-em-escalas-diferentes",
+          "06-o-que-precisa-acompanhar-a-primeira-entrega",
+          "07-nem-todo-detalhe-do-passado-precisa-ir-junto",
+          "08-como-saber-se-a-pratica-passou-adiante"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-escreva-para-quem-nao-ouviu-a-conversa",
+          "10-transmitir-nao-e-entregar-tudo-indiscriminadamente",
+          "11-uma-mudanca-precisa-ser-encontrada-depois",
+          "12-reformular-se-preservou-ninguem-deve-mudar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-uma-estrutura-e-quem-pode-usa-la",
+          "14-uma-passagem-de-bastao-que-funciona-sem-voce",
+          "15-ficha-do-dez-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou preparar uma entrega que outra pessoa pode usar, adaptar e transmitir sem depender da sua presença.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-guardar-transmitir-ou-congelar": {
+      "items": {
+        "guardamos-uma-copia-integra-dos-exercicios-com-a-data-da-versao": {
+          "expectedCategoryId": "conservacao",
+          "feedback": {
+            "conservacao": "O material pode ser recuperado. A frase ainda não diz se outra pessoa sabe usá-lo.",
+            "transmissao-utilizavel": "O material pode ser recuperado. A frase ainda não diz se outra pessoa sabe usá-lo.",
+            "repeticao-imposta": "O material pode ser recuperado. A frase ainda não diz se outra pessoa sabe usá-lo."
+          }
+        },
+        "entregamos-os-arquivos-e-um-exemplo-de-como-preparar-uma-rodada-indicando-o-que-a-nova-equipe-pode-adaptar": {
+          "expectedCategoryId": "transmissao-utilizavel",
+          "feedback": {
+            "conservacao": "A equipe recebe material, orientação e margem para ajustar a prática.",
+            "transmissao-utilizavel": "A equipe recebe material, orientação e margem para ajustar a prática.",
+            "repeticao-imposta": "A equipe recebe material, orientação e margem para ajustar a prática."
+          }
+        },
+        "quem-assumir-devera-repetir-cada-encontro-ainda-que-o-espaco-e-as-necessidades-do-grupo-mudem": {
+          "expectedCategoryId": "repeticao-imposta",
+          "feedback": {
+            "conservacao": "A continuidade virou obrigação de copiar a forma, mesmo quando ela já não atende à finalidade.",
+            "transmissao-utilizavel": "A continuidade virou obrigação de copiar a forma, mesmo quando ela já não atende à finalidade.",
+            "repeticao-imposta": "A continuidade virou obrigação de copiar a forma, mesmo quando ela já não atende à finalidade."
+          }
+        }
+      }
+    },
+    "08-como-saber-se-a-pratica-passou-adiante": {
+      "expectedOptionId": "pedir-que-ela-prepare-uma-rodada-com-o-material-e-observe-onde-ainda-precisa-de-orientacao",
+      "feedback": {
+        "pedir-que-ela-prepare-uma-rodada-com-o-material-e-observe-onde-ainda-precisa-de-orientacao": "O uso torna visíveis as instruções ou condições que ainda estavam implícitas.",
+        "conferir-que-todos-os-arquivos-foram-copiados-e-declarar-que-a-roda-ja-pode-ser-conduzida": "A cópia confirma a transferência dos arquivos, não a possibilidade de usá-los na atividade.",
+        "conduzir-a-rodada-em-seu-lugar-e-entregar-a-gravacao": "Uma gravação pode servir de apoio. Ainda não mostra onde a nova coordenadora conseguiria agir sem você."
+      }
+    }
+  }
+}

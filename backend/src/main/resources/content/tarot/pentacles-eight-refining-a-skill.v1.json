@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "pentacles-eight-refining-a-skill",
+    "contentVersion": 1,
+    "title": "Oito de Ouros — Praticar um gesto e ouvir o que a tentativa ensina",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir volume produzido, critério de prática e ajuste informado.",
+      "Usar as pistas da cena para pensar em repetição com atenção.",
+      "Escolher uma habilidade pequena e comparar tentativas pelo mesmo critério.",
+      "Reconhecer uma melhora específica sem presumir domínio geral."
+    ],
+    "steps": [
+      {
+        "id": "01-repetir-o-que-para-aprender-o-que",
+        "title": "Repetir o quê, para aprender o quê?",
+        "type": "study",
+        "paragraphs": [
+          "O Oito de Ouros pode destacar o trabalho de praticar um gesto com atenção. Repetir dá oportunidade de notar diferenças, mas não guarante que você as perceba. Escolher um critério pequeno — como ser possível localizar o detalhe descrito — permite ajustar a próxima tentativa em vez de apenas multiplicar as anteriores.",
+          "Pense em algo que você faz repetidas vezes quando estuda uma carta. Qual parte gostaria de conseguir fazer melhor?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Fazer oito etiquetas é produção. Fazer duas e descobrir qual delas alguém consegue ler é outra pergunta."
+        }
+      },
+      {
+        "id": "02-o-que-esta-sendo-trabalhado-agora",
+        "title": "O que está sendo trabalhado agora?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um detalhe próximo da figura e outro que apareça em repetição, se houver. Descreva como o olhar passa de um ao outro. Se a ferramenta não estiver clara, localize o ponto em que as formas se concentram."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura usa uma ferramenta junto a um pentáculo’ descreve a prancha clássica. ‘Ela aprendeu a fazer todos perfeitamente’ não decorre de ver um gesto e várias peças."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-eight",
+        "imageAlt": "Oito de Ouros, baralho autoral do Luna. Uma figura sentada trabalha um pentáculo com martelo e cinzel sobre uma bancada. Há outros pentáculos na parede e construções à vista pela janela."
+      },
+      {
+        "id": "03-quantidade-criterio-ou-ajuste",
+        "title": "Quantidade, critério ou ajuste?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa está praticando descrever cartas sem começar pelo significado. Classifique cada frase.",
+        "items": [
+          {
+            "id": "fiz-seis-descricoes-hoje",
+            "label": "Fiz seis descrições hoje."
+          },
+          {
+            "id": "uma-leitora-deve-conseguir-apontar-o-detalhe-a-partir-da-minha-frase",
+            "label": "Uma leitora deve conseguir apontar o detalhe a partir da minha frase."
+          },
+          {
+            "id": "a-leitora-encontrou-a-taca-errada-na-proxima-descricao-vou-acrescentar-a-posicao-em-relacao-a-mao-da-figura",
+            "label": "A leitora encontrou a taça errada; na próxima descrição, vou acrescentar a posição em relação à mão da figura."
+          }
+        ],
+        "categories": [
+          {
+            "id": "quantidade-produzida",
+            "label": "Quantidade produzida"
+          },
+          {
+            "id": "criterio-de-pratica",
+            "label": "Critério de prática"
+          },
+          {
+            "id": "ajuste-informado",
+            "label": "Ajuste informado"
+          }
+        ]
+      },
+      {
+        "id": "04-aprender-um-gesto-e-avaliar-um-plano",
+        "title": "Aprender um gesto e avaliar um plano",
+        "type": "study",
+        "paragraphs": [
+          "Você já localiza detalhes de uma carta, mas ainda escreve descrições que outras pessoas acham vagas."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Sete de Ouros",
+            "paragraphs": [
+              "Este formato de estudo continua dando espaço para desenvolver a habilidade que você busca? Vale manter o tempo e o material?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Oito de Ouros",
+            "paragraphs": [
+              "Na próxima tentativa, qual palavra ou relação espacial vou ajustar? Como posso saber se a descrição ficou mais localizável?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "É possível manter o plano de estudo e mudar um gesto nele. Também é possível aprender algo com uma tentativa e decidir que já não vale manter o mesmo formato."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-peca-em-trabalho-outras-a-vista",
+        "title": "Uma peça em trabalho, outras à vista",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura sentada trabalha com uma ferramenta junto a um pentáculo. Outros pentáculos aparecem dispostos na cena. A relação entre o gesto atual e as peças ao redor pode sugerir prática repetida. A imagem não diz se cada peça ficou melhor que a anterior.",
+          "Encontre na arte do Luna uma pista de trabalho e outra de repetição ou contraste. Depois imagine duas tentativas lado a lado. Que diferença só aparece se você souber o que está tentando melhorar?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-eight",
+        "imageAlt": "Oito de Ouros, baralho autoral do Luna. Uma figura sentada trabalha um pentáculo com martelo e cinzel sobre uma bancada. Há outros pentáculos na parede e construções à vista pela janela."
+      },
+      {
+        "id": "06-variar-tudo-pode-produzir-algo-melhor-sem-explicar-por-que",
+        "title": "Variar tudo pode produzir algo melhor sem explicar por quê",
+        "type": "study",
+        "paragraphs": [
+          "Na segunda legenda, você mudou a posição, o tamanho das letras e as palavras. A leitora encontrou a informação mais cedo.",
+          "O que já pode afirmar? O que um teste menor ajudaria a descobrir?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A segunda versão funcionou melhor para essa leitora. Ainda não sabemos qual mudança mais ajudou. Se a dúvida agora é sobre a posição da legenda, teste outra posição mantendo o texto e o tamanho das letras."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-escolha-um-padrao-que-permita-tentar",
+        "title": "Escolha um padrão que permita tentar",
+        "type": "study",
+        "paragraphs": [
+          "Você quer praticar uma associação sustentada por uma pista. A regra que escreveu é: ‘A interpretação tem de ser original e perfeita’.",
+          "Troque essa exigência por um critério que consiga examinar em uma frase."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um critério",
+            "paragraphs": [
+              "‘Consigo apontar uma pista e explicar, em uma frase, como a associação ajuda a responder a esta pergunta.’ Isso diz o que praticar agora, sem exigir uma leitura definitiva."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-repeticao-ajuda-a-aprender-o-gesto",
+        "title": "Qual repetição ajuda a aprender o gesto?",
+        "paragraphs": [
+          "Sua descrição diz ‘há uma taça na cena’. Uma colega aponta outra taça. Você quer descobrir se indicar a posição em relação à figura torna a frase mais útil."
+        ],
+        "type": "single-choice",
+        "question": "Qual tentativa responde melhor a essa dúvida?",
+        "options": [
+          {
+            "id": "descrever-varias-cartas-novas-e-contar-quantas-frases-saiu-escrevendo",
+            "label": "Descrever várias cartas novas e contar quantas frases saiu escrevendo."
+          },
+          {
+            "id": "fazer-duas-descricoes-do-mesmo-detalhe-uma-sem-localizacao-outra-com-a-posicao-relativa-a-figura-pedir-que-a-colega-aponte-o-detalhe-a-partir-de-cada-frase",
+            "label": "Fazer duas descrições do mesmo detalhe: uma sem localização, outra com a posição relativa à figura. Pedir que a colega aponte o detalhe a partir de cada frase."
+          },
+          {
+            "id": "trocar-de-carta-e-incluir-mais-simbolos-em-cada-descricao",
+            "label": "Trocar de carta e incluir mais símbolos em cada descrição."
+          }
+        ]
+      },
+      {
+        "id": "09-a-devolutiva-precisa-caber-na-proxima-tentativa",
+        "title": "A devolutiva precisa caber na próxima tentativa",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega lhe diz: ‘Encontrei a figura, mas não entendi qual gesto você quis descrever’.",
+          "Escolha um ajuste que responda a essa devolutiva. Não reescreva a associação antes de conferir a descrição do gesto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ajuste",
+            "paragraphs": [
+              "Troco ‘a figura está agindo’ por ‘a mão esquerda se estende em direção à taça’, se esse gesto estiver visível na carta que uso. Peço que a colega aponte o movimento. Termino a observação antes de mexer na interpretação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-erro-pode-localizar-a-parte-a-praticar",
+        "title": "Um erro pode localizar a parte a praticar",
+        "type": "study",
+        "paragraphs": [
+          "Em duas leituras, você encontrou uma boa pista, mas deu a mesma associação para perguntas diferentes. Você achava que precisava decorar mais símbolos.",
+          "Diga qual parte funcionou e qual gesto vale praticar agora. Proponha um exercício que não dependa de acrescentar mais imagens."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exercício",
+            "paragraphs": [
+              "Mantenho a mesma pista e comparo duas perguntas. Para cada uma, explico por que a associação ajuda ou por que preciso de outra. A observação inicial funcionou; o que quero praticar é a ligação com o contexto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-melhora-especifica-nao-e-dominio-geral",
+        "title": "Uma melhora específica não é domínio geral",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "O que posso dizer",
+            "paragraphs": [
+              "Na segunda tentativa, a leitora localizou a taça que eu descrevi."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "O que seria afirmar demais",
+            "paragraphs": [
+              "Agora qualquer pessoa vai conseguir acompanhar qualquer leitura minha."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual parte da habilidade foi conferida? Que outra prática faria sentido depois, se você quiser ampliar o desafio?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A melhora é real no recorte observado. Quando quiser variar a carta, a pergunta ou o público, isso vira outra tentativa, não uma obrigação de provar domínio de uma vez."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-repita-ate-ficar-perfeito",
+        "title": "Reformular “repita até ficar perfeito”",
+        "type": "study",
+        "paragraphs": [
+          "O Oito de Ouros diz que, se repetir bastante, você vai dominar a leitura.",
+          "Reescreva para alguém que repete a mesma frase toda vez que vê uma carta. Defina um gesto, uma comparação e um limite para a repetição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Escolha uma pista e descreva sua posição em duas versões. Compare em qual delas outra pessoa consegue apontá-la. Quando souber o que tornou a frase mais localizável, experimente outra pista, em vez de repetir a mesma frase só para somar tentativas.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-gesto-e-as-pecas-ao-redor",
+        "title": "Lembre o gesto e as peças ao redor",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de trabalho em andamento e outra de repetição. Diga o que você precisaria observar para saber se uma tentativa foi mais útil do que a anterior."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira as relações ou escolha outras. Várias peças à vista ajudam a pensar em comparar. Para descobrir o que mudou, ainda é preciso escolher uma medida ligada ao gesto."
+        ],
+        "cardId": "pentacles-eight",
+        "imageAlt": "Oito de Ouros, baralho autoral do Luna. Uma figura sentada trabalha um pentáculo com martelo e cinzel sobre uma bancada. Há outros pentáculos na parede e construções à vista pela janela."
+      },
+      {
+        "id": "14-duas-tentativas-um-criterio-um-proximo-ajuste",
+        "title": "Duas tentativas, um critério, um próximo ajuste",
+        "type": "study",
+        "paragraphs": [
+          "Você quer praticar descrever um detalhe antes de interpretá-lo. Sua primeira frase só nomeia o objeto. Agora quer descobrir se uma referência de posição torna a descrição mais fácil de conferir.",
+          "Escolha um detalhe visível. Formule duas frases sobre o mesmo detalhe: uma que só o nomeie e outra que diga onde ele está, sem acrescentar um significado. Compare as frases pelo critério ‘consigo apontar o detalhe sem depender de adivinhar?’. Complete mentalmente: ‘Mudei… Na segunda frase, já consigo… Ainda falta… Na próxima tentativa, vou…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma prática possível",
+            "paragraphs": [
+              "Na prancha clássica do Oito de Ouros, posso começar com ‘Há um pentáculo’. Depois digo: ‘Há um pentáculo junto às mãos da figura, na peça em que ela trabalha’. Mantive o objeto e acrescentei sua relação com o gesto. Isso distingue a peça dos outros pentáculos. Se minha carta do Luna não mostrar essa relação com clareza, escolho outro detalhe visível e faço a mesma comparação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-eight",
+        "imageAlt": "Oito de Ouros, baralho autoral do Luna. Uma figura sentada trabalha um pentáculo com martelo e cinzel sobre uma bancada. Há outros pentáculos na parede e construções à vista pela janela."
+      },
+      {
+        "id": "15-ficha-do-oito-de-ouros",
+        "title": "Ficha do Oito de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Desenvolver uma habilidade com tentativas observáveis e ajustes específicos."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Repetir com atenção sem confundir volume, perfeição ou esforço com aprendizagem."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figura trabalhando e ferramenta: um gesto em andamento. Pentáculos dispostos ao redor: possibilidade de comparar, não evidência de melhora automática."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Que gesto estou praticando? O que mantenho igual? Que diferença posso observar? Qual ajuste merece a próxima tentativa?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Mais tentativas garantem domínio” e “Só vale praticar se tudo sair perfeito.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma boa próxima tentativa não precisa ser maior. Precisa responder ao que você acabou de notar."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-repetir-o-que-para-aprender-o-que",
+          "02-o-que-esta-sendo-trabalhado-agora",
+          "03-quantidade-criterio-ou-ajuste",
+          "04-aprender-um-gesto-e-avaliar-um-plano"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-peca-em-trabalho-outras-a-vista",
+          "06-variar-tudo-pode-produzir-algo-melhor-sem-explicar-por-que",
+          "07-escolha-um-padrao-que-permita-tentar",
+          "08-qual-repeticao-ajuda-a-aprender-o-gesto"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-devolutiva-precisa-caber-na-proxima-tentativa",
+          "10-um-erro-pode-localizar-a-parte-a-praticar",
+          "11-uma-melhora-especifica-nao-e-dominio-geral",
+          "12-reformular-repita-ate-ficar-perfeito"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-gesto-e-as-pecas-ao-redor",
+          "14-duas-tentativas-um-criterio-um-proximo-ajuste",
+          "15-ficha-do-oito-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou escolher um gesto, comparar duas tentativas e usar o que observou para orientar a próxima.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-quantidade-criterio-ou-ajuste": {
+      "items": {
+        "fiz-seis-descricoes-hoje": {
+          "expectedCategoryId": "quantidade-produzida",
+          "feedback": {
+            "quantidade-produzida": "A contagem informa quanto foi feito. Ainda não diz se cada descrição permite localizar uma pista.",
+            "criterio-de-pratica": "A contagem informa quanto foi feito. Ainda não diz se cada descrição permite localizar uma pista.",
+            "ajuste-informado": "A contagem informa quanto foi feito. Ainda não diz se cada descrição permite localizar uma pista."
+          }
+        },
+        "uma-leitora-deve-conseguir-apontar-o-detalhe-a-partir-da-minha-frase": {
+          "expectedCategoryId": "criterio-de-pratica",
+          "feedback": {
+            "quantidade-produzida": "A frase define o que será observado para comparar as tentativas.",
+            "criterio-de-pratica": "A frase define o que será observado para comparar as tentativas.",
+            "ajuste-informado": "A frase define o que será observado para comparar as tentativas."
+          }
+        },
+        "a-leitora-encontrou-a-taca-errada-na-proxima-descricao-vou-acrescentar-a-posicao-em-relacao-a-mao-da-figura": {
+          "expectedCategoryId": "ajuste-informado",
+          "feedback": {
+            "quantidade-produzida": "Você muda um elemento porque observou uma dificuldade específica, não apenas porque quer fazer mais uma frase.",
+            "criterio-de-pratica": "Você muda um elemento porque observou uma dificuldade específica, não apenas porque quer fazer mais uma frase.",
+            "ajuste-informado": "Você muda um elemento porque observou uma dificuldade específica, não apenas porque quer fazer mais uma frase."
+          }
+        }
+      }
+    },
+    "08-qual-repeticao-ajuda-a-aprender-o-gesto": {
+      "expectedOptionId": "fazer-duas-descricoes-do-mesmo-detalhe-uma-sem-localizacao-outra-com-a-posicao-relativa-a-figura-pedir-que-a-colega-aponte-o-detalhe-a-partir-de-cada-frase",
+      "feedback": {
+        "descrever-varias-cartas-novas-e-contar-quantas-frases-saiu-escrevendo": "A variedade pode ajudar depois, mas deixa a dúvida sobre a indicação de posição sem comparação.",
+        "fazer-duas-descricoes-do-mesmo-detalhe-uma-sem-localizacao-outra-com-a-posicao-relativa-a-figura-pedir-que-a-colega-aponte-o-detalhe-a-partir-de-cada-frase": "A carta e o detalhe permanecem iguais. O teste mostra o que a indicação de posição acrescenta neste caso.",
+        "trocar-de-carta-e-incluir-mais-simbolos-em-cada-descricao": "Mais símbolos não garantem localização. Trocar a imagem também dificulta comparar o efeito da mudança."
+      }
+    }
+  }
+}

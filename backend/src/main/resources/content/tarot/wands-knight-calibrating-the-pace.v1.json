@@ -1,0 +1,458 @@
+{
+  "lesson": {
+    "id": "wands-knight-calibrating-the-pace",
+    "contentVersion": 1,
+    "title": "Cavaleiro de Paus — Avançar com um ponto de conferência",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir impulso, prontidão e condição ainda não atendida.",
+      "Ler movimento sem prever velocidade, chegada ou temperamento.",
+      "Escolher uma ação que pode avançar e outra que deve aguardar.",
+      "Definir um ponto de conferência para manter, reduzir ou mudar o ritmo."
+    ],
+    "steps": [
+      {
+        "id": "01-estar-pronta-para-agir-nao-torna-tudo-pronto",
+        "title": "Estar pronta para agir não torna tudo pronto",
+        "type": "study",
+        "paragraphs": [
+          "O Cavaleiro de Paus pode destacar a energia de se lançar numa tarefa. Essa energia ajuda a sair da preparação infinita. Para que sirva ao trabalho, vale distinguir o que já pode avançar do que ainda depende de uma condição, de uma pessoa ou de um teste.",
+          "Pense numa ideia em que é possível começar hoje sem anunciar a entrega inteira."
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Pode aproveitar o entusiasmo. Só confira se a porta está aberta antes de convidar todo mundo para entrar."
+        }
+      },
+      {
+        "id": "02-posicao-nao-e-cronometro",
+        "title": "Posição não é cronômetro",
+        "type": "study",
+        "paragraphs": [
+          "Procure uma postura ou direção que dê impressão de movimento. Se houver cavalo, observe a relação da figura com ele. Se não for claro, descreva uma inclinação ou um contraste na imagem."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘O cavalo ergue as patas dianteiras’ é uma descrição da cena clássica. ‘Ele vai chegar antes de todo mundo’ inventa um trajeto e uma medida de tempo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-knight",
+        "imageAlt": "Cavaleiro de Paus, baralho autoral do Luna. Uma figura de armadura ergue um bastão com brotos sobre um cavalo com as patas dianteiras levantadas; há pirâmides ao fundo."
+      },
+      {
+        "id": "03-impulso-preparo-ou-condicao-pendente",
+        "title": "Impulso, preparo ou condição pendente?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo quer demonstrar um exercício num encontro. Classifique o que cada frase informa.",
+        "items": [
+          {
+            "id": "tivemos-vontade-de-mostrar-o-exercicio-ja-no-proximo-encontro",
+            "label": "Tivemos vontade de mostrar o exercício já no próximo encontro."
+          },
+          {
+            "id": "a-primeira-parte-foi-ensaiada-com-o-material-aprovado",
+            "label": "A primeira parte foi ensaiada com o material aprovado."
+          },
+          {
+            "id": "ainda-nao-sabemos-se-o-espaco-permite-a-demonstracao-inteira",
+            "label": "Ainda não sabemos se o espaço permite a demonstração inteira."
+          }
+        ],
+        "categories": [
+          {
+            "id": "impulso",
+            "label": "Impulso"
+          },
+          {
+            "id": "preparo-confirmado",
+            "label": "Preparo confirmado"
+          },
+          {
+            "id": "condicao-pendente",
+            "label": "Condição pendente"
+          }
+        ]
+      },
+      {
+        "id": "04-pajem-e-cavaleiro-investigar-ou-mobilizar",
+        "title": "Pajem e Cavaleiro: investigar ou mobilizar?",
+        "type": "study",
+        "paragraphs": [
+          "Uma equipe tem duas maneiras de abrir uma prática."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Pajem",
+            "paragraphs": [
+              "Qual pequena diferença queremos comparar antes de dizer que uma abertura orienta melhor quem chega?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Cavaleiro",
+            "paragraphs": [
+              "Já temos material para pôr uma abertura em movimento. Qual rodada podemos fazer agora e em que ponto vamos conferir se ainda cabe avançar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Explorar dá foco ao que falta saber. Mobilizar organiza uma ação que já pode começar. Uma coisa não elimina a outra."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-energia-do-gesto",
+        "title": "A energia do gesto",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, o cavalo aparece com as patas dianteiras erguidas, e a figura segura um bastão. A composição pode sugerir prontidão e intensidade. Ela não indica se esse ritmo é adequado ao terreno.",
+          "Escolha uma pista de movimento nesta arte. Imagine o mesmo impulso numa tarefa que pode ser desfeita e noutra que envolve compromissos de várias pessoas. Em qual delas a primeira verificação precisa acontecer mais cedo?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-knight",
+        "imageAlt": "Cavaleiro de Paus, baralho autoral do Luna. Uma figura de armadura ergue um bastão com brotos sobre um cavalo com as patas dianteiras levantadas; há pirâmides ao fundo."
+      },
+      {
+        "id": "06-o-terreno-nao-aparece-inteiro",
+        "title": "O terreno não aparece inteiro",
+        "type": "study",
+        "paragraphs": [
+          "Você consegue gravar um ensaio agora, mas ainda não combinou com as outras pessoas se o vídeo pode ser divulgado.",
+          "O que pode avançar sem tratar a segunda decisão como já tomada?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Um ensaio só com material próprio, para conferir a duração, pode acontecer agora. Divulgar uma gravação com outras pessoas depende do acordo de quem participa. Velocidade de execução não substitui essa condição."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-um-freio-que-preserva-movimento",
+        "title": "Um freio que preserva movimento",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um projeto pequeno. Defina a primeira ação, o ponto em que vai parar para conferir e o sinal que permite continuar. Não espere o fim de tudo para descobrir se o ritmo serve."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ponto de conferência",
+            "paragraphs": [
+              "Gravo o primeiro minuto e escuto antes de gravar o resto. Se a instrução principal já estiver reconhecível, prossigo. Se a fala estiver rápida demais para acompanhar, ajusto antes de repetir o mesmo ritmo por mais cinco minutos."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-agir-sem-atropelar-uma-condicao",
+        "title": "Agir sem atropelar uma condição",
+        "paragraphs": [
+          "A equipe tem material para ensaiar uma demonstração. Ainda não há confirmação de que a sala final comporte a montagem. O ensaio pode ser feito com uma mesa menor."
+        ],
+        "type": "single-choice",
+        "question": "Qual ação aproveita o impulso e protege a condição pendente?",
+        "options": [
+          {
+            "id": "anunciar-a-montagem-completa-agora-e-ajustar-o-espaco-no-dia",
+            "label": "Anunciar a montagem completa agora e ajustar o espaço no dia."
+          },
+          {
+            "id": "ensaiar-em-escala-menor-registrar-o-espaco-usado-e-decidir-a-montagem-final-depois-de-confirmar-a-sala",
+            "label": "Ensaiar em escala menor, registrar o espaço usado e decidir a montagem final depois de confirmar a sala."
+          },
+          {
+            "id": "cancelar-todo-ensaio-ate-ter-certeza-de-que-a-montagem-completa-vai-funcionar",
+            "label": "Cancelar todo ensaio até ter certeza de que a montagem completa vai funcionar."
+          }
+        ]
+      },
+      {
+        "id": "09-cavaleiro-e-oito-ritmo-da-acao-ou-ordem-das-informacoes",
+        "title": "Cavaleiro e Oito: ritmo da ação ou ordem das informações?",
+        "type": "study",
+        "paragraphs": [
+          "O grupo recebeu a confirmação da sala e ainda espera a lista de materiais. A abertura pode ser ensaiada agora."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Oito de Paus",
+            "paragraphs": [
+              "Que informação atualiza o aviso? Qual instrução depende da lista que ainda não chegou?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Cavaleiro de Paus",
+            "paragraphs": [
+              "Qual ensaio já posso mobilizar e em que ponto confiro se esse ritmo ainda ajuda o grupo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Ordenar atualizações evita confusão. Calibrar a ação evita que o movimento ultrapasse as condições de realizá-la."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-mudar-o-ritmo-depois-de-observar",
+        "title": "Mudar o ritmo depois de observar",
+        "type": "study",
+        "paragraphs": [
+          "Você apresentou dois gestos sem pausa. As pessoas viram o primeiro, mas já começaram a tentar quando mostrou o segundo.",
+          "Diga o que vale preservar e o que precisa mudar antes de continuar. Use a reação observada, não um rótulo sobre a turma."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ajuste",
+            "paragraphs": [
+              "Preservo a demonstração direta. Dou tempo para a primeira tentativa e mostro o segundo gesto depois. A evidência é a sobreposição entre a tentativa e a segunda instrução, não uma suposta falta de interesse."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-comecar-nao-obriga-outras-pessoas-a-acompanhar",
+        "title": "Começar não obriga outras pessoas a acompanhar",
+        "type": "study",
+        "paragraphs": [
+          "Você fez um esboço na mesma noite em que teve a ideia e já quer montar uma apresentação em grupo. As colegas ainda não viram a proposta.",
+          "Escreva mentalmente um convite que diferencie sua iniciativa do compromisso que as demais ainda precisam escolher."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um convite",
+            "paragraphs": [
+              "‘Fiz um primeiro esboço. Se a ideia interessar, podemos olhar juntas e escolher o que caberia fazer. Não marquei uma entrega nem contei com a participação de ninguém ainda.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-va-antes-que-seja-tarde",
+        "title": "Reformular “vá antes que seja tarde”",
+        "type": "study",
+        "paragraphs": [
+          "O Cavaleiro diz que você precisa correr ou perderá a chance.",
+          "Reescreva para uma equipe que pode testar a abertura hoje, mas ainda não pode prometer data de apresentação."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Use o impulso para ensaiar a abertura. Depois de uma rodada, confira se ela funciona com o material e o tempo disponíveis. A data precisa de outro acordo.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-postura-nao-a-chegada",
+        "title": "Lembre a postura, não a chegada",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica que dê sensação de intensidade. Diga uma coisa que ela não permite saber sobre o ritmo da ação."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a pista ou use outro gesto visível. Podemos imaginar uma ação começando sem saber se sua melhor continuação é acelerar, manter o ritmo ou fazer uma pausa."
+        ],
+        "cardId": "wands-knight",
+        "imageAlt": "Cavaleiro de Paus, baralho autoral do Luna. Uma figura de armadura ergue um bastão com brotos sobre um cavalo com as patas dianteiras levantadas; há pirâmides ao fundo."
+      },
+      {
+        "id": "14-uma-partida-e-um-ponto-de-decisao",
+        "title": "Uma partida e um ponto de decisão",
+        "type": "study",
+        "paragraphs": [
+          "Amanhã, você quer conduzir uma leitura com vozes diferentes. Hoje há tempo para ensaiar a primeira troca de voz, mas duas pessoas que participarão amanhã ainda não receberam o roteiro.",
+          "Escolha uma pista e complete: ‘Posso pôr em movimento… Não vou assumir ainda… Confiro depois de… Se observar…, ajusto…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma prática possível",
+            "paragraphs": [
+              "O cavalo erguido na cena clássica me faz pensar em energia disponível, não em prontidão de todo o grupo. Ensaio a primeira troca com quem já tem o roteiro. Não considero confirmada a sequência de amanhã. Depois de uma rodada, confiro se as entradas foram reconhecidas. Se as falas se sobrepuserem, marco as passagens antes de ampliar o ensaio e envio o roteiro com essas marcas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-knight",
+        "imageAlt": "Cavaleiro de Paus, baralho autoral do Luna. Uma figura de armadura ergue um bastão com brotos sobre um cavalo com as patas dianteiras levantadas; há pirâmides ao fundo."
+      },
+      {
+        "id": "15-ficha-do-cavaleiro-de-paus",
+        "title": "Ficha do Cavaleiro de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Mobilizar uma ação que já cabe e calibrar seu ritmo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Energia que abre caminho versus pressa que presume condições ou compromissos ainda não confirmados."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Cavalo erguido: intensidade visível. Figura com bastão: gesto de mobilização possível. Terreno: contexto parcial."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que pode começar agora? O que ainda depende de quê? Onde confiro o efeito? Qual sinal muda o ritmo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta prevê chegada rápida” e “Uma pessoa entusiasmada precisa agir sem perguntar”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "O impulso serve para começar. A observação ajuda a escolher como continuar."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-estar-pronta-para-agir-nao-torna-tudo-pronto",
+          "02-posicao-nao-e-cronometro",
+          "03-impulso-preparo-ou-condicao-pendente",
+          "04-pajem-e-cavaleiro-investigar-ou-mobilizar"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-energia-do-gesto",
+          "06-o-terreno-nao-aparece-inteiro",
+          "07-um-freio-que-preserva-movimento",
+          "08-agir-sem-atropelar-uma-condicao"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-cavaleiro-e-oito-ritmo-da-acao-ou-ordem-das-informacoes",
+          "10-mudar-o-ritmo-depois-de-observar",
+          "11-comecar-nao-obriga-outras-pessoas-a-acompanhar",
+          "12-reformular-va-antes-que-seja-tarde"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-postura-nao-a-chegada",
+          "14-uma-partida-e-um-ponto-de-decisao",
+          "15-ficha-do-cavaleiro-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou iniciar uma ação sem transformar energia em pressa e escolheu um ponto para conferir o próximo passo.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-impulso-preparo-ou-condicao-pendente": {
+      "items": {
+        "tivemos-vontade-de-mostrar-o-exercicio-ja-no-proximo-encontro": {
+          "expectedCategoryId": "impulso",
+          "feedback": {
+            "impulso": "Há energia e vontade de iniciar. A frase não confirma que a demonstração esteja pronta.",
+            "preparo-confirmado": "Há energia e vontade de iniciar. A frase não confirma que a demonstração esteja pronta.",
+            "condicao-pendente": "Há energia e vontade de iniciar. A frase não confirma que a demonstração esteja pronta."
+          }
+        },
+        "a-primeira-parte-foi-ensaiada-com-o-material-aprovado": {
+          "expectedCategoryId": "preparo-confirmado",
+          "feedback": {
+            "impulso": "Uma parte já pode ser executada nas condições descritas.",
+            "preparo-confirmado": "Uma parte já pode ser executada nas condições descritas.",
+            "condicao-pendente": "Uma parte já pode ser executada nas condições descritas."
+          }
+        },
+        "ainda-nao-sabemos-se-o-espaco-permite-a-demonstracao-inteira": {
+          "expectedCategoryId": "condicao-pendente",
+          "feedback": {
+            "impulso": "A escala completa depende de uma informação que ainda não chegou.",
+            "preparo-confirmado": "A escala completa depende de uma informação que ainda não chegou.",
+            "condicao-pendente": "A escala completa depende de uma informação que ainda não chegou."
+          }
+        }
+      }
+    },
+    "08-agir-sem-atropelar-uma-condicao": {
+      "expectedOptionId": "ensaiar-em-escala-menor-registrar-o-espaco-usado-e-decidir-a-montagem-final-depois-de-confirmar-a-sala",
+      "feedback": {
+        "anunciar-a-montagem-completa-agora-e-ajustar-o-espaco-no-dia": "Converte uma condição em aberto numa promessa que a equipe talvez não consiga cumprir.",
+        "ensaiar-em-escala-menor-registrar-o-espaco-usado-e-decidir-a-montagem-final-depois-de-confirmar-a-sala": "Há avanço imediato, informação útil e um limite claro para o compromisso que ainda não cabe.",
+        "cancelar-todo-ensaio-ate-ter-certeza-de-que-a-montagem-completa-vai-funcionar": "A falta de confirmação impede a decisão final, mas não impede a tentativa menor."
+      }
+    }
+  }
+}

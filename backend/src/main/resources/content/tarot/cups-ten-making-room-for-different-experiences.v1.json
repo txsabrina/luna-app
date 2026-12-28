@@ -1,0 +1,458 @@
+{
+  "lesson": {
+    "id": "cups-ten-making-room-for-different-experiences",
+    "contentVersion": 1,
+    "title": "Dez de Copas — O que faz um encontro funcionar para pessoas diferentes?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir uma imagem de harmonia de condições observáveis de convivência.",
+      "Reconhecer que pessoas podem pertencer ao mesmo grupo com necessidades diferentes.",
+      "Formular uma pergunta que não induza aprovação.",
+      "Ajustar uma condição comum sem exigir uma forma única de vínculo ou participação."
+    ],
+    "steps": [
+      {
+        "id": "01-uma-boa-lembranca-nao-responde-por-todo-mundo",
+        "title": "Uma boa lembrança não responde por todo mundo",
+        "type": "study",
+        "paragraphs": [
+          "O Dez de Copas pode ajudar a pensar no bem-estar compartilhado: o que permite às pessoas estar juntas de uma forma que lhes faça sentido? Uma imagem de harmonia pode orientar a pergunta. Não demonstra que todas participaram, concordaram ou se sentiram da mesma maneira.",
+          "Imagine um encontro de que você gostou. O que poderia perguntar para descobrir como ele funcionou para alguém sentado em outro lugar?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "A foto pode ficar bonita enquanto alguém ainda está procurando uma cadeira de onde consiga ouvir."
+        }
+      },
+      {
+        "id": "02-quem-e-o-que-aparece-no-mesmo-quadro",
+        "title": "Quem e o que aparece no mesmo quadro?",
+        "type": "study",
+        "paragraphs": [
+          "Descreva a relação entre as figuras e um elemento do entorno. Se houver um arco, diga o que ele abrange. Se não houver, observe como primeiro plano e fundo se organizam."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘As figuras estão sob um arco de taças’ descreve a versão clássica. ‘Todas se sentem seguras ali’ pede informação que o enquadramento não oferece."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-ten",
+        "imageAlt": "Dez de Copas, baralho autoral do Luna. Dez taças acompanham um arco-íris sobre duas figuras de braços erguidos e duas crianças, próximas a um rio."
+      },
+      {
+        "id": "03-aparencia-condicao-ou-experiencia-relatada",
+        "title": "Aparência, condição ou experiência relatada?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma roda mudou de sala. Classifique o que cada frase informa.",
+        "items": [
+          {
+            "id": "na-foto-as-pessoas-aparecem-reunidas-em-torno-da-mesma-mesa",
+            "label": "Na foto, as pessoas aparecem reunidas em torno da mesma mesa."
+          },
+          {
+            "id": "ha-uma-copia-do-texto-para-cada-pessoa-e-espaco-para-mudar-de-assento",
+            "label": "Há uma cópia do texto para cada pessoa e espaço para mudar de assento."
+          },
+          {
+            "id": "uma-participante-disse-que-conseguiu-ler-e-fazer-perguntas-desta-vez",
+            "label": "Uma participante disse que conseguiu ler e fazer perguntas desta vez."
+          }
+        ],
+        "categories": [
+          {
+            "id": "aparencia-do-encontro",
+            "label": "Aparência do encontro"
+          },
+          {
+            "id": "condicao-de-participacao",
+            "label": "Condição de participação"
+          },
+          {
+            "id": "experiencia-relatada",
+            "label": "Experiência relatada"
+          }
+        ]
+      },
+      {
+        "id": "04-celebrar-um-momento-e-sustentar-a-convivencia",
+        "title": "Celebrar um momento e sustentar a convivência",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda comemorou sua primeira leitura. Agora pretende seguir se reunindo por mais um mês."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Três de Copas",
+            "paragraphs": [
+              "Como partilhamos o momento sem exigir que todas celebrem do mesmo modo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dez de Copas",
+            "paragraphs": [
+              "Que condições precisam continuar disponíveis para que pessoas diferentes consigam voltar e participar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A partilha de um momento e a sustentação de um arranjo de convivência podem se ajudar. Uma não demonstra a outra."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-arco-reune-a-cena-nao-as-opinioes",
+        "title": "Um arco reúne a cena, não as opiniões",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, dez taças aparecem num arco acima das figuras. A imagem pode sugerir um horizonte comum ou uma aspiração de convivência. Não estabelece qual forma de família ou grupo seria necessária para vivê-la.",
+          "Escolha na arte do Luna uma pista que reúna elementos diferentes. Depois diga o que um grupo pode compartilhar sem exigir que todas as pessoas tenham a mesma função."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-ten",
+        "imageAlt": "Dez de Copas, baralho autoral do Luna. Dez taças acompanham um arco-íris sobre duas figuras de braços erguidos e duas crianças, próximas a um rio."
+      },
+      {
+        "id": "06-no-mesmo-lugar-em-gestos-diferentes",
+        "title": "No mesmo lugar, em gestos diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, duas figuras erguem os braços, enquanto duas crianças aparecem numa postura que evoca dança. Descrever gestos distintos permite começar por diferenças, em vez de presumir um sentimento único.",
+          "Que diferença há entre ‘Todas tiveram acesso à atividade’ e ‘Todas tiveram de participar do mesmo modo’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase admite diferentes formas de usar o encontro. A segunda transforma igualdade em uma exigência de comportamento."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-que-a-paisagem-nao-mostra",
+        "title": "O que a paisagem não mostra?",
+        "type": "study",
+        "paragraphs": [
+          "Uma casa e uma paisagem aparecem ao fundo na versão clássica. Elas ajudam a situar a cena, mas não descrevem as regras, os cuidados ou as dificuldades que fazem parte da vida naquele lugar.",
+          "Num grupo fictício que parece acolhedor, escolha uma condição que vale investigar: acesso ao material, horário ou modo de pedir ajuda. Formule uma pergunta que aceite uma resposta crítica."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Em que momento foi fácil acompanhar? Em que momento você precisou de algo que não estava disponível?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-perguntar-sem-pedir-que-confirmem-a-harmonia",
+        "title": "Perguntar sem pedir que confirmem a harmonia",
+        "paragraphs": [
+          "O encontro terminou com aplausos. Depois, duas pessoas disseram que não conseguiam ouvir da parte de trás da sala."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta usa os dois dados para melhorar a próxima roda?",
+        "options": [
+          {
+            "id": "registrar-que-a-atividade-foi-bem-recebida-e-tratar-a-escuta-como-resolvida-ja-que-houve-aplausos",
+            "label": "Registrar que a atividade foi bem recebida e tratar a escuta como resolvida, já que houve aplausos."
+          },
+          {
+            "id": "decidir-que-o-encontro-falhou-para-todo-mundo-e-retirar-a-leitura-do-proximo-programa",
+            "label": "Decidir que o encontro falhou para todo mundo e retirar a leitura do próximo programa."
+          },
+          {
+            "id": "reconhecer-a-reacao-positiva-perguntar-onde-a-escuta-falhou-e-testar-outra-disposicao-antes-do-proximo-encontro",
+            "label": "Reconhecer a reação positiva, perguntar onde a escuta falhou e testar outra disposição antes do próximo encontro."
+          }
+        ]
+      },
+      {
+        "id": "09-uma-condicao-boa-para-alguem-pode-nao-bastar-para-outra-pessoa",
+        "title": "Uma condição boa para alguém pode não bastar para outra pessoa",
+        "type": "study",
+        "paragraphs": [
+          "As instruções por escrito ajudaram quem gosta de reler. Uma participante que chegou depois precisava saber qual era o primeiro gesto, mas a folha começava pela explicação completa.",
+          "Proponha uma mudança que preserve a possibilidade de reler e torne o primeiro gesto mais fácil de localizar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ajuste",
+            "paragraphs": [
+              "Destaco o primeiro passo no início da folha e mantenho a explicação completa logo abaixo. Não preciso escolher entre quem quer começar e quem prefere consultar os detalhes."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-sinal-compartilhado-nao-exige-uma-resposta-identica",
+        "title": "Um sinal compartilhado não exige uma resposta idêntica",
+        "type": "study",
+        "paragraphs": [
+          "Para uma roda de estudo, proponha um sinal de que as pessoas conseguiram participar. O sinal deve admitir que algumas fizeram uma pergunta, outras tentaram uma leitura e outras escolheram ouvir."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um critério",
+            "paragraphs": [
+              "Pergunto se cada pessoa encontrou uma forma de participar que desejava usar e o que a impediu, se não encontrou. Não conto só quantas falaram."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-o-que-aprendemos-com-o-desacordo",
+        "title": "O que aprendemos com o desacordo?",
+        "type": "study",
+        "paragraphs": [
+          "Parte da turma quer encontros mais longos para conversar. Outra parte só consegue permanecer por uma hora."
+        ],
+        "blocks": [
+          {
+            "label": "Uma unanimidade inventada",
+            "paragraphs": [
+              "Todo mundo gosta da roda; quem sai cedo só precisa se organizar melhor."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Uma condição que pode ser revista",
+            "paragraphs": [
+              "Façamos a leitura principal na primeira hora. A conversa extra pode ser opcional, sem decisões que excluam quem saiu."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Conviver não significa que todas as preferências caibam sem ajuste. O desacordo pode tornar visível o que precisa mudar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-esta-e-a-familia-perfeita",
+        "title": "Reformular “esta é a família perfeita”",
+        "type": "study",
+        "paragraphs": [
+          "O Dez de Copas mostra que todo mundo está feliz junto.",
+          "Reescreva para um grupo que quer entender o que fez uma atividade funcionar. Nomeie algo que já pode ser observado e uma experiência que ainda precisa ser ouvida."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A roda conseguiu terminar a leitura e abrir espaço para comentários. Vamos perguntar se as pessoas conseguiram ouvir e participar como queriam, sem presumir que o encontro foi igual para todas.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-reune-e-o-que-diferencia",
+        "title": "Lembre o que reúne e o que diferencia",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica que abranja a cena e um gesto que diferencie as figuras. Diga o que pode ser compartilhado sem ser igual."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras da releitura. Estar no mesmo quadro permite falar de um contexto comum, não de uma experiência unânime."
+        ],
+        "cardId": "cups-ten",
+        "imageAlt": "Dez de Copas, baralho autoral do Luna. Dez taças acompanham um arco-íris sobre duas figuras de braços erguidos e duas crianças, próximas a um rio."
+      },
+      {
+        "id": "14-um-encontro-comum-mais-de-uma-experiencia",
+        "title": "Um encontro comum, mais de uma experiência",
+        "type": "study",
+        "paragraphs": [
+          "Você organiza uma roda de leituras. Algumas pessoas querem ler em voz alta, outras preferem acompanhar no papel. Quem chega depois tem dificuldade de descobrir em que trecho o grupo está.",
+          "Escolha uma pista e complete: ‘O que queremos partilhar é… As pessoas precisam de condições diferentes para… Um ajuste que pode ajudar é… Para saber se ajudou, vou perguntar…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O arco clássico me lembra um contexto que pode reunir gestos diferentes. Queremos acompanhar o mesmo texto. Deixo cópias disponíveis e marco a página atual num cartão visível. Depois pergunto: ‘Você conseguiu localizar o trecho quando quis acompanhar? O que ainda dificultou?’. Posso reconhecer o resultado sem pedir que todo mundo tenha gostado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-ten",
+        "imageAlt": "Dez de Copas, baralho autoral do Luna. Dez taças acompanham um arco-íris sobre duas figuras de braços erguidos e duas crianças, próximas a um rio."
+      },
+      {
+        "id": "15-ficha-do-dez-de-copas",
+        "title": "Ficha do Dez de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer e sustentar as condições de uma experiência em comum."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Valorizar a harmonia sem mascarar diferenças ou exigir unanimidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Arco de taças: um horizonte comum possível. Gestos diferentes: maneiras distintas de estar na cena. Paisagem e casa: contexto de convivência, não modelo obrigatório."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que partilhamos? Quem pôde participar como queria? Que condição ajudou? O que precisamos ouvir ou mudar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A imagem prova que todo mundo está feliz” e “Só existe uma forma certa de viver bem em conjunto.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Estar bem junto não precisa significar fazer a mesma cara na foto."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-uma-boa-lembranca-nao-responde-por-todo-mundo",
+          "02-quem-e-o-que-aparece-no-mesmo-quadro",
+          "03-aparencia-condicao-ou-experiencia-relatada",
+          "04-celebrar-um-momento-e-sustentar-a-convivencia"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-arco-reune-a-cena-nao-as-opinioes",
+          "06-no-mesmo-lugar-em-gestos-diferentes",
+          "07-o-que-a-paisagem-nao-mostra",
+          "08-perguntar-sem-pedir-que-confirmem-a-harmonia"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-uma-condicao-boa-para-alguem-pode-nao-bastar-para-outra-pessoa",
+          "10-um-sinal-compartilhado-nao-exige-uma-resposta-identica",
+          "11-o-que-aprendemos-com-o-desacordo",
+          "12-reformular-esta-e-a-familia-perfeita"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-reune-e-o-que-diferencia",
+          "14-um-encontro-comum-mais-de-uma-experiencia",
+          "15-ficha-do-dez-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou investigar o que sustenta uma experiência compartilhada sem falar por todas as pessoas.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-aparencia-condicao-ou-experiencia-relatada": {
+      "items": {
+        "na-foto-as-pessoas-aparecem-reunidas-em-torno-da-mesma-mesa": {
+          "expectedCategoryId": "aparencia-do-encontro",
+          "feedback": {
+            "aparencia-do-encontro": "A imagem mostra agrupamento; não diz como foi acompanhar a conversa de cada lugar.",
+            "condicao-de-participacao": "A imagem mostra agrupamento; não diz como foi acompanhar a conversa de cada lugar.",
+            "experiencia-relatada": "A imagem mostra agrupamento; não diz como foi acompanhar a conversa de cada lugar."
+          }
+        },
+        "ha-uma-copia-do-texto-para-cada-pessoa-e-espaco-para-mudar-de-assento": {
+          "expectedCategoryId": "condicao-de-participacao",
+          "feedback": {
+            "aparencia-do-encontro": "Esses recursos podem facilitar a leitura. Ainda é possível perguntar se bastaram a quem estava lá.",
+            "condicao-de-participacao": "Esses recursos podem facilitar a leitura. Ainda é possível perguntar se bastaram a quem estava lá.",
+            "experiencia-relatada": "Esses recursos podem facilitar a leitura. Ainda é possível perguntar se bastaram a quem estava lá."
+          }
+        },
+        "uma-participante-disse-que-conseguiu-ler-e-fazer-perguntas-desta-vez": {
+          "expectedCategoryId": "experiencia-relatada",
+          "feedback": {
+            "aparencia-do-encontro": "A frase dá acesso ao que uma pessoa relatou, sem usar esse relato para falar por todo o grupo.",
+            "condicao-de-participacao": "A frase dá acesso ao que uma pessoa relatou, sem usar esse relato para falar por todo o grupo.",
+            "experiencia-relatada": "A frase dá acesso ao que uma pessoa relatou, sem usar esse relato para falar por todo o grupo."
+          }
+        }
+      }
+    },
+    "08-perguntar-sem-pedir-que-confirmem-a-harmonia": {
+      "expectedOptionId": "reconhecer-a-reacao-positiva-perguntar-onde-a-escuta-falhou-e-testar-outra-disposicao-antes-do-proximo-encontro",
+      "feedback": {
+        "registrar-que-a-atividade-foi-bem-recebida-e-tratar-a-escuta-como-resolvida-ja-que-houve-aplausos": "Os aplausos não informam se era possível ouvir de todos os lugares.",
+        "decidir-que-o-encontro-falhou-para-todo-mundo-e-retirar-a-leitura-do-proximo-programa": "A dificuldade merece resposta, mas não demonstra que o formato inteiro precise ser descartado.",
+        "reconhecer-a-reacao-positiva-perguntar-onde-a-escuta-falhou-e-testar-outra-disposicao-antes-do-proximo-encontro": "Você mantém o que foi observado e ajusta uma condição que limitou a participação."
+      }
+    }
+  }
+}

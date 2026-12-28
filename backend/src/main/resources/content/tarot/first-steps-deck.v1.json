@@ -1,0 +1,315 @@
+{
+  "lesson": {
+    "id": "first-steps-deck",
+    "contentVersion": 1,
+    "status": "AVAILABLE",
+    "title": "Conheça seu baralho",
+    "description": "Aprenda a encontrar uma carta e reconhecer seu grupo, sem decorar as 78.",
+    "objectives": [
+      "Reconhecer a organização de 78 cartas no baralho de referência.",
+      "Distinguir Arcanos Maiores, cartas numeradas dos naipes e figuras da corte.",
+      "Usar nome, número e naipe para localizar uma carta no catálogo.",
+      "Entender por que localizar a carta vem antes de interpretar."
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-um-mapa-nao-uma-lista-para-decorar",
+          "02-o-nome-ja-ajuda-a-procurar"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "03-da-entrada-ao-fim-de-um-naipe",
+          "04-maior-carta-do-naipe-ou-figura-da-corte"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "05-o-numero-sozinho-nao-resolve",
+          "06-que-caminho-permite-encontrar-a-carta"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "07-encontre-e-ensine-o-caminho",
+          "08-ficha-onde-encontro-esta-carta"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "01-um-mapa-nao-uma-lista-para-decorar",
+        "title": "Um mapa, não uma lista para decorar",
+        "lume": {
+          "mood": "curious",
+          "message": "Setenta e oito cartas parecem muita coisa até você perceber que não precisa procurar todas no mesmo lugar."
+        },
+        "type": "study",
+        "paragraphs": [
+          "No baralho que usamos como referência, há 22 Arcanos Maiores e 56 Arcanos Menores. Os Menores se dividem em quatro naipes: Paus, Copas, Espadas e Ouros. Cada naipe tem 14 cartas: dez do Ás ao Dez e quatro figuras da corte.",
+          "Esse mapa serve para localizar. Saber que o Cinco de Copas fica em Copas ainda não diz como você vai interpretá-lo — e tudo bem.",
+          "Antes de abrir o catálogo, tente dizer em qual grupo procuraria uma carta chamada ‘Cinco de Copas’."
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "02-o-nome-ja-ajuda-a-procurar",
+        "title": "O nome já ajuda a procurar",
+        "type": "study",
+        "paragraphs": [
+          "Compare três nomes. Antes de abrir cada apoio, tente dizer onde procuraria a carta."
+        ],
+        "blocks": [
+          {
+            "label": "O Louco",
+            "paragraphs": [
+              "Arcanos Maiores. No Luna, ele aparece com o número 0. O zero o identifica na sequência dos Maiores; não indica um naipe."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Cinco de Copas",
+            "paragraphs": [
+              "Arcanos Menores → Copas. ‘Cinco’ indica a posição entre as cartas do naipe, e ‘Copas’ indica em qual grupo procurar."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Rainha de Espadas",
+            "paragraphs": [
+              "Arcanos Menores → Espadas. ‘Rainha’ identifica uma figura da corte; não é uma posição entre Ás e Dez."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Para navegar, comece pelo nome que você tem. Não é preciso descobrir pelo desenho se uma carta pertence a determinado grupo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "03-da-entrada-ao-fim-de-um-naipe",
+        "title": "Da entrada ao fim de um naipe",
+        "type": "study",
+        "paragraphs": [
+          "Dentro de cada naipe, separe dois conjuntos: as cartas do Ás ao Dez e as quatro figuras da corte. O naipe continua sendo o mesmo quando muda o tipo de carta.",
+          "O Ás faz parte do naipe mesmo sem trazer o nome ‘Um’? Uma Rainha deixa de pertencer ao naipe porque não é uma carta numerada?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver como o naipe se organiza",
+            "paragraphs": [
+              "O Ás abre o conjunto que vai até o Dez. A Rainha pertence à corte do mesmo naipe. Em outros baralhos, você pode encontrar nomes diferentes para figuras da corte. Para localizar no Luna, siga o nome que o catálogo exibe."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "04-maior-carta-do-naipe-ou-figura-da-corte",
+        "title": "Maior, carta do naipe ou figura da corte?",
+        "instruction": "Classifique cada carta pelo lugar que ela ocupa no baralho. Aqui não estamos avaliando significados.",
+        "categories": [
+          {
+            "id": "arcano-maior",
+            "label": "Arcano Maior"
+          },
+          {
+            "id": "carta-do-as-ao-dez",
+            "label": "Carta do Ás ao Dez"
+          },
+          {
+            "id": "figura-da-corte",
+            "label": "Figura da corte"
+          }
+        ],
+        "type": "classification",
+        "items": [
+          {
+            "id": "item-1",
+            "label": "O Louco"
+          },
+          {
+            "id": "item-2",
+            "label": "Ás de Paus"
+          },
+          {
+            "id": "item-3",
+            "label": "Dez de Ouros"
+          },
+          {
+            "id": "item-4",
+            "label": "Rainha de Espadas"
+          }
+        ]
+      },
+      {
+        "id": "05-o-numero-sozinho-nao-resolve",
+        "title": "O número sozinho não resolve",
+        "type": "study",
+        "paragraphs": [
+          "Você anotou apenas ‘cinco’ e quer reencontrar a carta amanhã."
+        ],
+        "blocks": [
+          {
+            "label": "Se for de um naipe",
+            "paragraphs": [
+              "Há um Cinco em cada um dos quatro naipes. Acrescentar ‘de Copas’ ou ‘de Paus’ é o que permite localizar a carta certa."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Se for um Arcano Maior",
+            "paragraphs": [
+              "No Luna, V identifica O Hierofante na sequência dos Maiores. Esse número não transforma O Hierofante num Cinco de algum naipe."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Na dúvida, anote o nome completo. O número ajuda quando você também sabe de qual sequência ele faz parte."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "06-que-caminho-permite-encontrar-a-carta",
+        "title": "Que caminho permite encontrar a carta?",
+        "question": "Qual caminho usa a informação que o nome já oferece?",
+        "type": "single-choice",
+        "paragraphs": [
+          "Uma pessoa quer reencontrar o Cinco de Copas no Luna depois de vê-lo numa leitura."
+        ],
+        "options": [
+          {
+            "id": "a",
+            "label": "Abrir Arcanos Maiores e procurar a carta V."
+          },
+          {
+            "id": "b",
+            "label": "Abrir Copas e localizar o Cinco dentro desse naipe."
+          },
+          {
+            "id": "c",
+            "label": "Abrir as figuras da corte de Copas e procurar a quinta posição."
+          }
+        ]
+      },
+      {
+        "id": "07-encontre-e-ensine-o-caminho",
+        "title": "Encontre e ensine o caminho",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um destes nomes: O Enforcado, Ás de Paus ou Rainha de Espadas. Explique mentalmente a alguém onde procurá-lo. Depois diga uma coisa que o nome ainda não ensina sobre a imagem."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "‘Procure Rainha de Espadas em Arcanos Menores → Espadas, entre as figuras da corte.’ Isso localiza a carta. Para saber como a figura segura a espada ou para onde olha, ainda preciso abrir a imagem e observar."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Se estiver com seu baralho ou quiser abrir o catálogo depois, confira o caminho que descreveu. É possível concluir a atividade sem sair desta tela."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-ficha-onde-encontro-esta-carta",
+        "title": "Ficha: onde encontro esta carta?",
+        "lume": {
+          "mood": "curious",
+          "message": "Quando você sabe onde procurar, sobra mais atenção para olhar."
+        },
+        "type": "study",
+        "paragraphs": [
+          "Arcanos Maiores: 22 cartas. Use o nome ou o número da sequência.",
+          "Arcanos Menores: 56 cartas em quatro naipes — Paus, Copas, Espadas e Ouros.",
+          "Em cada naipe: Ás a Dez e quatro figuras da corte.",
+          "Para localizar: identifique o grupo, depois a carta dentro dele.",
+          "Para interpretar: primeiro abra a carta. O nome não substitui a observação."
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Encerrar a aula"
+      }
+    ],
+    "completionMessage": "Você praticou encontrar uma carta pelo nome e pelo grupo, sem precisar decorar o baralho inteiro.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "04-maior-carta-do-naipe-ou-figura-da-corte": {
+      "items": {
+        "item-1": {
+          "expectedCategoryId": "arcano-maior",
+          "feedback": {
+            "arcano-maior": "O Louco é identificado pelo nome e pelo número 0; não pertence a um dos quatro naipes.",
+            "carta-do-as-ao-dez": "O Louco é identificado pelo nome e pelo número 0; não pertence a um dos quatro naipes.",
+            "figura-da-corte": "O Louco é identificado pelo nome e pelo número 0; não pertence a um dos quatro naipes."
+          }
+        },
+        "item-2": {
+          "expectedCategoryId": "carta-do-as-ao-dez",
+          "feedback": {
+            "arcano-maior": "O Ás abre esse conjunto no naipe de Paus.",
+            "carta-do-as-ao-dez": "O Ás abre esse conjunto no naipe de Paus.",
+            "figura-da-corte": "O Ás abre esse conjunto no naipe de Paus."
+          }
+        },
+        "item-3": {
+          "expectedCategoryId": "carta-do-as-ao-dez",
+          "feedback": {
+            "arcano-maior": "O Dez fecha esse conjunto no naipe de Ouros.",
+            "carta-do-as-ao-dez": "O Dez fecha esse conjunto no naipe de Ouros.",
+            "figura-da-corte": "O Dez fecha esse conjunto no naipe de Ouros."
+          }
+        },
+        "item-4": {
+          "expectedCategoryId": "figura-da-corte",
+          "feedback": {
+            "arcano-maior": "A Rainha pertence à corte de Espadas. ‘Espadas’ localiza o naipe; ‘Rainha’ distingue a carta dentro dele.",
+            "carta-do-as-ao-dez": "A Rainha pertence à corte de Espadas. ‘Espadas’ localiza o naipe; ‘Rainha’ distingue a carta dentro dele.",
+            "figura-da-corte": "A Rainha pertence à corte de Espadas. ‘Espadas’ localiza o naipe; ‘Rainha’ distingue a carta dentro dele."
+          }
+        }
+      }
+    },
+    "06-que-caminho-permite-encontrar-a-carta": {
+      "expectedOptionId": "b",
+      "feedback": {
+        "a": "O número V identifica O Hierofante entre os Maiores. ‘De Copas’ muda o grupo que precisamos abrir.",
+        "b": "Você usa primeiro o naipe para chegar ao grupo e, depois, o número para distinguir a carta.",
+        "c": "Copas é o grupo certo. O Cinco, porém, está no conjunto do Ás ao Dez, não na corte."
+      }
+    }
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "cups-six-adapting-a-remembered-practice",
+    "contentVersion": 1,
+    "title": "Seis de Copas — Levar algo da lembrança sem tentar voltar no tempo",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir lembrança, interpretação atual e decisão no presente.",
+      "Observar um gesto de oferta sem inventar parentesco ou história.",
+      "Identificar o que dava valor a uma experiência, além da sua forma.",
+      "Adaptar uma prática lembrada às condições e às pessoas de hoje."
+    ],
+    "steps": [
+      {
+        "id": "01-do-que-exatamente-voce-sente-saudade",
+        "title": "Do que, exatamente, você sente saudade?",
+        "type": "study",
+        "paragraphs": [
+          "O Seis de Copas pode trazer à atenção uma experiência lembrada. A memória seleciona detalhes e ganha sentidos novos quando voltamos a ela. Em vez de pedir que o passado volte inteiro, podemos perguntar o que naquela experiência merecia ser cuidado e como isso caberia no presente.",
+          "Imagine uma aula antiga que você gostaria de revisitar. O que faria falta: o assunto, as pessoas, a possibilidade de tentar sem pressa ou outra condição?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Talvez você não queira a sala antiga de volta. Talvez queira um lugar onde era normal perguntar antes de saber."
+        }
+      },
+      {
+        "id": "02-um-gesto-sem-biografia-pronta",
+        "title": "Um gesto sem biografia pronta",
+        "type": "study",
+        "paragraphs": [
+          "Escolha duas figuras ou dois elementos próximos. Descreva quem ocupa mais espaço, como os elementos se orientam ou o que parece passar entre eles. Se não houver oferta visível, descreva apenas a relação espacial."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma figura estende uma taça na direção da outra’ descreve a cena clássica. ‘São duas irmãs lembrando a infância’ acrescenta uma biografia que a carta não dá."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-six",
+        "imageAlt": "Seis de Copas, baralho autoral do Luna. Uma figura ajoelhada oferece uma taça com flores a uma figura menor. Outras taças com flores estão sobre bancos entre as casas."
+      },
+      {
+        "id": "03-lembranca-valor-percebido-ou-escolha-atual",
+        "title": "Lembrança, valor percebido ou escolha atual?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa recorda as oficinas de um grupo antigo. Classifique o que cada frase faz.",
+        "items": [
+          {
+            "id": "lembro-que-podiamos-chegar-com-um-texto-ainda-incompleto",
+            "label": "Lembro que podíamos chegar com um texto ainda incompleto."
+          },
+          {
+            "id": "hoje-percebo-que-o-que-eu-valorizava-era-receber-ajuda-antes-de-achar-que-precisava-estar-pronta",
+            "label": "Hoje percebo que o que eu valorizava era receber ajuda antes de achar que precisava estar pronta."
+          },
+          {
+            "id": "no-proximo-encontro-vou-propor-uma-rodada-de-rascunhos-opcionais",
+            "label": "No próximo encontro, vou propor uma rodada de rascunhos opcionais."
+          }
+        ],
+        "categories": [
+          {
+            "id": "lembranca-relatada",
+            "label": "Lembrança relatada"
+          },
+          {
+            "id": "valor-reconhecido-hoje",
+            "label": "Valor reconhecido hoje"
+          },
+          {
+            "id": "escolha-para-o-presente",
+            "label": "Escolha para o presente"
+          }
+        ]
+      },
+      {
+        "id": "04-lembrar-nao-e-obrigar-a-voltar",
+        "title": "Lembrar não é obrigar a voltar",
+        "type": "study",
+        "paragraphs": [
+          "Você gostava de uma roda que se reunia aos sábados. Hoje, sábado é o único dia em que consegue descansar."
+        ],
+        "blocks": [
+          {
+            "label": "Repetir o formato",
+            "paragraphs": [
+              "Marcar a roda no sábado porque era assim que acontecia antes."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Transportar o que importava",
+            "paragraphs": [
+              "Descobrir se era importante encontrar as pessoas com regularidade ou se havia algo especial naquele horário. Se o valor era a troca, talvez uma ocasião mais curta, em outro dia, ainda o preserve."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A lembrança oferece uma pista. As condições atuais também entram na decisão."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-taca-com-flores-oferecida-nao-uma-divida",
+        "title": "Uma taça com flores oferecida, não uma dívida",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura maior estende uma taça com flores a outra menor. A cena pode lembrar oferta e cuidado. A diferença de tamanho não estabelece parentesco, autoridade ou uma obrigação de retribuir.",
+          "Encontre na arte do Luna uma relação de proximidade, oferta ou atenção. Se o gesto não estiver visível, observe como um objeto ocupa o espaço entre dois elementos. Pense num cuidado que faça sentido oferecer sem exigir a mesma resposta de volta."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-six",
+        "imageAlt": "Seis de Copas, baralho autoral do Luna. Uma figura ajoelhada oferece uma taça com flores a uma figura menor. Outras taças com flores estão sobre bancos entre as casas."
+      },
+      {
+        "id": "06-uma-cena-acolhedora-nao-conta-toda-a-historia",
+        "title": "Uma cena acolhedora não conta toda a história",
+        "type": "study",
+        "paragraphs": [
+          "As taças com flores e as construções da cena clássica podem evocar familiaridade. O desenho não mostra como era viver ali, nem se todas as pessoas tiveram a mesma experiência.",
+          "Se você recorda um encontro como acolhedor, pode usar essa lembrança sem afirmar que todo mundo se sentiu acolhido?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Pode dizer que o encontro foi acolhedor para você e investigar o que ajudou. Outra pessoa pode ter encontrado uma barreira que você não notou. Isso não torna sua experiência falsa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-detalhe-que-carregava-a-experiencia",
+        "title": "O detalhe que carregava a experiência",
+        "type": "study",
+        "paragraphs": [
+          "Você sente saudade de uma oficina que tinha música, material sobre a mesa e um momento breve para observar antes de fazer.",
+          "Escolha dois detalhes de que se lembra. Pergunte qual deles tornava mais fácil tentar, em vez de decidir pela impressão de que tudo naquela oficina era melhor."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "Se houvesse a mesma música, mas ninguém pudesse observar antes, eu ainda teria vontade de tentar? A pergunta ajuda a distinguir o ambiente agradável da condição que abriu espaço para aprender."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-adaptar-em-vez-de-reproduzir",
+        "title": "Adaptar em vez de reproduzir",
+        "paragraphs": [
+          "Você quer recuperar um aspecto de uma roda antiga: poder apresentar um rascunho sem receber correções de todos. O grupo atual tem pouco tempo e quer praticar devolutivas."
+        ],
+        "type": "single-choice",
+        "question": "Qual proposta preserva esse valor sem ignorar o grupo atual?",
+        "options": [
+          {
+            "id": "restaurar-a-roda-inteira-com-a-mesma-duracao-e-todas-as-regras",
+            "label": "Restaurar a roda inteira, com a mesma duração e todas as regras."
+          },
+          {
+            "id": "pedir-que-ninguem-faca-comentarios-pois-antes-a-roda-funcionava-bem",
+            "label": "Pedir que ninguém faça comentários, pois antes a roda funcionava bem."
+          },
+          {
+            "id": "oferecer-uma-rodada-curta-em-que-cada-autora-escolha-se-quer-so-ser-ouvida-ou-receber-uma-devolutiva-sobre-um-ponto",
+            "label": "Oferecer uma rodada curta em que cada autora escolha se quer só ser ouvida ou receber uma devolutiva sobre um ponto."
+          }
+        ]
+      },
+      {
+        "id": "09-duas-lembrancas-podem-caber-no-mesmo-encontro",
+        "title": "Duas lembranças podem caber no mesmo encontro",
+        "type": "study",
+        "paragraphs": [
+          "Você recorda uma roda antiga como espontânea. Uma colega lembra que não conseguia tomar a palavra quando a conversa corria livre.",
+          "Escreva mentalmente um relato que mantenha as duas experiências. Proponha o que conservar e o que precisa mudar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma síntese",
+            "paragraphs": [
+              "Eu gostava da conversa aberta; ela encontrava dificuldade para entrar. Podemos manter perguntas livres e oferecer uma passagem opcional da palavra, sem exigir uma fala de cada pessoa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-gesto-recebido-pode-ganhar-outra-forma",
+        "title": "Um gesto recebido pode ganhar outra forma",
+        "type": "study",
+        "paragraphs": [
+          "Uma professora emprestou materiais quando você começou. Agora uma pessoa nova no grupo tem os materiais, mas não sabe onde encontrar um exercício adequado.",
+          "Identifique a função do gesto antigo. Proponha uma forma atual de cumprir essa função sem repetir a oferta literalmente."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "O empréstimo reduziu uma barreira de entrada. Aqui, a barreira não é material. Posso indicar um exercício curto e mostrar onde ele começa, sem presumir que a pessoa queira a aula inteira."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-a-lembranca-e-minha-o-convite-e-de-agora",
+        "title": "A lembrança é minha; o convite é de agora",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Convite que usa a memória como argumento",
+            "paragraphs": [
+              "‘Era tão bom antes que você tem de voltar a participar.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Convite que apresenta uma proposta atual",
+            "paragraphs": [
+              "‘Lembrei de como gostava das leituras em dupla. Quero testar uma rodada curta neste mês. Isso interessa a você?’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Em qual fala a outra pessoa pode dizer que sua lembrança é diferente ou que hoje prefere não participar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O passado compartilhado não é um acordo renovado automaticamente."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-o-passado-vai-voltar",
+        "title": "Reformular “o passado vai voltar”",
+        "type": "study",
+        "paragraphs": [
+          "O Seis de Copas garante que alguém do passado vai procurar você.",
+          "Reescreva para alguém que se lembrou de uma amizade de estudo. Nomeie o que a lembrança desperta e uma escolha atual, sem prever o gesto da outra pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Essa lembrança pode destacar o quanto você gostava de estudar em companhia. Você pode testar esse formato de novo ou fazer um convite se quiser. A lembrança não informa se a outra pessoa quer ou pode retomar o contato.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-oferta-depois-confira-a-cena",
+        "title": "Lembre a oferta, depois confira a cena",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um objeto ou gesto da cena clássica. Diga se recorda sua posição ou se apenas lembra o nome que aprendeu."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a pista nesta arte ou escolha outra. A lembrança ajuda a voltar à imagem, mas a observação atual pode corrigi-la. Usamos a mesma distinção quando levamos uma experiência antiga a uma situação nova."
+        ],
+        "cardId": "cups-six",
+        "imageAlt": "Seis de Copas, baralho autoral do Luna. Uma figura ajoelhada oferece uma taça com flores a uma figura menor. Outras taças com flores estão sobre bancos entre as casas."
+      },
+      {
+        "id": "14-uma-lembranca-um-valor-uma-adaptacao",
+        "title": "Uma lembrança, um valor, uma adaptação",
+        "type": "study",
+        "paragraphs": [
+          "Na oficina antiga, alguém sempre mostrava um trabalho inacabado no início. Você gosta da ideia, mas no grupo atual nem todo mundo quer exibir trabalhos próprios.",
+          "Escolha uma pista da carta e complete: ‘Lembro de… O que valorizo nisso é… Hoje, as condições são outras porque… Uma adaptação que preserva esse valor seria…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A taça oferecida na prancha clássica me lembra um gesto que pode ser recebido sem obrigação. Na oficina antiga, um rascunho tornava normal mostrar algo incompleto. Hoje, posso oferecer um exemplo meu ou fictício. Quem quiser pratica com o exemplo, sem precisar mostrar o próprio trabalho. Preservo a abertura para testar, não a obrigação de se expor."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-six",
+        "imageAlt": "Seis de Copas, baralho autoral do Luna. Uma figura ajoelhada oferece uma taça com flores a uma figura menor. Outras taças com flores estão sobre bancos entre as casas."
+      },
+      {
+        "id": "15-ficha-do-seis-de-copas",
+        "title": "Ficha do Seis de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer o que uma lembrança ajuda a valorizar no presente."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Honrar a memória sem tratá-la como retrato completo ou obrigação de retorno."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Taça com flores e gesto de oferta: cuidado possível. Diferenças de posição e escala: relações visíveis, não biografias. Construções: um entorno que pode sugerir familiaridade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que lembro? O que dava valor à experiência? O que mudou desde então? Como preservar a função sem copiar o formato?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Antes era melhor para todo mundo” e “A carta confirma um reencontro”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "O passado pode emprestar uma ideia. Não precisa emprestar o calendário inteiro."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-do-que-exatamente-voce-sente-saudade",
+          "02-um-gesto-sem-biografia-pronta",
+          "03-lembranca-valor-percebido-ou-escolha-atual",
+          "04-lembrar-nao-e-obrigar-a-voltar"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-taca-com-flores-oferecida-nao-uma-divida",
+          "06-uma-cena-acolhedora-nao-conta-toda-a-historia",
+          "07-o-detalhe-que-carregava-a-experiencia",
+          "08-adaptar-em-vez-de-reproduzir"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-duas-lembrancas-podem-caber-no-mesmo-encontro",
+          "10-um-gesto-recebido-pode-ganhar-outra-forma",
+          "11-a-lembranca-e-minha-o-convite-e-de-agora",
+          "12-reformular-o-passado-vai-voltar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-oferta-depois-confira-a-cena",
+          "14-uma-lembranca-um-valor-uma-adaptacao",
+          "15-ficha-do-seis-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer o valor de uma lembrança e dar a ele uma forma que caiba no presente.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-lembranca-valor-percebido-ou-escolha-atual": {
+      "items": {
+        "lembro-que-podiamos-chegar-com-um-texto-ainda-incompleto": {
+          "expectedCategoryId": "lembranca-relatada",
+          "feedback": {
+            "lembranca-relatada": "Relata como a pessoa recorda a prática. Não diz que todas as outras a lembram do mesmo jeito.",
+            "valor-reconhecido-hoje": "Relata como a pessoa recorda a prática. Não diz que todas as outras a lembram do mesmo jeito.",
+            "escolha-para-o-presente": "Relata como a pessoa recorda a prática. Não diz que todas as outras a lembram do mesmo jeito."
+          }
+        },
+        "hoje-percebo-que-o-que-eu-valorizava-era-receber-ajuda-antes-de-achar-que-precisava-estar-pronta": {
+          "expectedCategoryId": "valor-reconhecido-hoje",
+          "feedback": {
+            "lembranca-relatada": "Nomeia o sentido que aquela condição tem para a pessoa quando ela olha para a lembrança agora.",
+            "valor-reconhecido-hoje": "Nomeia o sentido que aquela condição tem para a pessoa quando ela olha para a lembrança agora.",
+            "escolha-para-o-presente": "Nomeia o sentido que aquela condição tem para a pessoa quando ela olha para a lembrança agora."
+          }
+        },
+        "no-proximo-encontro-vou-propor-uma-rodada-de-rascunhos-opcionais": {
+          "expectedCategoryId": "escolha-para-o-presente",
+          "feedback": {
+            "lembranca-relatada": "A pessoa adaptou o que valorizava a um gesto atual. Não está tentando reconstruir o encontro antigo por inteiro.",
+            "valor-reconhecido-hoje": "A pessoa adaptou o que valorizava a um gesto atual. Não está tentando reconstruir o encontro antigo por inteiro.",
+            "escolha-para-o-presente": "A pessoa adaptou o que valorizava a um gesto atual. Não está tentando reconstruir o encontro antigo por inteiro."
+          }
+        }
+      }
+    },
+    "08-adaptar-em-vez-de-reproduzir": {
+      "expectedOptionId": "oferecer-uma-rodada-curta-em-que-cada-autora-escolha-se-quer-so-ser-ouvida-ou-receber-uma-devolutiva-sobre-um-ponto",
+      "feedback": {
+        "restaurar-a-roda-inteira-com-a-mesma-duracao-e-todas-as-regras": "Isso reproduz o formato, mas não verifica se ele cabe nas condições de hoje.",
+        "pedir-que-ninguem-faca-comentarios-pois-antes-a-roda-funcionava-bem": "A proposta protege a exposição do rascunho, mas retira a prática de devolutiva que o grupo atual quer fazer.",
+        "oferecer-uma-rodada-curta-em-que-cada-autora-escolha-se-quer-so-ser-ouvida-ou-receber-uma-devolutiva-sobre-um-ponto": "A proposta preserva a escolha de quem compartilha e ainda cria espaço para o grupo praticar comentários quando solicitados."
+      }
+    }
+  }
+}

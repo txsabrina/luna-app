@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "swords-knight-giving-a-timely-notice",
+    "contentVersion": 1,
+    "title": "Cavaleiro de Espadas — Responder a tempo sem responder além do que sabe",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir prazo real, impulso de responder e conclusão ainda incerta.",
+      "Usar o movimento da cena para pensar no ritmo da resposta, sem prever prazos.",
+      "Dar um aviso breve quando esperar tornaria a situação mais difícil.",
+      "Separar a ação imediata da investigação ou da discussão que pode vir depois."
+    ],
+    "steps": [
+      {
+        "id": "01-a-primeira-resposta-nao-precisa-ser-a-resposta-inteira",
+        "title": "A primeira resposta não precisa ser a resposta inteira",
+        "type": "study",
+        "paragraphs": [
+          "O Cavaleiro de Espadas pode destacar uma resposta rápida e direta. Isso ajuda quando alguém já vai agir com base numa informação. Mas responder a tempo não exige responder com certeza sobre tudo. Podemos dizer o que mudou, orientar o próximo gesto e manter em aberto o que ainda precisa ser conferido.",
+          "Imagine que alguém vai sair de casa seguindo um aviso que deixou de valer. Qual frase essa pessoa precisa ler primeiro?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se o endereço mudou, avise o endereço. A história de como conseguimos mudar três vezes pode esperar."
+        }
+      },
+      {
+        "id": "02-movimento-nao-dita-a-velocidade-da-palavra",
+        "title": "Movimento não dita a velocidade da palavra",
+        "type": "study",
+        "paragraphs": [
+          "Procure sinais de direção ou inclinação. Se a figura e o cavalo estiverem visíveis, descreva como se orientam. Se não, escolha linhas do entorno que deem sensação de movimento."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura ergue a espada enquanto o cavalo avança’ descreve a composição clássica. ‘Ela vai chegar na hora certa’ inventa um resultado que a imagem não permite medir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-knight",
+        "imageAlt": "Cavaleiro de Espadas, baralho autoral do Luna. Uma figura de armadura ergue uma espada sobre um cavalo branco em movimento. A capa vermelha se estende para trás, sob nuvens escuras."
+      },
+      {
+        "id": "03-urgencia-real-certeza-insuficiente-ou-reacao",
+        "title": "Urgência real, certeza insuficiente ou reação?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um aviso sobre a apresentação ficou desatualizado. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "as-pessoas-ja-estao-a-caminho-do-endereco-antigo-avisar-o-cancelamento-daquele-local-nao-pode-esperar",
+            "label": "As pessoas já estão a caminho do endereço antigo; avisar o cancelamento daquele local não pode esperar."
+          },
+          {
+            "id": "a-mudanca-ocorreu-porque-a-coordenacao-esqueceu-de-reservar-a-sala",
+            "label": "A mudança ocorreu porque a coordenação esqueceu de reservar a sala."
+          },
+          {
+            "id": "quero-responder-ja-porque-fiquei-irritada-com-o-atraso",
+            "label": "Quero responder já porque fiquei irritada com o atraso."
+          }
+        ],
+        "categories": [
+          {
+            "id": "urgencia-justificada",
+            "label": "Urgência justificada"
+          },
+          {
+            "id": "afirmacao-que-exige-verificacao",
+            "label": "Afirmação que exige verificação"
+          },
+          {
+            "id": "impulso-de-responder",
+            "label": "Impulso de responder"
+          }
+        ]
+      },
+      {
+        "id": "04-investigar-e-agir-podem-caminhar-juntos",
+        "title": "Investigar e agir podem caminhar juntos",
+        "type": "study",
+        "paragraphs": [
+          "O link que o grupo recebeu não abre. A sessão começa em dez minutos. A causa ainda não foi identificada."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Pajem de Espadas",
+            "paragraphs": [
+              "De onde veio o link e qual alternativa foi realmente confirmada?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Cavaleiro de Espadas",
+            "paragraphs": [
+              "O que já posso avisar para que ninguém continue tentando um link que não funciona? O que preciso investigar separadamente?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma resposta provisória pode ser útil sem encerrar a investigação. Sua utilidade depende de dizer onde termina a certeza."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-cavalo-a-espada-e-o-vento",
+        "title": "O cavalo, a espada e o vento",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura montada avança com a espada erguida; árvores e nuvens reforçam a impressão de movimento. A energia da cena pode evocar uma ação direta. Não diz que o alvo é conhecido nem que a ação trará o efeito desejado.",
+          "Escolha uma pista que dê direção ao seu olhar. Use-a para pensar num aviso que precisa chegar antes de alguém executar um passo. Qual palavra precisa aparecer primeiro para orientar a ação?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-knight",
+        "imageAlt": "Cavaleiro de Espadas, baralho autoral do Luna. Uma figura de armadura ergue uma espada sobre um cavalo branco em movimento. A capa vermelha se estende para trás, sob nuvens escuras."
+      },
+      {
+        "id": "06-fala-direta-e-aspereza-nao-sao-a-mesma-coisa",
+        "title": "Fala direta e aspereza não são a mesma coisa",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega está prestes a imprimir a versão antiga do texto.",
+          "Qual diferença há entre dizer ‘Não imprima essa versão’ e dizer ‘Você nunca presta atenção no arquivo certo’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase pode interromper um erro. Acrescentar o nome da versão válida dá a próxima ação. A segunda ataca a pessoa e ainda não informa qual arquivo deve ser usado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-resposta-provisoria-precisa-de-contorno",
+        "title": "Uma resposta provisória precisa de contorno",
+        "type": "study",
+        "paragraphs": [
+          "Você sabe que a oficina não poderá usar o auditório. A sala alternativa ainda não foi confirmada.",
+          "Escreva mentalmente um aviso em duas frases: o que a pessoa não deve fazer agora e quando terá outra orientação, se esse momento puder ser combinado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um aviso",
+            "paragraphs": [
+              "‘Não sigam para o auditório: ele não será usado hoje. Assim que a equipe confirmar a alternativa, enviamos o endereço por este canal.’ Não preciso publicar uma sala provisória como definitiva."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-dizer-agora-o-que-conferir-depois",
+        "title": "O que dizer agora, o que conferir depois?",
+        "paragraphs": [
+          "Uma participante vai imprimir as cópias em cinco minutos. Você confirmou que o rodapé tem a data antiga. Ainda não sabe quem mudou o arquivo, mas tem a versão correta à mão."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta é rápida e suficiente?",
+        "options": [
+          {
+            "id": "pedir-que-espere-ate-voce-descobrir-quem-criou-a-versao-com-erro",
+            "label": "Pedir que espere até você descobrir quem criou a versão com erro."
+          },
+          {
+            "id": "enviar-uma-mensagem-ao-grupo-acusando-a-ultima-pessoa-a-editar-de-ter-causado-o-problema",
+            "label": "Enviar uma mensagem ao grupo acusando a última pessoa a editar de ter causado o problema."
+          },
+          {
+            "id": "avisar-diretamente-que-nao-deve-imprimir-a-versao-anterior-indicar-a-versao-valida-e-conferir-a-origem-da-troca-depois",
+            "label": "Avisar diretamente que não deve imprimir a versão anterior, indicar a versão válida e conferir a origem da troca depois."
+          }
+        ]
+      },
+      {
+        "id": "09-a-ordem-das-frases-muda-o-que-chega-a-tempo",
+        "title": "A ordem das frases muda o que chega a tempo",
+        "type": "study",
+        "paragraphs": [
+          "Uma mensagem começa com três parágrafos sobre por que a sala mudou. A orientação de não ir ao local antigo aparece no fim.",
+          "Reordene a mensagem: ação necessária, dado confirmado e explicação, se ela ainda for útil."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma versão",
+            "paragraphs": [
+              "‘Não vá para a sala 1. A leitura foi confirmada na sala 2, no mesmo horário.’ A explicação da troca pode vir depois, sem disputar a primeira linha com a orientação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-durar-pouco-nao-basta-alguem-recebe-uma-resposta-usavel",
+        "title": "Durar pouco não basta: alguém recebe uma resposta usável?",
+        "type": "study",
+        "paragraphs": [
+          "Na pressa, você escreveu ‘Usa a outra’. Há duas versões alternativas e a colega não sabe a qual você se refere.",
+          "Corrija o aviso com a menor informação que elimina a ambiguidade."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ajuste",
+            "paragraphs": [
+              "‘Use o arquivo com “versão para leitura” no título, atualizado hoje. Não use a cópia marcada “rascunho”.’ Um detalhe a mais pode impedir três mensagens de esclarecimento."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-cavaleiro-de-espadas-e-oito-de-paus-responder-com-foco-ou-ordenar-o-fluxo",
+        "title": "Cavaleiro de Espadas e Oito de Paus: responder com foco ou ordenar o fluxo?",
+        "type": "study",
+        "paragraphs": [
+          "Mudaram o local e o material de uma oficina. Além disso, uma pessoa precisa parar uma impressão que começa agora."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Oito de Paus",
+            "paragraphs": [
+              "Quais atualizações mudam o plano? Que aviso depende de confirmação?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Cavaleiro de Espadas",
+            "paragraphs": [
+              "Qual resposta precisa chegar já e como a formulo sem ultrapassar o que sei?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Ordenar o fluxo ajuda a coordenar várias ações. A resposta direta protege uma decisão que já está prestes a acontecer."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-diga-tudo-sem-pensar",
+        "title": "Reformular “diga tudo sem pensar”",
+        "type": "study",
+        "paragraphs": [
+          "O Cavaleiro de Espadas manda falar imediatamente, do jeito que vier.",
+          "Reescreva para quem precisa corrigir uma orientação pública, sem ainda saber por que ela estava errada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Corrija agora a instrução que pode levar alguém ao lugar errado. Diga o que está confirmado, o que não vale mais e o que ainda está sendo verificado. A explicação completa pode esperar.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-direcao-sem-inventar-a-chegada",
+        "title": "Lembre a direção sem inventar a chegada",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de movimento. Diga o que essa pista faz aparecer e o que não informa sobre o desfecho."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a postura ou use outra direção visível. Rapidez na cena não define o rumo certo. Compare isso com um aviso rápido: ele precisa ainda permitir que a pessoa saiba o que fazer."
+        ],
+        "cardId": "swords-knight",
+        "imageAlt": "Cavaleiro de Espadas, baralho autoral do Luna. Uma figura de armadura ergue uma espada sobre um cavalo branco em movimento. A capa vermelha se estende para trás, sob nuvens escuras."
+      },
+      {
+        "id": "14-a-primeira-frase-a-verificacao-e-a-resposta-seguinte",
+        "title": "A primeira frase, a verificação e a resposta seguinte",
+        "type": "study",
+        "paragraphs": [
+          "O grupo espera você para uma leitura. A sala anunciada não pode ser usada. Alguém sugere outra sala, ainda sem confirmação, e já há pessoas perto da entrada antiga.",
+          "Escolha uma pista. Complete: ‘O que precisa ser dito agora… A primeira frase será… Ainda não vou afirmar… Vou conferir com… A próxima mensagem precisa conter…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta possível",
+            "paragraphs": [
+              "A direção das linhas na prancha clássica me lembra de fazer a mensagem chegar ao gesto que importa. Escrevo: ‘Não entrem pela sala anunciada: ela não será usada.’ Peço à organização que confirme a alternativa e a entrada antes de orientar o novo trajeto. A próxima mensagem trará o local confirmado, sem teorias sobre por que houve a troca."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-knight",
+        "imageAlt": "Cavaleiro de Espadas, baralho autoral do Luna. Uma figura de armadura ergue uma espada sobre um cavalo branco em movimento. A capa vermelha se estende para trás, sob nuvens escuras."
+      },
+      {
+        "id": "15-ficha-do-cavaleiro-de-espadas",
+        "title": "Ficha do Cavaleiro de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Responder de modo direto e oportuno, sem avançar além da evidência."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Urgência que protege uma ação versus pressa que inventa causa, agrava o tom ou deixa a resposta ambígua."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figura montada e espada erguida: direção e ação intensa. Vento e nuvens: movimento, não prazo nem desfecho."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Quem precisa agir agora? Qual é o dado confirmado? O que posso dizer em uma frase? O que ainda merece verificação?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Ser direta é ser agressiva” e “Se a situação é urgente, posso anunciar uma hipótese como fato”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Ser rápida não é escrever tudo antes de todo mundo. É fazer a informação necessária chegar a tempo."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-a-primeira-resposta-nao-precisa-ser-a-resposta-inteira",
+          "02-movimento-nao-dita-a-velocidade-da-palavra",
+          "03-urgencia-real-certeza-insuficiente-ou-reacao",
+          "04-investigar-e-agir-podem-caminhar-juntos"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-cavalo-a-espada-e-o-vento",
+          "06-fala-direta-e-aspereza-nao-sao-a-mesma-coisa",
+          "07-uma-resposta-provisoria-precisa-de-contorno",
+          "08-o-que-dizer-agora-o-que-conferir-depois"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-ordem-das-frases-muda-o-que-chega-a-tempo",
+          "10-durar-pouco-nao-basta-alguem-recebe-uma-resposta-usavel",
+          "11-cavaleiro-de-espadas-e-oito-de-paus-responder-com-foco-ou-ordenar-o-fluxo",
+          "12-reformular-diga-tudo-sem-pensar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-direcao-sem-inventar-a-chegada",
+          "14-a-primeira-frase-a-verificacao-e-a-resposta-seguinte",
+          "15-ficha-do-cavaleiro-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou dar uma resposta a tempo, orientar o próximo gesto e reservar para depois o que ainda não podia afirmar.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-urgencia-real-certeza-insuficiente-ou-reacao": {
+      "items": {
+        "as-pessoas-ja-estao-a-caminho-do-endereco-antigo-avisar-o-cancelamento-daquele-local-nao-pode-esperar": {
+          "expectedCategoryId": "urgencia-justificada",
+          "feedback": {
+            "urgencia-justificada": "A demora tem uma consequência concreta para quem precisa agir agora.",
+            "afirmacao-que-exige-verificacao": "A demora tem uma consequência concreta para quem precisa agir agora.",
+            "impulso-de-responder": "A demora tem uma consequência concreta para quem precisa agir agora."
+          }
+        },
+        "a-mudanca-ocorreu-porque-a-coordenacao-esqueceu-de-reservar-a-sala": {
+          "expectedCategoryId": "afirmacao-que-exige-verificacao",
+          "feedback": {
+            "urgencia-justificada": "O local mudou. O motivo ainda não foi informado.",
+            "afirmacao-que-exige-verificacao": "O local mudou. O motivo ainda não foi informado.",
+            "impulso-de-responder": "O local mudou. O motivo ainda não foi informado."
+          }
+        },
+        "quero-responder-ja-porque-fiquei-irritada-com-o-atraso": {
+          "expectedCategoryId": "impulso-de-responder",
+          "feedback": {
+            "urgencia-justificada": "A irritação pode ajudar a notar que algo importa, mas não define sozinha o prazo nem o conteúdo do aviso.",
+            "afirmacao-que-exige-verificacao": "A irritação pode ajudar a notar que algo importa, mas não define sozinha o prazo nem o conteúdo do aviso.",
+            "impulso-de-responder": "A irritação pode ajudar a notar que algo importa, mas não define sozinha o prazo nem o conteúdo do aviso."
+          }
+        }
+      }
+    },
+    "08-o-que-dizer-agora-o-que-conferir-depois": {
+      "expectedOptionId": "avisar-diretamente-que-nao-deve-imprimir-a-versao-anterior-indicar-a-versao-valida-e-conferir-a-origem-da-troca-depois",
+      "feedback": {
+        "pedir-que-espere-ate-voce-descobrir-quem-criou-a-versao-com-erro": "A origem pode ser verificada depois. A impressão precisa de uma orientação agora.",
+        "enviar-uma-mensagem-ao-grupo-acusando-a-ultima-pessoa-a-editar-de-ter-causado-o-problema": "A causa não foi confirmada, e a acusação não orienta a pessoa que está prestes a imprimir.",
+        "avisar-diretamente-que-nao-deve-imprimir-a-versao-anterior-indicar-a-versao-valida-e-conferir-a-origem-da-troca-depois": "Interrompe a ação errada, indica o próximo passo e não transforma uma hipótese em acusação."
+      }
+    }
+  }
+}

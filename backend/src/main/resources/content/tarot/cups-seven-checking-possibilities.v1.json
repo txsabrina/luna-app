@@ -1,0 +1,456 @@
+{
+  "lesson": {
+    "id": "cups-seven-checking-possibilities",
+    "contentVersion": 1,
+    "title": "Sete de Copas — Possibilidade atraente ainda não é opção confirmada",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir imagem atraente, opção imaginada e condição confirmada.",
+      "Usar a variedade da carta para ampliar perguntas, não para prever resultados.",
+      "Comparar possibilidades pelo mesmo critério.",
+      "Verificar a condição que faria uma ideia virar uma opção real."
+    ],
+    "steps": [
+      {
+        "id": "01-o-que-voce-escolheu-a-opcao-ou-a-imagem-dela",
+        "title": "O que você escolheu: a opção ou a imagem dela?",
+        "type": "study",
+        "paragraphs": [
+          "O Sete de Copas pode destacar a distância entre imaginar uma possibilidade e tê-la à disposição para escolher. A imaginação ajuda a perceber desejos e inventar alternativas. Conferir condições ajuda a não comprometer tempo ou esforço com uma versão da proposta que só existe na nossa cabeça.",
+          "Pense em duas formas de aprender desenho. O que você gostaria que cada uma oferecesse? O que só poderia confirmar perguntando?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Na imaginação, a oficina cabe na agenda e o material já vem separado. Vamos ver o que a descrição realmente diz?"
+        }
+      },
+      {
+        "id": "02-qual-imagem-chamou-seu-olhar-primeiro",
+        "title": "Qual imagem chamou seu olhar primeiro?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um detalhe que atraiu seu olhar e outro que você precisou procurar. Descreva o que diferencia os dois. Se os conteúdos das taças não estiverem claros, compare sua posição ou contraste."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Esse elemento parece mais luminoso’ ajuda a localizar o destaque. ‘É a melhor escolha para a figura’ usa o destaque como prova de algo que a imagem não estabelece."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-seven",
+        "imageAlt": "Sete de Copas, baralho autoral do Luna. Uma figura de costas está diante de taças entre nuvens, com formas como um castelo, uma serpente e uma figura velada luminosa."
+      },
+      {
+        "id": "03-desejo-possibilidade-ou-condicao-confirmada",
+        "title": "Desejo, possibilidade ou condição confirmada?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa pesquisa uma oficina. Classifique o que cada frase informa.",
+        "items": [
+          {
+            "id": "quero-aprender-com-devolutivas-sobre-os-meus-rascunhos",
+            "label": "Quero aprender com devolutivas sobre os meus rascunhos."
+          },
+          {
+            "id": "a-oficina-anuncia-tutoria-talvez-isso-inclua-comentarios-nos-rascunhos",
+            "label": "A oficina anuncia tutoria; talvez isso inclua comentários nos rascunhos."
+          },
+          {
+            "id": "a-equipe-respondeu-que-cada-pessoa-pode-enviar-um-rascunho-e-receber-um-comentario-durante-a-oficina",
+            "label": "A equipe respondeu que cada pessoa pode enviar um rascunho e receber um comentário durante a oficina."
+          }
+        ],
+        "categories": [
+          {
+            "id": "desejo",
+            "label": "Desejo"
+          },
+          {
+            "id": "possibilidade-em-analise",
+            "label": "Possibilidade em análise"
+          },
+          {
+            "id": "condicao-confirmada",
+            "label": "Condição confirmada"
+          }
+        ]
+      },
+      {
+        "id": "04-imagine-sem-se-inscrever",
+        "title": "Imagine sem se inscrever",
+        "type": "study",
+        "paragraphs": [
+          "Você considera uma roda de prática, uma oficina gravada e uma troca em dupla para aprender a ler cartas."
+        ],
+        "blocks": [
+          {
+            "label": "Abrir possibilidades",
+            "paragraphs": [
+              "Imagine o que cada formato poderia oferecer. A roda pode trazer variedade; a gravação, flexibilidade; a dupla, atenção a uma dúvida."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Verificar antes de escolher",
+            "paragraphs": [
+              "Descubra se a roda permite tentar, se a gravação fica disponível e se a dupla quer combinar um horário. As vantagens imaginadas ainda precisam encontrar condições reais."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Você não precisa reduzir a imaginação para decidir melhor. Precisa distinguir o que ela inventou do que já foi confirmado."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-conteudo-das-tacas-e-a-distancia-ate-ele",
+        "title": "O conteúdo das taças e a distância até ele",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura está de costas diante de sete taças entre nuvens. Seus conteúdos são diferentes: a composição inclui, por exemplo, joias, uma construção e uma serpente. As imagens oferecem várias direções para o olhar. Não dizem que a figura possa escolher ou obter qualquer uma delas.",
+          "Na carta do Luna, escolha duas pistas diferentes. Se não distinguir o conteúdo, use a altura, a distância ou o brilho. Associe cada pista a uma expectativa e diga o que a imagem não comprova sobre a realização dessa expectativa."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-seven",
+        "imageAlt": "Sete de Copas, baralho autoral do Luna. Uma figura de costas está diante de taças entre nuvens, com formas como um castelo, uma serpente e uma figura velada luminosa."
+      },
+      {
+        "id": "06-o-que-brilha-nao-responde-a-mesma-pergunta",
+        "title": "O que brilha não responde à mesma pergunta",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina tem uma apresentação bonita e muitos exemplos acabados. Outra mostra um roteiro sem ilustrações, mas descreve atividades em que se pode pedir uma devolutiva.",
+          "Se você quer descobrir como revisar seus rascunhos, o que cada descrição já informa? O que precisaria ser confirmado?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Os trabalhos acabados mostram uma apresentação atraente, não como alguém ajuda com um rascunho. O roteiro informa o formato das atividades. Em ambos os casos, um exemplo de devolutiva ajudaria mais do que comparar aparência."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-terceira-possibilidade-pode-esclarecer-as-outras",
+        "title": "Uma terceira possibilidade pode esclarecer as outras",
+        "type": "study",
+        "paragraphs": [
+          "Você pensa que só pode comprar um curso longo ou continuar tentando sozinha. Seu interesse é entender um único procedimento.",
+          "Imagine uma terceira opção que sirva ao objetivo. Depois nomeie a condição que a tornaria viável."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma alternativa",
+            "paragraphs": [
+              "Posso procurar uma demonstração curta e tentar repetir só o primeiro gesto. Para ser útil, ela precisa mostrar o ponto que eu não consigo observar sozinha. Ser mais curta não basta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-informacao-merece-vir-primeiro",
+        "title": "Qual informação merece vir primeiro?",
+        "paragraphs": [
+          "Você só pode estudar em horários variáveis. Uma oficina oferece encontros fixos; outra diz ter material assíncrono, mas não explica se é possível praticar e receber devolutiva sem ir ao encontro ao vivo. Para você, as duas coisas importam."
+        ],
+        "type": "single-choice",
+        "question": "Que ação testa a diferença mais relevante antes de escolher?",
+        "options": [
+          {
+            "id": "comparar-as-imagens-dos-trabalhos-prontos-e-escolher-o-estilo-mais-parecido-com-o-que-quero-fazer",
+            "label": "Comparar as imagens dos trabalhos prontos e escolher o estilo mais parecido com o que quero fazer."
+          },
+          {
+            "id": "confirmar-se-a-segunda-oficina-aceita-tentativas-e-da-devolutiva-fora-do-horario-ao-vivo-usar-a-resposta-para-comparar-as-duas",
+            "label": "Confirmar se a segunda oficina aceita tentativas e dá devolutiva fora do horário ao vivo; usar a resposta para comparar as duas."
+          },
+          {
+            "id": "inscrever-se-nas-duas-e-descobrir-depois-qual-consegue-acompanhar",
+            "label": "Inscrever-se nas duas e descobrir depois qual consegue acompanhar."
+          }
+        ]
+      },
+      {
+        "id": "09-a-informacao-pode-estreitar-ou-ampliar-as-opcoes",
+        "title": "A informação pode estreitar ou ampliar as opções",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega diz que a troca em dupla só pode acontecer uma vez este mês. Você imaginava uma prática semanal.",
+          "Diga para qual objetivo uma única troca ainda pode servir e para qual já não serve. Não mantenha a opção com a forma que você imaginou antes de perguntar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação",
+            "paragraphs": [
+              "Uma troca basta para descobrir se sei explicar uma associação. Não basta para estabelecer uma revisão semanal. A mesma resposta pode liberar uma tentativa e fechar uma expectativa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-dois-criterios-antes-de-outro-cenario-imaginado",
+        "title": "Dois critérios antes de outro cenário imaginado",
+        "type": "study",
+        "paragraphs": [
+          "Escolha duas possibilidades fictícias de estudo. Para cada uma, complete: ‘O que me atrai é… Para servir ao que quero, precisa… Ainda não sei se…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação",
+            "paragraphs": [
+              "A roda me atrai pela variedade; preciso ter oportunidade real de tentar e só posso participar uma vez por mês. A prática em dupla me atrai pela atenção; preciso confirmar que a outra pessoa quer comentar a interpretação, não apenas ouvir. Uso os mesmos critérios nas duas: praticar e caber no tempo disponível."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-sete-de-copas-e-dois-de-paus-conferir-o-cardapio-ou-comparar-o-rumo",
+        "title": "Sete de Copas e Dois de Paus: conferir o cardápio ou comparar o rumo?",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Pergunta do Sete de Copas",
+            "paragraphs": [
+              "Que parte das opções eu vi e que parte acrescentei por desejo, medo ou imaginação? Quais já existem nas condições que importam?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dois de Paus",
+            "paragraphs": [
+              "Entre os rumos que posso assumir, o que cada um exige e qual critério vou usar para escolher?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "As duas cartas podem trabalhar escolhas. Nesta comparação, o Sete examina se as possibilidades são como foram imaginadas; o Dois põe rumos lado a lado antes de assumir um."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-escolha-o-que-mais-brilha",
+        "title": "Reformular “escolha o que mais brilha”",
+        "type": "study",
+        "paragraphs": [
+          "O Sete de Copas diz que uma dessas opções é perfeita; basta reconhecer qual delas mais encanta você.",
+          "Reescreva preservando a utilidade do encanto, mas sem tratá-lo como critério suficiente. Acrescente uma verificação."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A opção mais atraente pode mostrar o que você valoriza. Antes de escolher, confira se ela realmente oferece isso e se cabe nas suas condições. Você não precisa encontrar uma opção perfeita.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-uma-figura-confira-o-que-a-memoria-completou",
+        "title": "Lembre uma figura; confira o que a memória completou",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma forma que aparece numa taça da cena clássica. Diga se lembra de vê-la ou se lembra apenas de uma interpretação que alguém associou a ela."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra. É possível lembrar do fascínio de uma imagem sem lembrar seu conteúdo. Volte à descrição antes de decidir o que ela ajuda a pensar."
+        ],
+        "cardId": "cups-seven",
+        "imageAlt": "Sete de Copas, baralho autoral do Luna. Uma figura de costas está diante de taças entre nuvens, com formas como um castelo, uma serpente e uma figura velada luminosa."
+      },
+      {
+        "id": "14-o-que-me-atrai-o-que-sei-o-que-verifico",
+        "title": "O que me atrai, o que sei, o que verifico",
+        "type": "study",
+        "paragraphs": [
+          "Você quer praticar interpretar cartas em voz alta. Uma roda aberta parece animada, mas não diz se iniciantes fazem leituras. Uma troca em dupla foi oferecida, mas a colega só está livre uma vez. Um vídeo gravado traz exemplos, mas não responde perguntas.",
+          "Escolha uma pista da carta e compare pelo menos duas opções: ‘O que me atrai é… O que sei é… Ainda preciso verificar… Para meu objetivo de hoje, posso testar…’. Nomeie uma opção que pode permanecer em aberto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação possível",
+            "paragraphs": [
+              "As imagens diferentes nas taças clássicas me lembram de não dar a todas as opções o mesmo formato. A roda me atrai pela troca, mas ainda não sei se posso fazer uma leitura. A dupla ofereceu uma ocasião real: posso combinar uma leitura breve e pedir comentário sobre uma ligação entre pista e pergunta. A roda segue em aberto até eu descobrir como iniciantes participam."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-seven",
+        "imageAlt": "Sete de Copas, baralho autoral do Luna. Uma figura de costas está diante de taças entre nuvens, com formas como um castelo, uma serpente e uma figura velada luminosa."
+      },
+      {
+        "id": "15-ficha-do-sete-de-copas",
+        "title": "Ficha do Sete de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Explorar possibilidades e verificar quais podem ser escolhidas."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Usar a imaginação para ampliar opções sem lhe pedir que confirme condições ou resultados."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Taças variadas e nuvens: imagens que atraem atenção de modos diferentes. Figura de costas: relação com as imagens, sem escolha confirmada."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que me atrai? O que a opção realmente oferece? Que condição pode mudar a comparação? O que vale testar primeiro?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Toda possibilidade é real” e “A imagem mais atraente indica a escolha certa”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma possibilidade pode ficar bonita na sua cabeça e ainda precisar responder a uma pergunta simples."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-que-voce-escolheu-a-opcao-ou-a-imagem-dela",
+          "02-qual-imagem-chamou-seu-olhar-primeiro",
+          "03-desejo-possibilidade-ou-condicao-confirmada",
+          "04-imagine-sem-se-inscrever"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-conteudo-das-tacas-e-a-distancia-ate-ele",
+          "06-o-que-brilha-nao-responde-a-mesma-pergunta",
+          "07-uma-terceira-possibilidade-pode-esclarecer-as-outras",
+          "08-qual-informacao-merece-vir-primeiro"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-informacao-pode-estreitar-ou-ampliar-as-opcoes",
+          "10-dois-criterios-antes-de-outro-cenario-imaginado",
+          "11-sete-de-copas-e-dois-de-paus-conferir-o-cardapio-ou-comparar-o-rumo",
+          "12-reformular-escolha-o-que-mais-brilha"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-uma-figura-confira-o-que-a-memoria-completou",
+          "14-o-que-me-atrai-o-que-sei-o-que-verifico",
+          "15-ficha-do-sete-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou imaginar alternativas, conferir suas condições e escolher o que vale testar sem pedir certeza total.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-desejo-possibilidade-ou-condicao-confirmada": {
+      "items": {
+        "quero-aprender-com-devolutivas-sobre-os-meus-rascunhos": {
+          "expectedCategoryId": "desejo",
+          "feedback": {
+            "desejo": "A frase nomeia o que importa para a pessoa. Nenhuma oficina foi confirmada como capaz de oferecer isso.",
+            "possibilidade-em-analise": "A frase nomeia o que importa para a pessoa. Nenhuma oficina foi confirmada como capaz de oferecer isso.",
+            "condicao-confirmada": "A frase nomeia o que importa para a pessoa. Nenhuma oficina foi confirmada como capaz de oferecer isso."
+          }
+        },
+        "a-oficina-anuncia-tutoria-talvez-isso-inclua-comentarios-nos-rascunhos": {
+          "expectedCategoryId": "possibilidade-em-analise",
+          "feedback": {
+            "desejo": "A hipótese é plausível, mas a palavra ‘tutoria’ ainda não descreve o formato.",
+            "possibilidade-em-analise": "A hipótese é plausível, mas a palavra ‘tutoria’ ainda não descreve o formato.",
+            "condicao-confirmada": "A hipótese é plausível, mas a palavra ‘tutoria’ ainda não descreve o formato."
+          }
+        },
+        "a-equipe-respondeu-que-cada-pessoa-pode-enviar-um-rascunho-e-receber-um-comentario-durante-a-oficina": {
+          "expectedCategoryId": "condicao-confirmada",
+          "feedback": {
+            "desejo": "Agora há uma condição concreta que pode entrar na comparação. Ela ainda não garante a qualidade do comentário.",
+            "possibilidade-em-analise": "Agora há uma condição concreta que pode entrar na comparação. Ela ainda não garante a qualidade do comentário.",
+            "condicao-confirmada": "Agora há uma condição concreta que pode entrar na comparação. Ela ainda não garante a qualidade do comentário."
+          }
+        }
+      }
+    },
+    "08-qual-informacao-merece-vir-primeiro": {
+      "expectedOptionId": "confirmar-se-a-segunda-oficina-aceita-tentativas-e-da-devolutiva-fora-do-horario-ao-vivo-usar-a-resposta-para-comparar-as-duas",
+      "feedback": {
+        "comparar-as-imagens-dos-trabalhos-prontos-e-escolher-o-estilo-mais-parecido-com-o-que-quero-fazer": "O estilo pode interessar, mas não indica se a prática e a devolutiva cabem no seu horário.",
+        "confirmar-se-a-segunda-oficina-aceita-tentativas-e-da-devolutiva-fora-do-horario-ao-vivo-usar-a-resposta-para-comparar-as-duas": "A pergunta verifica a condição que pode tornar uma possibilidade útil no seu contexto.",
+        "inscrever-se-nas-duas-e-descobrir-depois-qual-consegue-acompanhar": "Experimentar pode ser útil quando o compromisso é reversível. Aqui, há uma condição importante que pode ser esclarecida antes de assumir duas inscrições."
+      }
+    }
+  }
+}

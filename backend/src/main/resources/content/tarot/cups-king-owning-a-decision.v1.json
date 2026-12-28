@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "cups-king-owning-a-decision",
+    "contentVersion": 1,
+    "title": "Rei de Copas — Responder pelo que decido, sem negar o que sinto",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir sentimento próprio, informação relevante e critério de decisão.",
+      "Interpretar firmeza em meio a movimento sem confundi-la com frieza.",
+      "Ouvir as pessoas afetadas e explicar como a decisão foi tomada.",
+      "Indicar o que faria rever uma decisão sem prometer agradar a todo mundo."
+    ],
+    "steps": [
+      {
+        "id": "01-o-sentimento-importa-sozinho-nao-fecha-a-decisao",
+        "title": "O sentimento importa; sozinho, não fecha a decisão",
+        "type": "study",
+        "paragraphs": [
+          "O Rei de Copas pode ajudar a pensar em responsabilidade quando uma decisão afeta outras pessoas. Sentir algo não é um erro a esconder. Mas, além de reconhecer o que sente, quem decide precisa explicar que condição está avaliando, ouvir quem depende dela e responder pelas consequências que consegue prever.",
+          "Imagine que você adora um formato antigo de oficina, mas o grupo já não consegue usá-lo. O que sua preferência informa? O que ela não poderia decidir sozinha?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se fiquei contrariada, isso entra na conversa. Não precisa presidir a reunião."
+        }
+      },
+      {
+        "id": "02-uma-posicao-firme-em-uma-cena-que-se-move",
+        "title": "Uma posição firme em uma cena que se move",
+        "type": "study",
+        "paragraphs": [
+          "Compare algo que parece estável com algo que sugere movimento. Se a água não estiver visível, use figura, assento, tecido ou direção de outro elemento. Descreva o contraste antes de associá-lo a equilíbrio."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura está sentada enquanto a água aparece ondulada’ descreve a prancha clássica. ‘Ela nunca se abala’ inventa uma característica que uma pose não demonstra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-king",
+        "imageAlt": "Rei de Copas, baralho autoral do Luna. Uma figura segura uma taça e um cetro, sentada num trono cercado por ondas. Ao fundo aparecem um navio e um animal saltando da água."
+      },
+      {
+        "id": "03-sentimento-dado-ou-criterio",
+        "title": "Sentimento, dado ou critério?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa precisa decidir se mantém o horário de uma roda que coordena. Classifique o papel de cada frase.",
+        "items": [
+          {
+            "id": "fico-triste-de-mudar-o-dia-em-que-sempre-nos-encontramos",
+            "label": "Fico triste de mudar o dia em que sempre nos encontramos."
+          },
+          {
+            "id": "tres-participantes-disseram-que-o-novo-horario-coincide-com-seu-trabalho",
+            "label": "Três participantes disseram que o novo horário coincide com seu trabalho."
+          },
+          {
+            "id": "vamos-escolher-um-horario-que-preserve-a-atividade-e-nao-deixe-de-fora-quem-tinha-confirmado-presenca-antes-da-mudanca",
+            "label": "Vamos escolher um horário que preserve a atividade e não deixe de fora quem tinha confirmado presença antes da mudança."
+          }
+        ],
+        "categories": [
+          {
+            "id": "sentimento-proprio",
+            "label": "Sentimento próprio"
+          },
+          {
+            "id": "dado-relevante",
+            "label": "Dado relevante"
+          },
+          {
+            "id": "criterio-de-decisao",
+            "label": "Critério de decisão"
+          }
+        ]
+      },
+      {
+        "id": "04-escutar-antes-e-responder-depois",
+        "title": "Escutar antes e responder depois",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda tem duas atividades que não cabem no mesmo encontro. Há preferências diferentes, e você precisa anunciar qual entra primeiro."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Rainha de Copas",
+            "paragraphs": [
+              "O que cada pessoa está pedindo? Minha leitura do pedido corresponde ao que ela quis dizer?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei de Copas",
+            "paragraphs": [
+              "Com o que foi ouvido, qual critério sustenta a decisão? Como vou explicá-la sem fingir que todas concordaram?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Escutar melhora a informação. Decidir acrescenta um compromisso: dizer o que será feito, por quê e o que ainda pode ser revisto."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-trono-junto-a-agua-nao-faz-o-mar-parar",
+        "title": "Um trono junto à água não faz o mar parar",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura ocupa um trono cercado por água em movimento e segura uma taça e um cetro. A composição permite pensar em responsabilidade junto de algo que não fica imóvel. Não prova serenidade permanente ou domínio total.",
+          "Escolha uma pista de estabilidade ou movimento nesta arte. Pense numa decisão que você poderia explicar com clareza mesmo ainda tendo sentimentos mistos sobre ela."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-king",
+        "imageAlt": "Rei de Copas, baralho autoral do Luna. Uma figura segura uma taça e um cetro, sentada num trono cercado por ondas. Ao fundo aparecem um navio e um animal saltando da água."
+      },
+      {
+        "id": "06-a-taca-e-o-cetro-cumprem-funcoes-diferentes",
+        "title": "A taça e o cetro cumprem funções diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Seu texto favorito ficou de fora de uma leitura pública porque ultrapassa o tempo. Você coordena a seleção.",
+          "O que muda entre dizer que gosta muito do texto e dizer que, por isso, ele deve escapar da condição combinada?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "O gosto é real e pode ser reconhecido. Para abrir uma exceção, é preciso uma razão ligada ao propósito da leitura que possa valer para outros textos na mesma condição."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-ouvir-nao-e-contar-aplausos",
+        "title": "Ouvir não é contar aplausos",
+        "type": "study",
+        "paragraphs": [
+          "Uma mudança no roteiro foi elogiada por quem vai apresentar. Quem precisa escolher os materiais ainda não viu a mudança.",
+          "Diga de quem falta ouvir e que pergunta pode revelar um impacto que o primeiro grupo não avaliou."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Com a nova ordem, vocês conseguem separar o material no tempo que temos? O que mudou na preparação?’ O elogio de quem apresenta não informa como a mudança afeta quem monta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-uma-resposta-clara-sem-esconder-a-propria-preferencia",
+        "title": "Uma resposta clara sem esconder a própria preferência",
+        "paragraphs": [
+          "Você prefere abrir a roda com leituras em voz alta. Duas pessoas disseram que precisam primeiro de alguns minutos para localizar uma pista na carta. O objetivo do encontro é que todas tenham uma tentativa, e o tempo só permite uma rodada."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão responde melhor ao objetivo e ao que foi ouvido?",
+        "options": [
+          {
+            "id": "abrir-com-leituras-prontas-e-dizer-que-quem-prefere-observar-pode-so-ouvir-desta-vez",
+            "label": "Abrir com leituras prontas e dizer que quem prefere observar pode só ouvir desta vez."
+          },
+          {
+            "id": "manter-um-breve-tempo-de-observacao-reservar-a-rodada-para-as-tentativas-e-explicar-que-ouvir-leituras-inteiras-pode-ficar-para-outro-encontro",
+            "label": "Manter um breve tempo de observação, reservar a rodada para as tentativas e explicar que ouvir leituras inteiras pode ficar para outro encontro."
+          },
+          {
+            "id": "dar-a-cada-pessoa-tempo-para-fazer-tudo-do-seu-jeito-e-deixar-para-descobrir-depois-se-as-ultimas-conseguirao-tentar",
+            "label": "Dar a cada pessoa tempo para fazer tudo do seu jeito e deixar para descobrir depois se as últimas conseguirão tentar."
+          }
+        ]
+      },
+      {
+        "id": "09-dizer-por-que-nao-e-dizer-que-ninguem-perde",
+        "title": "Dizer por que não é dizer que ninguém perde",
+        "type": "study",
+        "paragraphs": [
+          "Uma sala menor mantém a roda acessível, mas reduz o número de textos que podem ser apresentados naquele dia.",
+          "Formule uma explicação que diga o critério, o limite e o efeito para quem não puder apresentar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma decisão explicada",
+            "paragraphs": [
+              "‘Escolhemos a sala menor para que as pessoas confirmadas possam chegar e acompanhar. Vamos reduzir o número de textos. Quem ficar de fora desta rodada saberá antes do encontro; ainda não prometemos uma nova data.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-quando-sua-preferencia-afeta-a-escuta",
+        "title": "Quando sua preferência afeta a escuta",
+        "type": "study",
+        "paragraphs": [
+          "Uma crítica ao formato que você criou deixou você irritada. Ainda assim, precisa descobrir se a instrução gerou uma dificuldade real.",
+          "Escolha uma forma de responder que reconheça a reação sem fazer a pessoa desistir de explicar o problema."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Eu gostei muito desse formato e fiquei na defensiva. Antes de decidir, quero entender: onde a instrução deixou de ajudar você a começar?’ Posso pedir um intervalo curto se ainda não conseguir ouvir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-rei-de-copas-e-rei-de-paus-decidir-um-efeito-ou-distribuir-a-direcao",
+        "title": "Rei de Copas e Rei de Paus: decidir um efeito ou distribuir a direção?",
+        "type": "study",
+        "paragraphs": [
+          "O grupo concorda com o propósito de uma oficina, mas há uma escolha difícil sobre horário que deixaria parte das pessoas de fora. Depois dessa decisão, ainda será preciso dividir o preparo."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Rei de Copas",
+            "paragraphs": [
+              "Quem será afetado pelo horário? Como considerar esses relatos e explicar a decisão sem fingir que não há custo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei de Paus",
+            "paragraphs": [
+              "Uma vez definido o horário, que direção e que decisões podem ficar com quem vai preparar as atividades?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "As duas funções podem caber à mesma pessoa. Aqui, uma dá atenção ao impacto da decisão; a outra, à direção e à autonomia do trabalho."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-quem-tem-equilibrio-nao-sente-nada",
+        "title": "Reformular “quem tem equilíbrio não sente nada”",
+        "type": "study",
+        "paragraphs": [
+          "O Rei de Copas diz que você só deve decidir quando já não se importar com nenhum dos lados.",
+          "Reescreva para uma pessoa que precisa decidir entre dois formatos de que gosta. Inclua algo que ela sente e um critério que outras pessoas possam examinar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Você pode preferir a roda antiga e reconhecer o que vai perder se ela mudar. Compare os formatos pela chance de cada pessoa fazer uma tentativa. Explique a escolha e diga o que observaria para revê-la.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-assento-e-a-agua",
+        "title": "Lembre o assento e a água",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de estabilidade e outra de movimento. Diga como podem coexistir numa decisão difícil."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira as pistas ou escolha outras. Uma decisão pode ser explicável mesmo quando a situação continua em movimento. Nem o trono nem a água dizem qual resposta seria justa neste caso."
+        ],
+        "cardId": "cups-king",
+        "imageAlt": "Rei de Copas, baralho autoral do Luna. Uma figura segura uma taça e um cetro, sentada num trono cercado por ondas. Ao fundo aparecem um navio e um animal saltando da água."
+      },
+      {
+        "id": "14-uma-decisao-que-da-conta-do-impacto",
+        "title": "Uma decisão que dá conta do impacto",
+        "type": "study",
+        "paragraphs": [
+          "Você coordena uma roda com vinte minutos. Gostaria de manter a leitura longa que preparou. Parte do grupo quer experimentar uma leitura própria; outra parte disse que precisa de um exemplo antes. Não há tempo para a leitura longa e a prática.",
+          "Escolha uma pista e complete: ‘Minha preferência é… Ouvi que… O critério será… Decido… Isso tem o custo de… Vou reconsiderar se…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma decisão possível",
+            "paragraphs": [
+              "O trono cercado de água na cena clássica me lembra de não esperar que todas as preferências parem de se mover para decidir. Gosto da leitura longa, mas o objetivo anunciado é praticar. Mostro um exemplo curto e uso o restante para as tentativas. Isso deixa parte do texto para outra ocasião. Se, depois do exemplo, várias pessoas ainda não souberem por onde começar, ajusto a demonstração antes de repetir o mesmo formato."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-king",
+        "imageAlt": "Rei de Copas, baralho autoral do Luna. Uma figura segura uma taça e um cetro, sentada num trono cercado por ondas. Ao fundo aparecem um navio e um animal saltando da água."
+      },
+      {
+        "id": "15-ficha-do-rei-de-copas",
+        "title": "Ficha do Rei de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Assumir uma decisão que considera sentimentos, relatos e impactos."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Reconhecer a própria reação sem transformar preferência em regra nem escuta em promessa de agradar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Trono em meio à água: posição diante de condições em movimento. Taça e cetro: pistas distintas para atenção e responsabilidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que sinto? Quem precisa ser ouvido? Que critério sustenta a resposta? Qual efeito assumo? O que faria rever?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Equilíbrio é indiferença” e “Se alguém discordou, a escuta não serviu para nada.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Dar uma resposta cuidadosa não obriga você a sair sem sentir nada."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-sentimento-importa-sozinho-nao-fecha-a-decisao",
+          "02-uma-posicao-firme-em-uma-cena-que-se-move",
+          "03-sentimento-dado-ou-criterio",
+          "04-escutar-antes-e-responder-depois"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-trono-junto-a-agua-nao-faz-o-mar-parar",
+          "06-a-taca-e-o-cetro-cumprem-funcoes-diferentes",
+          "07-ouvir-nao-e-contar-aplausos",
+          "08-uma-resposta-clara-sem-esconder-a-propria-preferencia"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-dizer-por-que-nao-e-dizer-que-ninguem-perde",
+          "10-quando-sua-preferencia-afeta-a-escuta",
+          "11-rei-de-copas-e-rei-de-paus-decidir-um-efeito-ou-distribuir-a-direcao",
+          "12-reformular-quem-tem-equilibrio-nao-sente-nada"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-assento-e-a-agua",
+          "14-uma-decisao-que-da-conta-do-impacto",
+          "15-ficha-do-rei-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou tomar uma decisão que pode ser explicada, reconhecer seu impacto e indicar quando vale revê-la.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-sentimento-dado-ou-criterio": {
+      "items": {
+        "fico-triste-de-mudar-o-dia-em-que-sempre-nos-encontramos": {
+          "expectedCategoryId": "sentimento-proprio",
+          "feedback": {
+            "sentimento-proprio": "Diz por que a mudança tem peso para a pessoa que coordena. Não informa sozinha como o horário afeta a participação.",
+            "dado-relevante": "Diz por que a mudança tem peso para a pessoa que coordena. Não informa sozinha como o horário afeta a participação.",
+            "criterio-de-decisao": "Diz por que a mudança tem peso para a pessoa que coordena. Não informa sozinha como o horário afeta a participação."
+          }
+        },
+        "tres-participantes-disseram-que-o-novo-horario-coincide-com-seu-trabalho": {
+          "expectedCategoryId": "dado-relevante",
+          "feedback": {
+            "sentimento-proprio": "Mostra uma incompatibilidade relatada que precisa entrar na comparação.",
+            "dado-relevante": "Mostra uma incompatibilidade relatada que precisa entrar na comparação.",
+            "criterio-de-decisao": "Mostra uma incompatibilidade relatada que precisa entrar na comparação."
+          }
+        },
+        "vamos-escolher-um-horario-que-preserve-a-atividade-e-nao-deixe-de-fora-quem-tinha-confirmado-presenca-antes-da-mudanca": {
+          "expectedCategoryId": "criterio-de-decisao",
+          "feedback": {
+            "sentimento-proprio": "Declara uma condição pela qual o grupo pode comparar as opções em vez de adivinhar a preferência da coordenação.",
+            "dado-relevante": "Declara uma condição pela qual o grupo pode comparar as opções em vez de adivinhar a preferência da coordenação.",
+            "criterio-de-decisao": "Declara uma condição pela qual o grupo pode comparar as opções em vez de adivinhar a preferência da coordenação."
+          }
+        }
+      }
+    },
+    "08-uma-resposta-clara-sem-esconder-a-propria-preferencia": {
+      "expectedOptionId": "manter-um-breve-tempo-de-observacao-reservar-a-rodada-para-as-tentativas-e-explicar-que-ouvir-leituras-inteiras-pode-ficar-para-outro-encontro",
+      "feedback": {
+        "abrir-com-leituras-prontas-e-dizer-que-quem-prefere-observar-pode-so-ouvir-desta-vez": "Preserva a preferência da coordenação, mas retira a oportunidade de tentativa que era o objetivo comum.",
+        "manter-um-breve-tempo-de-observacao-reservar-a-rodada-para-as-tentativas-e-explicar-que-ouvir-leituras-inteiras-pode-ficar-para-outro-encontro": "A resposta usa o critério explícito, considera a necessidade relatada e diz o que ficou de fora.",
+        "dar-a-cada-pessoa-tempo-para-fazer-tudo-do-seu-jeito-e-deixar-para-descobrir-depois-se-as-ultimas-conseguirao-tentar": "Promete liberdade sem resolver o limite compartilhado de tempo. A decisão continua sendo tomada pela ordem de chegada."
+      }
+    }
+  }
+}

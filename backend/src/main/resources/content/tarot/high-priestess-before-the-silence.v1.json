@@ -1,0 +1,480 @@
+{
+  "lesson": {
+    "id": "high-priestess-before-the-silence",
+    "contentVersion": 1,
+    "title": "A Sacerdotisa: antes de preencher o silêncio",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir dado, hipótese e conclusão sem apoio.",
+      "Usar uma impressão como ponto de partida para investigar.",
+      "Reconhecer um limite de acesso sem convertê-lo em suspeita.",
+      "Construir uma leitura que termine numa pergunta útil."
+    ],
+    "steps": [
+      {
+        "id": "01-o-espaco-entre-notar-e-saber",
+        "title": "O espaço entre notar e saber",
+        "type": "study",
+        "paragraphs": [
+          "Você recebe a mensagem ‘Pode ser’. As palavras estão ali. O tom que você ouviu ao ler já é uma interpretação. E dizer por que a pessoa escreveu assim exige mais informação. Nesta aula, vamos aprender a escutar uma impressão sem deixar que ela responda sozinha.",
+          "Leia ‘Pode ser’ uma vez como concordância animada e outra como resposta apressada. O texto mudou ou mudou sua leitura?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma impressão pode ser o começo de uma pergunta. Raramente é o fim."
+        }
+      },
+      {
+        "id": "02-onde-o-olhar-pode-entrar",
+        "title": "Onde o olhar pode entrar?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um contraste, um limite ou um espaço entre dois elementos. Descreva onde está. Se não notar uma divisão clara, escolha o primeiro detalhe que atraiu seu olhar e localize-o."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘O elemento está atrás da figura’ ajuda outra pessoa a encontrá-lo. ‘O elemento esconde um segredo’ já é uma leitura. Guarde essa segunda frase para depois de olhar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-02-high-priestess",
+        "imageAlt": "A Sacerdotisa, baralho autoral do Luna. Figura de manto azul entre uma coluna escura e outra clara, com um rolo no colo."
+      },
+      {
+        "id": "03-tres-niveis-de-certeza",
+        "title": "Três níveis de certeza",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma colaboradora respondeu ‘Pode ser’. Classifique cada frase pelo que ela permite afirmar sobre a resposta.",
+        "items": [
+          {
+            "id": "a-resposta-tem-duas-palavras",
+            "label": "A resposta tem duas palavras."
+          },
+          {
+            "id": "talvez-ela-tenha-respondido-as-pressas",
+            "label": "Talvez ela tenha respondido às pressas."
+          },
+          {
+            "id": "ela-respondeu-assim-para-me-provocar",
+            "label": "Ela respondeu assim para me provocar."
+          }
+        ],
+        "categories": [
+          {
+            "id": "dado",
+            "label": "Dado"
+          },
+          {
+            "id": "hipotese",
+            "label": "Hipótese"
+          },
+          {
+            "id": "conclusao-sem-apoio",
+            "label": "Conclusão sem apoio"
+          }
+        ]
+      },
+      {
+        "id": "04-o-que-ja-posso-fazer-o-que-ainda-preciso-saber",
+        "title": "O que já posso fazer? O que ainda preciso saber?",
+        "type": "study",
+        "paragraphs": [
+          "As instruções de uma oficina não dizem qual é o lado externo de uma peça que você ainda não cortou."
+        ],
+        "blocks": [
+          {
+            "label": "Pelo olhar de O Mago",
+            "paragraphs": [
+              "Você pode reunir o material e testar o encaixe com papel. Há uma ação útil que não depende de resolver a dúvida."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pelo olhar da Sacerdotisa",
+            "paragraphs": [
+              "Antes de cortar a peça definitiva, descubra qual lado precisa ficar para fora. A dúvida tem um efeito concreto no próximo passo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Não é agir ou esperar. É saber qual gesto já cabe e qual ainda depende de informação."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-entre-as-colunas",
+        "title": "Entre as colunas",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, a figura está sentada entre uma coluna escura e outra clara. O contraste organiza a imagem; não torna uma coluna boa e a outra ruim.",
+          "Na carta do Luna, escolha um contraste de cor, de luz ou de posição que você realmente veja. O que a diferença ajuda a separar? Se nenhuma oposição chamar sua atenção, descreva como dois elementos dividem o espaço."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-02-high-priestess",
+        "imageAlt": "A Sacerdotisa, baralho autoral do Luna. Figura de manto azul entre uma coluna escura e outra clara, com um rolo no colo."
+      },
+      {
+        "id": "06-o-veu-delimita-o-visivel",
+        "title": "O véu delimita o visível",
+        "type": "study",
+        "paragraphs": [
+          "Um véu aparece atrás da figura na versão clássica. Ele pode sugerir um limite de acesso ou direcionar a atenção ao que está diante dele.",
+          "Qual dessas leituras permite falar de privacidade sem insinuar que alguém está mentindo?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A leitura do véu como limite permite dizer ‘não vejo essa parte’. Não exige acrescentar ‘alguém está escondendo algo de mim’. Privacidade não é evidência de engano."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-ler-um-fragmento",
+        "title": "Ler um fragmento",
+        "type": "study",
+        "paragraphs": [
+          "O rolo da figura aparece parcialmente coberto na carta clássica. Imagine que você só leu a primeira linha das regras de um jogo: ‘Cada pessoa recebe três peças’.",
+          "Diga mentalmente o que já pode fazer e uma pergunta que vale fazer antes da primeira jogada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Já posso distribuir três peças. Ainda não sei como uma jogada começa. Pergunto isso em vez de inventar o restante das regras."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-acolher-uma-impressao-sem-obedece-la",
+        "title": "Acolher uma impressão sem obedecê-la",
+        "paragraphs": [
+          "Um texto parece confuso, mas você ainda não sabe onde deixou de acompanhar o argumento."
+        ],
+        "type": "single-choice",
+        "question": "Qual ação aproveita a impressão sem tratá-la como prova?",
+        "options": [
+          {
+            "id": "reler-e-marcar-a-primeira-frase-em-que-perdi-a-ligacao",
+            "label": "Reler e marcar a primeira frase em que perdi a ligação."
+          },
+          {
+            "id": "concluir-que-o-argumento-esta-errado-e-procurar-a-falha-depois",
+            "label": "Concluir que o argumento está errado e procurar a falha depois."
+          },
+          {
+            "id": "ignorar-a-impressao-ate-outra-pessoa-tambem-reclamar",
+            "label": "Ignorar a impressão até outra pessoa também reclamar."
+          }
+        ]
+      },
+      {
+        "id": "09-uma-pergunta-que-nao-escolhe-a-resposta",
+        "title": "Uma pergunta que não escolhe a resposta",
+        "type": "study",
+        "paragraphs": [
+          "Troque ‘Por que a narradora está me enganando?’ por uma pergunta que ainda admita que ela possa não estar enganando."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘O que a narradora sabe nesta cena e o que ficamos sem saber?’ A pergunta permite examinar a informação disponível antes de atribuir uma intenção."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Tem pergunta que já chega com a resposta escondida no começo."
+        }
+      },
+      {
+        "id": "10-o-silencio-admite-alternativas",
+        "title": "O silêncio admite alternativas",
+        "type": "study",
+        "paragraphs": [
+          "Você enviou uma proposta para uma oficina. Até agora, não recebeu resposta."
+        ],
+        "blocks": [
+          {
+            "label": "Ela discorda",
+            "paragraphs": [
+              "É possível, mas o silêncio não distingue discordância de outras razões."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Ela ainda não viu",
+            "paragraphs": [
+              "Também é possível. O silêncio não confirma que ela leu ou deixou de ler."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Formule uma pergunta que funcione nas duas situações."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Você conseguiu olhar a proposta? Se quiser, podemos conversar sobre a parte que ainda está em aberto.’ A pergunta busca contexto sem cobrar que a outra pessoa confirme sua hipótese."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-privacidade-nao-e-pista-de-culpa",
+        "title": "Privacidade não é pista de culpa",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo combinou apresentar os esboços só na próxima reunião. Você gostaria de conversar sobre a direção do projeto.",
+          "Proponha um pedido de informação que respeite o acordo e que possa receber ‘ainda não’ como resposta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "‘Sem ver os esboços, podemos confirmar qual problema estamos tentando resolver?’ O pedido busca um dado útil sem desrespeitar o limite combinado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-testar-sem-decidir-cedo-demais",
+        "title": "Testar sem decidir cedo demais",
+        "paragraphs": [
+          "Você escreve um conto e ainda não sabe se a narradora já conhece o segredo na primeira cena."
+        ],
+        "type": "single-choice",
+        "question": "Qual ação ajuda a descobrir o efeito dessa decisão?",
+        "options": [
+          {
+            "id": "decidir-que-o-segredo-so-pode-aparecer-no-fim",
+            "label": "Decidir que o segredo só pode aparecer no fim."
+          },
+          {
+            "id": "escrever-duas-versoes-curtas-da-cena-e-comparar-o-que-o-leitor-consegue-perceber-em-cada-uma",
+            "label": "Escrever duas versões curtas da cena e comparar o que o leitor consegue perceber em cada uma."
+          },
+          {
+            "id": "definir-todo-o-passado-da-personagem-antes-de-voltar-a-cena",
+            "label": "Definir todo o passado da personagem antes de voltar à cena."
+          }
+        ]
+      },
+      {
+        "id": "13-lembre-antes-de-revelar",
+        "title": "Lembre antes de revelar",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um detalhe clássico associado a um limite e diga uma coisa que ele não permite concluir."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que aparece na sua imagem. Se o detalhe lembrado só estiver na versão clássica, isso não é falha de memória. É uma diferença entre as imagens. Um limite visível não identifica, sozinho, o que ficou fora da vista."
+        ],
+        "cardId": "major-02-high-priestess",
+        "imageAlt": "A Sacerdotisa, baralho autoral do Luna. Figura de manto azul entre uma coluna escura e outra clara, com um rolo no colo."
+      },
+      {
+        "id": "14-uma-leitura-que-termina-numa-pergunta",
+        "title": "Uma leitura que termina numa pergunta",
+        "type": "study",
+        "paragraphs": [
+          "Uma amiga fictícia diz: ‘Acho que não entenderam minha ideia, mas ainda não ouvi ninguém falar dela.’",
+          "Escolha um detalhe e complete: ‘Eu vejo… Isso me faz pensar na diferença entre… Para esclarecer, eu perguntaria…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "Se eu usar o véu da carta clássica, vejo um limite entre o que aparece e o que não aparece. A impressão de que a ideia não foi entendida não é confirmação. Eu perguntaria: ‘O que vocês entenderam como a proposta principal?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-02-high-priestess",
+        "imageAlt": "A Sacerdotisa, baralho autoral do Luna. Figura de manto azul entre uma coluna escura e outra clara, com um rolo no colo."
+      },
+      {
+        "id": "15-ficha-da-sacerdotisa",
+        "title": "Ficha da Sacerdotisa",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Dar atenção ao que foi percebido antes de decidir o que significa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Escutar uma impressão sem convertê-la em certeza."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Colunas: contraste. Véu: limite de acesso. Rolo parcialmente visível: informação que ainda não está toda à disposição."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que posso verificar? Que alternativa também cabe? Que pergunta me aproxima do que falta saber?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta confirma que há uma mentira."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "O que você ainda não sabe também faz parte da leitura."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-espaco-entre-notar-e-saber",
+          "02-onde-o-olhar-pode-entrar",
+          "03-tres-niveis-de-certeza",
+          "04-o-que-ja-posso-fazer-o-que-ainda-preciso-saber"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-entre-as-colunas",
+          "06-o-veu-delimita-o-visivel",
+          "07-ler-um-fragmento",
+          "08-acolher-uma-impressao-sem-obedece-la"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-uma-pergunta-que-nao-escolhe-a-resposta",
+          "10-o-silencio-admite-alternativas",
+          "11-privacidade-nao-e-pista-de-culpa",
+          "12-testar-sem-decidir-cedo-demais"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-antes-de-revelar",
+          "14-uma-leitura-que-termina-numa-pergunta",
+          "15-ficha-da-sacerdotisa"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou transformar uma impressão em uma pergunta, sem fazê-la falar além do que sabe.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-tres-niveis-de-certeza": {
+      "items": {
+        "a-resposta-tem-duas-palavras": {
+          "expectedCategoryId": "dado",
+          "feedback": {
+            "dado": "É possível reler e contar.",
+            "hipotese": "É possível reler e contar.",
+            "conclusao-sem-apoio": "É possível reler e contar."
+          }
+        },
+        "talvez-ela-tenha-respondido-as-pressas": {
+          "expectedCategoryId": "hipotese",
+          "feedback": {
+            "dado": "É uma explicação possível, mas há outras que também cabem na mensagem.",
+            "hipotese": "É uma explicação possível, mas há outras que também cabem na mensagem.",
+            "conclusao-sem-apoio": "É uma explicação possível, mas há outras que também cabem na mensagem."
+          }
+        },
+        "ela-respondeu-assim-para-me-provocar": {
+          "expectedCategoryId": "conclusao-sem-apoio",
+          "feedback": {
+            "dado": "A frase atribui uma intenção como fato. A mensagem, sozinha, não estabelece isso.",
+            "hipotese": "A frase atribui uma intenção como fato. A mensagem, sozinha, não estabelece isso.",
+            "conclusao-sem-apoio": "A frase atribui uma intenção como fato. A mensagem, sozinha, não estabelece isso."
+          }
+        }
+      }
+    },
+    "08-acolher-uma-impressao-sem-obedece-la": {
+      "expectedOptionId": "reler-e-marcar-a-primeira-frase-em-que-perdi-a-ligacao",
+      "feedback": {
+        "reler-e-marcar-a-primeira-frase-em-que-perdi-a-ligacao": "Isso localiza a dúvida e dá algo que você pode conferir.",
+        "concluir-que-o-argumento-esta-errado-e-procurar-a-falha-depois": "Dificuldade de acompanhar não demonstra que a conclusão seja falsa.",
+        "ignorar-a-impressao-ate-outra-pessoa-tambem-reclamar": "Você não precisa confirmar um defeito para investigar onde sua própria leitura perdeu o fio."
+      }
+    },
+    "12-testar-sem-decidir-cedo-demais": {
+      "expectedOptionId": "escrever-duas-versoes-curtas-da-cena-e-comparar-o-que-o-leitor-consegue-perceber-em-cada-uma",
+      "feedback": {
+        "decidir-que-o-segredo-so-pode-aparecer-no-fim": "É uma opção narrativa, mas ainda não foi comparada com o que aconteceria se a narradora soubesse antes.",
+        "escrever-duas-versoes-curtas-da-cena-e-comparar-o-que-o-leitor-consegue-perceber-em-cada-uma": "O teste torna visíveis os efeitos das duas versões sem obrigar você a escolher antes.",
+        "definir-todo-o-passado-da-personagem-antes-de-voltar-a-cena": "Pode ser útil depois. Neste momento, o teste menor responde mais diretamente à dúvida sobre a primeira cena."
+      }
+    }
+  }
+}

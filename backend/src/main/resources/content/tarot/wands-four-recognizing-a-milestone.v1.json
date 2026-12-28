@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "wands-four-recognizing-a-milestone",
+    "contentVersion": 1,
+    "title": "Quatro de Paus — Celebrar um marco sem chamar tudo de concluído",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Identificar qual etapa foi concluída e por qual evidência.",
+      "Reconhecer apoios que tornaram o marco possível.",
+      "Distinguir celebração, fechamento de uma etapa e encerramento total.",
+      "Propor uma forma de reconhecer o marco que não imponha participação."
+    ],
+    "steps": [
+      {
+        "id": "01-aqui-ja-aconteceu-alguma-coisa",
+        "title": "Aqui já aconteceu alguma coisa",
+        "type": "study",
+        "paragraphs": [
+          "O Quatro de Paus pode destacar um marco que ficou visível e pode ser reconhecido. Celebrar a primeira apresentação não é dizer que o projeto inteiro está pronto. Também não é preciso esperar o fim de tudo para agradecer pelo que já foi feito.",
+          "Pense num trabalho que teve um bom primeiro momento de uso. O que já merecia reconhecimento naquele dia?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a primeira leitura aconteceu, já dá para comemorar. Não precisa anunciar um festival anual antes de guardar as cadeiras."
+        }
+      },
+      {
+        "id": "02-o-que-a-cena-reune",
+        "title": "O que a cena reúne?",
+        "type": "study",
+        "paragraphs": [
+          "Procure um elemento que enquadre a cena e outro que atraia o olhar para dentro ou ao redor desse espaço. Se não houver um portal claro, descreva como os elementos se agrupam."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Há figuras com flores erguidas’ descreve a prancha clássica. ‘Todas estão felizes e comemoram pelo mesmo motivo’ atribui sentimentos e uma história que a postura não confirma."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-four",
+        "imageAlt": "Quatro de Paus, baralho autoral do Luna. Quatro bastões sustentam uma guirlanda sobre duas figuras com ramos erguidos, diante de um castelo."
+      },
+      {
+        "id": "03-marco-apoio-ou-proximo-trabalho",
+        "title": "Marco, apoio ou próximo trabalho?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo organizou a primeira leitura pública de um conto.",
+        "items": [
+          {
+            "id": "a-primeira-leitura-aconteceu-e-o-texto-chegou-ao-fim-no-tempo-combinado",
+            "label": "A primeira leitura aconteceu, e o texto chegou ao fim no tempo combinado."
+          },
+          {
+            "id": "uma-colega-organizou-o-espaco-e-outra-ensaiou-os-trechos-com-a-autora",
+            "label": "Uma colega organizou o espaço e outra ensaiou os trechos com a autora."
+          },
+          {
+            "id": "o-grupo-ainda-nao-decidiu-se-vai-preparar-outra-leitura",
+            "label": "O grupo ainda não decidiu se vai preparar outra leitura."
+          }
+        ],
+        "categories": [
+          {
+            "id": "marco-alcancado",
+            "label": "Marco alcançado"
+          },
+          {
+            "id": "apoio-concreto",
+            "label": "Apoio concreto"
+          },
+          {
+            "id": "trabalho-em-aberto",
+            "label": "Trabalho em aberto"
+          }
+        ]
+      },
+      {
+        "id": "04-um-sinal-recebido-e-um-marco-vivido",
+        "title": "Um sinal recebido e um marco vivido",
+        "type": "study",
+        "paragraphs": [
+          "Na quinta, as pessoas confirmaram presença. No sábado, a primeira leitura de fato aconteceu."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Três de Paus",
+            "paragraphs": [
+              "O que as confirmações permitem preparar, e o que ainda depende de chegar o dia?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Quatro de Paus",
+            "paragraphs": [
+              "Agora que a leitura aconteceu, que marco podemos reconhecer? Quem ajudou a criar as condições para ele?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Confirmar presença informa a preparação. Realizar o encontro dá outro tipo de evidência. A diferença importa para saber o que celebrar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-guirlanda-entre-quatro-bastoes",
+        "title": "Uma guirlanda entre quatro bastões",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica Waite–Smith, uma guirlanda é sustentada por quatro bastões. A composição pode evocar um espaço marcado para um encontro. O adorno chama atenção; os apoios permitem que ele se mantenha ali.",
+          "Encontre na arte do Luna um elemento de destaque ou uma relação de apoio. Pense em uma exposição: qual parte as pessoas veem primeiro? Que contribuição talvez não percebam ao chegar?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-four",
+        "imageAlt": "Quatro de Paus, baralho autoral do Luna. Quatro bastões sustentam uma guirlanda sobre duas figuras com ramos erguidos, diante de um castelo."
+      },
+      {
+        "id": "06-a-cena-sugere-celebracao-nao-identifica-a-ocasiao",
+        "title": "A cena sugere celebração; não identifica a ocasião",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica, duas figuras erguem flores. É possível associar a cena a acolhida ou celebração. O desenho não identifica um casamento, não prevê uma festa e não diz como cada pessoa se sente.",
+          "O que muda entre perguntar ‘Que marco vale reconhecer?’ e afirmar ‘Uma cerimônia vai acontecer’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira pergunta usa o gesto para pensar numa situação conhecida. A segunda prevê um acontecimento que não foi informado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-estar-junto-nao-significa-participar-do-mesmo-jeito",
+        "title": "Estar junto não significa participar do mesmo jeito",
+        "type": "study",
+        "paragraphs": [
+          "O grupo quer agradecer pelo primeiro encontro. Algumas pessoas gostam de falar em público; outras preferem contribuir sem subir ao palco.",
+          "Proponha uma forma de reconhecimento que permita participar ou não e não transforme agradecimento em exposição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Podemos enviar um agradecimento que nomeie as contribuições, oferecer uma fala opcional e perguntar antes de publicar nomes ou imagens. Ninguém precisa fazer um discurso para ser reconhecida."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-estamos-celebrando",
+        "title": "O que estamos celebrando?",
+        "paragraphs": [
+          "Um grupo realizou sua primeira oficina. A prática principal funcionou, mas as instruções para a próxima atividade ainda precisam ser revistas."
+        ],
+        "type": "single-choice",
+        "question": "Qual reconhecimento é fiel ao que foi entregue?",
+        "options": [
+          {
+            "id": "celebrar-dizendo-que-o-curso-ja-esta-completo-pois-a-oficina-passou",
+            "label": "Celebrar dizendo que o curso já está completo, pois a oficina passou."
+          },
+          {
+            "id": "celebrar-a-primeira-oficina-e-agradecer-quem-preparou-a-pratica-mantendo-a-revisao-das-proximas-instrucoes-em-aberto",
+            "label": "Celebrar a primeira oficina e agradecer quem preparou a prática, mantendo a revisão das próximas instruções em aberto."
+          },
+          {
+            "id": "deixar-todo-reconhecimento-para-depois-de-revisar-as-atividades-futuras",
+            "label": "Deixar todo reconhecimento para depois de revisar as atividades futuras."
+          }
+        ]
+      },
+      {
+        "id": "09-agradecer-por-algo-que-se-pode-nomear",
+        "title": "Agradecer por algo que se pode nomear",
+        "type": "study",
+        "paragraphs": [
+          "A apresentação foi curta, legível e começou sem atraso. Duas pessoas trabalharam nos bastidores.",
+          "Nomeie uma contribuição e diga como ela mudou a experiência. Evite ‘Sem vocês nada teria dado certo’ se puder dizer algo mais concreto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um agradecimento",
+            "paragraphs": [
+              "‘Quando você organizou os cartões na ordem de leitura, o grupo conseguiu começar sem procurar o primeiro texto.’ O agradecimento torna visível o apoio e seu efeito."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-marco-local-e-um-ciclo-inteiro",
+        "title": "Um marco local e um ciclo inteiro",
+        "type": "study",
+        "paragraphs": [
+          "Uma turma apresentou a primeira série de cartazes. Ainda falta preparar a exposição que vai reunir todas as séries."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Quatro de Paus",
+            "paragraphs": [
+              "O que este grupo já conseguiu realizar e pode reconhecer agora?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta de O Mundo",
+            "paragraphs": [
+              "No recorte da exposição inteira, as séries já formam um percurso que uma visitante consegue usar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A diferença não é ‘pequeno’ contra ‘grande’. É o recorte: um momento concluído dentro de algo maior, ou a integração das partes necessárias ao fechamento que se está avaliando."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-a-pausa-de-celebracao-tambem-pode-ser-simples",
+        "title": "A pausa de celebração também pode ser simples",
+        "type": "study",
+        "paragraphs": [
+          "A equipe tem vontade de agradecer, mas organizar uma festa exigiria esforço que ninguém pode assumir agora.",
+          "Escolha um gesto que marque o acontecimento sem gerar um projeto novo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um gesto",
+            "paragraphs": [
+              "Ao fim do encontro, registramos o que aconteceu e agradecemos pelas contribuições. Quem quiser pode ler um trecho favorito. A lembrança não depende de uma produção maior que o próprio marco."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-agora-tudo-esta-resolvido",
+        "title": "Reformular “agora tudo está resolvido”",
+        "type": "study",
+        "paragraphs": [
+          "O Quatro de Paus garante que a fase difícil acabou.",
+          "Reescreva para alguém que finalizou o primeiro ensaio inteiro, mas ainda precisa cuidar de duas transições."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Vocês já conseguiram atravessar a cena inteira. Vale reconhecer o ensaio completo e o que o tornou possível. As duas transições podem ser trabalhadas a seguir, sem apagar o que já avançou.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-adorno-e-o-apoio",
+        "title": "Lembre o adorno e o apoio",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre um detalhe clássico que dá destaque ao encontro e outro que o sustenta ou enquadra."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que existe nesta imagem. Se o elemento lembrado não estiver nela, escolha outro que ajude a separar o que se vê do que mantém a cena em pé. Depois use a relação para pensar num marco e num apoio que merecem ser nomeados."
+        ],
+        "cardId": "wands-four",
+        "imageAlt": "Quatro de Paus, baralho autoral do Luna. Quatro bastões sustentam uma guirlanda sobre duas figuras com ramos erguidos, diante de um castelo."
+      },
+      {
+        "id": "14-um-marco-um-agradecimento-uma-pendencia-honesta",
+        "title": "Um marco, um agradecimento, uma pendência honesta",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda de leitura realizou seu primeiro encontro. Quatro pessoas leram; duas ajudaram a organizar o espaço. Ninguém decidiu se haverá outro encontro, e nem todo mundo quer aparecer na foto do grupo.",
+          "Escolha uma pista visual e complete: ‘O marco foi… Sei disso porque… Um apoio que quero reconhecer é… Podemos marcar este momento fazendo… Ainda fica em aberto…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A guirlanda clássica chama meu olhar, mas os bastões também contam. O marco foi a primeira roda: quatro pessoas conseguiram ler. A organização do espaço ajudou o grupo a começar. Podemos agradecer e guardar uma frase do encontro, sem incluir ninguém numa foto sem combinar. Um encontro regular ainda não foi decidido."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-four",
+        "imageAlt": "Quatro de Paus, baralho autoral do Luna. Quatro bastões sustentam uma guirlanda sobre duas figuras com ramos erguidos, diante de um castelo."
+      },
+      {
+        "id": "15-ficha-do-quatro-de-paus",
+        "title": "Ficha do Quatro de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Dar nome a um marco vivido e aos apoios que o sustentaram."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Celebrar sem declarar tudo concluído nem exigir que todas as pessoas participem da mesma forma."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Bastões e guirlanda: estrutura e destaque do encontro. Figuras com flores: acolhida ou celebração, sem ocasião fixa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que já aconteceu? O que tornou isso possível? Como reconhecer sem impor? O que ainda não foi decidido?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta prevê casamento”, “Todo mundo está feliz” e “Um bom marco prova que o projeto inteiro terminou”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Reconhecer um marco não atrapalha o próximo passo. Só não precisa prometer esse passo em nome de todo mundo."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-aqui-ja-aconteceu-alguma-coisa",
+          "02-o-que-a-cena-reune",
+          "03-marco-apoio-ou-proximo-trabalho",
+          "04-um-sinal-recebido-e-um-marco-vivido"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-guirlanda-entre-quatro-bastoes",
+          "06-a-cena-sugere-celebracao-nao-identifica-a-ocasiao",
+          "07-estar-junto-nao-significa-participar-do-mesmo-jeito",
+          "08-o-que-estamos-celebrando"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-agradecer-por-algo-que-se-pode-nomear",
+          "10-um-marco-local-e-um-ciclo-inteiro",
+          "11-a-pausa-de-celebracao-tambem-pode-ser-simples",
+          "12-reformular-agora-tudo-esta-resolvido"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-adorno-e-o-apoio",
+          "14-um-marco-um-agradecimento-uma-pendencia-honesta",
+          "15-ficha-do-quatro-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer uma realização, agradecer pelo que a sustentou e deixar em aberto o que ainda precisa ser decidido.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-marco-apoio-ou-proximo-trabalho": {
+      "items": {
+        "a-primeira-leitura-aconteceu-e-o-texto-chegou-ao-fim-no-tempo-combinado": {
+          "expectedCategoryId": "marco-alcancado",
+          "feedback": {
+            "marco-alcancado": "Há um recorte concluído que o grupo consegue nomear.",
+            "apoio-concreto": "Há um recorte concluído que o grupo consegue nomear.",
+            "trabalho-em-aberto": "Há um recorte concluído que o grupo consegue nomear."
+          }
+        },
+        "uma-colega-organizou-o-espaco-e-outra-ensaiou-os-trechos-com-a-autora": {
+          "expectedCategoryId": "apoio-concreto",
+          "feedback": {
+            "marco-alcancado": "A frase identifica contribuições que sustentaram o encontro, sem confundi-las com o resultado.",
+            "apoio-concreto": "A frase identifica contribuições que sustentaram o encontro, sem confundi-las com o resultado.",
+            "trabalho-em-aberto": "A frase identifica contribuições que sustentaram o encontro, sem confundi-las com o resultado."
+          }
+        },
+        "o-grupo-ainda-nao-decidiu-se-vai-preparar-outra-leitura": {
+          "expectedCategoryId": "trabalho-em-aberto",
+          "feedback": {
+            "marco-alcancado": "É uma decisão futura, não uma condição para reconhecer a primeira leitura.",
+            "apoio-concreto": "É uma decisão futura, não uma condição para reconhecer a primeira leitura.",
+            "trabalho-em-aberto": "É uma decisão futura, não uma condição para reconhecer a primeira leitura."
+          }
+        }
+      }
+    },
+    "08-o-que-estamos-celebrando": {
+      "expectedOptionId": "celebrar-a-primeira-oficina-e-agradecer-quem-preparou-a-pratica-mantendo-a-revisao-das-proximas-instrucoes-em-aberto",
+      "feedback": {
+        "celebrar-dizendo-que-o-curso-ja-esta-completo-pois-a-oficina-passou": "A oficina mostra que um recorte funcionou. Não demonstra que o curso inteiro está pronto.",
+        "celebrar-a-primeira-oficina-e-agradecer-quem-preparou-a-pratica-mantendo-a-revisao-das-proximas-instrucoes-em-aberto": "Nomeia o que aconteceu e o que ainda falta, sem apagar um marco por causa do outro.",
+        "deixar-todo-reconhecimento-para-depois-de-revisar-as-atividades-futuras": "Esperar pelo fechamento geral é possível, mas não é necessário para reconhecer um marco que já ocorreu."
+      }
+    }
+  }
+}

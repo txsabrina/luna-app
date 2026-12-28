@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "swords-ten-closing-an-attempt",
+    "contentVersion": 1,
+    "title": "Dez de Espadas — Encerrar uma tentativa sem condenar quem tentou",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Reconhecer quando uma tentativa específica já não pode continuar.",
+      "Separar o resultado daquela tentativa de um julgamento sobre a pessoa.",
+      "Comunicar com precisão o que não será entregue e o que ainda permanece.",
+      "Encerrar o trabalho sem prometer que uma solução melhor virá depois."
+    ],
+    "steps": [
+      {
+        "id": "01-nao-aconteceu-o-que-isso-encerra",
+        "title": "Não aconteceu. O que isso encerra?",
+        "type": "study",
+        "paragraphs": [
+          "O Dez de Espadas pode colocar em foco o ponto em que já não é possível sustentar uma tentativa nos termos em que foi feita. Reconhecer esse fim evita deixar outras pessoas contando com algo que não virá. O resultado não precisa virar uma sentença sobre quem tentou ou sobre todas as tentativas futuras.",
+          "Imagine que os textos não puderam ser publicados na edição combinada. O que terminou: aquela edição, a possibilidade de ler os textos ou a capacidade de escrevê-los?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a apresentação de sexta foi cancelada, você pode parar de preparar para sexta. Isso não decide se um dia voltará a ler o texto."
+        }
+      },
+      {
+        "id": "02-uma-cena-extrema-nao-e-um-veredito",
+        "title": "Uma cena extrema não é um veredito",
+        "type": "study",
+        "paragraphs": [
+          "Descreva uma relação entre figura, primeiro plano e fundo. Se o centro da cena for muito carregado, escolha um detalhe do entorno. Não tente explicar o que veio antes nem inventar quem causou a cena."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura está deitada no primeiro plano’ descreve a prancha clássica. ‘Ela fracassou por não ter sido forte’ é um julgamento que a imagem não sustenta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-ten",
+        "imageAlt": "Dez de Espadas, baralho autoral do Luna. Uma figura coberta está deitada perto da água, entre espadas erguidas. Ao fundo, uma luz dourada aparece entre as montanhas, sob nuvens escuras."
+      },
+      {
+        "id": "03-fim-confirmado-tarefa-restante-ou-julgamento",
+        "title": "Fim confirmado, tarefa restante ou julgamento?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma sessão pública foi cancelada e não será reposta na programação atual. Classifique cada frase.",
+        "items": [
+          {
+            "id": "a-leitura-publica-nao-acontecera-nesta-programacao",
+            "label": "A leitura pública não acontecerá nesta programação."
+          },
+          {
+            "id": "precisamos-avisar-quem-reservou-a-tarde-e-guardar-a-versao-ensaiada",
+            "label": "Precisamos avisar quem reservou a tarde e guardar a versão ensaiada."
+          },
+          {
+            "id": "como-a-leitura-nao-aconteceu-a-equipe-nao-e-capaz-de-realizar-eventos",
+            "label": "Como a leitura não aconteceu, a equipe não é capaz de realizar eventos."
+          }
+        ],
+        "categories": [
+          {
+            "id": "fim-confirmado",
+            "label": "Fim confirmado"
+          },
+          {
+            "id": "tarefa-de-fechamento",
+            "label": "Tarefa de fechamento"
+          },
+          {
+            "id": "julgamento-sem-apoio",
+            "label": "Julgamento sem apoio"
+          }
+        ]
+      },
+      {
+        "id": "04-a-ruptura-e-o-fim-da-tentativa",
+        "title": "A ruptura e o fim da tentativa",
+        "type": "study",
+        "paragraphs": [
+          "Uma tempestade derrubou parte da montagem de uma mostra. A equipe confirmou que não haverá como abri-la naquela data."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Torre",
+            "paragraphs": [
+              "O que a ruptura tornou visível sobre o espaço e a montagem? Que ação precisava ser feita primeiro?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dez de Espadas",
+            "paragraphs": [
+              "Agora que a abertura daquela data não acontecerá, o que precisamos parar de prometer e comunicar a quem ainda espera?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Examinar uma ruptura e dar fechamento à tentativa são trabalhos diferentes. Nem toda falha encerra o que se estava tentando fazer."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-cena-nao-precisa-ser-suavizada-para-ser-lida-com-cuidado",
+        "title": "A cena não precisa ser suavizada para ser lida com cuidado",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, uma figura deitada ocupa o primeiro plano sob dez espadas. É uma imagem intensa. Podemos usá-la para pensar num limite decisivo, sem tomá-la como previsão de violência, morte ou punição.",
+          "Escolha uma relação de posição, acúmulo ou contraste na carta do Luna. Se preferir, observe apenas o fundo. Use a pista para nomear o limite de uma tentativa fictícia, sem fazer previsão."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-ten",
+        "imageAlt": "Dez de Espadas, baralho autoral do Luna. Uma figura coberta está deitada perto da água, entre espadas erguidas. Ao fundo, uma luz dourada aparece entre as montanhas, sob nuvens escuras."
+      },
+      {
+        "id": "06-uma-faixa-de-luz-nao-faz-a-tentativa-continuar",
+        "title": "Uma faixa de luz não faz a tentativa continuar",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica, sob o céu escuro, aparece uma faixa clara no horizonte. Podemos considerar que a cena não esgota tudo o que existe, sem concluir que algo melhor já esteja a caminho.",
+          "Qual diferença há entre ‘Ainda podemos usar o material’ e ‘O cancelamento foi necessário para produzir algo melhor’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase aponta um recurso que pode ser confirmado. A segunda dá ao fim um propósito e um resultado que não conhecemos."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-que-as-pessoas-ainda-esperam",
+        "title": "O que as pessoas ainda esperam?",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina foi encerrada antes da última sessão. Algumas pessoas ainda esperam receber os exercícios que foram prometidos.",
+          "Separe o que não será mais entregue, o que ainda está disponível e o que precisa de uma confirmação antes de ser oferecido."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comunicação",
+            "paragraphs": [
+              "Informo que não haverá a última sessão. Posso enviar os exercícios já autorizados. Não prometo uma gravação alternativa enquanto ela não existir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-fechar-com-precisao-sem-promessa-de-compensacao",
+        "title": "Fechar com precisão, sem promessa de compensação",
+        "paragraphs": [
+          "A equipe confirmou que não pode entregar a edição impressa deste mês. O texto revisado existe e pode ser arquivado, mas uma edição digital ainda não foi decidida."
+        ],
+        "type": "single-choice",
+        "question": "Qual aviso fecha o que terminou sem prometer outra entrega?",
+        "options": [
+          {
+            "id": "dizer-que-a-edicao-segue-em-preparacao-para-evitar-frustracao",
+            "label": "Dizer que a edição segue em preparação para evitar frustração."
+          },
+          {
+            "id": "anunciar-a-edicao-digital-porque-o-texto-ja-esta-revisado",
+            "label": "Anunciar a edição digital porque o texto já está revisado."
+          },
+          {
+            "id": "informar-que-a-edicao-impressa-nao-saira-preservar-o-texto-e-deixar-explicito-que-nao-ha-nova-edicao-decidida",
+            "label": "Informar que a edição impressa não sairá, preservar o texto e deixar explícito que não há nova edição decidida."
+          }
+        ]
+      },
+      {
+        "id": "09-a-descricao-do-resultado-muda-a-conversa",
+        "title": "A descrição do resultado muda a conversa",
+        "type": "study",
+        "paragraphs": [
+          "Uma equipe conclui: ‘Fracassamos’. O que aconteceu foi que uma demonstração não ficou pronta para o encontro marcado.",
+          "Reescreva o relato indicando qual entrega não aconteceu, em qual ocasião e o que não pode ser inferido desse resultado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma formulação",
+            "paragraphs": [
+              "‘Não conseguimos preparar a demonstração para este encontro.’ Isso descreve o resultado da tentativa. Não diz que nenhuma parte foi feita ou que a equipe não possa aprender com ela."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-encerrar-esta-versao-ainda-deixa-trabalho-de-fechamento",
+        "title": "Encerrar esta versão ainda deixa trabalho de fechamento",
+        "type": "study",
+        "paragraphs": [
+          "Um rascunho não será usado. Três pessoas ainda estão comentando cópias diferentes.",
+          "Proponha um aviso que encerre a revisão e diga onde ficará a versão de consulta, sem apagar o que já foi feito."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um fechamento",
+            "paragraphs": [
+              "‘Esta versão não seguirá para publicação. Não precisam continuar comentando as cópias. Vou reunir a versão e os comentários no arquivo com a indicação de que a revisão foi encerrada.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-dez-de-espadas-e-a-morte-terminar-o-que",
+        "title": "Dez de Espadas e A Morte: terminar o quê?",
+        "type": "study",
+        "paragraphs": [
+          "Uma leitura ao vivo não pôde acontecer. Mais tarde, o grupo vai decidir se mantém ou encerra o formato ao vivo de maneira definitiva."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Dez de Espadas",
+            "paragraphs": [
+              "O que deixou de ser possível nesta tentativa e precisa ser retirado do calendário agora?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta da Morte",
+            "paragraphs": [
+              "Essa forma de trabalho continuará existindo em outro momento? Se for encerrada, o que permanece ou pode mudar de forma?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma edição cancelada não encerra por si todo o formato. É possível reconhecer o fim que já ocorreu sem antecipar outro."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-acabou-tudo",
+        "title": "Reformular “acabou tudo”",
+        "type": "study",
+        "paragraphs": [
+          "O Dez de Espadas prova que tudo acabou e que você não devia ter tentado.",
+          "Reescreva para alguém cuja apresentação não aconteceu. Dê nome ao que terminou e ao que ainda merece cuidado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A apresentação desta data foi cancelada. Vale avisar quem contava com ela e guardar o que você preparou. Nada disso obriga você a tentar de novo nem transforma o preparo num erro.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-primeiro-plano-e-o-horizonte",
+        "title": "Lembre o primeiro plano e o horizonte",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica que concentre atenção no primeiro plano e outra que mostre o fundo. O que cada uma ajuda a descrever sem decidir o futuro?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras. Você pode delimitar a parte da cena que fala do fim, sem pedir ao horizonte que prometa a continuação."
+        ],
+        "cardId": "swords-ten",
+        "imageAlt": "Dez de Espadas, baralho autoral do Luna. Uma figura coberta está deitada perto da água, entre espadas erguidas. Ao fundo, uma luz dourada aparece entre as montanhas, sob nuvens escuras."
+      },
+      {
+        "id": "14-o-que-nao-sai-quem-precisa-saber-e-o-que-guardo",
+        "title": "O que não sai, quem precisa saber e o que guardo",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo cancelou a leitura desta edição. Duas pessoas ainda reservaram tempo para ensaiar, e uma visitante está contando com o encontro. O texto final está pronto, mas não há outra data.",
+          "Escolha uma pista e complete: ‘Não será entregue… Aviso a… antes de… Preservo… Não prometo…’. Depois formule uma frase sobre o resultado que não vire julgamento da equipe."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um fechamento possível",
+            "paragraphs": [
+              "O contraste entre primeiro plano e horizonte da prancha clássica me ajuda a delimitar o fim. A leitura desta edição foi cancelada. Aviso quem ensaiaria e quem planejava ir antes que gastem mais tempo com o encontro. Guardo o texto final. Não anuncio outra data. Nossa leitura não aconteceu nesta edição; isso não diz o que o grupo será capaz de fazer em outro recorte."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-ten",
+        "imageAlt": "Dez de Espadas, baralho autoral do Luna. Uma figura coberta está deitada perto da água, entre espadas erguidas. Ao fundo, uma luz dourada aparece entre as montanhas, sob nuvens escuras."
+      },
+      {
+        "id": "15-ficha-do-dez-de-espadas",
+        "title": "Ficha do Dez de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer e comunicar o fim de uma tentativa específica."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Aceitar o limite sem confundir resultado com identidade, nem prometer consolação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figura e espadas no primeiro plano: concentração visual que pode evocar um limite decisivo. Faixa de luz ao fundo: o que esta cena não esgota, sem previsão de melhora."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que não acontecerá? Quem precisa saber? O que ainda pode ser guardado? Que promessa já não cabe?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta prevê morte ou traição”, “Tudo acabou” e “O fracasso revela quem você é”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma tentativa pode terminar sem levar junto seu nome inteiro."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-nao-aconteceu-o-que-isso-encerra",
+          "02-uma-cena-extrema-nao-e-um-veredito",
+          "03-fim-confirmado-tarefa-restante-ou-julgamento",
+          "04-a-ruptura-e-o-fim-da-tentativa"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-cena-nao-precisa-ser-suavizada-para-ser-lida-com-cuidado",
+          "06-uma-faixa-de-luz-nao-faz-a-tentativa-continuar",
+          "07-o-que-as-pessoas-ainda-esperam",
+          "08-fechar-com-precisao-sem-promessa-de-compensacao"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-descricao-do-resultado-muda-a-conversa",
+          "10-encerrar-esta-versao-ainda-deixa-trabalho-de-fechamento",
+          "11-dez-de-espadas-e-a-morte-terminar-o-que",
+          "12-reformular-acabou-tudo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-primeiro-plano-e-o-horizonte",
+          "14-o-que-nao-sai-quem-precisa-saber-e-o-que-guardo",
+          "15-ficha-do-dez-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou fechar uma tentativa com clareza, preservar o que ainda existe e não transformar o resultado em sentença.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-fim-confirmado-tarefa-restante-ou-julgamento": {
+      "items": {
+        "a-leitura-publica-nao-acontecera-nesta-programacao": {
+          "expectedCategoryId": "fim-confirmado",
+          "feedback": {
+            "fim-confirmado": "Delimita o que terminou. Não afirma que todo uso futuro do texto esteja descartado.",
+            "tarefa-de-fechamento": "Delimita o que terminou. Não afirma que todo uso futuro do texto esteja descartado.",
+            "julgamento-sem-apoio": "Delimita o que terminou. Não afirma que todo uso futuro do texto esteja descartado."
+          }
+        },
+        "precisamos-avisar-quem-reservou-a-tarde-e-guardar-a-versao-ensaiada": {
+          "expectedCategoryId": "tarefa-de-fechamento",
+          "feedback": {
+            "fim-confirmado": "A tentativa acabou; ainda existem compromissos e materiais a cuidar.",
+            "tarefa-de-fechamento": "A tentativa acabou; ainda existem compromissos e materiais a cuidar.",
+            "julgamento-sem-apoio": "A tentativa acabou; ainda existem compromissos e materiais a cuidar."
+          }
+        },
+        "como-a-leitura-nao-aconteceu-a-equipe-nao-e-capaz-de-realizar-eventos": {
+          "expectedCategoryId": "julgamento-sem-apoio",
+          "feedback": {
+            "fim-confirmado": "O resultado de um recorte não mede todas as habilidades de quem participou.",
+            "tarefa-de-fechamento": "O resultado de um recorte não mede todas as habilidades de quem participou.",
+            "julgamento-sem-apoio": "O resultado de um recorte não mede todas as habilidades de quem participou."
+          }
+        }
+      }
+    },
+    "08-fechar-com-precisao-sem-promessa-de-compensacao": {
+      "expectedOptionId": "informar-que-a-edicao-impressa-nao-saira-preservar-o-texto-e-deixar-explicito-que-nao-ha-nova-edicao-decidida",
+      "feedback": {
+        "dizer-que-a-edicao-segue-em-preparacao-para-evitar-frustracao": "Mantém uma expectativa que a equipe já sabe que não atenderá neste recorte.",
+        "anunciar-a-edicao-digital-porque-o-texto-ja-esta-revisado": "Ter texto pronto não confirma a decisão de publicar em outro formato.",
+        "informar-que-a-edicao-impressa-nao-saira-preservar-o-texto-e-deixar-explicito-que-nao-ha-nova-edicao-decidida": "Fecha a expectativa atual, protege o trabalho disponível e não cria outra promessa."
+      }
+    }
+  }
+}

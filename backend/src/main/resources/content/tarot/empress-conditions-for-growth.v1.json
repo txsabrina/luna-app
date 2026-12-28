@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "empress-conditions-for-growth",
+    "contentVersion": 1,
+    "title": "A Imperatriz: o que ajuda algo a crescer?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Ler o ambiente como parte da cena, não só como fundo.",
+      "Distinguir recurso disponível, cuidado contínuo e controle.",
+      "Propor uma condição de crescimento e um sinal de que ela ajudou.",
+      "Evitar reduzir a carta a maternidade, fertilidade literal ou papéis de gênero."
+    ],
+    "steps": [
+      {
+        "id": "01-criar-condicoes-nao-e-fabricar-resultados",
+        "title": "Criar condições não é fabricar resultados",
+        "type": "study",
+        "paragraphs": [
+          "A Imperatriz convida a olhar para o que torna uma prática sustentável: material, tempo, ambiente e continuidade. Um encontro criativo pode ir bem por acaso. Para que volte a acontecer, talvez precise de uma condição que possa ser repetida.",
+          "Pense em algo que você faria com mais frequência se fosse mais fácil começar. O que teria de estar pronto antes?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode regar um jardim. Não pode puxar as folhas para ele crescer."
+        }
+      },
+      {
+        "id": "02-o-ambiente-tambem-conta",
+        "title": "O ambiente também conta",
+        "type": "study",
+        "paragraphs": [
+          "Escolha dois detalhes ao redor da figura. Imagine a mesma figura num fundo vazio: o que perderíamos da cena? Se houver pouco entorno, compare a figura com a área de cor ou de luz que a envolve."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um jeito de descrever",
+            "paragraphs": [
+              "Diga ‘o elemento ocupa o primeiro plano’ antes de dizer ‘ele representa abundância’. A posição é visível; a associação é uma leitura que pode mudar com a pergunta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-03-empress",
+        "imageAlt": "A Imperatriz, baralho autoral do Luna. Figura de vestido vermelho sentada entre vegetação, trigo e um rio ao fundo."
+      },
+      {
+        "id": "03-cuidar-controlar-ou-deixar-sem-suporte",
+        "title": "Cuidar, controlar ou deixar sem suporte?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa quer continuar desenhando. Classifique o efeito principal de cada situação.",
+        "items": [
+          {
+            "id": "reservar-um-horario-e-deixar-os-materiais-a-mao",
+            "label": "Reservar um horário e deixar os materiais à mão."
+          },
+          {
+            "id": "corrigir-cada-traco-do-desenho-de-outra-pessoa-sem-perguntar",
+            "label": "Corrigir cada traço do desenho de outra pessoa sem perguntar."
+          },
+          {
+            "id": "combinar-ajuda-com-os-materiais-e-nunca-disponibiliza-los",
+            "label": "Combinar ajuda com os materiais e nunca disponibilizá-los."
+          }
+        ],
+        "categories": [
+          {
+            "id": "sustentar",
+            "label": "Sustentar"
+          },
+          {
+            "id": "controlar",
+            "label": "Controlar"
+          },
+          {
+            "id": "deixar-sem-suporte",
+            "label": "Deixar sem suporte"
+          }
+        ]
+      },
+      {
+        "id": "04-da-ferramenta-ao-ambiente",
+        "title": "Da ferramenta ao ambiente",
+        "type": "study",
+        "paragraphs": [
+          "Você tem um violão afinado, mas quase nunca encontra um momento tranquilo para praticar."
+        ],
+        "blocks": [
+          {
+            "label": "Pelo olhar de O Mago",
+            "paragraphs": [
+              "Que recurso e que habilidade permitem fazer agora uma tentativa? Posso praticar uma troca de acordes com o instrumento que tenho."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pelo olhar da Imperatriz",
+            "paragraphs": [
+              "Que condição permitiria repetir essa prática sem depender de um acaso? Um horário já combinado pode proteger alguns minutos de estudo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Ter como fazer uma vez é diferente de ter condições para continuar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-trigo-no-primeiro-plano",
+        "title": "Trigo no primeiro plano",
+        "type": "study",
+        "paragraphs": [
+          "O trigo aparece no primeiro plano da versão clássica. Pode sugerir cultivo, tempo e colheita. A imagem mostra uma cena abundante; não mostra por si só como chegou a esse estado.",
+          "Pense numa exposição cheia de desenhos. Nomeie uma condição que poderia ter sustentado a produção e uma coisa que a exposição não comprova."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Pode ter havido acesso frequente a materiais. Ver muitos desenhos não comprova que todas as pessoas tiveram o mesmo acesso."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "06-agua-e-vegetacao",
+        "title": "Água e vegetação",
+        "type": "study",
+        "paragraphs": [
+          "Água e vegetação fazem parte da cena clássica. Uma leitura destaca recursos que circulam; outra, um entorno que permite continuidade.",
+          "Escolha na arte do Luna uma pista do entorno e veja se ela ajuda a pensar em alguma dessas condições. Se não vir água, use vegetação, luz, espaço ou outro detalhe visível. Se a pista não ajudar, descrevê-la sem associar já é suficiente."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-03-empress",
+        "imageAlt": "A Imperatriz, baralho autoral do Luna. Figura de vestido vermelho sentada entre vegetação, trigo e um rio ao fundo."
+      },
+      {
+        "id": "07-um-emblema-nao-e-um-destino",
+        "title": "Um emblema não é um destino",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, o escudo traz o símbolo de Vênus. Podemos partir dele para falar de prazer e valorização do sensível. Isso não prevê gravidez nem define o papel de alguém.",
+          "Imagine uma pessoa que gosta de pintar pela mistura das cores. O que poderia sustentar esse prazer sem transformá-lo numa obrigação?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Reservar um pequeno estudo de cores sem exigir um quadro terminado. O interesse passa a ter espaço na prática, sem virar cobrança."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-quando-mais-e-demais",
+        "title": "Quando mais é demais",
+        "paragraphs": [
+          "Você prepara tantos materiais para desenhar que sobra pouco tempo para usar o caderno."
+        ],
+        "type": "single-choice",
+        "question": "Qual mudança melhora a condição para a próxima sessão?",
+        "options": [
+          {
+            "id": "comprar-outro-conjunto-para-aumentar-as-opcoes",
+            "label": "Comprar outro conjunto para aumentar as opções."
+          },
+          {
+            "id": "exigir-um-desenho-pronto-em-cada-sessao",
+            "label": "Exigir um desenho pronto em cada sessão."
+          },
+          {
+            "id": "deixar-um-lapis-e-o-caderno-prontos-e-comecar-com-eles",
+            "label": "Deixar um lápis e o caderno prontos e começar com eles."
+          }
+        ]
+      },
+      {
+        "id": "09-que-tipo-de-crescimento",
+        "title": "Que tipo de crescimento?",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo de leitura tem gente suficiente, mas quase ninguém consegue entrar na conversa."
+        ],
+        "blocks": [
+          {
+            "label": "Crescer em número",
+            "paragraphs": [
+              "Convidar mais participantes aumenta a quantidade de pessoas; não necessariamente abre espaço para quem já está ali."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Melhorar a condição para contribuir",
+            "paragraphs": [
+              "Dar um minuto para pensar e abrir uma rodada opcional pode facilitar uma contribuição sem obrigar ninguém a falar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Nesta pergunta, o crescimento desejado é participação, não o tamanho da lista."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-apoiar-sem-substituir",
+        "title": "Apoiar sem substituir",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa pede ajuda para fazer uma colagem. Ela já escolheu as imagens, mas não sabe como testar a disposição.",
+          "Ofereça uma ajuda que deixe a decisão final com ela."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma ajuda possível",
+            "paragraphs": [
+              "‘Quer experimentar duas disposições antes de colar? Posso segurar as peças enquanto você muda as posições.’ O apoio facilita o teste; não assume a autoria."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-quando-o-descanso-e-uma-condicao",
+        "title": "Quando o descanso é uma condição",
+        "type": "study",
+        "paragraphs": [
+          "Num projeto em grupo, as últimas decisões do encontro costumam ser refeitas no dia seguinte. Os encontros têm ficado longos.",
+          "Como distinguir ‘precisamos nos esforçar mais’ de ‘precisamos de encontros mais sustentáveis’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um teste",
+            "paragraphs": [
+              "Na próxima reunião, testem encerrar mais cedo e comparem quantas decisões precisam ser refeitas. Um encontro não prova a causa, mas produz uma observação melhor que simplesmente pedir mais esforço."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-promessa-de-abundancia",
+        "title": "Reformular a promessa de abundância",
+        "type": "study",
+        "paragraphs": [
+          "A Imperatriz anuncia que o seu projeto vai prosperar.",
+          "Reescreva para alguém que quer voltar a pintar. Troque a promessa por uma condição que a pessoa possa experimentar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "A Imperatriz pode convidar a deixar material e um espaço pequeno disponíveis para pintar. Se começar ficar mais fácil, você terá um sinal de que a condição ajudou, não uma garantia de resultado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-uma-condicao",
+        "title": "Lembre uma condição",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um elemento do cenário clássico e pense numa condição concreta que ele ajude a lembrar: tempo, espaço, material ou continuidade."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Procure uma pista que de fato apareça na sua imagem. Se a primeira não estiver lá, escolha outra. O exercício é reconstruir a associação, não recitar uma lista de símbolos."
+        ],
+        "cardId": "major-03-empress",
+        "imageAlt": "A Imperatriz, baralho autoral do Luna. Figura de vestido vermelho sentada entre vegetação, trigo e um rio ao fundo."
+      },
+      {
+        "id": "14-um-plano-pequeno-de-cultivo",
+        "title": "Um plano pequeno de cultivo",
+        "type": "study",
+        "paragraphs": [
+          "Como manter um projeto de colagem por mais de uma semana?",
+          "Escolha algo a disponibilizar, algo a reduzir e um sinal observável de que o ajuste ajudou. Depois escolha uma pista da carta que ajude a explicar por que você olhou para essa condição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano",
+            "paragraphs": [
+              "Deixo recortes e papel num local fácil de alcançar. Reduzo o tempo procurando novas imagens. O sinal é conseguir fazer duas sessões curtas — não terminar a colagem a qualquer custo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-03-empress",
+        "imageAlt": "A Imperatriz, baralho autoral do Luna. Figura de vestido vermelho sentada entre vegetação, trigo e um rio ao fundo."
+      },
+      {
+        "id": "15-ficha-da-imperatriz",
+        "title": "Ficha da Imperatriz",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Criar e sustentar condições para algo se desenvolver."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Nutrir sem fazer pela outra pessoa; crescer sem acumular mais do que a prática precisa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Trigo: cultivo e tempo. Água e vegetação: entorno e continuidade. Emblema de Vênus: valor do sensível e do prazer."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que nutre a prática? O que atrapalha por excesso? Que sinal mostra que uma condição ajudou?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta promete prosperidade ou prevê gravidez."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Cuidar do começo é diferente de cobrar que ele floresça."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-criar-condicoes-nao-e-fabricar-resultados",
+          "02-o-ambiente-tambem-conta",
+          "03-cuidar-controlar-ou-deixar-sem-suporte",
+          "04-da-ferramenta-ao-ambiente"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-trigo-no-primeiro-plano",
+          "06-agua-e-vegetacao",
+          "07-um-emblema-nao-e-um-destino",
+          "08-quando-mais-e-demais"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-que-tipo-de-crescimento",
+          "10-apoiar-sem-substituir",
+          "11-quando-o-descanso-e-uma-condicao",
+          "12-reformular-a-promessa-de-abundancia"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-uma-condicao",
+          "14-um-plano-pequeno-de-cultivo",
+          "15-ficha-da-imperatriz"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer e testar o que torna o crescimento possível.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-cuidar-controlar-ou-deixar-sem-suporte": {
+      "items": {
+        "reservar-um-horario-e-deixar-os-materiais-a-mao": {
+          "expectedCategoryId": "sustentar",
+          "feedback": {
+            "sustentar": "A condição facilita a prática sem decidir o que será desenhado.",
+            "controlar": "A condição facilita a prática sem decidir o que será desenhado.",
+            "deixar-sem-suporte": "A condição facilita a prática sem decidir o que será desenhado."
+          }
+        },
+        "corrigir-cada-traco-do-desenho-de-outra-pessoa-sem-perguntar": {
+          "expectedCategoryId": "controlar",
+          "feedback": {
+            "sustentar": "A ajuda toma para si uma escolha que pertence à autora.",
+            "controlar": "A ajuda toma para si uma escolha que pertence à autora.",
+            "deixar-sem-suporte": "A ajuda toma para si uma escolha que pertence à autora."
+          }
+        },
+        "combinar-ajuda-com-os-materiais-e-nunca-disponibiliza-los": {
+          "expectedCategoryId": "deixar-sem-suporte",
+          "feedback": {
+            "sustentar": "A intenção não virou uma condição com que a pessoa possa contar.",
+            "controlar": "A intenção não virou uma condição com que a pessoa possa contar.",
+            "deixar-sem-suporte": "A intenção não virou uma condição com que a pessoa possa contar."
+          }
+        }
+      }
+    },
+    "08-quando-mais-e-demais": {
+      "expectedOptionId": "deixar-um-lapis-e-o-caderno-prontos-e-comecar-com-eles",
+      "feedback": {
+        "comprar-outro-conjunto-para-aumentar-as-opcoes": "Isso pode ser útil quando falta material. Aqui, aumentaria o preparo que já consome o tempo.",
+        "exigir-um-desenho-pronto-em-cada-sessao": "A cobrança não libera o tempo de preparação.",
+        "deixar-um-lapis-e-o-caderno-prontos-e-comecar-com-eles": "Você reduz o preparo sem perder o recurso necessário para começar. Depois pode ajustar se sentir falta de algo."
+      }
+    }
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "lesson": {
+    "id": "emperor-purpose-of-structure",
+    "contentVersion": 1,
+    "title": "O Imperador: a estrutura a serviço de quê?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir regra funcional, preferência e rigidez.",
+      "Relacionar autoridade à responsabilidade de explicar decisões.",
+      "Formular uma regra, justificar uma exceção e indicar quando revisá-la."
+    ],
+    "steps": [
+      {
+        "id": "01-o-papel-de-uma-regra",
+        "title": "O papel de uma regra",
+        "type": "study",
+        "paragraphs": [
+          "Uma regra pode dar previsibilidade e proteger o trabalho. Ela também pode continuar existindo depois de perder a função. Nesta aula, vamos perguntar o que uma estrutura organiza, quem ela atende e como perceber quando precisa mudar.",
+          "Pense numa regra que facilita começar uma tarefa. O que ficaria mais difícil se a regra não existisse?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Gosto de regras que me poupam de decidir a mesma coisa doze vezes. As outras, eu peço que se expliquem."
+        }
+      },
+      {
+        "id": "02-onde-a-cena-parece-firme",
+        "title": "Onde a cena parece firme?",
+        "type": "study",
+        "paragraphs": [
+          "Observe como a figura se apoia ou como a composição a enquadra. Descreva uma forma, um apoio ou uma distância. Se não perceber firmeza, descreva outro aspecto da postura."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘Há linhas retas ao redor da figura’ aponta algo que se pode ver. ‘A figura nunca cede’ atribui um comportamento que a imagem sozinha não permite conhecer."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-04-emperor",
+        "imageAlt": "O Imperador, baralho autoral do Luna. Figura de manto vermelho num trono de pedra com cabeças de carneiro, diante de montanhas."
+      },
+      {
+        "id": "03-regra-preferencia-ou-controle",
+        "title": "Regra, preferência ou controle?",
+        "paragraphs": [],
+        "type": "classification",
+        "items": [
+          {
+            "id": "guardamos-o-material-no-mesmo-lugar-para-qualquer-pessoa-encontra-lo",
+            "label": "Guardamos o material no mesmo lugar para qualquer pessoa encontrá-lo."
+          },
+          {
+            "id": "prefiro-fazer-o-sumario-no-fim",
+            "label": "Prefiro fazer o sumário no fim."
+          },
+          {
+            "id": "ninguem-pode-mudar-o-metodo-mesmo-quando-ele-impede-a-entrega",
+            "label": "Ninguém pode mudar o método, mesmo quando ele impede a entrega."
+          }
+        ],
+        "categories": [
+          {
+            "id": "regra-funcional",
+            "label": "Regra funcional"
+          },
+          {
+            "id": "preferencia",
+            "label": "Preferência"
+          },
+          {
+            "id": "controle-rigido",
+            "label": "Controle rígido"
+          }
+        ]
+      },
+      {
+        "id": "04-suporte-e-contorno",
+        "title": "Suporte e contorno",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina tem bons materiais, mas dois grupos tentam usar a mesma mesa no mesmo horário."
+        ],
+        "blocks": [
+          {
+            "label": "Pelo olhar da Imperatriz",
+            "paragraphs": [
+              "O que está disponível, e o que cada grupo precisa para trabalhar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pelo olhar do Imperador",
+            "paragraphs": [
+              "Como organizar o acesso? Reservar horários protege o uso dos dois grupos sem proibir um deles por conveniência."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma leitura examina as condições do trabalho; a outra, como distribuir seu uso."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-trono-que-nao-e-um-sofa",
+        "title": "Um trono que não é um sofá",
+        "type": "study",
+        "paragraphs": [
+          "O trono de pedra da versão clássica pode sugerir estabilidade. Pela mesma razão, também pode evocar pouca mobilidade.",
+          "Imagine um horário de oficina que muda toda semana. Depois imagine um horário fixo em que ninguém consegue comparecer. Em qual situação a firmeza ajuda? Em qual se tornou obstáculo?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Fixar um horário pode permitir que as pessoas se organizem. Manter um horário comprovadamente inviável já não protege essa finalidade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "06-insignia-nao-e-prova-de-competencia",
+        "title": "Insígnia não é prova de competência",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, há cabeças de carneiro no trono e a figura segura insígnias. A composição apresenta autoridade; não mostra como uma decisão foi tomada.",
+          "Escolha na sua carta uma pista de destaque da figura, como posição, escala ou um objeto. Diga o que a pista mostra e que informação você precisaria para avaliar a atuação da figura."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-04-emperor",
+        "imageAlt": "O Imperador, baralho autoral do Luna. Figura de manto vermelho num trono de pedra com cabeças de carneiro, diante de montanhas."
+      },
+      {
+        "id": "07-o-menor-limite-que-resolve",
+        "title": "O menor limite que resolve",
+        "type": "study",
+        "paragraphs": [
+          "Uma sala pequena só comporta um grupo por vez. A dificuldade é a ocupação simultânea, não o tipo de projeto.",
+          "Compare reservar faixas de horário com proibir alguns tipos de projeto. Qual limite responde ao problema descrito?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Reservar horários organiza a capacidade da sala. A proibição exigiria outra razão. Um limite útil não precisa restringir mais do que o problema pede."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-escolha-uma-regra-util",
+        "title": "Escolha uma regra útil",
+        "paragraphs": [
+          "Partes de uma história coletiva chegam atrasadas, e quem faz a montagem não sabe quando pode começar."
+        ],
+        "type": "single-choice",
+        "question": "Que regra resolve a falta de previsibilidade sem impedir revisão?",
+        "options": [
+          {
+            "id": "proibir-mudancas-depois-do-primeiro-esboco",
+            "label": "Proibir mudanças depois do primeiro esboço."
+          },
+          {
+            "id": "combinar-uma-data-para-cada-parte-e-um-aviso-antecipado-quando-ela-nao-puder-ser-cumprida",
+            "label": "Combinar uma data para cada parte e um aviso antecipado quando ela não puder ser cumprida."
+          },
+          {
+            "id": "deixar-cada-pessoa-escolher-a-data-sem-compartilhar-o-plano",
+            "label": "Deixar cada pessoa escolher a data, sem compartilhar o plano."
+          }
+        ]
+      },
+      {
+        "id": "09-autoridade-como-responsabilidade",
+        "title": "Autoridade como responsabilidade",
+        "type": "study",
+        "paragraphs": [
+          "Você coordena um encontro e precisa organizar a ordem das falas. O objetivo é que as pessoas consigam se preparar.",
+          "Compare ordenar por inscrição com escolher na hora quem você já conhece. Explique o que as pessoas podem antecipar em cada caso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma justificativa",
+            "paragraphs": [
+              "A ordem de inscrição é anunciável e permite prever o momento da fala. Escolher por proximidade não atende ao objetivo de previsibilidade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-uma-excecao-nao-destroi-a-regra",
+        "title": "Uma exceção não destrói a regra",
+        "type": "study",
+        "paragraphs": [
+          "Todas as pessoas têm o mesmo tempo de apresentação. Uma delas precisa montar um objeto para demonstrar seu trabalho.",
+          "Proponha uma exceção que preserve o tempo de fala, explique quando ela vale e que possa ser oferecida a outra pessoa na mesma condição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma exceção",
+            "paragraphs": [
+              "Separe um tempo de montagem do tempo de fala para quem demonstrar um objeto. O motivo é técnico e pode ser aplicado a outros casos; não é um privilégio concedido por amizade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-construir-a-regra-e-examinar-seu-uso",
+        "title": "Construir a regra e examinar seu uso",
+        "type": "study",
+        "paragraphs": [
+          "Um evento tem limite de vagas. Uma inscrição que parecia atrasada pode ter sido registrada depois de chegar."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Imperador",
+            "paragraphs": [
+              "Qual é o prazo? Como as inscrições serão recebidas? Há um método que permita saber o que chegou e quando?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Justiça",
+            "paragraphs": [
+              "Com a regra já conhecida, qual horário conta neste caso? O dado sustenta a decisão tomada?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A primeira pergunta organiza a estrutura. A segunda examina se o critério foi aplicado de forma justificável."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-troque-a-ordem-por-um-acordo-revisavel",
+        "title": "Troque a ordem por um acordo revisável",
+        "type": "study",
+        "paragraphs": [
+          "Você tem de assumir o controle desse projeto.",
+          "Reescreva para um grupo cujo projeto muda de rumo a cada dia. Escolha algo a manter estável até o próximo teste e um motivo que justificaria mudar antes."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "Até o próximo ensaio, mantenham o objetivo da cena e deixem as falas abertas à revisão. Se descobrirem que o objetivo exige um recurso indisponível, voltem a decidir juntos."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-o-que-a-pedra-nao-diz",
+        "title": "O que a pedra não diz",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de firmeza. Depois diga algo que ela não demonstra sobre quem está na cena."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira como a sua imagem sugere apoio ou estabilidade, se sugerir. Um trono pode apoiar uma leitura de permanência; não prova que quem o ocupa está certo."
+        ],
+        "cardId": "major-04-emperor",
+        "imageAlt": "O Imperador, baralho autoral do Luna. Figura de manto vermelho num trono de pedra com cabeças de carneiro, diante de montanhas."
+      },
+      {
+        "id": "14-regra-motivo-excecao-e-revisao",
+        "title": "Regra, motivo, exceção e revisão",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas comentam o mesmo rascunho ao mesmo tempo e as versões começam a se desencontrar.",
+          "Escolha uma pista da carta e complete: ‘Nossa regra seria… Ela existe para… A exceção vale quando… Vamos rever se…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma proposta",
+            "paragraphs": [
+              "Uma versão identificada entra em revisão por vez, para reunir os comentários no mesmo texto. Uma segunda versão pode circular se for um experimento anunciado. Revemos a regra se a fila passar a impedir o trabalho em paralelo que realmente precisamos fazer."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-04-emperor",
+        "imageAlt": "O Imperador, baralho autoral do Luna. Figura de manto vermelho num trono de pedra com cabeças de carneiro, diante de montanhas."
+      },
+      {
+        "id": "15-ficha-do-imperador",
+        "title": "Ficha do Imperador",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Formar estruturas, assumir responsabilidade e dar previsibilidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Firmeza que serve ao trabalho versus rigidez que protege a si mesma."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Trono: permanência. Carneiros e insígnias: autoridade representada, não competência comprovada. Montanhas: um entorno que pode acentuar a sensação de firmeza."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que essa regra protege? Quem pode prever seu efeito? Qual exceção se justifica? Quando vale rever?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "Mandar mais resolve."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a regra perdeu a função, não basta deixá-la mais severa."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-papel-de-uma-regra",
+          "02-onde-a-cena-parece-firme",
+          "03-regra-preferencia-ou-controle",
+          "04-suporte-e-contorno"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-trono-que-nao-e-um-sofa",
+          "06-insignia-nao-e-prova-de-competencia",
+          "07-o-menor-limite-que-resolve",
+          "08-escolha-uma-regra-util"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-autoridade-como-responsabilidade",
+          "10-uma-excecao-nao-destroi-a-regra",
+          "11-construir-a-regra-e-examinar-seu-uso",
+          "12-troque-a-ordem-por-um-acordo-revisavel"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-o-que-a-pedra-nao-diz",
+          "14-regra-motivo-excecao-e-revisao",
+          "15-ficha-do-imperador"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou criar uma estrutura que pode ser explicada, aplicada e revista.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-regra-preferencia-ou-controle": {
+      "items": {
+        "guardamos-o-material-no-mesmo-lugar-para-qualquer-pessoa-encontra-lo": {
+          "expectedCategoryId": "regra-funcional",
+          "feedback": {
+            "regra-funcional": "Há uma finalidade compartilhada que pode ser verificada.",
+            "preferencia": "Há uma finalidade compartilhada que pode ser verificada.",
+            "controle-rigido": "Há uma finalidade compartilhada que pode ser verificada."
+          }
+        },
+        "prefiro-fazer-o-sumario-no-fim": {
+          "expectedCategoryId": "preferencia",
+          "feedback": {
+            "regra-funcional": "É um modo de trabalhar, não uma exigência que precisa valer para todo o grupo.",
+            "preferencia": "É um modo de trabalhar, não uma exigência que precisa valer para todo o grupo.",
+            "controle-rigido": "É um modo de trabalhar, não uma exigência que precisa valer para todo o grupo."
+          }
+        },
+        "ninguem-pode-mudar-o-metodo-mesmo-quando-ele-impede-a-entrega": {
+          "expectedCategoryId": "controle-rigido",
+          "feedback": {
+            "regra-funcional": "A regra passa a valer mais do que o resultado que deveria ajudar a alcançar.",
+            "preferencia": "A regra passa a valer mais do que o resultado que deveria ajudar a alcançar.",
+            "controle-rigido": "A regra passa a valer mais do que o resultado que deveria ajudar a alcançar."
+          }
+        }
+      }
+    },
+    "08-escolha-uma-regra-util": {
+      "expectedOptionId": "combinar-uma-data-para-cada-parte-e-um-aviso-antecipado-quando-ela-nao-puder-ser-cumprida",
+      "feedback": {
+        "proibir-mudancas-depois-do-primeiro-esboco": "Isso controla revisões, mas não diz quando a montagem pode contar com cada parte.",
+        "combinar-uma-data-para-cada-parte-e-um-aviso-antecipado-quando-ela-nao-puder-ser-cumprida": "A regra cria uma expectativa de entrega e uma forma de ajustar a montagem quando surgir um atraso.",
+        "deixar-cada-pessoa-escolher-a-data-sem-compartilhar-o-plano": "Preserva autonomia, mas deixa quem monta sem a informação de que precisa."
+      }
+    }
+  }
+}

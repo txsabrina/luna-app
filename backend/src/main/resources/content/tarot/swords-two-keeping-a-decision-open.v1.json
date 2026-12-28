@@ -1,0 +1,445 @@
+{
+  "lesson": {
+    "id": "swords-two-keeping-a-decision-open",
+    "contentVersion": 1,
+    "title": "Dois de Espadas — O que mantém a decisão em aberto?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir informação faltante, critérios em conflito e custo comum.",
+      "Descrever uma posição suspensa sem atribuir medo ou negação à figura.",
+      "Identificar o que poderia mudar uma decisão e o que nenhuma opção resolve.",
+      "Definir uma condição de retorno sem exigir certeza total."
+    ],
+    "steps": [
+      {
+        "id": "01-nem-toda-indecisao-pede-mais-informacao",
+        "title": "Nem toda indecisão pede mais informação",
+        "type": "study",
+        "paragraphs": [
+          "O Dois de Espadas pode ajudar a examinar uma escolha que ainda não se resolveu. Às vezes, falta um dado. Em outras situações, os dados estão claros, mas duas coisas que importam entram em conflito. E há casos em que nenhum caminho evita um custo. Descobrir o tipo de impasse ajuda a não pedir da próxima pergunta algo que ela não pode oferecer.",
+          "Imagine dois encontros no mesmo horário. Que informação poderia resolver a escolha? Que preferência só você pode examinar?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se você já sabe o horário dos dois encontros, conferir o relógio de novo talvez não ajude a decidir qual deles quer manter."
+        }
+      },
+      {
+        "id": "02-dois-lados-nao-significam-duas-opcoes-iguais",
+        "title": "Dois lados não significam duas opções iguais",
+        "type": "study",
+        "paragraphs": [
+          "Localize dois elementos em lados diferentes da composição. Descreva uma semelhança e uma diferença. Se não perceber simetria, observe o que dá a cada lado um peso visual distinto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura segura duas espadas’ descreve a prancha clássica. ‘As duas alternativas têm o mesmo custo’ exigiria conhecer as alternativas, não apenas contar os objetos."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-two",
+        "imageAlt": "Dois de Espadas, baralho autoral do Luna. Uma figura vendada está sentada com os braços cruzados e segura duas espadas erguidas. Ao fundo há água, rochas e uma lua crescente."
+      },
+      {
+        "id": "03-falta-um-dado-um-criterio-ou-uma-saida-sem-custo",
+        "title": "Falta um dado, um critério ou uma saída sem custo?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Classifique o obstáculo principal de cada escolha.",
+        "items": [
+          {
+            "id": "nao-sei-se-a-exposicao-abre-a-noite-so-esse-horario-cabe-para-mim",
+            "label": "Não sei se a exposição abre à noite; só esse horário cabe para mim."
+          },
+          {
+            "id": "os-horarios-sao-conhecidos-num-encontro-posso-praticar-mais-no-outro-consigo-estar-com-uma-colega-que-queria-rever",
+            "label": "Os horários são conhecidos. Num encontro, posso praticar mais; no outro, consigo estar com uma colega que queria rever."
+          },
+          {
+            "id": "qualquer-data-que-eu-escolha-exige-cancelar-uma-reserva-ja-feita",
+            "label": "Qualquer data que eu escolha exige cancelar uma reserva já feita."
+          }
+        ],
+        "categories": [
+          {
+            "id": "informacao-faltante",
+            "label": "Informação faltante"
+          },
+          {
+            "id": "criterios-em-conflito",
+            "label": "Critérios em conflito"
+          },
+          {
+            "id": "custo-comum",
+            "label": "Custo comum"
+          }
+        ]
+      },
+      {
+        "id": "04-suspender-a-escolha-nao-e-suspender-o-trabalho",
+        "title": "Suspender a escolha não é suspender o trabalho",
+        "type": "study",
+        "paragraphs": [
+          "Uma equipe tem duas salas possíveis. Também já decidiu fazer uma leitura curta, qualquer que seja a sala."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Dois de Espadas",
+            "paragraphs": [
+              "O que precisamos saber para escolher a sala? Podemos manter essa decisão em aberto até confirmar o acesso?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Quatro de Espadas",
+            "paragraphs": [
+              "Se já trabalhamos até perder o fio, que parte do preparo vamos interromper por um tempo, mesmo sabendo o que faremos depois?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma escolha em aberto não impede todo trabalho. E uma pausa no trabalho não precisa reabrir uma escolha que já foi feita."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-venda-nao-revela-o-motivo",
+        "title": "A venda não revela o motivo",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura sentada usa uma venda. Ela pode sugerir um limite do que está disponível à vista. A cena não informa se a figura escolheu a venda, se quer retirá-la ou se está evitando uma decisão.",
+          "Encontre na carta do Luna uma pista de acesso limitado ou de contraste entre o que está à vista e o que fica atrás de algo. Depois formule uma pergunta sobre informação faltante sem atribuir um motivo à figura."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-two",
+        "imageAlt": "Dois de Espadas, baralho autoral do Luna. Uma figura vendada está sentada com os braços cruzados e segura duas espadas erguidas. Ao fundo há água, rochas e uma lua crescente."
+      },
+      {
+        "id": "06-espadas-parecidas-nao-tornam-a-balanca-neutra",
+        "title": "Espadas parecidas não tornam a balança neutra",
+        "type": "study",
+        "paragraphs": [
+          "As espadas da prancha clássica se elevam para lados opostos. A disposição pode lembrar o esforço de manter duas alternativas em consideração. Não indica que elas precisem receber o mesmo peso.",
+          "Um formato custa menos tempo; outro deixa mais espaço para a prática de quem está começando."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comparação",
+            "paragraphs": [
+              "Se o objetivo é receber iniciantes, o tempo não é a única medida. A pergunta passa a ser quanto tempo adicional é possível investir e o que se perderia ao economizá-lo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-custo-que-nenhuma-escolha-remove",
+        "title": "O custo que nenhuma escolha remove",
+        "type": "study",
+        "paragraphs": [
+          "Só há uma noite livre para dois convites interessantes. Em qualquer escolha, um encontro ficará de fora.",
+          "Nomeie o custo comum sem usá-lo como argumento para considerar as opções idênticas. O que ainda pode distinguir as duas?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Vou perder um encontro em qualquer caso. Ainda posso comparar qual deles oferece a prática de que preciso agora e qual poderá ser retomado em outra ocasião, se houver essa possibilidade."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-e-o-verdadeiro-impasse",
+        "title": "Qual é o verdadeiro impasse?",
+        "paragraphs": [
+          "Duas propostas cabem no orçamento e no calendário. Uma dá mais autonomia; a outra oferece troca frequente com o grupo. Você valoriza as duas coisas e não consegue assumir ambas."
+        ],
+        "type": "single-choice",
+        "question": "Qual próximo passo trata o que de fato impede a escolha?",
+        "options": [
+          {
+            "id": "pedir-novamente-as-datas-para-ver-se-a-escolha-fica-mais-evidente",
+            "label": "Pedir novamente as datas para ver se a escolha fica mais evidente."
+          },
+          {
+            "id": "esperar-por-uma-opcao-que-preserve-todas-as-vantagens-sem-custo",
+            "label": "Esperar por uma opção que preserve todas as vantagens sem custo."
+          },
+          {
+            "id": "decidir-qual-valor-merece-prioridade-neste-recorte-e-explicitar-o-que-aceito-deixar-de-fora",
+            "label": "Decidir qual valor merece prioridade neste recorte e explicitar o que aceito deixar de fora."
+          }
+        ]
+      },
+      {
+        "id": "09-uma-pergunta-que-pode-mudar-a-resposta",
+        "title": "Uma pergunta que pode mudar a resposta",
+        "type": "study",
+        "paragraphs": [
+          "Você escolheria a roda presencial se fosse possível chegar depois do trabalho. Se for preciso chegar no início, prefere a troca escrita.",
+          "Transforme a condição em uma pergunta direta para quem organiza. Diga o que fará com cada resposta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Posso entrar no segundo bloco sem perder a prática principal?’ Se puder, considero a roda. Se não, escolho o formato escrito. A pergunta importa porque a resposta pode mudar minha escolha."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-dar-contorno-a-espera",
+        "title": "Dar contorno à espera",
+        "type": "study",
+        "paragraphs": [
+          "Complete: ‘Mantenho a decisão em aberto até… Enquanto isso, posso… Se a informação não vier, vou…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano",
+            "paragraphs": [
+              "Espero até quinta pela confirmação da sala. Enquanto isso, separo os materiais que servem nos dois lugares. Se não houver resposta, combino a atividade que cabe no espaço já confirmado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-se-eu-nao-decidir-hoje-alguma-coisa-muda",
+        "title": "Se eu não decidir hoje, alguma coisa muda?",
+        "type": "study",
+        "paragraphs": [
+          "Você pode aceitar uma vaga até sexta. Esperar até lá não impede outras pessoas de organizar a sala, mas responder depois da sexta pode significar que a vaga deixa de estar disponível.",
+          "Diga quando esperar é útil e quando a espera passa a decidir por você."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um limite",
+            "paragraphs": [
+              "Posso usar o tempo até sexta para comparar o que importa. Se passar do prazo, já não estou apenas guardando as opções: uma delas pode deixar de existir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-voce-esta-se-recusando-a-ver",
+        "title": "Reformular “você está se recusando a ver”",
+        "type": "study",
+        "paragraphs": [
+          "O Dois de Espadas diz que você sabe o que fazer, mas não quer admitir.",
+          "Reescreva para alguém que precisa escolher entre dois formatos já conhecidos. Preserve a dúvida sem atribuir uma motivação à pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Talvez o impasse não seja falta de informação. Você quer manter flexibilidade e também ter uma troca regular. Qual dessas condições pesa mais neste momento, e que perda você aceita ao escolher?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-posicao-depois-confira-a-medida",
+        "title": "Lembre a posição, depois confira a medida",
+        "type": "study",
+        "paragraphs": [
+          "Lembre como as espadas ou a venda aparecem na cena clássica. Diga uma coisa que a disposição mostra e outra que não revela sobre a decisão."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que esta arte preserva ou escolha outra pista. Dois lados em tensão podem lembrar uma decisão em aberto; não dizem se falta informação, se há valores em conflito ou se o custo é inevitável."
+        ],
+        "cardId": "swords-two",
+        "imageAlt": "Dois de Espadas, baralho autoral do Luna. Uma figura vendada está sentada com os braços cruzados e segura duas espadas erguidas. Ao fundo há água, rochas e uma lua crescente."
+      },
+      {
+        "id": "14-diagnostico-do-impasse-e-condicao-de-retorno",
+        "title": "Diagnóstico do impasse e condição de retorno",
+        "type": "study",
+        "paragraphs": [
+          "Você tem uma noite livre. Pode ir a uma oficina que oferece a prática que busca ou a uma roda com uma colega que não vê há meses. Ainda não sabe se a oficina aceita uma participação avulsa. Qualquer escolha ocupa a noite inteira.",
+          "Escolha uma pista visual e complete: ‘O dado faltante é… Se a resposta for…, as opções ficam… O que ainda vou precisar pesar é… O custo comum é… Volto a decidir quando…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma decisão em aberto",
+            "paragraphs": [
+              "As espadas em lados opostos na prancha clássica me lembram de manter as duas perguntas separadas. Pergunto se a oficina aceita uma participação avulsa. Se aceitar, ainda preciso pesar prática e reencontro. Nos dois casos, perco a outra atividade dessa noite. Volto à escolha quando receber a resposta ou no dia de confirmar presença, o que chegar primeiro."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-two",
+        "imageAlt": "Dois de Espadas, baralho autoral do Luna. Uma figura vendada está sentada com os braços cruzados e segura duas espadas erguidas. Ao fundo há água, rochas e uma lua crescente."
+      },
+      {
+        "id": "15-ficha-do-dois-de-espadas",
+        "title": "Ficha do Dois de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Identificar por que uma decisão permanece em aberto e o que permite voltar a ela."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Preservar espaço para decidir sem esperar que toda opção fique livre de custo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Venda: limite possível de informação. Duas espadas voltadas para lados opostos: posições em tensão, não alternativas iguais."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Falta um dado? Que valores competem? O que nenhuma opção evita? Quando volto à escolha?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Indecisão é covardia” e “Preciso ter certeza antes de escolher”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Deixar a escolha em aberto é diferente de esquecer onde ela ficou."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-nem-toda-indecisao-pede-mais-informacao",
+          "02-dois-lados-nao-significam-duas-opcoes-iguais",
+          "03-falta-um-dado-um-criterio-ou-uma-saida-sem-custo",
+          "04-suspender-a-escolha-nao-e-suspender-o-trabalho"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-venda-nao-revela-o-motivo",
+          "06-espadas-parecidas-nao-tornam-a-balanca-neutra",
+          "07-o-custo-que-nenhuma-escolha-remove",
+          "08-qual-e-o-verdadeiro-impasse"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-uma-pergunta-que-pode-mudar-a-resposta",
+          "10-dar-contorno-a-espera",
+          "11-se-eu-nao-decidir-hoje-alguma-coisa-muda",
+          "12-reformular-voce-esta-se-recusando-a-ver"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-posicao-depois-confira-a-medida",
+          "14-diagnostico-do-impasse-e-condicao-de-retorno",
+          "15-ficha-do-dois-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou identificar um impasse e combinar quando voltar à decisão, sem pedir à espera que elimine todos os custos.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-falta-um-dado-um-criterio-ou-uma-saida-sem-custo": {
+      "items": {
+        "nao-sei-se-a-exposicao-abre-a-noite-so-esse-horario-cabe-para-mim": {
+          "expectedCategoryId": "informacao-faltante",
+          "feedback": {
+            "informacao-faltante": "Confirmar o horário pode tornar uma alternativa disponível ou descartá-la.",
+            "criterios-em-conflito": "Confirmar o horário pode tornar uma alternativa disponível ou descartá-la.",
+            "custo-comum": "Confirmar o horário pode tornar uma alternativa disponível ou descartá-la."
+          }
+        },
+        "os-horarios-sao-conhecidos-num-encontro-posso-praticar-mais-no-outro-consigo-estar-com-uma-colega-que-queria-rever": {
+          "expectedCategoryId": "criterios-em-conflito",
+          "feedback": {
+            "informacao-faltante": "A dificuldade é pesar dois valores. Consultar os horários novamente não decide qual priorizar.",
+            "criterios-em-conflito": "A dificuldade é pesar dois valores. Consultar os horários novamente não decide qual priorizar.",
+            "custo-comum": "A dificuldade é pesar dois valores. Consultar os horários novamente não decide qual priorizar."
+          }
+        },
+        "qualquer-data-que-eu-escolha-exige-cancelar-uma-reserva-ja-feita": {
+          "expectedCategoryId": "custo-comum",
+          "feedback": {
+            "informacao-faltante": "As opções podem diferir, mas esse custo existe nas duas. Escolher não faz a condição desaparecer.",
+            "criterios-em-conflito": "As opções podem diferir, mas esse custo existe nas duas. Escolher não faz a condição desaparecer.",
+            "custo-comum": "As opções podem diferir, mas esse custo existe nas duas. Escolher não faz a condição desaparecer."
+          }
+        }
+      }
+    },
+    "08-qual-e-o-verdadeiro-impasse": {
+      "expectedOptionId": "decidir-qual-valor-merece-prioridade-neste-recorte-e-explicitar-o-que-aceito-deixar-de-fora",
+      "feedback": {
+        "pedir-novamente-as-datas-para-ver-se-a-escolha-fica-mais-evidente": "As datas já foram confirmadas. A dúvida não é de agenda.",
+        "esperar-por-uma-opcao-que-preserve-todas-as-vantagens-sem-custo": "Outra opção pode surgir, mas o cenário não dá razão para contar com ela. As duas propostas atuais continuam sem critério.",
+        "decidir-qual-valor-merece-prioridade-neste-recorte-e-explicitar-o-que-aceito-deixar-de-fora": "Você trabalha o conflito entre valores e reconhece o custo da escolha, em vez de buscar outro dado que não o resolve."
+      }
+    }
+  }
+}

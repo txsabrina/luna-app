@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "strength-measured-firmness",
+    "contentVersion": 1,
+    "title": "A Força: firmeza sem esmagar",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir firmeza, imposição e ocultação de um limite.",
+      "Interpretar o contato da cena sem presumir domínio ou submissão.",
+      "Escolher uma intervenção proporcional ao que precisa ser protegido.",
+      "Reconhecer quando repetir o gesto já não é uma resposta adequada."
+    ],
+    "steps": [
+      {
+        "id": "01-forca-tem-medida",
+        "title": "Força tem medida",
+        "type": "study",
+        "paragraphs": [
+          "A Força pode falar da relação com algo intenso, não de como fazê-lo desaparecer. Num ensaio, corrigir toda pequena diferença pode quebrar o ritmo; não falar nada pode deixar um problema relevante crescer. O ponto é escolher uma intervenção que proteja o que importa.",
+          "Lembre uma tarefa manual que fica pior quando você pressiona mais. O que ainda exige firmeza nessa tarefa?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Firme não precisa ser barulhento. E gentil não precisa ser vago."
+        }
+      },
+      {
+        "id": "02-observe-onde-existe-contato",
+        "title": "Observe onde existe contato",
+        "type": "study",
+        "paragraphs": [
+          "Se a figura e o animal estiverem visíveis, observe proximidade, distância e pontos de contato. Se não conseguir ver um contato, escolha uma postura ou a direção de um gesto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver a diferença",
+            "paragraphs": [
+              "‘A mão está perto do focinho’ localiza o gesto. ‘O animal está inteiramente sob controle’ acrescenta um resultado que a proximidade, sozinha, não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-08-strength",
+        "imageAlt": "A Força, baralho autoral do Luna. Figura de vestido branco com as mãos junto ao focinho de um leão."
+      },
+      {
+        "id": "03-proteger-impor-ou-esconder-o-limite",
+        "title": "Proteger, impor ou esconder o limite?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma equipe pede que você assuma mais uma parte. Classifique o que cada resposta faz com o limite.",
+        "items": [
+          {
+            "id": "nao-posso-assumir-essa-parte-posso-explicar-como-organizei-a-minha",
+            "label": "Não posso assumir essa parte. Posso explicar como organizei a minha."
+          },
+          {
+            "id": "voces-vao-aceitar-minha-divisao-sem-discutir",
+            "label": "Vocês vão aceitar minha divisão sem discutir."
+          },
+          {
+            "id": "vou-dizer-que-cabe-mesmo-sabendo-que-nao-consigo-fazer",
+            "label": "Vou dizer que cabe, mesmo sabendo que não consigo fazer."
+          }
+        ],
+        "categories": [
+          {
+            "id": "firmeza",
+            "label": "Firmeza"
+          },
+          {
+            "id": "imposicao",
+            "label": "Imposição"
+          },
+          {
+            "id": "ocultacao-do-limite",
+            "label": "Ocultação do limite"
+          }
+        ]
+      },
+      {
+        "id": "04-coordenar-o-percurso-e-calibrar-o-gesto",
+        "title": "Coordenar o percurso e calibrar o gesto",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo precisa ensaiar uma cena inteira. Toda vez que alguém perde a entrada, outra pessoa interrompe para corrigir."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Carro",
+            "paragraphs": [
+              "Como chegar até o fim da cena mantendo um rumo comum?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Força",
+            "paragraphs": [
+              "Quando uma correção curta ajuda? Quando a interrupção faz mais pressão do que o problema exige?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Conduzir é organizar o avanço. Calibrar é escolher como e quando tocar no ponto difícil."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-leao-nao-precisa-ser-derrotado",
+        "title": "O leão não precisa ser derrotado",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, uma figura mantém as mãos próximas à boca de um leão. Uma leitura possível é a relação com uma potência que não precisa ser eliminada para que a cena tenha firmeza.",
+          "Escolha uma pista de aproximação, distância ou postura na carta do Luna. Em seguida, compare ‘Preciso acabar com meu entusiasmo para me concentrar’ e ‘Posso reservar esse entusiasmo para a parte do ensaio em que ele ajuda’.",
+          "Qual leitura muda a relação com a intensidade, em vez de exigir que ela desapareça?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-08-strength",
+        "imageAlt": "A Força, baralho autoral do Luna. Figura de vestido branco com as mãos junto ao focinho de um leão."
+      },
+      {
+        "id": "06-o-mesmo-toque-admite-mais-de-uma-leitura",
+        "title": "O mesmo toque admite mais de uma leitura",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, as mãos junto ao focinho podem evocar cuidado, contenção ou confiança. O contato permite propor essas associações; não prova que a situação é segura ou que todos os envolvidos querem aquilo.",
+          "Se a leitura for sobre interromper uma fala sem constranger quem fala, que aspecto interessa mais: acolher ou conter?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Conter pode ser a ação necessária; acolher pode orientar a forma. Você pode interromper para devolver a palavra a quem foi cortado, sem usar a correção para humilhar ninguém."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-repeticao-nao-e-resistencia-ilimitada",
+        "title": "Repetição não é resistência ilimitada",
+        "type": "study",
+        "paragraphs": [
+          "O sinal de infinito acima da figura clássica pode ajudar a pensar em repetição e continuidade. Ele não promete que alguém possa sustentar esforço sem limite.",
+          "Imagine aprender um trecho difícil de uma música. Que sinal indicaria que repetir mais uma vez ainda ajuda? Que sinal indicaria que a próxima tentativa pede uma pausa?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um critério possível",
+            "paragraphs": [
+              "Se consigo localizar onde antecipo a entrada, posso testar de novo. Se já não ouço a diferença entre as tentativas, uma pausa é mais informativa do que repetir no automático."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-a-menor-forca-que-resolve-o-problema",
+        "title": "A menor força que resolve o problema",
+        "paragraphs": [
+          "Uma oficina ficou ruidosa, e as pessoas já não ouvem a instrução. Você precisa que o grupo escute um aviso curto."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta protege a escuta sem aumentar a pressão mais do que a situação pede?",
+        "options": [
+          {
+            "id": "pedir-uma-pausa-breve-dar-o-aviso-e-combinar-um-sinal-para-a-proxima-vez-em-que-o-grupo-precisar-ouvir",
+            "label": "Pedir uma pausa breve, dar o aviso e combinar um sinal para a próxima vez em que o grupo precisar ouvir."
+          },
+          {
+            "id": "dar-toda-a-instrucao-mais-alto-sem-mudar-a-dinamica",
+            "label": "Dar toda a instrução mais alto, sem mudar a dinâmica."
+          },
+          {
+            "id": "deixar-o-aviso-para-quando-o-grupo-parar-por-conta-propria",
+            "label": "Deixar o aviso para quando o grupo parar por conta própria."
+          }
+        ]
+      },
+      {
+        "id": "09-nomear-o-efeito-sem-adivinhar-a-intencao",
+        "title": "Nomear o efeito sem adivinhar a intenção",
+        "type": "study",
+        "paragraphs": [
+          "Seu trecho foi cortado de uma apresentação coletiva. Você ficou contrariada e precisa entender como preparar a versão seguinte.",
+          "Formule uma fala que nomeie o efeito do corte e faça um pedido específico. Não diga por que as outras pessoas decidiram."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma fala possível",
+            "paragraphs": [
+              "‘Com o corte, fiquei sem saber o que preparar para a próxima versão. Quero entender o critério usado antes de reescrever.’ A fala comunica o problema sem atribuir má intenção."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-ser-gentil-nao-exige-dizer-sim",
+        "title": "Ser gentil não exige dizer sim",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Concessão automática",
+            "paragraphs": [
+              "‘Tudo bem, faço mais esta parte’, mesmo sabendo que não cabe."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Limite com apoio",
+            "paragraphs": [
+              "‘Não consigo assumir outra parte. Posso mostrar como organizei a minha, se isso ajudar.’"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual das duas falas dá ao grupo informação para reorganizar a tarefa?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um limite claro pode facilitar a colaboração. Uma promessa que não cabe adia o momento em que o grupo precisa ajustar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-quando-a-medida-certa-e-parar",
+        "title": "Quando a medida certa é parar",
+        "type": "study",
+        "paragraphs": [
+          "Num debate, o acordo de não interromper já foi lembrado duas vezes, mas uma pessoa continua tirando a palavra das outras.",
+          "Proponha o que fazer em vez de pedir pela terceira vez do mesmo jeito. Preserve a possibilidade de quem foi interrompida terminar a fala."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma alternativa",
+            "paragraphs": [
+              "Pauso o debate e proponho turnos claros. Se o formato ainda não proteger a fala, podemos encerrar esta rodada. A carta não exige tolerar desrespeito para demonstrar paciência."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-domine-o-que-sente",
+        "title": "Reformular “domine o que sente”",
+        "type": "study",
+        "paragraphs": [
+          "Você tem de dominar o nervosismo para apresentar bem.",
+          "Reescreva para alguém que já preparou a apresentação e quer conseguir começar, mesmo nervosa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "A Força pode convidar a preparar uma entrada que caiba no momento: ler a primeira frase, fazer uma pausa e continuar pelo exemplo. O nervosismo não precisa desaparecer para a pessoa começar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-volte-ao-gesto-nao-ao-veredito",
+        "title": "Volte ao gesto, não ao veredito",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de contato e pense em duas associações para ela: uma ligada a acolher e outra a conter."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que esta arte mostra. Se o contato não estiver claro, use a distância entre os elementos. Qual das suas associações ajuda mais a pensar sobre proteger um limite? O que a outra ainda acrescenta ao modo de fazê-lo?"
+        ],
+        "cardId": "major-08-strength",
+        "imageAlt": "A Força, baralho autoral do Luna. Figura de vestido branco com as mãos junto ao focinho de um leão."
+      },
+      {
+        "id": "14-limite-intervencao-e-ponto-de-mudanca",
+        "title": "Limite, intervenção e ponto de mudança",
+        "type": "study",
+        "paragraphs": [
+          "Num ensaio, a mesma pessoa corrige a fala das colegas antes que elas terminem. As correções às vezes são úteis, mas as colegas já não conseguem testar uma cena inteira.",
+          "Escolha uma pista da carta e complete: ‘Quero preservar… O limite é… A menor intervenção suficiente é… Se não funcionar, vou mudar para…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O contato com o leão clássico me lembra que não preciso eliminar a vontade de ajudar. Quero preservar as sugestões, mas sem cortes durante a cena. Peço que as anotações sejam feitas em silêncio. Se as interrupções continuarem, pauso e combino um momento próprio para comentários antes de voltar a ensaiar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-08-strength",
+        "imageAlt": "A Força, baralho autoral do Luna. Figura de vestido branco com as mãos junto ao focinho de um leão."
+      },
+      {
+        "id": "15-ficha-da-forca",
+        "title": "Ficha da Força",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Firmeza calibrada na relação com uma intensidade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Acolher sem ceder automaticamente; conter sem esmagar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Leão: potência com que a figura se relaciona. Proximidade das mãos: cuidado ou contenção, conforme a pergunta. Infinito: uma pista para pensar continuidade, não esforço ilimitado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que precisa ser protegido? Qual intervenção é suficiente? Em que ponto mudo de estratégia?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "Aguente qualquer coisa para provar sua força."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Ser delicada com a situação não exige desistir do seu limite."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-forca-tem-medida",
+          "02-observe-onde-existe-contato",
+          "03-proteger-impor-ou-esconder-o-limite",
+          "04-coordenar-o-percurso-e-calibrar-o-gesto"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-leao-nao-precisa-ser-derrotado",
+          "06-o-mesmo-toque-admite-mais-de-uma-leitura",
+          "07-repeticao-nao-e-resistencia-ilimitada",
+          "08-a-menor-forca-que-resolve-o-problema"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-nomear-o-efeito-sem-adivinhar-a-intencao",
+          "10-ser-gentil-nao-exige-dizer-sim",
+          "11-quando-a-medida-certa-e-parar",
+          "12-reformular-domine-o-que-sente"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-volte-ao-gesto-nao-ao-veredito",
+          "14-limite-intervencao-e-ponto-de-mudanca",
+          "15-ficha-da-forca"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou proteger um limite sem fazer da imposição a primeira resposta — nem da paciência uma obrigação.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-proteger-impor-ou-esconder-o-limite": {
+      "items": {
+        "nao-posso-assumir-essa-parte-posso-explicar-como-organizei-a-minha": {
+          "expectedCategoryId": "firmeza",
+          "feedback": {
+            "firmeza": "A resposta torna o limite explícito e só oferece o que a pessoa consegue cumprir.",
+            "imposicao": "A resposta torna o limite explícito e só oferece o que a pessoa consegue cumprir.",
+            "ocultacao-do-limite": "A resposta torna o limite explícito e só oferece o que a pessoa consegue cumprir."
+          }
+        },
+        "voces-vao-aceitar-minha-divisao-sem-discutir": {
+          "expectedCategoryId": "imposicao",
+          "feedback": {
+            "firmeza": "A fala tenta encerrar a escolha das outras pessoas em vez de comunicar um limite próprio.",
+            "imposicao": "A fala tenta encerrar a escolha das outras pessoas em vez de comunicar um limite próprio.",
+            "ocultacao-do-limite": "A fala tenta encerrar a escolha das outras pessoas em vez de comunicar um limite próprio."
+          }
+        },
+        "vou-dizer-que-cabe-mesmo-sabendo-que-nao-consigo-fazer": {
+          "expectedCategoryId": "ocultacao-do-limite",
+          "feedback": {
+            "firmeza": "A dificuldade continua existindo, mas o grupo perde a informação de que precisa para ajustar.",
+            "imposicao": "A dificuldade continua existindo, mas o grupo perde a informação de que precisa para ajustar.",
+            "ocultacao-do-limite": "A dificuldade continua existindo, mas o grupo perde a informação de que precisa para ajustar."
+          }
+        }
+      }
+    },
+    "08-a-menor-forca-que-resolve-o-problema": {
+      "expectedOptionId": "pedir-uma-pausa-breve-dar-o-aviso-e-combinar-um-sinal-para-a-proxima-vez-em-que-o-grupo-precisar-ouvir",
+      "feedback": {
+        "pedir-uma-pausa-breve-dar-o-aviso-e-combinar-um-sinal-para-a-proxima-vez-em-que-o-grupo-precisar-ouvir": "A intervenção tem objetivo e duração. Ela resolve o aviso atual e dá ao grupo uma referência para o próximo.",
+        "dar-toda-a-instrucao-mais-alto-sem-mudar-a-dinamica": "Talvez as primeiras palavras sejam ouvidas, mas você precisa manter a pressão enquanto o problema de escuta continua.",
+        "deixar-o-aviso-para-quando-o-grupo-parar-por-conta-propria": "Esperar pode funcionar em outro momento. Aqui, as pessoas já precisam da informação para continuar a tarefa."
+      }
+    }
+  }
+}

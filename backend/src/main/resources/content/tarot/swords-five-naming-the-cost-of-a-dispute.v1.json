@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "swords-five-naming-the-cost-of-a-dispute",
+    "contentVersion": 1,
+    "title": "Cinco de Espadas — O que custou ficar com a última palavra?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir prevalecer numa discussão de alcançar o propósito comum.",
+      "Observar a distribuição de figuras e objetos sem atribuir intenções.",
+      "Identificar um custo concreto da maneira como a discussão terminou.",
+      "Propor uma reparação que não dependa de apagar o desacordo."
+    ],
+    "steps": [
+      {
+        "id": "01-ganhar-qual-discussao",
+        "title": "Ganhar qual discussão?",
+        "type": "study",
+        "paragraphs": [
+          "O Cinco de Espadas pode pôr em foco a diferença entre conseguir que sua posição prevaleça e conseguir o que a conversa precisava produzir. Uma equipe pode aceitar uma proposta para encerrar uma reunião e sair sem saber como executá-la. O resultado imediato e o efeito sobre o trabalho merecem ser examinados separadamente.",
+          "Imagine que sua sugestão foi adotada, mas a dúvida de quem vai executá-la ficou sem resposta. O que você ganhou? O que falta?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se todo mundo parou de discordar, pode ser que você convenceu. Também pode ser que ninguém mais queria continuar a conversa."
+        }
+      },
+      {
+        "id": "02-quem-ficou-perto-quem-esta-mais-longe",
+        "title": "Quem ficou perto? Quem está mais longe?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um elemento no primeiro plano e outro distante. Descreva o que a distância deixa mais fácil ou mais difícil de ver. Se não houver figuras distintas, compare onde os objetos se concentram."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma figura ocupa o primeiro plano e outras estão mais longe’ descreve a prancha clássica. ‘A figura da frente quis humilhar as outras’ atribui uma finalidade que a posição não revela."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-five",
+        "imageAlt": "Cinco de Espadas, baralho autoral do Luna. Uma figura segura três espadas, com outras duas no chão. Duas figuras se afastam perto da água, sob nuvens cinzentas."
+      },
+      {
+        "id": "03-resultado-objetivo-ou-custo",
+        "title": "Resultado, objetivo ou custo?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma equipe discutiu a ordem de uma apresentação. Classifique o papel de cada frase.",
+        "items": [
+          {
+            "id": "a-ordem-que-eu-propus-foi-a-escolhida",
+            "label": "A ordem que eu propus foi a escolhida."
+          },
+          {
+            "id": "precisavamos-sair-com-uma-ordem-que-todas-as-leitoras-conseguissem-seguir-no-ensaio",
+            "label": "Precisávamos sair com uma ordem que todas as leitoras conseguissem seguir no ensaio."
+          },
+          {
+            "id": "duas-duvidas-sobre-as-entradas-ficaram-sem-resposta-porque-a-reuniao-terminou-antes-que-as-leitoras-pudessem-formula-las",
+            "label": "Duas dúvidas sobre as entradas ficaram sem resposta porque a reunião terminou antes que as leitoras pudessem formulá-las."
+          }
+        ],
+        "categories": [
+          {
+            "id": "resultado-imediato",
+            "label": "Resultado imediato"
+          },
+          {
+            "id": "objetivo-da-conversa",
+            "label": "Objetivo da conversa"
+          },
+          {
+            "id": "custo-observado",
+            "label": "Custo observado"
+          }
+        ]
+      },
+      {
+        "id": "04-comparar-propostas-e-olhar-o-que-a-disputa-deixou",
+        "title": "Comparar propostas e olhar o que a disputa deixou",
+        "type": "study",
+        "paragraphs": [
+          "Havia dois jeitos de organizar a montagem. Um foi escolhido depois de uma discussão que terminou com interrupções. A sequência está definida, mas duas pessoas não sabem sua função."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Cinco de Paus",
+            "paragraphs": [
+              "Que critério permitiria ouvir e comparar as duas propostas antes de escolher?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Cinco de Espadas",
+            "paragraphs": [
+              "Agora que uma proposta prevaleceu, o que a decisão resolveu e que dificuldade a maneira de discutir deixou para o grupo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "É possível conservar uma decisão útil e ainda precisar corrigir o modo como ela foi tomada ou comunicada."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-as-espadas-nao-ficaram-todas-no-mesmo-lugar",
+        "title": "As espadas não ficaram todas no mesmo lugar",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura em primeiro plano segura três espadas; outras duas estão no chão. Mais longe, duas figuras parecem se afastar. Podemos usar essa distribuição para perguntar quem ficou com o resultado imediato e o que já não pode ser tratado como se estivesse em comum. A cena não conta as regras do encontro nem estabelece quem tinha razão.",
+          "Na carta do Luna, escolha uma pista de concentração, distância ou afastamento. Use-a para pensar numa conversa que terminou com uma decisão, mas não com um entendimento compartilhado."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-five",
+        "imageAlt": "Cinco de Espadas, baralho autoral do Luna. Uma figura segura três espadas, com outras duas no chão. Duas figuras se afastam perto da água, sob nuvens cinzentas."
+      },
+      {
+        "id": "06-o-silencio-depois-da-discussao-nao-encerra-a-duvida",
+        "title": "O silêncio depois da discussão não encerra a dúvida",
+        "type": "study",
+        "paragraphs": [
+          "No fim da reunião, ninguém contestou a ordem escolhida. No ensaio seguinte, duas pessoas chegaram com versões diferentes do texto.",
+          "Que observação ajuda mais a avaliar o acordo: ninguém ter falado no fim ou as versões usadas na prática?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "O silêncio é parte do que aconteceu, mas admite explicações diferentes. As versões desencontradas mostram uma dificuldade concreta: o combinado não chegou da mesma forma a quem precisava usá-lo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-separar-o-merito-da-proposta-do-modo-de-defende-la",
+        "title": "Separar o mérito da proposta do modo de defendê-la",
+        "type": "study",
+        "paragraphs": [
+          "Você ainda acha que a ordem escolhida funciona. Também percebe que respondeu a uma pergunta antes de a colega terminá-la.",
+          "Formule uma frase que reconheça a interrupção sem declarar sua proposta errada apenas para encerrar o desconforto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "‘Ainda acho que essa ordem atende ao tempo do encontro. Eu interrompi quando você tentava explicar uma dificuldade. Quero ouvir esse ponto antes de tratar a decisão como fechada.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-vale-reparar-primeiro",
+        "title": "O que vale reparar primeiro?",
+        "paragraphs": [
+          "Sua proposta encurtou uma leitura, como o grupo queria. Na discussão, você interrompeu a pessoa que explicava como faria uma das entradas. Amanhã haverá um ensaio curto."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta preserva o que a decisão resolveu e trata o custo que apareceu?",
+        "options": [
+          {
+            "id": "reabrir-a-votacao-sobre-a-duracao-sem-perguntar-qual-era-a-dificuldade-da-entrada",
+            "label": "Reabrir a votação sobre a duração sem perguntar qual era a dificuldade da entrada."
+          },
+          {
+            "id": "manter-a-proposta-e-usar-todo-o-proximo-ensaio-para-explicar-por-que-ela-venceu",
+            "label": "Manter a proposta e usar todo o próximo ensaio para explicar por que ela venceu."
+          },
+          {
+            "id": "reconhecer-a-interrupcao-ouvir-a-dificuldade-e-testar-a-entrada-antes-de-decidir-se-a-ordem-precisa-mudar",
+            "label": "Reconhecer a interrupção, ouvir a dificuldade e testar a entrada antes de decidir se a ordem precisa mudar."
+          }
+        ]
+      },
+      {
+        "id": "09-encerrar-uma-disputa-sem-declarar-acordo",
+        "title": "Encerrar uma disputa sem declarar acordo",
+        "type": "study",
+        "paragraphs": [
+          "Uma discussão sobre o título da mostra não avança. O texto de abertura, que todas as pessoas aprovaram, pode ser preparado.",
+          "Escreva mentalmente um fechamento que diga o que já está combinado e o que continua em aberto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um fechamento",
+            "paragraphs": [
+              "‘Vamos preparar a abertura aprovada. O título ainda não foi decidido. Podemos voltar a ele com duas propostas e a mesma pergunta: qual apresenta melhor o tema?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-reparar-nao-e-pedir-absolvicao",
+        "title": "Reparar não é pedir absolvição",
+        "type": "study",
+        "paragraphs": [
+          "Você percebeu que fez um comentário irônico no momento em que uma colega explicava sua ideia. Quer reconhecer isso, sem pedir que ela diga que está tudo bem.",
+          "Nomeie o gesto e ofereça uma mudança que dependa de você. Deixe com ela a decisão de conversar ou não."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Fiz um comentário irônico enquanto você explicava a proposta. Na próxima rodada, vou deixar você apresentar até o fim. Se quiser retomar o ponto, posso ouvir; se não, não precisamos falar agora.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-nem-todo-recuo-e-concordancia",
+        "title": "Nem todo recuo é concordância",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Recuar da disputa",
+            "paragraphs": [
+              "Não vou continuar defendendo a proposta neste formato de conversa."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Retirar a objeção",
+            "paragraphs": [
+              "Já não considero relevante a dificuldade que apresentei."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que a primeira frase preserva que a segunda abandona?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "É possível interromper uma conversa improdutiva sem renunciar ao que ainda precisa ser discutido."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-ganhe-a-qualquer-custo",
+        "title": "Reformular “ganhe a qualquer custo”",
+        "type": "study",
+        "paragraphs": [
+          "O Cinco de Espadas mostra que você precisa sair por cima, mesmo que o grupo não goste.",
+          "Reescreva para uma equipe que já escolheu uma proposta e agora precisa voltar a trabalhar junta. Nomeie um resultado útil e um custo que não vale repetir."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A sequência escolhida cabe no tempo. O custo foi deixar dúvidas de execução sem resposta. Antes do próximo ensaio, ouçam essas dúvidas sem transformar a conversa numa nova disputa por autoria.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-ficou-com-quem",
+        "title": "Lembre o que ficou com quem",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma diferença de posição entre as figuras ou as espadas da prancha clássica. O que você consegue descrever? O que precisaria conhecer para avaliar o desfecho?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a pista ou escolha outra nesta arte. Uma distribuição desigual pode sugerir que as pessoas saíram da cena em condições diferentes. Não mostra se a decisão resolveu o problema inicial."
+        ],
+        "cardId": "swords-five",
+        "imageAlt": "Cinco de Espadas, baralho autoral do Luna. Uma figura segura três espadas, com outras duas no chão. Duas figuras se afastam perto da água, sob nuvens cinzentas."
+      },
+      {
+        "id": "14-o-resultado-a-conta-e-o-proximo-gesto",
+        "title": "O resultado, a conta e o próximo gesto",
+        "type": "study",
+        "paragraphs": [
+          "A equipe adotou sua proposta de reduzir a apresentação de quatro cenas para três. Ela agora cabe no tempo. Você rebateu todas as objeções sem ouvi-las até o fim. No ensaio, uma colega não soube onde entrava depois do corte.",
+          "Use uma pista da carta. Complete: ‘Minha proposta prevaleceu em… O objetivo era… O custo que já consigo observar é… Quero reparar… Vou reconsiderar a decisão se…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "As espadas reunidas com a figura da frente, na prancha clássica, me fazem perguntar o que ficou concentrado nela. Consegui o corte e a apresentação coube no tempo. A entrada ficou sem explicação. Quero reconhecer que interrompi as objeções e ouvir onde a sequência deixou de funcionar. Se não houver entrada compreensível com o corte atual, testo outra transição ou revejo qual cena sai."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-five",
+        "imageAlt": "Cinco de Espadas, baralho autoral do Luna. Uma figura segura três espadas, com outras duas no chão. Duas figuras se afastam perto da água, sob nuvens cinzentas."
+      },
+      {
+        "id": "15-ficha-do-cinco-de-espadas",
+        "title": "Ficha do Cinco de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Examinar a diferença entre prevalecer e cumprir o propósito."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Sustentar uma posição sem ignorar o custo do modo de defendê-la."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Espadas nas mãos e no chão: distribuição desigual. Figuras a distâncias diferentes: efeitos da cena que não se leem de um ponto só."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que prevaleceu? O que precisávamos resolver? Que custo ficou visível? O que posso reparar sem inventar consenso?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta identifica o culpado” e “Se venci, a conversa funcionou”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Ficar com a última palavra não ajuda se ninguém sabe o que fazer na próxima cena."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-ganhar-qual-discussao",
+          "02-quem-ficou-perto-quem-esta-mais-longe",
+          "03-resultado-objetivo-ou-custo",
+          "04-comparar-propostas-e-olhar-o-que-a-disputa-deixou"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-as-espadas-nao-ficaram-todas-no-mesmo-lugar",
+          "06-o-silencio-depois-da-discussao-nao-encerra-a-duvida",
+          "07-separar-o-merito-da-proposta-do-modo-de-defende-la",
+          "08-o-que-vale-reparar-primeiro"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-encerrar-uma-disputa-sem-declarar-acordo",
+          "10-reparar-nao-e-pedir-absolvicao",
+          "11-nem-todo-recuo-e-concordancia",
+          "12-reformular-ganhe-a-qualquer-custo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-ficou-com-quem",
+          "14-o-resultado-a-conta-e-o-proximo-gesto",
+          "15-ficha-do-cinco-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer o que uma decisão entregou, o que a disputa deixou pendente e qual gesto pode reparar essa diferença.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-resultado-objetivo-ou-custo": {
+      "items": {
+        "a-ordem-que-eu-propus-foi-a-escolhida": {
+          "expectedCategoryId": "resultado-imediato",
+          "feedback": {
+            "resultado-imediato": "Diz qual proposta prevaleceu. Ainda não mostra se ela resolveu o problema.",
+            "objetivo-da-conversa": "Diz qual proposta prevaleceu. Ainda não mostra se ela resolveu o problema.",
+            "custo-observado": "Diz qual proposta prevaleceu. Ainda não mostra se ela resolveu o problema."
+          }
+        },
+        "precisavamos-sair-com-uma-ordem-que-todas-as-leitoras-conseguissem-seguir-no-ensaio": {
+          "expectedCategoryId": "objetivo-da-conversa",
+          "feedback": {
+            "resultado-imediato": "É o que a decisão deveria tornar possível, independentemente de quem propôs a ordem.",
+            "objetivo-da-conversa": "É o que a decisão deveria tornar possível, independentemente de quem propôs a ordem.",
+            "custo-observado": "É o que a decisão deveria tornar possível, independentemente de quem propôs a ordem."
+          }
+        },
+        "duas-duvidas-sobre-as-entradas-ficaram-sem-resposta-porque-a-reuniao-terminou-antes-que-as-leitoras-pudessem-formula-las": {
+          "expectedCategoryId": "custo-observado",
+          "feedback": {
+            "resultado-imediato": "Nomeia o que ficou por fazer quando a discussão se encerrou. Não exige adivinhar por que alguém apressou o fim.",
+            "objetivo-da-conversa": "Nomeia o que ficou por fazer quando a discussão se encerrou. Não exige adivinhar por que alguém apressou o fim.",
+            "custo-observado": "Nomeia o que ficou por fazer quando a discussão se encerrou. Não exige adivinhar por que alguém apressou o fim."
+          }
+        }
+      }
+    },
+    "08-o-que-vale-reparar-primeiro": {
+      "expectedOptionId": "reconhecer-a-interrupcao-ouvir-a-dificuldade-e-testar-a-entrada-antes-de-decidir-se-a-ordem-precisa-mudar",
+      "feedback": {
+        "reabrir-a-votacao-sobre-a-duracao-sem-perguntar-qual-era-a-dificuldade-da-entrada": "Outra votação pode mudar a decisão, mas ainda não responde à dúvida que ficou sem espaço.",
+        "manter-a-proposta-e-usar-todo-o-proximo-ensaio-para-explicar-por-que-ela-venceu": "Defender o motivo não basta se a dificuldade é executar uma entrada que não foi discutida.",
+        "reconhecer-a-interrupcao-ouvir-a-dificuldade-e-testar-a-entrada-antes-de-decidir-se-a-ordem-precisa-mudar": "Você trata o custo concreto sem desfazer de saída o ganho de tempo. O ensaio mostra se é preciso rever a proposta."
+      }
+    }
+  }
+}

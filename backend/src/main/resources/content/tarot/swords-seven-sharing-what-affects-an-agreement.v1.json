@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "swords-seven-sharing-what-affects-an-agreement",
+    "contentVersion": 1,
+    "title": "Sete de Espadas — O que posso guardar e o que preciso dizer?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir privacidade, comunicação necessária e omissão relevante.",
+      "Descrever gesto e deslocamento sem transformar a carta em acusação.",
+      "Identificar quem depende de uma informação e para qual decisão.",
+      "Informar o necessário sem expor detalhes que não pertencem ao acordo."
+    ],
+    "steps": [
+      {
+        "id": "01-nem-tudo-precisa-ser-dito-nem-tudo-pode-ficar-implicito",
+        "title": "Nem tudo precisa ser dito. Nem tudo pode ficar implícito.",
+        "type": "study",
+        "paragraphs": [
+          "O Sete de Espadas pode ajudar a examinar a fronteira entre agir com discrição e deixar alguém decidir sem um dado importante. Você pode reservar seus motivos e ainda comunicar que uma condição mudou. A questão não é contar tudo; é saber de que informação outras pessoas precisam para agir.",
+          "Imagine que você não pode comparecer a um encontro. O que pode ser privado? O que precisa ser dito se o grupo está contando com você para abrir a sala?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você não deve ao grupo o conteúdo do seu caderno. Mas, se prometeu levar as cópias, o grupo precisa saber se elas vêm."
+        }
+      },
+      {
+        "id": "02-veja-o-gesto-sem-nomear-uma-infracao",
+        "title": "Veja o gesto sem nomear uma infração",
+        "type": "study",
+        "paragraphs": [
+          "Descreva um objeto junto da figura e outro que permaneça separado. Se a direção do olhar estiver clara, inclua-a. Se não, observe a posição do corpo ou o contraste entre frente e fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura leva espadas enquanto outras ficam para trás’ descreve relações na prancha clássica. ‘A figura roubou o que leva’ exige saber de quem são as espadas, o que foi permitido e o que aconteceu."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-seven",
+        "imageAlt": "Sete de Espadas, baralho autoral do Luna. Uma figura carrega cinco espadas e olha para o lado. Duas espadas permanecem fincadas ao lado das tendas."
+      },
+      {
+        "id": "03-privacidade-aviso-necessario-ou-omissao-relevante",
+        "title": "Privacidade, aviso necessário ou omissão relevante?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma participante não poderá levar o material que havia combinado. Classifique o que cada situação faz com a informação.",
+        "items": [
+          {
+            "id": "ela-prefere-nao-explicar-o-compromisso-pessoal-que-ocupa-sua-tarde",
+            "label": "Ela prefere não explicar o compromisso pessoal que ocupa sua tarde."
+          },
+          {
+            "id": "ela-avisa-que-nao-podera-levar-as-copias-e-diz-onde-o-arquivo-aprovado-pode-ser-encontrado",
+            "label": "Ela avisa que não poderá levar as cópias e diz onde o arquivo aprovado pode ser encontrado."
+          },
+          {
+            "id": "ela-ja-sabe-que-nao-vai-levar-as-copias-mas-deixa-a-equipe-confirmar-a-atividade-contando-com-elas",
+            "label": "Ela já sabe que não vai levar as cópias, mas deixa a equipe confirmar a atividade contando com elas."
+          }
+        ],
+        "categories": [
+          {
+            "id": "privacidade-preservada",
+            "label": "Privacidade preservada"
+          },
+          {
+            "id": "comunicacao-necessaria",
+            "label": "Comunicação necessária"
+          },
+          {
+            "id": "omissao-relevante",
+            "label": "Omissão relevante"
+          }
+        ]
+      },
+      {
+        "id": "04-guardar-um-limite-e-sustentar-um-acordo",
+        "title": "Guardar um limite e sustentar um acordo",
+        "type": "study",
+        "paragraphs": [
+          "Você vai reduzir sua participação numa mostra. O grupo precisa redistribuir tarefas, mas não precisa conhecer todos os seus motivos."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Sacerdotisa",
+            "paragraphs": [
+              "Que limite de acesso pode ser respeitado sem transformar privacidade em suspeita?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Sete de Espadas",
+            "paragraphs": [
+              "Que parte da mudança interfere no que outras pessoas já tinham combinado ou precisam decidir?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pergunta protege o que pode ficar privado. A outra verifica se o acordo tem a informação de que precisa."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-cinco-levadas-duas-deixadas",
+        "title": "Cinco levadas, duas deixadas",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura carrega cinco espadas e duas permanecem cravadas no chão; há tendas ao fundo. O olhar voltado para trás pode evocar cautela ou atenção ao entorno. A imagem não informa se a figura tinha permissão para levar as espadas.",
+          "Na arte do Luna, descreva uma diferença entre o que acompanha a figura e o que permanece em outro lugar. Se não houver essa distribuição, escolha dois grupos de elementos. Use a pista para formular uma pergunta sobre um acordo, não uma acusação."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-seven",
+        "imageAlt": "Sete de Espadas, baralho autoral do Luna. Uma figura carrega cinco espadas e olha para o lado. Duas espadas permanecem fincadas ao lado das tendas."
+      },
+      {
+        "id": "06-um-motivo-reservado-nao-e-uma-informacao-falsa",
+        "title": "Um motivo reservado não é uma informação falsa",
+        "type": "study",
+        "paragraphs": [
+          "Uma editora diz que não consegue revisar o texto nesta sexta. Ela não explica por quê e oferece uma data posterior.",
+          "O que quem depende da revisão já sabe? Que dado ainda pode precisar pedir sem exigir a explicação pessoal?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Já sabe que não deve contar com a revisão na sexta. Pode confirmar a nova data ou combinar outra pessoa para revisar. A razão privada não é condição para reorganizar esse trabalho."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-para-quem-essa-informacao-muda-uma-decisao",
+        "title": "Para quem essa informação muda uma decisão?",
+        "type": "study",
+        "paragraphs": [
+          "Você recebeu autorização para usar uma imagem no ensaio, mas não para incluí-la na gravação. Duas pessoas preparam a gravação.",
+          "Identifique quem precisa saber do limite e formule o menor aviso que permite agir. Não acrescente motivos da pessoa que autorizou o uso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um aviso",
+            "paragraphs": [
+              "‘A imagem está liberada para o ensaio, não para o vídeo. Usem a alternativa já aprovada na gravação.’ O aviso chega a quem faz a montagem; não precisa virar anúncio para todo o público."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-dizer-o-suficiente-sem-dizer-por-outra-pessoa",
+        "title": "Dizer o suficiente, sem dizer por outra pessoa",
+        "paragraphs": [
+          "Uma colega pediu que um trecho dela não seja gravado. Você já confirmou com ela que a apresentação ao vivo pode acontecer. Quem vai operar a gravação ainda não sabe do limite."
+        ],
+        "type": "single-choice",
+        "question": "Qual ação preserva tanto o pedido quanto o trabalho?",
+        "options": [
+          {
+            "id": "avisar-quem-opera-a-gravacao-que-deve-pausa-la-naquele-trecho-e-confirmar-como-sinalizar-a-pausa-sem-divulgar-o-motivo",
+            "label": "Avisar quem opera a gravação que deve pausá-la naquele trecho e confirmar como sinalizar a pausa, sem divulgar o motivo."
+          },
+          {
+            "id": "explicar-o-motivo-ao-grupo-inteiro-para-que-ninguem-questione-a-pausa",
+            "label": "Explicar o motivo ao grupo inteiro para que ninguém questione a pausa."
+          },
+          {
+            "id": "nao-dizer-nada-para-proteger-a-privacidade-e-editar-o-video-depois",
+            "label": "Não dizer nada para proteger a privacidade e editar o vídeo depois."
+          }
+        ]
+      },
+      {
+        "id": "09-o-aviso-chega-em-tempo-de-alguem-escolher",
+        "title": "O aviso chega em tempo de alguém escolher?",
+        "type": "study",
+        "paragraphs": [
+          "Você descobriu que uma demonstração anunciada não terá material para participação individual. Algumas pessoas estão decidindo se vão ao encontro justamente para praticar.",
+          "Diga o que precisa ser informado antes da escolha e o que pode ser explicado depois, se houver interesse."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comunicação",
+            "paragraphs": [
+              "‘Desta vez será uma demonstração, sem tentativa individual.’ O motivo da falta de material pode ser explicado separadamente. O formato precisa ficar claro antes de as pessoas confirmarem."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-responder-a-uma-pergunta-sem-preencher-a-lacuna",
+        "title": "Responder a uma pergunta sem preencher a lacuna",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega pergunta se a outra pessoa desistiu porque não gostou da atividade. Você só sabe que ela não poderá participar.",
+          "Responda sem confirmar uma hipótese e sem prometer que vai obter a razão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Só sei que ela não estará disponível. Não tenho informação sobre o motivo. Para o encontro, precisamos confirmar quem pode assumir a parte que estava com ela.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-estrategia-discreta-ou-mudanca-de-combinado",
+        "title": "Estratégia discreta ou mudança de combinado?",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Guardar um rascunho",
+            "paragraphs": [
+              "Faço duas versões antes de mostrar. Ainda não combinei com ninguém que usaria uma delas."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Mudar sem avisar",
+            "paragraphs": [
+              "Troco a versão que a equipe já está ensaiando e deixo as pessoas descobrirem no próximo encontro."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Em qual caso outras pessoas já tomaram decisões com base numa informação que deixou de valer?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Preparar em privado pode ser útil. Quando uma mudança afeta um acordo em uso, avisar faz parte do trabalho."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-alguem-esta-enganando-voce",
+        "title": "Reformular “alguém está enganando você”",
+        "type": "study",
+        "paragraphs": [
+          "O Sete de Espadas confirma que alguém está mentindo.",
+          "Reescreva para quem recebeu duas versões de um aviso, sem saber qual vale. Formule uma verificação sem atribuir intenção."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Há dois avisos diferentes. Antes de agir, pergunte qual versão substitui a outra e peça que a atualização seja enviada a quem depende dela. A divergência não comprova que alguém quis enganar.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-foi-levado-nao-por-que",
+        "title": "Lembre o que foi levado, não por quê",
+        "type": "study",
+        "paragraphs": [
+          "Lembre um detalhe do que a figura leva ou deixa na prancha clássica. Diga qual informação precisaria conhecer antes de chamar o gesto de permitido ou não."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra. É possível descrever o que se moveu e o que ficou. Para avaliar um acordo, ainda precisamos saber o que havia combinado e quem depende da mudança."
+        ],
+        "cardId": "swords-seven",
+        "imageAlt": "Sete de Espadas, baralho autoral do Luna. Uma figura carrega cinco espadas e olha para o lado. Duas espadas permanecem fincadas ao lado das tendas."
+      },
+      {
+        "id": "14-o-minimo-que-preserva-a-escolha-de-quem-recebe",
+        "title": "O mínimo que preserva a escolha de quem recebe",
+        "type": "study",
+        "paragraphs": [
+          "Você coordena uma leitura. Uma participante avisou em particular que não quer ter a voz gravada. Ela aceitou ler ao vivo. A equipe já anunciou que gravará o encontro inteiro.",
+          "Escolha uma pista visual e complete: ‘O que fica privado é… Quem precisa saber é… Para decidir ou agir, essa pessoa precisa saber… Direi isso antes de… O que ainda exige acordo é…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comunicação possível",
+            "paragraphs": [
+              "As espadas que seguem e as que ficam na prancha clássica me lembram de separar as informações. O motivo da participante fica privado. A operação precisa saber qual trecho não deve gravar antes de começar. O público pode receber um aviso de que a gravação não incluirá todos os trechos, sem identificar quem fez o pedido. Se a equipe quiser outro arranjo, precisa confirmar com ela antes."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-seven",
+        "imageAlt": "Sete de Espadas, baralho autoral do Luna. Uma figura carrega cinco espadas e olha para o lado. Duas espadas permanecem fincadas ao lado das tendas."
+      },
+      {
+        "id": "15-ficha-do-sete-de-espadas",
+        "title": "Ficha do Sete de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Escolher o que guardar e comunicar o que outra pessoa precisa saber para decidir ou cumprir um acordo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Proteger a privacidade sem esconder uma condição relevante; informar sem expor o que não é necessário."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Espadas levadas e deixadas: seleção e distribuição. Olhar para trás: atenção ao entorno. Tendas: contexto visível, não prova de propriedade ou intenção."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "De quem é a informação? Quem depende dela? O que muda na decisão? Qual é o aviso mínimo e quando ele precisa chegar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta confirma mentira ou roubo” e “Ser transparente é contar tudo para todo mundo”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Discrição não precisa deixar outra pessoa decidir no escuro."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-nem-tudo-precisa-ser-dito-nem-tudo-pode-ficar-implicito",
+          "02-veja-o-gesto-sem-nomear-uma-infracao",
+          "03-privacidade-aviso-necessario-ou-omissao-relevante",
+          "04-guardar-um-limite-e-sustentar-um-acordo"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-cinco-levadas-duas-deixadas",
+          "06-um-motivo-reservado-nao-e-uma-informacao-falsa",
+          "07-para-quem-essa-informacao-muda-uma-decisao",
+          "08-dizer-o-suficiente-sem-dizer-por-outra-pessoa"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-o-aviso-chega-em-tempo-de-alguem-escolher",
+          "10-responder-a-uma-pergunta-sem-preencher-a-lacuna",
+          "11-estrategia-discreta-ou-mudanca-de-combinado",
+          "12-reformular-alguem-esta-enganando-voce"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-foi-levado-nao-por-que",
+          "14-o-minimo-que-preserva-a-escolha-de-quem-recebe",
+          "15-ficha-do-sete-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou preservar o que pode ficar privado e informar, em tempo, o que muda a escolha de outra pessoa.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-privacidade-aviso-necessario-ou-omissao-relevante": {
+      "items": {
+        "ela-prefere-nao-explicar-o-compromisso-pessoal-que-ocupa-sua-tarde": {
+          "expectedCategoryId": "privacidade-preservada",
+          "feedback": {
+            "privacidade-preservada": "O motivo privado não precisa ser exposto para que ela informe sua disponibilidade.",
+            "comunicacao-necessaria": "O motivo privado não precisa ser exposto para que ela informe sua disponibilidade.",
+            "omissao-relevante": "O motivo privado não precisa ser exposto para que ela informe sua disponibilidade."
+          }
+        },
+        "ela-avisa-que-nao-podera-levar-as-copias-e-diz-onde-o-arquivo-aprovado-pode-ser-encontrado": {
+          "expectedCategoryId": "comunicacao-necessaria",
+          "feedback": {
+            "privacidade-preservada": "O grupo recebe o dado e a referência de que precisa para reorganizar a impressão.",
+            "comunicacao-necessaria": "O grupo recebe o dado e a referência de que precisa para reorganizar a impressão.",
+            "omissao-relevante": "O grupo recebe o dado e a referência de que precisa para reorganizar a impressão."
+          }
+        },
+        "ela-ja-sabe-que-nao-vai-levar-as-copias-mas-deixa-a-equipe-confirmar-a-atividade-contando-com-elas": {
+          "expectedCategoryId": "omissao-relevante",
+          "feedback": {
+            "privacidade-preservada": "Faltou um dado que muda a decisão do grupo. Não precisamos atribuir intenção para reconhecer esse efeito.",
+            "comunicacao-necessaria": "Faltou um dado que muda a decisão do grupo. Não precisamos atribuir intenção para reconhecer esse efeito.",
+            "omissao-relevante": "Faltou um dado que muda a decisão do grupo. Não precisamos atribuir intenção para reconhecer esse efeito."
+          }
+        }
+      }
+    },
+    "08-dizer-o-suficiente-sem-dizer-por-outra-pessoa": {
+      "expectedOptionId": "avisar-quem-opera-a-gravacao-que-deve-pausa-la-naquele-trecho-e-confirmar-como-sinalizar-a-pausa-sem-divulgar-o-motivo",
+      "feedback": {
+        "avisar-quem-opera-a-gravacao-que-deve-pausa-la-naquele-trecho-e-confirmar-como-sinalizar-a-pausa-sem-divulgar-o-motivo": "A pessoa certa recebe o que precisa para agir. O motivo e outros detalhes permanecem privados.",
+        "explicar-o-motivo-ao-grupo-inteiro-para-que-ninguem-questione-a-pausa": "O limite pode ser comunicado e aplicado sem expor uma razão que não foi oferecida ao grupo.",
+        "nao-dizer-nada-para-proteger-a-privacidade-e-editar-o-video-depois": "O pedido é para não gravar. Cortar depois não desfaz a gravação e deixa a operação sem a instrução de que precisava."
+      }
+    }
+  }
+}

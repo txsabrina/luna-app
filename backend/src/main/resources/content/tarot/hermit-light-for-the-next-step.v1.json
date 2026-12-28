@@ -1,0 +1,473 @@
+{
+  "lesson": {
+    "id": "hermit-light-for-the-next-step",
+    "contentVersion": 1,
+    "title": "O Eremita: a luz que alcança o próximo trecho",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir uma pausa, uma investigação e um adiamento sem critério.",
+      "Formular uma pergunta que possa ser respondida por uma tentativa.",
+      "Reconhecer o alcance e os limites de uma observação.",
+      "Decidir quando buscar outro ponto de vista e voltar ao diálogo."
+    ],
+    "steps": [
+      {
+        "id": "01-uma-pergunta-menor-ilumina-mais",
+        "title": "Uma pergunta menor ilumina mais",
+        "type": "study",
+        "paragraphs": [
+          "O Eremita pode sugerir recolhimento para investigar, não isolamento como resposta pronta. ‘Por que não consigo melhorar?’ mistura muitas dúvidas. ‘Em que momento desta demonstração deixo de entender o gesto?’ permite olhar um trecho e aprender algo.",
+          "Escolha uma pergunta ampla sobre uma habilidade que você gostaria de aprender. Qual parte caberia observar numa única tentativa?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a lanterna não alcança a montanha inteira, ela não falhou. Talvez a pergunta seja grande demais para o próximo passo."
+        }
+      },
+      {
+        "id": "02-descreva-o-alcance",
+        "title": "Descreva o alcance",
+        "type": "study",
+        "paragraphs": [
+          "Procure uma diferença entre uma região visível e outra menos definida. Se a luz não for o que mais distingue a cena, observe o contraste entre um elemento próximo e o fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘Não vejo outra figura neste enquadramento’ tem limite claro. ‘A pessoa decidiu não falar com ninguém’ inventa uma escolha fora do que o enquadramento deixa ver."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-09-hermit",
+        "imageAlt": "O Eremita, baralho autoral do Luna. Figura de manto cinza com lanterna e cajado sobre uma encosta nevada."
+      },
+      {
+        "id": "03-pausa-investigacao-ou-adiamento",
+        "title": "Pausa, investigação ou adiamento?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Classifique o que cada ação permite fazer agora.",
+        "items": [
+          {
+            "id": "vou-fazer-uma-pausa-e-voltar-a-conversa-depois-do-intervalo",
+            "label": "Vou fazer uma pausa e voltar à conversa depois do intervalo."
+          },
+          {
+            "id": "vou-comparar-duas-aberturas-do-meu-texto-para-identificar-em-qual-delas-o-conflito-aparece-primeiro",
+            "label": "Vou comparar duas aberturas do meu texto para identificar em qual delas o conflito aparece primeiro."
+          },
+          {
+            "id": "vou-esperar-ate-me-sentir-totalmente-preparada-sem-definir-o-que-falta-nem-quando-tentar-de-novo",
+            "label": "Vou esperar até me sentir totalmente preparada, sem definir o que falta nem quando tentar de novo."
+          }
+        ],
+        "categories": [
+          {
+            "id": "pausa-delimitada",
+            "label": "Pausa delimitada"
+          },
+          {
+            "id": "investigacao",
+            "label": "Investigação"
+          },
+          {
+            "id": "adiamento-sem-criterio",
+            "label": "Adiamento sem critério"
+          }
+        ]
+      },
+      {
+        "id": "04-reconhecer-uma-lacuna-e-organizar-uma-busca",
+        "title": "Reconhecer uma lacuna e organizar uma busca",
+        "type": "study",
+        "paragraphs": [
+          "Você leu uma instrução e não sabe se pulou um detalhe ou se o detalhe não está no texto."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Sacerdotisa",
+            "paragraphs": [
+              "O que eu consigo afirmar agora? O texto me deixou em dúvida; ainda não sei o motivo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta do Eremita",
+            "paragraphs": [
+              "Qual trecho posso conferir e com que critério? Vou localizar o primeiro verbo da tarefa e verificar se o texto diz com que material devo executá-lo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma leitura evita preencher a lacuna. A outra transforma a lacuna numa busca que tem tamanho e condição de término."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-lanterna-e-seu-alcance",
+        "title": "A lanterna e seu alcance",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, a figura segura uma lanterna. A luz localizada convida a distinguir o que uma busca esclarece daquilo que ainda fica fora de alcance.",
+          "Escolha uma pista de visibilidade na carta do Luna. Imagine que você ouviu apenas o primeiro minuto de uma fala gravada. O que pode observar nesse minuto? O que não pode concluir sobre a apresentação inteira?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um limite",
+            "paragraphs": [
+              "Posso descobrir se o assunto é anunciado no primeiro minuto. Não posso concluir que todos os exemplos do restante são claros."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-09-hermit",
+        "imageAlt": "O Eremita, baralho autoral do Luna. Figura de manto cinza com lanterna e cajado sobre uma encosta nevada."
+      },
+      {
+        "id": "06-o-cajado-apoia-nao-responde",
+        "title": "O cajado apoia, não responde",
+        "type": "study",
+        "paragraphs": [
+          "O cajado clássico pode sugerir um apoio para o percurso. Um método de estudo também pode apoiar uma busca, sem decidir o que a pessoa vai encontrar.",
+          "Imagine usar uma lista de verificação para reler um texto. Que item da lista ajuda a examinar a dúvida? Que item tomaria tempo sem dizer nada sobre ela?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Se minha dúvida é onde o tema aparece, marcar a primeira frase que o nomeia ajuda. Conferir toda a pontuação pode ser útil depois, mas não responde a essa pergunta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-toda-distancia-mostra-e-esconde",
+        "title": "Toda distância mostra e esconde",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, a figura aparece em posição elevada, com espaço ao redor. Como associação, a distância pode ajudar a perceber o conjunto e também tirar detalhes da nossa vista."
+        ],
+        "blocks": [
+          {
+            "label": "Reler em silêncio",
+            "paragraphs": [
+              "Você pode localizar o que pretendia dizer, separar ideias e perceber onde esqueceu de ligar um trecho ao outro."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Ouvir uma leitora",
+            "paragraphs": [
+              "Você pode descobrir onde alguém que não conhece seu plano construiu outro entendimento."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Se quer saber o que chegou à leitora, qual dessas observações não pode ser substituída pela outra?"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-escolha-uma-investigacao-que-caiba-no-problema",
+        "title": "Escolha uma investigação que caiba no problema",
+        "paragraphs": [
+          "Seu desenho de uma rua parece sem profundidade. Você quer descobrir se a falta de sobreposição entre os objetos está contribuindo para isso."
+        ],
+        "type": "single-choice",
+        "question": "Que tentativa informa melhor essa dúvida?",
+        "options": [
+          {
+            "id": "refazer-o-desenho-inteiro-mudando-cores-tamanhos-e-sobreposicao",
+            "label": "Refazer o desenho inteiro, mudando cores, tamanhos e sobreposição."
+          },
+          {
+            "id": "copiar-integralmente-a-rua-de-outro-desenho",
+            "label": "Copiar integralmente a rua de outro desenho."
+          },
+          {
+            "id": "fazer-duas-versoes-de-um-trecho-mudando-so-se-um-objeto-cobre-parte-do-outro-e-comparar-a-sensacao-de-distancia",
+            "label": "Fazer duas versões de um trecho, mudando só se um objeto cobre parte do outro, e comparar a sensação de distância."
+          }
+        ]
+      },
+      {
+        "id": "09-recolher-se-nao-e-dispensar-ajuda",
+        "title": "Recolher-se não é dispensar ajuda",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa está começando uma pesquisa. Ela quer esclarecer sua pergunta primeiro e depois ouvir quem já estudou o tema.",
+          "Diga o que vale fazer sozinha e que dúvida só avançaria com outra fonte ou pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma divisão possível",
+            "paragraphs": [
+              "Posso escrever o que quero descobrir e separar as palavras vagas. Para saber se já existe uma pesquisa parecida, preciso consultar o que outras pessoas fizeram. A pausa ajuda a preparar o diálogo; não precisa substituí-lo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-pergunta-metodo-e-sinal-de-resposta",
+        "title": "Pergunta, método e sinal de resposta",
+        "type": "study",
+        "paragraphs": [
+          "Complete: ‘Quero descobrir… Vou olhar… Terei avançado se conseguir apontar…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma investigação",
+            "paragraphs": [
+              "Quero descobrir onde minha explicação começa a depender de um termo que não defini. Vou ouvir o primeiro minuto gravado. Terei avançado se conseguir apontar o primeiro termo usado sem exemplo, ou constatar que ele não aparece nesse trecho."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Não encontrar o problema dentro do recorte também informa. O próximo passo pode ser ampliar a busca, não inventar um achado."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-quando-vale-voltar-ao-dialogo",
+        "title": "Quando vale voltar ao diálogo",
+        "type": "study",
+        "paragraphs": [
+          "Você já escreveu três aberturas. Em todas, o tema é claro para você, mas a dúvida é se uma leitora nova consegue identificá-lo.",
+          "O que uma quarta versão feita sozinha não oferece? Que pedido simples poderia descobrir o que chegou à leitora?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver um pedido",
+            "paragraphs": [
+              "‘Depois do primeiro parágrafo, o que você acha que este texto vai explicar?’ A resposta testa sua dúvida sem colocar o tema na pergunta. A investigação muda de fonte quando reler já não responde ao que falta saber."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-dar-nome-ao-limite-da-resposta",
+        "title": "Dar nome ao limite da resposta",
+        "type": "study",
+        "paragraphs": [
+          "A resposta está toda dentro de mim.",
+          "Reescreva para alguém que está preparando uma explicação. Separe o que ela pode descobrir ao reler do que só fica claro quando outra pessoa tenta entender."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "Relendo, posso encontrar a ideia que eu queria explicar e decidir como apresentá-la. Para saber o que a explicação comunicou, preciso ouvir alguém que não conhece a intenção inicial."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-uma-fonte-de-luz",
+        "title": "Lembre uma fonte de luz",
+        "type": "study",
+        "paragraphs": [
+          "Antes de olhar, lembre uma pista clássica de iluminação ou apoio. Diga uma coisa que ela pode ajudar a examinar e uma que ficaria além do alcance."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a relação entre figura, luz e entorno ou escolha outro contraste visível. A interpretação não precisa repetir o detalhe exato da imagem clássica. A ideia a reconstruir é que uma fonte de apoio ou luz tem alcance, não resposta total."
+        ],
+        "cardId": "major-09-hermit",
+        "imageAlt": "O Eremita, baralho autoral do Luna. Figura de manto cinza com lanterna e cajado sobre uma encosta nevada."
+      },
+      {
+        "id": "14-uma-investigacao-que-termina-em-alguma-coisa",
+        "title": "Uma investigação que termina em alguma coisa",
+        "type": "study",
+        "paragraphs": [
+          "As pessoas param numa etapa das suas instruções, mas você não sabe se falta um termo, um exemplo ou uma indicação do material.",
+          "Use uma pista da carta e complete: ‘Minha pergunta menor é… Vou observar… Considero que avancei se… Se a dúvida continuar, vou pedir a alguém que…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma investigação possível",
+            "paragraphs": [
+              "A lanterna clássica me lembra de olhar só o primeiro trecho difícil. Pergunto se ele diz com que material começar. Releio e procuro a indicação. Se ela estiver clara para mim, peço a uma pessoa que tente a instrução e me diga qual material separou. Assim distingo o que está escrito do que a pessoa conseguiu usar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-09-hermit",
+        "imageAlt": "O Eremita, baralho autoral do Luna. Figura de manto cinza com lanterna e cajado sobre uma encosta nevada."
+      },
+      {
+        "id": "15-ficha-do-eremita",
+        "title": "Ficha do Eremita",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Investigar com atenção ao trecho que é possível esclarecer."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Distância que ajuda a ver versus afastamento que adia o retorno."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Lanterna: visibilidade localizada. Cajado: apoio durante a busca. Posição elevada: perspectiva que revela algumas relações e deixa outras distantes."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Qual parte posso investigar agora? Que dado cabe nesse recorte? Quando vale ouvir outra pessoa?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta manda se isolar ou garante que toda resposta aparece quando você pensa sozinha."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Você não precisa voltar da pausa com todas as respostas."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-uma-pergunta-menor-ilumina-mais",
+          "02-descreva-o-alcance",
+          "03-pausa-investigacao-ou-adiamento",
+          "04-reconhecer-uma-lacuna-e-organizar-uma-busca"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-lanterna-e-seu-alcance",
+          "06-o-cajado-apoia-nao-responde",
+          "07-toda-distancia-mostra-e-esconde",
+          "08-escolha-uma-investigacao-que-caiba-no-problema"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-recolher-se-nao-e-dispensar-ajuda",
+          "10-pergunta-metodo-e-sinal-de-resposta",
+          "11-quando-vale-voltar-ao-dialogo",
+          "12-dar-nome-ao-limite-da-resposta"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-uma-fonte-de-luz",
+          "14-uma-investigacao-que-termina-em-alguma-coisa",
+          "15-ficha-do-eremita"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou transformar uma dúvida ampla numa investigação pequena e reconhecer quando é hora de ouvir outro ponto de vista.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-pausa-investigacao-ou-adiamento": {
+      "items": {
+        "vou-fazer-uma-pausa-e-voltar-a-conversa-depois-do-intervalo": {
+          "expectedCategoryId": "pausa-delimitada",
+          "feedback": {
+            "pausa-delimitada": "O retorno tem uma condição clara, mesmo que ainda não exista um método de investigação.",
+            "investigacao": "O retorno tem uma condição clara, mesmo que ainda não exista um método de investigação.",
+            "adiamento-sem-criterio": "O retorno tem uma condição clara, mesmo que ainda não exista um método de investigação."
+          }
+        },
+        "vou-comparar-duas-aberturas-do-meu-texto-para-identificar-em-qual-delas-o-conflito-aparece-primeiro": {
+          "expectedCategoryId": "investigacao",
+          "feedback": {
+            "pausa-delimitada": "Há uma pergunta, um método e algo que você poderá observar.",
+            "investigacao": "Há uma pergunta, um método e algo que você poderá observar.",
+            "adiamento-sem-criterio": "Há uma pergunta, um método e algo que você poderá observar."
+          }
+        },
+        "vou-esperar-ate-me-sentir-totalmente-preparada-sem-definir-o-que-falta-nem-quando-tentar-de-novo": {
+          "expectedCategoryId": "adiamento-sem-criterio",
+          "feedback": {
+            "pausa-delimitada": "O afastamento não ajuda a descobrir o que falta nem oferece condição de retorno.",
+            "investigacao": "O afastamento não ajuda a descobrir o que falta nem oferece condição de retorno.",
+            "adiamento-sem-criterio": "O afastamento não ajuda a descobrir o que falta nem oferece condição de retorno."
+          }
+        }
+      }
+    },
+    "08-escolha-uma-investigacao-que-caiba-no-problema": {
+      "expectedOptionId": "fazer-duas-versoes-de-um-trecho-mudando-so-se-um-objeto-cobre-parte-do-outro-e-comparar-a-sensacao-de-distancia",
+      "feedback": {
+        "refazer-o-desenho-inteiro-mudando-cores-tamanhos-e-sobreposicao": "Pode surgir um desenho melhor, mas as várias mudanças dificultam saber se a sobreposição fez diferença.",
+        "copiar-integralmente-a-rua-de-outro-desenho": "A cópia pode ensinar outras coisas. Aqui, ela troca a cena antes de examinar a relação que gerou a dúvida.",
+        "fazer-duas-versoes-de-um-trecho-mudando-so-se-um-objeto-cobre-parte-do-outro-e-comparar-a-sensacao-de-distancia": "O teste reduz o tamanho do problema e mantém visível a diferença que você quer examinar."
+      }
+    }
+  }
+}

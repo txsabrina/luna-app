@@ -1,0 +1,476 @@
+{
+  "lesson": {
+    "id": "justice-criteria-for-decisions",
+    "contentVersion": 1,
+    "title": "A Justiça: qual critério sustenta a decisão?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir evidência, critério e decisão.",
+      "Aplicar o mesmo critério a casos com diferenças relevantes.",
+      "Explicar uma exceção sem inventar uma regra depois de ver o resultado.",
+      "Identificar que evidência justificaria reconsiderar uma decisão."
+    ],
+    "steps": [
+      {
+        "id": "01-achei-justo-ainda-nao-explica",
+        "title": "“Achei justo” ainda não explica",
+        "type": "study",
+        "paragraphs": [
+          "A Justiça pode convidar a separar o que aconteceu da regra usada para decidir. ‘Só há espaço para três trabalhos’ descreve uma condição. ‘Vamos escolher os que cabem no tempo de leitura anunciado’ define um critério. ‘Estes três entram’ comunica uma decisão. Quando as três coisas se misturam, fica difícil saber o que contestar.",
+          "Pense numa escolha simples. Qual razão alguém poderia examinar mesmo discordando do resultado?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Eu sei dizer ‘achei justo’. A parte difícil é dar uma razão que continuaria valendo se fossem outras pessoas."
+        }
+      },
+      {
+        "id": "02-descreva-antes-de-julgar",
+        "title": "Descreva antes de julgar",
+        "type": "study",
+        "paragraphs": [
+          "Se houver balança e espada visíveis, descreva onde cada uma está. Se não, escolha dois objetos ou elementos de contraste. Diga o que você pode apontar na imagem sem chamar a figura de justa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Um objeto está erguido e outro ocupa uma posição mais baixa’ permite voltar à cena. ‘A figura chegou à decisão correta’ exige conhecer a decisão e seus critérios."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-11-justice",
+        "imageAlt": "A Justiça, baralho autoral do Luna. Figura coroada sentada entre colunas, com espada erguida e balança."
+      },
+      {
+        "id": "03-evidencia-criterio-ou-decisao",
+        "title": "Evidência, critério ou decisão?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo seleciona textos para uma leitura coletiva. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "o-comprovante-informa-que-a-inscricao-chegou-as-17h58",
+            "label": "O comprovante informa que a inscrição chegou às 17h58."
+          },
+          {
+            "id": "conta-o-horario-de-chegada-ao-formulario-ate-as-18h-inclusive",
+            "label": "Conta o horário de chegada ao formulário, até as 18h inclusive."
+          },
+          {
+            "id": "a-inscricao-entra-porque-chegou-antes-do-limite",
+            "label": "A inscrição entra porque chegou antes do limite."
+          }
+        ],
+        "categories": [
+          {
+            "id": "evidencia",
+            "label": "Evidência"
+          },
+          {
+            "id": "criterio",
+            "label": "Critério"
+          },
+          {
+            "id": "decisao",
+            "label": "Decisão"
+          }
+        ]
+      },
+      {
+        "id": "04-fazer-a-regra-e-examinar-sua-aplicacao",
+        "title": "Fazer a regra e examinar sua aplicação",
+        "type": "study",
+        "paragraphs": [
+          "Um evento aceita inscrições até as 18h. Uma inscrição aparece na planilha às 18h07, mas o formulário tem seu próprio registro."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Imperador",
+            "paragraphs": [
+              "Qual horário deve valer? Como a equipe vai registrá-lo para que as pessoas saibam o que esperar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Justiça",
+            "paragraphs": [
+              "Com a regra definida, qual dos horários documenta a chegada? O resultado corresponde ao critério anunciado?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Ter autoridade para decidir não responde à pergunta sobre a razão da decisão."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-balanca-comparar-pelo-que-importa",
+        "title": "A balança: comparar pelo que importa",
+        "type": "study",
+        "paragraphs": [
+          "A figura clássica Waite–Smith segura uma balança. Uma associação possível é comparar informações por um critério. A balança não manda dar o mesmo peso a tudo que chega à mesa.",
+          "Localize na carta do Luna uma pista de equilíbrio, contraste ou comparação. Imagine escolher um texto para um encontro de iniciantes de vinte minutos. Entre extensão, clareza, fama de quem escreveu e conhecimentos exigidos, que dados são pertinentes? Por quê?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-11-justice",
+        "imageAlt": "A Justiça, baralho autoral do Luna. Figura coroada sentada entre colunas, com espada erguida e balança."
+      },
+      {
+        "id": "06-a-espada-separa-nao-produz-evidencia",
+        "title": "A espada separa; não produz evidência",
+        "type": "study",
+        "paragraphs": [
+          "A espada erguida da cena clássica pode sugerir distinção ou decisão. A firmeza de um gesto não melhora a qualidade da informação usada para decidir.",
+          "Dois relatos sobre o horário de uma inscrição se contradizem. O registro que faria diferença ainda não foi consultado.",
+          "Qual a diferença entre reconhecer que o resultado está em aberto e escolher o relato que parece mais seguro?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Reconhecer a lacuna preserva o critério até haver um dado para aplicá-lo. A segurança com que alguém relata não é o registro que a regra pede."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-mesmo-criterio-condicoes-diferentes",
+        "title": "Mesmo critério, condições diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Todas as apresentações devem caber em cinco minutos de fala. Uma pessoa precisa montar um objeto para demonstrar o trabalho. A equipe pode reservar montagem antes da fala.",
+          "Explique por que o tempo de montagem pode ser tratado separadamente. Diga em que condição a mesma solução deve ser oferecida a outra pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma justificativa",
+            "paragraphs": [
+              "O objetivo é oferecer cinco minutos para apresentar, não descontar da fala o tempo de preparar o objeto. Se a separação se aplicar a qualquer demonstração com montagem, ela não depende de amizade nem de quem pediu primeiro."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-criterio-responde-a-pergunta",
+        "title": "Qual critério responde à pergunta?",
+        "paragraphs": [
+          "Um clube escolhe um texto introdutório para ler e discutir no primeiro encontro. Há vinte minutos e ninguém estudou o tema antes."
+        ],
+        "type": "single-choice",
+        "question": "Qual comparação atende melhor ao objetivo anunciado?",
+        "options": [
+          {
+            "id": "comparar-duracao-da-leitura-clareza-e-conhecimentos-previos-exigidos-pelo-texto",
+            "label": "Comparar duração da leitura, clareza e conhecimentos prévios exigidos pelo texto."
+          },
+          {
+            "id": "comparar-a-reputacao-das-autoras-e-escolher-a-mais-conhecida",
+            "label": "Comparar a reputação das autoras e escolher a mais conhecida."
+          },
+          {
+            "id": "comparar-quantos-conceitos-cada-texto-apresenta-e-escolher-o-que-cobre-mais-assuntos",
+            "label": "Comparar quantos conceitos cada texto apresenta e escolher o que cobre mais assuntos."
+          }
+        ]
+      },
+      {
+        "id": "09-o-dado-mudou-ou-a-regra-mudou",
+        "title": "O dado mudou ou a regra mudou?",
+        "type": "study",
+        "paragraphs": [
+          "Duas inscrições foram excluídas porque aparecem na planilha depois das 18h. A regra anunciada usa o horário de chegada ao formulário. O registro mostra que uma chegou às 17h59 e a outra às 18h04.",
+          "Aplique a mesma regra às duas. Diga o que precisa ser corrigido e o que pode permanecer."
+        ],
+        "blocks": [
+          {
+            "label": "Ver a aplicação",
+            "paragraphs": [
+              "A primeira inscrição volta à seleção; a segunda continua fora desse recorte. A regra não mudou. O que mudou foi a evidência usada: a planilha mostrava o momento do registro, não o da chegada."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-explicar-sem-desqualificar",
+        "title": "Explicar sem desqualificar",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina só comporta três propostas. As três escolhidas podem ser realizadas com os materiais e no tempo disponíveis.",
+          "Formule uma justificativa que explique a seleção sem chamar as outras propostas de piores."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma justificativa",
+            "paragraphs": [
+              "Escolhemos estas três porque cabem no tempo e usam o material que já temos. A decisão não avalia o valor das outras propostas em condições diferentes. Se houver outro encontro, o recorte pode mudar."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-coerencia-nao-e-recompensa-prometida",
+        "title": "Coerência não é recompensa prometida",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Critério que pode ser examinado",
+            "paragraphs": [
+              "‘Se o registro mostrar que cheguei no prazo, minha inscrição deve ser avaliada pela mesma regra das outras.’"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Resultado que a carta não pode garantir",
+            "paragraphs": [
+              "‘Segui a regra, então a Justiça garante que minha proposta vai vencer.’"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual das falas distingue ser avaliada por um critério de receber o resultado desejado?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um procedimento justificável não promete aprovação. A carta tampouco pode confirmar que um procedimento real foi justo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reconsiderar-sem-trocar-a-medida",
+        "title": "Reconsiderar sem trocar a medida",
+        "paragraphs": [
+          "Numa leitura pública, foram selecionados textos de até cinco minutos, medidos pelo mesmo procedimento. Um texto foi excluído com base numa versão antiga. A versão enviada no prazo dura quatro minutos quando medida do mesmo modo."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta trata o dado novo sem favorecer a pessoa?",
+        "options": [
+          {
+            "id": "manter-o-resultado-porque-rever-uma-decisao-faz-o-processo-parecer-inconsistente",
+            "label": "Manter o resultado porque rever uma decisão faz o processo parecer inconsistente."
+          },
+          {
+            "id": "abrir-uma-excecao-so-para-esse-texto-sem-rever-a-duracao",
+            "label": "Abrir uma exceção só para esse texto, sem rever a duração."
+          },
+          {
+            "id": "conferir-a-versao-enviada-e-reavalia-la-pelo-mesmo-procedimento-explicando-a-correcao",
+            "label": "Conferir a versão enviada e reavaliá-la pelo mesmo procedimento, explicando a correção."
+          }
+        ]
+      },
+      {
+        "id": "13-lembre-os-dois-gestos",
+        "title": "Lembre os dois gestos",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre a balança e a espada na cena clássica. Que funções você associou a elas? O que aconteceria se decidisse antes de comparar?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Localize essas pistas, se estiverem visíveis, ou escolha outros elementos. Uma pista pode lembrar comparação; outra, decisão. A ordem importa: primeiro estabeleça o que conta, depois avalie se os dados sustentam a escolha."
+        ],
+        "cardId": "major-11-justice",
+        "imageAlt": "A Justiça, baralho autoral do Luna. Figura coroada sentada entre colunas, com espada erguida e balança."
+      },
+      {
+        "id": "14-dois-casos-uma-medida",
+        "title": "Dois casos, uma medida",
+        "type": "study",
+        "paragraphs": [
+          "Uma leitura tem cinco minutos por pessoa. O texto A dura quatro minutos e cinquenta segundos. O texto B dura cinco minutos e dez segundos. Os dois foram medidos do mesmo jeito. A leitora do texto B diz que o trecho extra veio de uma introdução que não faz parte da versão enviada.",
+          "Escolha uma pista da carta e complete: ‘O critério é… Com os dados atuais, A… e B… Eu reveria B se… A mesma verificação valeria para A se…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma decisão possível",
+            "paragraphs": [
+              "A balança clássica me lembra de comparar pelo mesmo critério: até cinco minutos da versão enviada. Com as medidas atuais, A cabe e B não. Se a medida de B incluiu um trecho que não foi inscrito, meço a versão correta. Se houver a mesma dúvida sobre A, faço a mesma conferência antes de fechar a decisão."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-11-justice",
+        "imageAlt": "A Justiça, baralho autoral do Luna. Figura coroada sentada entre colunas, com espada erguida e balança."
+      },
+      {
+        "id": "15-ficha-da-justica",
+        "title": "Ficha da Justiça",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Tornar o critério examinável e responder pela forma como foi aplicado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Decidir com clareza sem confundir firmeza com certeza; tratar casos de modo coerente sem apagar diferenças relevantes."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Balança: comparação. Espada: distinção e decisão. Composição formal: uma forma de pensar regras e procedimentos."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Que dado conta? Por quê? O mesmo critério vale no outro caso? O que faria rever a decisão?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta decreta quem está certo ou garante recompensa."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Mudar uma decisão diante de um dado novo pode ser mais coerente do que nunca mudar."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-achei-justo-ainda-nao-explica",
+          "02-descreva-antes-de-julgar",
+          "03-evidencia-criterio-ou-decisao",
+          "04-fazer-a-regra-e-examinar-sua-aplicacao"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-balanca-comparar-pelo-que-importa",
+          "06-a-espada-separa-nao-produz-evidencia",
+          "07-mesmo-criterio-condicoes-diferentes",
+          "08-qual-criterio-responde-a-pergunta"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-o-dado-mudou-ou-a-regra-mudou",
+          "10-explicar-sem-desqualificar",
+          "11-coerencia-nao-e-recompensa-prometida",
+          "12-reconsiderar-sem-trocar-a-medida"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-os-dois-gestos",
+          "14-dois-casos-uma-medida",
+          "15-ficha-da-justica"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou aplicar uma medida a dois casos e explicar que evidência justificaria rever a decisão.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-evidencia-criterio-ou-decisao": {
+      "items": {
+        "o-comprovante-informa-que-a-inscricao-chegou-as-17h58": {
+          "expectedCategoryId": "evidencia",
+          "feedback": {
+            "evidencia": "É um dado verificável sobre o caso; não diz sozinho como o grupo usa esse horário.",
+            "criterio": "É um dado verificável sobre o caso; não diz sozinho como o grupo usa esse horário.",
+            "decisao": "É um dado verificável sobre o caso; não diz sozinho como o grupo usa esse horário."
+          }
+        },
+        "conta-o-horario-de-chegada-ao-formulario-ate-as-18h-inclusive": {
+          "expectedCategoryId": "criterio",
+          "feedback": {
+            "evidencia": "A regra informa qual dado é relevante e como ele será usado.",
+            "criterio": "A regra informa qual dado é relevante e como ele será usado.",
+            "decisao": "A regra informa qual dado é relevante e como ele será usado."
+          }
+        },
+        "a-inscricao-entra-porque-chegou-antes-do-limite": {
+          "expectedCategoryId": "decisao",
+          "feedback": {
+            "evidencia": "A frase aplica o critério ao dado e comunica o resultado para este caso.",
+            "criterio": "A frase aplica o critério ao dado e comunica o resultado para este caso.",
+            "decisao": "A frase aplica o critério ao dado e comunica o resultado para este caso."
+          }
+        }
+      }
+    },
+    "08-qual-criterio-responde-a-pergunta": {
+      "expectedOptionId": "comparar-duracao-da-leitura-clareza-e-conhecimentos-previos-exigidos-pelo-texto",
+      "feedback": {
+        "comparar-duracao-da-leitura-clareza-e-conhecimentos-previos-exigidos-pelo-texto": "Esses dados permitem examinar se o texto cabe no encontro e se as pessoas conseguem acompanhá-lo.",
+        "comparar-a-reputacao-das-autoras-e-escolher-a-mais-conhecida": "Reputação pode importar numa seleção com outro objetivo, mas não responde se o texto é acessível para este grupo.",
+        "comparar-quantos-conceitos-cada-texto-apresenta-e-escolher-o-que-cobre-mais-assuntos": "Cobertura pode ser útil como referência. Para uma primeira conversa curta, ela não substitui clareza e tempo de leitura."
+      }
+    },
+    "12-reconsiderar-sem-trocar-a-medida": {
+      "expectedOptionId": "conferir-a-versao-enviada-e-reavalia-la-pelo-mesmo-procedimento-explicando-a-correcao",
+      "feedback": {
+        "manter-o-resultado-porque-rever-uma-decisao-faz-o-processo-parecer-inconsistente": "Você preserva a aparência de firmeza, mas continua aplicando a regra a um texto diferente do que foi inscrito.",
+        "abrir-uma-excecao-so-para-esse-texto-sem-rever-a-duracao": "Não é preciso dispensar o critério se o dado novo pode ser medido pela mesma regra.",
+        "conferir-a-versao-enviada-e-reavalia-la-pelo-mesmo-procedimento-explicando-a-correcao": "Você muda a aplicação porque o dado correto mudou, não porque decidiu criar outra medida para este caso."
+      }
+    }
+  }
+}

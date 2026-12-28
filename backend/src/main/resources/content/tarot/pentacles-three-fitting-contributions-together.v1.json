@@ -1,0 +1,467 @@
+{
+  "lesson": {
+    "id": "pentacles-three-fitting-contributions-together",
+    "contentVersion": 1,
+    "title": "Três de Ouros — Fazer as partes funcionarem juntas",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir contribuição, ponto de encaixe e critério de qualidade.",
+      "Observar diferenças de posição e gesto sem atribuir mérito pela altura.",
+      "Combinar o que cada pessoa entrega e onde as partes precisam se encontrar.",
+      "Conferir um exemplo junto antes de expandir o trabalho."
+    ],
+    "steps": [
+      {
+        "id": "01-tres-boas-partes-podem-nao-formar-um-bom-conjunto",
+        "title": "Três boas partes podem não formar um bom conjunto",
+        "type": "study",
+        "paragraphs": [
+          "O Três de Ouros pode destacar como trabalhos diferentes se reúnem numa obra. Dividir tarefas ajuda, mas não garante encaixe. A dimensão da imagem, o tamanho da legenda e a ordem da montagem precisam conversar. É possível conferir isso numa amostra antes de produzir todas as peças.",
+          "Imagine um cartaz em dupla. Diga uma decisão que cada pessoa pode tomar por conta própria e uma que precisa ser combinada."
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma pessoa fez a imagem, outra escreveu a legenda, outra montou o cartaz. Ótimo. A legenda que coube no documento cabe no cartaz?"
+        }
+      },
+      {
+        "id": "02-quem-aparece-em-relacao-a-que",
+        "title": "Quem aparece em relação a quê?",
+        "type": "study",
+        "paragraphs": [
+          "Descreva a posição de duas figuras ou a relação entre figura, objeto e construção. Se as figuras não estiverem claras, escolha um elemento da estrutura e outro próximo dele."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Uma figura está sobre um banco enquanto outras estão no chão’ descreve a prancha clássica. ‘A figura mais alta é a mais importante’ usa altura como prova de mérito."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-three",
+        "imageAlt": "Três de Ouros, baralho autoral do Luna. Uma figura com ferramentas está sobre um banco diante de duas pessoas com desenhos. Três pentáculos dourados aparecem acima, num arco de pedra."
+      },
+      {
+        "id": "03-contribuicao-encaixe-ou-qualidade",
+        "title": "Contribuição, encaixe ou qualidade?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Três pessoas preparam imagens e textos para uma exposição. Classifique o papel de cada frase.",
+        "items": [
+          {
+            "id": "uma-pessoa-escreve-as-legendas-e-outra-prepara-as-copias-das-imagens",
+            "label": "Uma pessoa escreve as legendas e outra prepara as cópias das imagens."
+          },
+          {
+            "id": "cada-imagem-e-sua-legenda-usarao-o-mesmo-codigo-na-lista-de-montagem",
+            "label": "Cada imagem e sua legenda usarão o mesmo código na lista de montagem."
+          },
+          {
+            "id": "a-visitante-consegue-identificar-a-obra-descrita-e-ler-a-primeira-frase-da-legenda-sem-se-aproximar-alem-do-espaco-disponivel",
+            "label": "A visitante consegue identificar a obra descrita e ler a primeira frase da legenda sem se aproximar além do espaço disponível."
+          }
+        ],
+        "categories": [
+          {
+            "id": "contribuicao-definida",
+            "label": "Contribuição definida"
+          },
+          {
+            "id": "ponto-de-encaixe",
+            "label": "Ponto de encaixe"
+          },
+          {
+            "id": "criterio-de-qualidade",
+            "label": "Critério de qualidade"
+          }
+        ]
+      },
+      {
+        "id": "04-partilhar-um-encontro-e-montar-uma-obra",
+        "title": "Partilhar um encontro e montar uma obra",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo organizou uma mostra e quer tanto acolher as pessoas quanto juntar imagens, legendas e percurso."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Três de Copas",
+            "paragraphs": [
+              "Como as pessoas podem partilhar a experiência sem participar todas do mesmo jeito?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Três de Ouros",
+            "paragraphs": [
+              "O que cada contribuição precisa entregar para que as legendas, as imagens e a montagem funcionem juntas?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pergunta examina a experiência compartilhada. A outra examina a qualidade do que o grupo produz em conjunto."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-tres-figuras-diante-de-uma-construcao",
+        "title": "Três figuras diante de uma construção",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, três figuras aparecem numa construção de pedra. Uma está sobre um banco, junto ao arco com três pentáculos; as outras ocupam posições diferentes. Podemos ler a cena como ocasião de trabalho e conversa sobre uma obra. A imagem não mostra um acordo completo sobre quem decide.",
+          "Escolha na carta do Luna uma relação de posição, distância ou atenção. Associe-a a duas pessoas que veem a mesma peça de pontos diferentes. Que detalhe cada uma poderia perceber?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-three",
+        "imageAlt": "Três de Ouros, baralho autoral do Luna. Uma figura com ferramentas está sobre um banco diante de duas pessoas com desenhos. Três pentáculos dourados aparecem acima, num arco de pedra."
+      },
+      {
+        "id": "06-um-plano-e-util-quando-chega-a-quem-precisa-usa-lo",
+        "title": "Um plano é útil quando chega a quem precisa usá-lo",
+        "type": "study",
+        "paragraphs": [
+          "Na composição clássica, vê-se um desenho em mãos junto ao grupo. Como associação, ele pode evocar uma referência compartilhada, sem garantir entendimento igual.",
+          "A pessoa que escreve as legendas imagina textos de três linhas. Quem monta deixou espaço para duas.",
+          "O que vale compartilhar antes de pedir que alguém escreva mais rápido ou monte de outro jeito?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Uma amostra no tamanho real mostra o espaço disponível e o que precisa ser lido. As duas pessoas podem decidir se ajustam o texto ou a montagem, em vez de adivinhar a medida uma da outra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-onde-a-devolutiva-entra-no-trabalho",
+        "title": "Onde a devolutiva entra no trabalho?",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa está preparando um desenho. A outra precisa saber onde colocar a legenda, mas a imagem ainda não foi finalizada.",
+          "Escolha um ponto de troca que não obrigue esperar o acabamento nem revisar tudo desde o começo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ponto de troca",
+            "paragraphs": [
+              "Uso um rascunho no tamanho previsto para testar a área da legenda. Se o tamanho mudar, aviso antes de fechar a montagem. Não preciso esperar a cor final para conferir se os espaços se encaixam."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-trabalho-vale-conferir-primeiro",
+        "title": "Qual trabalho vale conferir primeiro?",
+        "paragraphs": [
+          "Uma equipe produziu um desenho, sua legenda e um suporte. Vistos separados, os três estão prontos. Ainda não se sabe se a legenda pode ser lida à distância prevista quando está no suporte."
+        ],
+        "type": "single-choice",
+        "question": "Qual verificação responde ao problema do conjunto?",
+        "options": [
+          {
+            "id": "pedir-que-cada-pessoa-confira-mais-uma-vez-apenas-sua-parte",
+            "label": "Pedir que cada pessoa confira mais uma vez apenas sua parte."
+          },
+          {
+            "id": "montar-um-exemplo-com-as-tres-partes-e-pedir-que-uma-pessoa-identifique-a-obra-e-leia-a-legenda-da-distancia-prevista",
+            "label": "Montar um exemplo com as três partes e pedir que uma pessoa identifique a obra e leia a legenda da distância prevista."
+          },
+          {
+            "id": "preparar-todo-o-conjunto-e-guardar-as-duvidas-para-depois-da-montagem-final",
+            "label": "Preparar todo o conjunto e guardar as dúvidas para depois da montagem final."
+          }
+        ]
+      },
+      {
+        "id": "09-ter-criterios-diferentes-nao-e-trabalhar-sem-acordo",
+        "title": "Ter critérios diferentes não é trabalhar sem acordo",
+        "type": "study",
+        "paragraphs": [
+          "Quem desenha quer manter o contraste de uma imagem. Quem escreve quer preservar espaço para uma legenda legível."
+        ],
+        "blocks": [
+          {
+            "label": "Critério de cada contribuição",
+            "paragraphs": [
+              "O desenho continua distinguível. O texto continua compreensível."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Critério do conjunto",
+            "paragraphs": [
+              "Imagem e texto podem ser lidos juntos, sem que um esconda o outro."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Que teste informa o critério do conjunto sem obrigar uma pessoa a abandonar o cuidado com a própria parte?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um critério comum não elimina conhecimentos diferentes. Diz que condição o trabalho precisa atender quando as partes se encontram."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-a-contribuicao-que-so-aparece-quando-falta",
+        "title": "A contribuição que só aparece quando falta",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa padronizou os nomes dos arquivos e conferiu qual era a versão de cada imagem. O grupo agradeceu a quem desenhou, mas ninguém mencionou o trabalho de preparação.",
+          "Nomeie a contribuição e o efeito que ela teve no encaixe das partes, sem hierarquizar o valor das pessoas."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um reconhecimento",
+            "paragraphs": [
+              "‘Quando você organizou as versões, conseguimos ligar cada legenda à imagem certa e parar de refazer a montagem.’ É possível reconhecer autoria e preparação, porque são trabalhos diferentes."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-o-que-alguem-pode-decidir-sem-refazer-seu-trabalho",
+        "title": "O que alguém pode decidir sem refazer seu trabalho?",
+        "type": "study",
+        "paragraphs": [
+          "Quem monta recebeu autorização para ajustar a altura das peças. Ao testar a exposição, percebe que uma legenda teria de ser encurtada.",
+          "Separe o que a pessoa pode ajustar agora do que precisa voltar a quem escreveu. Proponha um pedido com critério, não uma ordem vaga."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um pedido",
+            "paragraphs": [
+              "Posso mudar a altura se a leitura melhorar. Para cortar texto, peço à autora uma versão de duas linhas que preserve a ligação entre a primeira e a segunda obra. Depois testo a leitura na posição prevista."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-trabalhem-bem-em-equipe",
+        "title": "Reformular “trabalhem bem em equipe”",
+        "type": "study",
+        "paragraphs": [
+          "O Três de Ouros diz que, se as pessoas colaborarem, o trabalho vai ficar bom.",
+          "Reescreva para uma equipe que está preparando um caderno com textos e desenhos. Nomeie uma contribuição, um ponto de troca e um teste de qualidade do conjunto."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Quem escreve entrega o texto no espaço combinado. Quem desenha marca quais detalhes precisam permanecer visíveis. Montem uma página de prova e confiram se o texto orienta o olhar sem cobrir o detalhe que precisa ser observado.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-uma-parte-e-a-relacao-que-sustenta-o-conjunto",
+        "title": "Lembre uma parte e a relação que sustenta o conjunto",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma figura ou elemento de trabalho da cena clássica e uma parte da estrutura ao redor. Diga o que mudaria se você olhasse apenas uma das duas coisas."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras. Um detalhe pode mostrar um gesto bem definido. Olhar como ele se relaciona com o espaço ajuda a perguntar se o resultado cabe na obra comum."
+        ],
+        "cardId": "pentacles-three",
+        "imageAlt": "Três de Ouros, baralho autoral do Luna. Uma figura com ferramentas está sobre um banco diante de duas pessoas com desenhos. Três pentáculos dourados aparecem acima, num arco de pedra."
+      },
+      {
+        "id": "14-quem-entrega-o-que-onde-encaixa-como-conferimos",
+        "title": "Quem entrega o quê, onde encaixa, como conferimos",
+        "type": "study",
+        "paragraphs": [
+          "Três pessoas querem montar um painel de leitura de Tarô. Uma escolhe as imagens, outra escreve exemplos de observação e associação, a terceira monta as peças. O painel precisa permitir que uma visitante identifique qual imagem pertence a cada exemplo.",
+          "Escolha uma pista visual e complete: ‘A primeira pessoa entrega… A segunda entrega… Quem monta precisa receber… O ponto de encaixe é… Antes de concluir, vamos conferir… Se não funcionar, o ajuste volta para…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma montagem possível",
+            "paragraphs": [
+              "As figuras junto à construção clássica me lembram de olhar para a relação entre o gesto de cada pessoa e a obra. Quem escolhe entrega duas imagens identificadas. Quem escreve entrega um exemplo por imagem, com o mesmo identificador. Quem monta recebe as duas partes e uma medida de leitura comum. Testamos um par no painel e pedimos a alguém que mostre qual detalhe o texto menciona. Se o texto estiver junto à carta errada, revemos o encaixe. Se estiver no lugar certo, mas ninguém localizar o detalhe, a autora revisa a descrição antes de produzirmos os outros pares."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-three",
+        "imageAlt": "Três de Ouros, baralho autoral do Luna. Uma figura com ferramentas está sobre um banco diante de duas pessoas com desenhos. Três pentáculos dourados aparecem acima, num arco de pedra."
+      },
+      {
+        "id": "15-ficha-do-tres-de-ouros",
+        "title": "Ficha do Três de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Combinar contribuições para que um trabalho funcione como conjunto."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Preservar decisões e habilidades de cada pessoa sem deixar implícitos os pontos em que o trabalho precisa encaixar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figuras em posições distintas: perspectivas de trabalho. Construção e arco: obra em comum. Desenho em mãos: referência possível, não acordo comprovado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Quem entrega o quê? Onde as partes se encontram? Como testamos juntas? Quem pode ajustar o que não serviu?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Uma boa equipe garante o resultado” e “Quem aparece mais na obra fez a contribuição mais importante.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Trabalho em conjunto não termina quando cada pessoa diz ‘a minha parte está pronta’."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-tres-boas-partes-podem-nao-formar-um-bom-conjunto",
+          "02-quem-aparece-em-relacao-a-que",
+          "03-contribuicao-encaixe-ou-qualidade",
+          "04-partilhar-um-encontro-e-montar-uma-obra"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-tres-figuras-diante-de-uma-construcao",
+          "06-um-plano-e-util-quando-chega-a-quem-precisa-usa-lo",
+          "07-onde-a-devolutiva-entra-no-trabalho",
+          "08-qual-trabalho-vale-conferir-primeiro"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-ter-criterios-diferentes-nao-e-trabalhar-sem-acordo",
+          "10-a-contribuicao-que-so-aparece-quando-falta",
+          "11-o-que-alguem-pode-decidir-sem-refazer-seu-trabalho",
+          "12-reformular-trabalhem-bem-em-equipe"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-uma-parte-e-a-relacao-que-sustenta-o-conjunto",
+          "14-quem-entrega-o-que-onde-encaixa-como-conferimos",
+          "15-ficha-do-tres-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou combinar contribuições, testar o encaixe e fazer a qualidade do conjunto orientar o próximo ajuste.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-contribuicao-encaixe-ou-qualidade": {
+      "items": {
+        "uma-pessoa-escreve-as-legendas-e-outra-prepara-as-copias-das-imagens": {
+          "expectedCategoryId": "contribuicao-definida",
+          "feedback": {
+            "contribuicao-definida": "A frase diz quem entrega o quê. Ainda não define como as duas partes chegam à montagem.",
+            "ponto-de-encaixe": "A frase diz quem entrega o quê. Ainda não define como as duas partes chegam à montagem.",
+            "criterio-de-qualidade": "A frase diz quem entrega o quê. Ainda não define como as duas partes chegam à montagem."
+          }
+        },
+        "cada-imagem-e-sua-legenda-usarao-o-mesmo-codigo-na-lista-de-montagem": {
+          "expectedCategoryId": "ponto-de-encaixe",
+          "feedback": {
+            "contribuicao-definida": "O código permite relacionar partes feitas separadamente. Não diz, sozinho, se a legenda pode ser lida.",
+            "ponto-de-encaixe": "O código permite relacionar partes feitas separadamente. Não diz, sozinho, se a legenda pode ser lida.",
+            "criterio-de-qualidade": "O código permite relacionar partes feitas separadamente. Não diz, sozinho, se a legenda pode ser lida."
+          }
+        },
+        "a-visitante-consegue-identificar-a-obra-descrita-e-ler-a-primeira-frase-da-legenda-sem-se-aproximar-alem-do-espaco-disponivel": {
+          "expectedCategoryId": "criterio-de-qualidade",
+          "feedback": {
+            "contribuicao-definida": "Há uma condição ligada ao uso que pode ser conferida antes de preparar o conjunto inteiro.",
+            "ponto-de-encaixe": "Há uma condição ligada ao uso que pode ser conferida antes de preparar o conjunto inteiro.",
+            "criterio-de-qualidade": "Há uma condição ligada ao uso que pode ser conferida antes de preparar o conjunto inteiro."
+          }
+        }
+      }
+    },
+    "08-qual-trabalho-vale-conferir-primeiro": {
+      "expectedOptionId": "montar-um-exemplo-com-as-tres-partes-e-pedir-que-uma-pessoa-identifique-a-obra-e-leia-a-legenda-da-distancia-prevista",
+      "feedback": {
+        "pedir-que-cada-pessoa-confira-mais-uma-vez-apenas-sua-parte": "A revisão isolada pode achar erros locais. Ainda não mostra como imagem, legenda e suporte funcionam montados.",
+        "montar-um-exemplo-com-as-tres-partes-e-pedir-que-uma-pessoa-identifique-a-obra-e-leia-a-legenda-da-distancia-prevista": "A amostra testa a relação entre as contribuições na condição em que serão usadas.",
+        "preparar-todo-o-conjunto-e-guardar-as-duvidas-para-depois-da-montagem-final": "A verificação ainda aconteceria, mas tarde para aproveitar um ajuste simples em todas as peças."
+      }
+    }
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "lesson": {
+    "id": "swords-ace-framing-a-question",
+    "contentVersion": 1,
+    "title": "Ás de Espadas — A pergunta que separa o que estava misturado",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir um incômodo vago de uma pergunta que possa ser respondida.",
+      "Ler a lâmina como possível imagem de distinção, não como prova de verdade.",
+      "Separar dois problemas que pedem respostas diferentes.",
+      "Formular uma pergunta verificável e reconhecer o que ela deixa em aberto."
+    ],
+    "steps": [
+      {
+        "id": "01-esta-confuso-pode-querer-dizer-varias-coisas",
+        "title": "“Está confuso” pode querer dizer várias coisas",
+        "type": "study",
+        "paragraphs": [
+          "O Ás de Espadas pode chamar atenção para o momento em que uma distinção muda o problema. ‘A atividade está confusa’ pode querer dizer que não sei onde começar ou que não entendo o resultado esperado. Se eu não separar essas dúvidas, posso corrigir a segunda e continuar travada na primeira.",
+          "Pense numa instrução fictícia: ‘Prepare o material’. O que falta saber: qual material separar, o que fazer com ele ou ambos?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Antes de simplificar tudo, vale descobrir o que ficou misturado."
+        }
+      },
+      {
+        "id": "02-uma-linha-que-organiza-o-olhar",
+        "title": "Uma linha que organiza o olhar",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma linha, um contorno ou um contraste que separe duas áreas da imagem. Se a espada estiver visível, descreva sua direção e o que aparece perto da ponta. Se não, use outro elemento que organize seu olhar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A lâmina está erguida’ descreve uma posição na prancha clássica. ‘A figura encontrou a verdade’ acrescenta uma conclusão que a posição não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-ace",
+        "imageAlt": "Ás de Espadas, baralho autoral do Luna. Uma mão sai de uma nuvem e ergue uma espada que atravessa uma coroa dourada com ramos. Há montanhas abaixo."
+      },
+      {
+        "id": "03-rotulo-distincao-ou-pergunta",
+        "title": "Rótulo, distinção ou pergunta?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa está revisando as instruções de uma oficina. Classifique o que cada frase faz.",
+        "items": [
+          {
+            "id": "o-roteiro-esta-ruim",
+            "label": "O roteiro está ruim."
+          },
+          {
+            "id": "a-lista-diz-quais-materiais-usar-mas-nao-qual-deles-vem-primeiro",
+            "label": "A lista diz quais materiais usar, mas não qual deles vem primeiro."
+          },
+          {
+            "id": "lendo-so-a-abertura-alguem-consegue-indicar-qual-material-separar-antes-de-montar",
+            "label": "Lendo só a abertura, alguém consegue indicar qual material separar antes de montar?"
+          }
+        ],
+        "categories": [
+          {
+            "id": "rotulo-vago",
+            "label": "Rótulo vago"
+          },
+          {
+            "id": "distincao-util",
+            "label": "Distinção útil"
+          },
+          {
+            "id": "pergunta-verificavel",
+            "label": "Pergunta verificável"
+          }
+        ]
+      },
+      {
+        "id": "04-uma-ideia-para-testar-ou-uma-duvida-para-formular",
+        "title": "Uma ideia para testar ou uma dúvida para formular?",
+        "type": "study",
+        "paragraphs": [
+          "Você quer fazer uma página ilustrada, mas diz que seu plano ainda está ‘sem forma’."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Ás de Paus",
+            "paragraphs": [
+              "Que parte me dá vontade de experimentar? Posso testar o ritmo de três quadros sem fechar a página inteira?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Ás de Espadas",
+            "paragraphs": [
+              "‘Sem forma’ quer dizer que não sei o que narrar ou que não sei em que ordem mostrar os fatos?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pergunta escolhe o que experimentar. A outra esclarece qual dificuldade a tentativa precisa investigar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-lamina-distingue-nao-comprova",
+        "title": "A lâmina distingue; não comprova",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma mão emerge de uma nuvem e ergue uma espada. Podemos usar o contorno da lâmina como imagem de distinção. A cena não informa quem está certo nem se um argumento é verdadeiro.",
+          "Escolha na arte do Luna uma pista de contorno ou direção. Relacione-a a uma destas distinções: ‘não encontrei a instrução’ e ‘encontrei, mas não entendi’. Que reparo caberia em cada caso?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver dois reparos",
+            "paragraphs": [
+              "No primeiro, posso tornar a instrução mais fácil de localizar. No segundo, um exemplo pode esclarecer o que a frase pede."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-ace",
+        "imageAlt": "Ás de Espadas, baralho autoral do Luna. Uma mão sai de uma nuvem e ergue uma espada que atravessa uma coroa dourada com ramos. Há montanhas abaixo."
+      },
+      {
+        "id": "06-uma-coroa-em-destaque-nao-e-um-argumento",
+        "title": "Uma coroa em destaque não é um argumento",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, há uma coroa junto à ponta da espada. O destaque pode evocar autoridade ou reconhecimento, mas não torna verdadeira uma afirmação.",
+          "Que diferença há entre ouvir ‘Tenho certeza de que ninguém entendeu’ e ouvir ‘Duas pessoas começaram pela etapa errada’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A certeza expressa convicção. O segundo relato nomeia uma ocorrência que pode ser examinada. Ele ainda não diz o que aconteceu com todas as pessoas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-escolha-o-verbo-da-pergunta",
+        "title": "Escolha o verbo da pergunta",
+        "type": "study",
+        "paragraphs": [
+          "Você quer saber se a legenda de uma exposição funciona.",
+          "Complete duas perguntas, uma começando por ‘A visitante consegue encontrar…?’ e outra por ‘A visitante consegue explicar…?’. O que precisaria observar para responder a cada uma?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver duas perguntas",
+            "paragraphs": [
+              "A visitante consegue encontrar a legenda da segunda obra? Isso pede observar onde ela procura. Ela consegue explicar o que liga a segunda obra à primeira? Isso pede ouvir o que entendeu."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-qual-pergunta-localiza-o-problema",
+        "title": "Qual pergunta localiza o problema?",
+        "paragraphs": [
+          "Uma oficina entregou uma folha com todos os materiais. As pessoas separaram os itens certos, mas não sabiam qual usar primeiro."
+        ],
+        "type": "single-choice",
+        "question": "Qual pergunta ajuda a revisar a parte que falhou?",
+        "options": [
+          {
+            "id": "com-a-nova-abertura-a-pessoa-consegue-identificar-qual-material-usa-no-primeiro-gesto",
+            "label": "Com a nova abertura, a pessoa consegue identificar qual material usa no primeiro gesto?"
+          },
+          {
+            "id": "as-pessoas-gostaram-da-aparencia-da-folha",
+            "label": "As pessoas gostaram da aparência da folha?"
+          },
+          {
+            "id": "o-que-esta-errado-com-todas-as-instrucoes",
+            "label": "O que está errado com todas as instruções?"
+          }
+        ]
+      },
+      {
+        "id": "09-a-pergunta-pode-carregar-uma-acusacao",
+        "title": "A pergunta pode carregar uma acusação",
+        "type": "study",
+        "paragraphs": [
+          "Por que ninguém prestou atenção à instrução?",
+          "Retire a suposição sobre atenção. Formule uma pergunta que ainda funcione se as pessoas tiverem lido a folha inteira."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Em que ponto a folha indica qual gesto vem primeiro?’ Se a indicação estiver lá, posso perguntar como as pessoas entenderam a frase."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-clareza-para-quem",
+        "title": "Clareza para quem?",
+        "type": "study",
+        "paragraphs": [
+          "A palavra ‘montar’ parece clara para quem prepara os materiais. Para quem chega, ela pode significar separar as peças ou encaixá-las.",
+          "Escreva uma instrução para cada sentido. Depois escolha qual delas serve se a pessoa só deve preparar a mesa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver duas versões",
+            "paragraphs": [
+              "‘Separe três peças sobre a mesa, sem encaixá-las.’ Ou: ‘Encaixe as três peças na ordem indicada.’ Se o objetivo é preparar a mesa, uso a primeira. O verbo mais preciso evita pedir uma decisão que não deveria ficar com a leitora."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-boa-distincao-nao-resolve-tudo",
+        "title": "Uma boa distinção não resolve tudo",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "O que ficou claro",
+            "paragraphs": [
+              "A folha informa o primeiro gesto, mas não diz quando parar."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "O que ainda não sei",
+            "paragraphs": [
+              "Não sei se, com a primeira instrução esclarecida, as pessoas conseguiriam usar o material sem ajuda."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Qual parte já pode ser reescrita? Qual ainda pede uma tentativa em vez de outra afirmação?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Ganhar clareza é saber exatamente o que foi esclarecido, não ampliar essa clareza para o trabalho inteiro."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-carta-revelou-a-verdade",
+        "title": "Reformular “a carta revelou a verdade”",
+        "type": "study",
+        "paragraphs": [
+          "O Ás de Espadas confirma que agora você sabe quem tem razão.",
+          "Reescreva para duas pessoas que usam ‘pronto’ com sentidos diferentes: uma quer dizer ‘rascunho legível’, outra, ‘versão revisada’. Não escolha uma vencedora antes de esclarecer o trabalho."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Antes de decidir se o texto está pronto, combinem qual versão precisam hoje. Pode haver um rascunho legível sem que a revisão final tenha acontecido.’ A distinção esclarece o desacordo; não decreta quem tem razão em tudo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-direcao-depois-delimite-a-conclusao",
+        "title": "Lembre a direção, depois delimite a conclusão",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre a direção da espada na prancha clássica. Diga uma coisa que sua posição ajuda a descrever e uma que não prova."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua lembrança ou escolha outro contorno desta arte. Procure uma relação que possa apontar na imagem. Depois diga, separadamente, qual associação você quer propor a partir dela."
+        ],
+        "cardId": "swords-ace",
+        "imageAlt": "Ás de Espadas, baralho autoral do Luna. Uma mão sai de uma nuvem e ergue uma espada que atravessa uma coroa dourada com ramos. Há montanhas abaixo."
+      },
+      {
+        "id": "14-uma-confusao-duas-perguntas-um-teste",
+        "title": "Uma confusão, duas perguntas, um teste",
+        "type": "study",
+        "paragraphs": [
+          "Você mostrou duas versões de uma abertura. Uma leitora disse: ‘Não entendi’. Você não sabe se ela perdeu de vista quem estava falando ou se não entendeu o que a personagem queria.",
+          "Escolha uma pista visual e complete: ‘A frase vaga é… Ela pode indicar… ou… Para distinguir, eu perguntaria… Se a resposta apontar para…, vou testar…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A lâmina erguida na prancha clássica me lembra de separar as duas dúvidas. Pergunto: ‘Quem você entendeu que estava falando, e o que essa pessoa queria?’. Se a leitora identificar a voz, mas não o objetivo, testo incluir uma ação que mostre a intenção da personagem, em vez de trocar todos os nomes e diálogos."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-ace",
+        "imageAlt": "Ás de Espadas, baralho autoral do Luna. Uma mão sai de uma nuvem e ergue uma espada que atravessa uma coroa dourada com ramos. Há montanhas abaixo."
+      },
+      {
+        "id": "15-ficha-do-as-de-espadas",
+        "title": "Ficha do Ás de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Distinguir ideias que estavam misturadas e formular uma pergunta que possa ser examinada."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Usar clareza para abrir investigação, não para fingir certeza."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Espada erguida: direção e distinção possíveis. Mão e nuvem: apresentação da lâmina. Coroa: destaque, não garantia de verdade."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Que duas coisas misturei? Qual distinção muda a ação? Como posso conferir? O que continua em aberto?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Agora sei toda a verdade” e “Falar com firmeza torna meu argumento verdadeiro”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma pergunta precisa não promete a resposta. Ela mostra onde procurar."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-esta-confuso-pode-querer-dizer-varias-coisas",
+          "02-uma-linha-que-organiza-o-olhar",
+          "03-rotulo-distincao-ou-pergunta",
+          "04-uma-ideia-para-testar-ou-uma-duvida-para-formular"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-lamina-distingue-nao-comprova",
+          "06-uma-coroa-em-destaque-nao-e-um-argumento",
+          "07-escolha-o-verbo-da-pergunta",
+          "08-qual-pergunta-localiza-o-problema"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-pergunta-pode-carregar-uma-acusacao",
+          "10-clareza-para-quem",
+          "11-uma-boa-distincao-nao-resolve-tudo",
+          "12-reformular-a-carta-revelou-a-verdade"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-direcao-depois-delimite-a-conclusao",
+          "14-uma-confusao-duas-perguntas-um-teste",
+          "15-ficha-do-as-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou transformar uma confusão ampla numa pergunta que pode orientar uma observação.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-rotulo-distincao-ou-pergunta": {
+      "items": {
+        "o-roteiro-esta-ruim": {
+          "expectedCategoryId": "rotulo-vago",
+          "feedback": {
+            "rotulo-vago": "Expressa uma avaliação, mas não indica onde olhar nem o que precisaria mudar.",
+            "distincao-util": "Expressa uma avaliação, mas não indica onde olhar nem o que precisaria mudar.",
+            "pergunta-verificavel": "Expressa uma avaliação, mas não indica onde olhar nem o que precisaria mudar."
+          }
+        },
+        "a-lista-diz-quais-materiais-usar-mas-nao-qual-deles-vem-primeiro": {
+          "expectedCategoryId": "distincao-util",
+          "feedback": {
+            "rotulo-vago": "Separa duas tarefas da instrução: listar os materiais e indicar a ordem de uso.",
+            "distincao-util": "Separa duas tarefas da instrução: listar os materiais e indicar a ordem de uso.",
+            "pergunta-verificavel": "Separa duas tarefas da instrução: listar os materiais e indicar a ordem de uso."
+          }
+        },
+        "lendo-so-a-abertura-alguem-consegue-indicar-qual-material-separar-antes-de-montar": {
+          "expectedCategoryId": "pergunta-verificavel",
+          "feedback": {
+            "rotulo-vago": "É possível observar uma tentativa e descobrir se a abertura oferece essa informação.",
+            "distincao-util": "É possível observar uma tentativa e descobrir se a abertura oferece essa informação.",
+            "pergunta-verificavel": "É possível observar uma tentativa e descobrir se a abertura oferece essa informação."
+          }
+        }
+      }
+    },
+    "08-qual-pergunta-localiza-o-problema": {
+      "expectedOptionId": "com-a-nova-abertura-a-pessoa-consegue-identificar-qual-material-usa-no-primeiro-gesto",
+      "feedback": {
+        "com-a-nova-abertura-a-pessoa-consegue-identificar-qual-material-usa-no-primeiro-gesto": "A pergunta testa a ordem, sem refazer a parte da instrução que já permitiu encontrar os materiais.",
+        "as-pessoas-gostaram-da-aparencia-da-folha": "A aparência pode merecer revisão, mas a resposta não identifica se a ordem ficou clara.",
+        "o-que-esta-errado-com-todas-as-instrucoes": "Abre uma revisão ampla quando o cenário já permite investigar um ponto mais preciso."
+      }
+    }
+  }
+}

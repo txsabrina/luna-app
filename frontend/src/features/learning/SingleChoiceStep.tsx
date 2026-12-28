@@ -6,14 +6,14 @@ import type { Evaluation, SingleChoice } from './contracts';
 type State = { kind: 'idle' } | { kind: 'loading' } | { kind: 'error'; message: string }
   | { kind: 'success'; result: Evaluation };
 
-export function SingleChoiceStep({ lessonId, version, step, onNext }: {
-  lessonId: string; version: number; step: SingleChoice; onNext: () => void;
+export function SingleChoiceStep({ lessonId, version, step, onNext, active = true, continueLabel = 'Continuar' }: {
+  lessonId: string; version: number; step: SingleChoice; onNext: () => void; active?: boolean; continueLabel?: string;
 }) {
   const [selected, setSelected] = useState('');
   const [state, setState] = useState<State>({ kind: 'idle' });
   const pending = useRef<AbortController | null>(null);
   const firstOption = useRef<HTMLInputElement>(null);
-  useEffect(() => () => { pending.current?.abort(); }, []);
+  useEffect(() => () => { pending.current?.abort(); }, [active]);
 
   async function confirm() {
     if (!selected || pending.current) return;
@@ -32,6 +32,7 @@ export function SingleChoiceStep({ lessonId, version, step, onNext }: {
       if (!controller.signal.aborted) setState({ kind: 'error', message: error instanceof Error
         ? error.message : 'Não foi possível avaliar. Tente novamente.' });
     } finally {
+      if (controller.signal.aborted) setState({ kind: 'idle' });
       if (pending.current === controller) pending.current = null;
     }
   }
@@ -48,7 +49,7 @@ export function SingleChoiceStep({ lessonId, version, step, onNext }: {
     </fieldset>
     {!evaluated && <button type="button" disabled={!selected || state.kind === 'loading'}
       onClick={() => void confirm()}>
-      {state.kind === 'loading' ? 'Avaliando…' : state.kind === 'error' ? 'Tentar avaliação novamente' : 'Confirmar alternativa'}
+      {state.kind === 'loading' ? 'Avaliando…' : state.kind === 'error' ? 'Tentar avaliação novamente' : 'Conferir'}
     </button>}
     <div role="status" aria-live="polite" aria-atomic="true">
       {state.kind === 'loading' && <p>Consultando a avaliação…</p>}
@@ -57,14 +58,14 @@ export function SingleChoiceStep({ lessonId, version, step, onNext }: {
         <h3>{state.result.correct ? 'Resposta esperada selecionada' : 'Vamos comparar as possibilidades'}</h3>
         <p>{state.result.selectedOptionFeedback}</p>
         <p><span aria-hidden="true">✓ </span><strong>Resposta esperada:</strong> {step.options.find(option => option.id === state.result.expectedOptionId)?.label}</p>
-        <p>{state.result.explanation}</p>
+        {state.result.explanation && <p>{state.result.explanation}</p>}
       </section>}
     </div>
     {state.kind === 'success' && <div className="lesson-actions">
-      {!state.result.correct && <button type="button" onClick={() => {
-        setState({ kind: 'idle' }); firstOption.current?.focus();
-      }}>Tentar outra alternativa</button>}
-      <button type="button" onClick={onNext}>Concluir esta prévia</button>
+      <button type="button" onClick={() => {
+              setState({ kind: 'idle' }); firstOption.current?.focus();
+            }}>Tentar novamente</button>
+      <button type="button" onClick={onNext}>{continueLabel}</button>
     </div>}
   </>;
 }

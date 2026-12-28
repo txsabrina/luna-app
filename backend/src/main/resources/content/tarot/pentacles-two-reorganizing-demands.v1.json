@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "pentacles-two-reorganizing-demands",
+    "contentVersion": 1,
+    "title": "Dois de Ouros — Reorganizar o que está em movimento",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir demanda, limite de capacidade e ajuste de sequência.",
+      "Reconhecer o custo de alternar entre atividades.",
+      "Distribuir tempo e recursos sem prometer que tudo vai caber.",
+      "Comunicar o que muda quando uma condição do plano muda."
+    ],
+    "steps": [
+      {
+        "id": "01-duas-coisas-cabem-talvez-nao-do-mesmo-jeito",
+        "title": "Duas coisas cabem. Talvez não do mesmo jeito.",
+        "type": "study",
+        "paragraphs": [
+          "O Dois de Ouros pode destacar o trabalho de ajustar demandas que mudam de peso ao longo do dia. Alternar pode ajudar quando uma atividade tem um intervalo real. Quando as duas precisam da mesma mesa, do mesmo tempo ou da mesma atenção, é preciso mudar a ordem, reduzir o recorte ou adiar alguma coisa.",
+          "Imagine preparar duas atividades no mesmo espaço. Em que momento uma não atrapalha a outra? Em que momento passam a disputar a mesma condição?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se o papel ainda está secando, talvez seja hora de separar as legendas. Não de mandar o papel secar com mais empenho."
+        }
+      },
+      {
+        "id": "02-o-que-liga-as-duas-partes",
+        "title": "O que liga as duas partes?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha dois elementos que pareçam relacionados. Descreva suas alturas, direções ou a forma que passa entre eles. Se não houver uma ligação visível, localize o que faz seu olhar alternar entre um e outro."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Os dois pentáculos estão ligados por uma faixa’ descreve a versão clássica. ‘A figura consegue manter tudo sob controle’ afirma um resultado que o desenho não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-two",
+        "imageAlt": "Dois de Ouros, baralho autoral do Luna. Uma figura segura dois pentáculos ligados por uma faixa verde em forma de oito deitado. Ao fundo, dois navios aparecem entre ondas."
+      },
+      {
+        "id": "03-demanda-limite-ou-ajuste",
+        "title": "Demanda, limite ou ajuste?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa prepara cartões e confere textos para o mesmo encontro. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "os-cartoes-precisam-de-uma-legenda-legivel-para-a-atividade",
+            "label": "Os cartões precisam de uma legenda legível para a atividade."
+          },
+          {
+            "id": "so-tenho-acesso-a-mesa-grande-durante-a-primeira-meia-hora",
+            "label": "Só tenho acesso à mesa grande durante a primeira meia hora."
+          },
+          {
+            "id": "uso-a-mesa-para-cortar-primeiro-e-confiro-os-textos-enquanto-os-cartoes-secam",
+            "label": "Uso a mesa para cortar primeiro e confiro os textos enquanto os cartões secam."
+          }
+        ],
+        "categories": [
+          {
+            "id": "demanda",
+            "label": "Demanda"
+          },
+          {
+            "id": "limite-confirmado",
+            "label": "Limite confirmado"
+          },
+          {
+            "id": "ajuste-de-sequencia",
+            "label": "Ajuste de sequência"
+          }
+        ]
+      },
+      {
+        "id": "04-usar-o-que-circula-e-proteger-o-que-fica-reservado",
+        "title": "Usar o que circula e proteger o que fica reservado",
+        "type": "study",
+        "paragraphs": [
+          "Você tem duas sessões de trabalho e um conjunto de folhas guardado para substituir amostras que possam estragar."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Dois de Ouros",
+            "paragraphs": [
+              "Como redistribuo as tarefas entre as sessões depois de perder parte do primeiro horário?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Quatro de Ouros",
+            "paragraphs": [
+              "Que função têm as folhas guardadas? O atraso justifica usá-las ou elas protegem outra condição?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Reorganizar o que está em uso não exige abrir toda reserva. Antes, vale descobrir o que cada recurso faz no plano."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-faixa-faz-um-percurso-entre-os-dois-pentaculos",
+        "title": "A faixa faz um percurso entre os dois pentáculos",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, dois pentáculos aparecem envolvidos por uma faixa em forma de oito deitado. Podemos usar o percurso da faixa para pensar em alternância. A imagem não estabelece que o movimento possa continuar sem custo.",
+          "Escolha na arte do Luna uma pista de repetição, ligação ou alternância. Depois nomeie uma situação em que voltar a uma tarefa é fácil e outra em que exige reconstruir o que você tinha em mente antes de interromper."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-two",
+        "imageAlt": "Dois de Ouros, baralho autoral do Luna. Uma figura segura dois pentáculos ligados por uma faixa verde em forma de oito deitado. Ao fundo, dois navios aparecem entre ondas."
+      },
+      {
+        "id": "06-o-fundo-tambem-muda",
+        "title": "O fundo também muda",
+        "type": "study",
+        "paragraphs": [
+          "Na cena clássica, embarcações aparecem sobre ondas no fundo. O movimento ao redor da figura pode ajudar a pensar em condições que variam enquanto uma tarefa já está em curso.",
+          "O que muda entre ‘Quero conferir tudo hoje’ e ‘A impressora só estará disponível amanhã’? Qual parte pertence à sua preferência e qual altera o que de fato pode acontecer?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Conferir hoje é uma intenção. A disponibilidade da impressora muda o que pode ser conferido no papel. Você pode revisar o texto na tela hoje e deixar a prova impressa para amanhã."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-trocar-de-tarefa-tambem-usa-tempo",
+        "title": "Trocar de tarefa também usa tempo",
+        "type": "study",
+        "paragraphs": [
+          "A cada mensagem que chega, você deixa a revisão de um texto para responder. Precisa reler o parágrafo inteiro para voltar.",
+          "Localize o custo que não aparece na duração das mensagens. Proponha uma alternância que não exija recomeçar a mesma leitura a cada interrupção."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um ajuste",
+            "paragraphs": [
+              "Termino um parágrafo e marco a próxima dúvida antes de responder. As mensagens que não alteram uma ação imediata ficam para um momento combinado. Assim, a volta à leitura tem um ponto claro."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-cabe-quando-o-tempo-diminui",
+        "title": "O que cabe quando o tempo diminui?",
+        "paragraphs": [
+          "Você tinha uma hora. Agora tem trinta minutos. Cortar as peças leva vinte minutos e precisa da mesa, que só está livre agora. Revisar a legenda leva dez e pode ser feito em qualquer lugar. A embalagem decorativa não é necessária ao encontro."
+        ],
+        "type": "single-choice",
+        "question": "Qual ajuste mantém a entrega possível sem fingir que as três tarefas ainda cabem?",
+        "options": [
+          {
+            "id": "cortar-na-mesa-disponivel-revisar-a-legenda-em-seguida-e-retirar-a-embalagem-decorativa-da-entrega-de-hoje",
+            "label": "Cortar na mesa disponível, revisar a legenda em seguida e retirar a embalagem decorativa da entrega de hoje."
+          },
+          {
+            "id": "dividir-os-trinta-minutos-igualmente-entre-as-tres-tarefas",
+            "label": "Dividir os trinta minutos igualmente entre as três tarefas."
+          },
+          {
+            "id": "comecar-pela-embalagem-para-terminar-uma-coisa-rapidamente",
+            "label": "Começar pela embalagem para terminar uma coisa rapidamente."
+          }
+        ]
+      },
+      {
+        "id": "09-o-plano-anterior-nao-precisa-continuar-valendo-em-silencio",
+        "title": "O plano anterior não precisa continuar valendo em silêncio",
+        "type": "study",
+        "paragraphs": [
+          "Você trocou a ordem do trabalho. Uma colega ainda espera receber a prova impressa pela manhã, mas ela só ficará disponível à tarde.",
+          "Formule um aviso que diga o que mudou, o que recebe agora e o que precisa esperar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um aviso",
+            "paragraphs": [
+              "‘O texto revisado pode ser consultado pela manhã. A prova impressa só sai à tarde, quando a impressora estiver disponível. Se você precisa avaliar a cor, espere a prova; para conferir o título, a versão em tela já serve.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-quando-alternar-nao-ajuda",
+        "title": "Quando alternar não ajuda",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Duas tarefas que se alternam bem",
+            "paragraphs": [
+              "Enquanto a tinta seca, organizo a sequência dos cartões."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Duas tarefas que disputam o mesmo recurso",
+            "paragraphs": [
+              "Duas pessoas precisam da única mesa para recortar folhas no mesmo horário."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O que a primeira situação permite que a segunda não permite? Que acordo a segunda pede?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um intervalo livre pode virar espaço para outra ação. Uma disputa pelo mesmo recurso precisa de ordem, acesso adicional ou mudança de recorte."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-adiar-uma-tarefa-nao-e-deixar-sua-promessa-flutuando",
+        "title": "Adiar uma tarefa não é deixar sua promessa flutuando",
+        "type": "study",
+        "paragraphs": [
+          "Você decidiu adiar a capa de um caderno coletivo. Uma colega ainda está separando imagens para ela hoje.",
+          "Diga o que saiu do recorte e o que a outra pessoa já pode deixar de fazer. Não prometa a nova data se ela não existe."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma comunicação",
+            "paragraphs": [
+              "‘Nesta versão, vamos usar uma capa simples. Pode parar de separar imagens para hoje. Se decidirmos fazer a capa ilustrada depois, combinamos um novo pedido antes de você retomar.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-voce-tem-de-equilibrar-tudo",
+        "title": "Reformular “você tem de equilibrar tudo”",
+        "type": "study",
+        "paragraphs": [
+          "O Dois de Ouros diz que, se você for flexível, vai conseguir dar conta de tudo.",
+          "Reescreva para alguém que perdeu metade do tempo de preparo. Preserve a possibilidade de ajustar o plano, sem tratar o limite como falha de organização."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Com menos tempo, vale proteger a atividade principal e rever o que depende dela. Alterne só o que couber nos intervalos reais. O que não cabe pode ser reduzido, adiado ou retirado com um aviso.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-par-e-o-movimento-ao-redor",
+        "title": "Lembre o par e o movimento ao redor",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de alternância e outra de variação no entorno. Diga o que elas ajudam a distinguir numa rotina com duas demandas."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras. Uma pode lembrar a ordem das ações; outra, as condições em que elas acontecem. Mudar a ordem ajuda quando o limite permite. Em outros casos, uma tarefa precisa sair do recorte."
+        ],
+        "cardId": "pentacles-two",
+        "imageAlt": "Dois de Ouros, baralho autoral do Luna. Uma figura segura dois pentáculos ligados por uma faixa verde em forma de oito deitado. Ao fundo, dois navios aparecem entre ondas."
+      },
+      {
+        "id": "14-o-que-mantenho-o-que-alterno-e-o-que-sai",
+        "title": "O que mantenho, o que alterno e o que sai",
+        "type": "study",
+        "paragraphs": [
+          "Para um encontro, você precisa preparar amostras e conferir a orientação escrita. A mesa de corte só fica livre no começo. Depois do corte, as amostras precisam secar. O tempo diminuiu, e não será possível montar a pasta decorada.",
+          "Escolha uma pista visual e complete: ‘A condição que mudou foi… Preciso manter… Faço primeiro… Durante o intervalo, posso… Adio… Aviso a quem depende disso que…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reorganização",
+            "paragraphs": [
+              "A faixa entre os pentáculos clássicos me lembra de alternar pelo que a tarefa permite, não pelo que apareceu por último. Corto enquanto tenho a mesa, e reviso a orientação durante a secagem. Mantenho amostras e instrução legível. A pasta decorada não entra hoje. Aviso quem vai receber o material de que ele estará disponível sem a pasta, no formato necessário à prática."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-two",
+        "imageAlt": "Dois de Ouros, baralho autoral do Luna. Uma figura segura dois pentáculos ligados por uma faixa verde em forma de oito deitado. Ao fundo, dois navios aparecem entre ondas."
+      },
+      {
+        "id": "15-ficha-do-dois-de-ouros",
+        "title": "Ficha do Dois de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Redistribuir demandas e recursos diante de condições variáveis."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Alternar com flexibilidade sem esconder o custo da troca nem tentar manter tudo ativo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Dois pentáculos e faixa em oito: relação e alternância possíveis. Ondas e embarcações: contexto em movimento."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que mudou? O que disputa o mesmo recurso? O que posso alternar? O que sai do recorte e quem precisa saber?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Equilíbrio é conseguir fazer tudo” e “A carta garante que as demandas vão caber.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Um plano que mudou não precisa fingir que o tempo voltou."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-duas-coisas-cabem-talvez-nao-do-mesmo-jeito",
+          "02-o-que-liga-as-duas-partes",
+          "03-demanda-limite-ou-ajuste",
+          "04-usar-o-que-circula-e-proteger-o-que-fica-reservado"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-faixa-faz-um-percurso-entre-os-dois-pentaculos",
+          "06-o-fundo-tambem-muda",
+          "07-trocar-de-tarefa-tambem-usa-tempo",
+          "08-o-que-cabe-quando-o-tempo-diminui"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-o-plano-anterior-nao-precisa-continuar-valendo-em-silencio",
+          "10-quando-alternar-nao-ajuda",
+          "11-adiar-uma-tarefa-nao-e-deixar-sua-promessa-flutuando",
+          "12-reformular-voce-tem-de-equilibrar-tudo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-par-e-o-movimento-ao-redor",
+          "14-o-que-mantenho-o-que-alterno-e-o-que-sai",
+          "15-ficha-do-dois-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reorganizar duas demandas, proteger o que precisava acontecer e comunicar o que não cabia mais.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-demanda-limite-ou-ajuste": {
+      "items": {
+        "os-cartoes-precisam-de-uma-legenda-legivel-para-a-atividade": {
+          "expectedCategoryId": "demanda",
+          "feedback": {
+            "demanda": "Diz o que o trabalho exige, não quando ou como será feito.",
+            "limite-confirmado": "Diz o que o trabalho exige, não quando ou como será feito.",
+            "ajuste-de-sequencia": "Diz o que o trabalho exige, não quando ou como será feito."
+          }
+        },
+        "so-tenho-acesso-a-mesa-grande-durante-a-primeira-meia-hora": {
+          "expectedCategoryId": "limite-confirmado",
+          "feedback": {
+            "demanda": "É uma condição que restringe a ordem possível. Trabalhar mais depressa não estende, por si só, o acesso à mesa.",
+            "limite-confirmado": "É uma condição que restringe a ordem possível. Trabalhar mais depressa não estende, por si só, o acesso à mesa.",
+            "ajuste-de-sequencia": "É uma condição que restringe a ordem possível. Trabalhar mais depressa não estende, por si só, o acesso à mesa."
+          }
+        },
+        "uso-a-mesa-para-cortar-primeiro-e-confiro-os-textos-enquanto-os-cartoes-secam": {
+          "expectedCategoryId": "ajuste-de-sequencia",
+          "feedback": {
+            "demanda": "A ordem aproveita uma condição limitada e um intervalo em que o outro trabalho consegue avançar.",
+            "limite-confirmado": "A ordem aproveita uma condição limitada e um intervalo em que o outro trabalho consegue avançar.",
+            "ajuste-de-sequencia": "A ordem aproveita uma condição limitada e um intervalo em que o outro trabalho consegue avançar."
+          }
+        }
+      }
+    },
+    "08-o-que-cabe-quando-o-tempo-diminui": {
+      "expectedOptionId": "cortar-na-mesa-disponivel-revisar-a-legenda-em-seguida-e-retirar-a-embalagem-decorativa-da-entrega-de-hoje",
+      "feedback": {
+        "cortar-na-mesa-disponivel-revisar-a-legenda-em-seguida-e-retirar-a-embalagem-decorativa-da-entrega-de-hoje": "Preserva a tarefa com acesso limitado, usa o tempo restante no que ainda é necessário e nomeia o que saiu do recorte.",
+        "dividir-os-trinta-minutos-igualmente-entre-as-tres-tarefas": "A divisão parece equilibrada, mas não respeita o tempo de que o corte precisa nem a diferença entre as tarefas.",
+        "comecar-pela-embalagem-para-terminar-uma-coisa-rapidamente": "Uma tarefa pronta pode dar sensação de avanço. Neste caso, ela consome o acesso e o tempo necessários ao corte."
+      }
+    }
+  }
+}

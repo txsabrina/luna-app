@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "pentacles-knight-maintaining-an-adaptable-routine",
+    "contentVersion": 1,
+    "title": "Cavaleiro de Ouros — Uma rotina confiável que sabe mudar",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir tarefa recorrente, condição de execução e verificação.",
+      "Definir a menor ação que preserva a função da rotina.",
+      "Planejar uma resposta para interrupções sem acumular trabalho invisível.",
+      "Identificar um sinal de que a rotina precisa ser revista."
+    ],
+    "steps": [
+      {
+        "id": "01-o-que-precisa-voltar-a-acontecer",
+        "title": "O que precisa voltar a acontecer?",
+        "type": "study",
+        "paragraphs": [
+          "O Cavaleiro de Ouros pode destacar a continuidade que torna uma prática confiável. O objetivo não é repetir por repetir. Uma rotina útil diz o que precisa acontecer, em que condição e como perceber uma falha sem tratar um intervalo como dívida.",
+          "Pense numa preparação que costuma facilitar sua próxima sessão. Sem qual gesto ela perde a função?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se levar o caderno todo dia não ajuda você a encontrá-lo quando precisa, talvez o ritual esteja mais em dia que o estudo."
+        }
+      },
+      {
+        "id": "02-estar-em-posicao-nao-prova-que-o-trabalho-parou",
+        "title": "Estar em posição não prova que o trabalho parou",
+        "type": "study",
+        "paragraphs": [
+          "Observe a orientação da figura, o que ela leva ou a relação com o entorno. Se houver um cavalo, descreva a postura sem medir velocidade. Se não houver, compare pistas de estabilidade e deslocamento na composição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘O cavalo aparece com as patas apoiadas’ descreve a prancha clássica. ‘A figura está atrasada por preguiça’ inventa um prazo e um motivo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-knight",
+        "imageAlt": "Cavaleiro de Ouros, baralho autoral do Luna. Uma figura de armadura está montada num cavalo escuro e segura um pentáculo dourado. Ao fundo há campos com sulcos e colinas."
+      },
+      {
+        "id": "03-tarefa-condicao-ou-conferencia",
+        "title": "Tarefa, condição ou conferência?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma roda prepara o material toda semana. Classifique a função principal de cada frase.",
+        "items": [
+          {
+            "id": "no-fim-do-encontro-separamos-o-texto-da-proxima-roda",
+            "label": "No fim do encontro, separamos o texto da próxima roda."
+          },
+          {
+            "id": "a-versao-precisa-estar-aprovada-e-acessivel-a-quem-vai-separar",
+            "label": "A versão precisa estar aprovada e acessível a quem vai separar."
+          },
+          {
+            "id": "antes-de-comecar-uma-pessoa-nova-consegue-achar-a-primeira-pagina",
+            "label": "Antes de começar, uma pessoa nova consegue achar a primeira página."
+          }
+        ],
+        "categories": [
+          {
+            "id": "acao-recorrente",
+            "label": "Ação recorrente"
+          },
+          {
+            "id": "condicao-de-execucao",
+            "label": "Condição de execução"
+          },
+          {
+            "id": "sinal-de-conferencia",
+            "label": "Sinal de conferência"
+          }
+        ]
+      },
+      {
+        "id": "04-ajustar-o-ritmo-e-sustentar-a-rotina",
+        "title": "Ajustar o ritmo e sustentar a rotina",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo iniciou uma roda mensal. O primeiro encontro teve energia suficiente para fazer duas atividades, mas os próximos encontros terão menos tempo."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Cavaleiro de Paus",
+            "paragraphs": [
+              "Que ação já posso pôr em movimento e em que ponto confiro se o ritmo ainda serve?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Cavaleiro de Ouros",
+            "paragraphs": [
+              "Que gesto de preparação precisa continuar funcionando nos próximos encontros, inclusive quando a energia ou o tempo mudar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Começar em bom ritmo ajuda. Para contar com a prática de novo, ainda é preciso combinar o que pode ser sustentado."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-o-cavalo-apoiado-e-os-campos",
+        "title": "O cavalo apoiado e os campos",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura montada segura um pentáculo. O cavalo aparece apoiado, com campos marcados por sulcos ao fundo. A composição pode evocar atenção à execução num terreno que já carrega marcas de trabalho. Não diz quanto tempo a tarefa levará nem se todo método repetido é adequado.",
+          "Escolha uma pista de apoio ou repetição na arte do Luna. Use-a para identificar um gesto que ajuda a manter o trabalho disponível para a próxima pessoa ou sessão."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-knight",
+        "imageAlt": "Cavaleiro de Ouros, baralho autoral do Luna. Uma figura de armadura está montada num cavalo escuro e segura um pentáculo dourado. Ao fundo há campos com sulcos e colinas."
+      },
+      {
+        "id": "06-o-minimo-nao-e-automaticamente-o-mais-curto",
+        "title": "O mínimo não é automaticamente o mais curto",
+        "type": "study",
+        "paragraphs": [
+          "Uma sessão depende de usar a versão certa de um texto. Alguém sugere pular a conferência da versão porque marcar a página inicial leva menos tempo.",
+          "Qual dos dois passos protege a função da preparação? Qual pode ser reduzido sem perder o essencial?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Conferir a versão evita começar com o texto errado. A marca de página ajuda depois. Definir um mínimo é proteger a função, não escolher simplesmente a tarefa que termina mais rápido."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-interrupcao-nao-exige-duplicar-o-proximo-trabalho",
+        "title": "Uma interrupção não exige duplicar o próximo trabalho",
+        "type": "study",
+        "paragraphs": [
+          "Você perdeu uma sessão de estudo. O próximo encontro precisa apenas de uma descrição e uma associação, não dos exercícios de todas as semanas anteriores.",
+          "Diga o que preparar agora e o que pode permanecer como prática opcional. Não transforme a ausência em dívida."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma retomada",
+            "paragraphs": [
+              "Faço uma leitura curta para o próximo encontro. Guardo os exercícios anteriores para quando quiser consultá-los. O que mantém a rotina é voltar ao gesto útil, não pagar todas as sessões que não fiz."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-a-rotina-precisa-funcionar-no-dia-menor",
+        "title": "A rotina precisa funcionar no dia menor",
+        "paragraphs": [
+          "Toda sexta você prepara as cartas da roda. Hoje tem quinze minutos. Separar a carta e a pergunta cabe no tempo; montar o painel inteiro não. A roda pode acontecer com a carta na tela e a pergunta por escrito."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão mantém a função da preparação sem prometer um trabalho que não cabe?",
+        "options": [
+          {
+            "id": "adiar-toda-a-preparacao-ate-ter-tempo-de-montar-o-painel",
+            "label": "Adiar toda a preparação até ter tempo de montar o painel."
+          },
+          {
+            "id": "prometer-o-painel-inteiro-e-contar-com-alguem-para-terminar-o-que-faltar-sem-combinar",
+            "label": "Prometer o painel inteiro e contar com alguém para terminar o que faltar, sem combinar."
+          },
+          {
+            "id": "separar-a-carta-e-a-pergunta-avisar-qual-formato-sera-usado-e-deixar-a-montagem-do-painel-fora-desta-rodada",
+            "label": "Separar a carta e a pergunta, avisar qual formato será usado e deixar a montagem do painel fora desta rodada."
+          }
+        ]
+      },
+      {
+        "id": "09-um-sinal-visivel-vale-mais-que-marcar-feito",
+        "title": "Um sinal visível vale mais que marcar “feito”",
+        "type": "study",
+        "paragraphs": [
+          "O checklist diz que os materiais foram separados. No início de duas rodas, ninguém encontrou o texto aprovado.",
+          "Troque uma confirmação de execução por um sinal de que a preparação funcionou para quem vai usá-la."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um sinal",
+            "paragraphs": [
+              "Em vez de só marcar ‘texto separado’, peço a quem abre a roda que localize a versão aprovada no local combinado. Se precisar perguntar toda vez, ajustamos o acesso."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-uma-rotina-pode-ser-compartilhada-sem-desaparecer",
+        "title": "Uma rotina pode ser compartilhada sem desaparecer",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa costuma preparar o material. Quando falta, todas sabem que há uma tarefa, mas ninguém sabe qual lista vale.",
+          "Defina uma informação que precisa ficar acessível e uma responsabilidade que precisa ser combinada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um acordo",
+            "paragraphs": [
+              "Deixamos uma lista vigente junto ao material e combinamos quem assume a separação se a pessoa não puder ir. A rotina depende do acordo, não de adivinhar como ela costumava fazer."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-quando-vale-mexer-na-rotina",
+        "title": "Quando vale mexer na rotina?",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Interrupção pontual",
+            "paragraphs": [
+              "Um encontro foi mais curto porque a sala abriu tarde."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Condição recorrente",
+            "paragraphs": [
+              "Em várias rodadas, a preparação demora tanto que a prática começa atrasada, mesmo quando a sala abre no horário."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Em qual caso faz sentido adaptar só aquela rodada? Em qual vale testar uma mudança no modo de preparar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma exceção pode pedir ajuste local. Um problema que se repete em condições normais merece revisar a própria rotina."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-disciplina-e-nunca-falhar",
+        "title": "Reformular “disciplina é nunca falhar”",
+        "type": "study",
+        "paragraphs": [
+          "O Cavaleiro de Ouros diz que você só aprende se estudar do mesmo jeito todo dia.",
+          "Reescreva para alguém que tem dias de durações diferentes. Preserve uma função da prática e inclua quando revi-la."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Escolha um gesto que ajude a voltar à leitura: localizar uma pista e dizer para qual pergunta ela serve. Em dias mais curtos, pratique só isso. Se o gesto deixar de ajudar a reconstruir a interpretação, reveja o formato em vez de aumentar o número de repetições.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-um-apoio-e-uma-marca-de-continuidade",
+        "title": "Lembre um apoio e uma marca de continuidade",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica da postura e outra do campo. Qual ajuda a pensar no gesto de hoje? Qual lembra que já existe um trabalho anterior a considerar?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras. Uma repetição pode ser útil quando sabemos o que ela conserva. O desenho não diz que o gesto de hoje tem de ser idêntico ao anterior."
+        ],
+        "cardId": "pentacles-knight",
+        "imageAlt": "Cavaleiro de Ouros, baralho autoral do Luna. Uma figura de armadura está montada num cavalo escuro e segura um pentáculo dourado. Ao fundo há campos com sulcos e colinas."
+      },
+      {
+        "id": "14-rotina-minima-interrupcao-e-revisao",
+        "title": "Rotina mínima, interrupção e revisão",
+        "type": "study",
+        "paragraphs": [
+          "Sua roda usa uma carta e uma pergunta por semana. Você costuma separar exemplos e montar um painel. Na próxima semana, terá menos tempo; outra pessoa consegue abrir o app, mas não sabe qual pergunta foi escolhida.",
+          "Escolha uma pista e complete: ‘A função da rotina é… O mínimo que mantém essa função é… Se o tempo faltar… Quem abrir precisa encontrar… Vou rever o formato quando…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma rotina possível",
+            "paragraphs": [
+              "Os sulcos da prancha clássica me lembram de um trabalho que precisa poder continuar. Deixo a carta e a pergunta identificadas. Se faltar tempo, não monto o painel e aviso que usaremos a tela. Quem abrir encontra o nome da carta e a pergunta na mesma nota. Revejo o formato se a roda precisar interromper a prática repetidamente para descobrir qual era a instrução."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "pentacles-knight",
+        "imageAlt": "Cavaleiro de Ouros, baralho autoral do Luna. Uma figura de armadura está montada num cavalo escuro e segura um pentáculo dourado. Ao fundo há campos com sulcos e colinas."
+      },
+      {
+        "id": "15-ficha-do-cavaleiro-de-ouros",
+        "title": "Ficha do Cavaleiro de Ouros",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Sustentar uma ação recorrente pela função que ela cumpre."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Manter continuidade sem confundir constância com rigidez ou compensar toda interrupção com mais trabalho."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Cavalo apoiado e pentáculo sustentado: atenção ao gesto presente. Campos com sulcos: marcas de trabalho continuado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que precisa acontecer de novo? Qual é o mínimo útil? Como volto após uma interrupção? Quando vale revisar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta prevê lentidão” e “Firmeza é manter a rotina mesmo quando ela deixou de servir.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma rotina confiável ajuda você a voltar. Não exige que a semana tenha saído como planejado."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-que-precisa-voltar-a-acontecer",
+          "02-estar-em-posicao-nao-prova-que-o-trabalho-parou",
+          "03-tarefa-condicao-ou-conferencia",
+          "04-ajustar-o-ritmo-e-sustentar-a-rotina"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-o-cavalo-apoiado-e-os-campos",
+          "06-o-minimo-nao-e-automaticamente-o-mais-curto",
+          "07-uma-interrupcao-nao-exige-duplicar-o-proximo-trabalho",
+          "08-a-rotina-precisa-funcionar-no-dia-menor"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-um-sinal-visivel-vale-mais-que-marcar-feito",
+          "10-uma-rotina-pode-ser-compartilhada-sem-desaparecer",
+          "11-quando-vale-mexer-na-rotina",
+          "12-reformular-disciplina-e-nunca-falhar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-um-apoio-e-uma-marca-de-continuidade",
+          "14-rotina-minima-interrupcao-e-revisao",
+          "15-ficha-do-cavaleiro-de-ouros"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou manter uma rotina pela sua função, ajustar uma interrupção e definir um sinal para revê-la.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-tarefa-condicao-ou-conferencia": {
+      "items": {
+        "no-fim-do-encontro-separamos-o-texto-da-proxima-roda": {
+          "expectedCategoryId": "acao-recorrente",
+          "feedback": {
+            "acao-recorrente": "Diz o que precisa voltar a acontecer para preparar o uso seguinte.",
+            "condicao-de-execucao": "Diz o que precisa voltar a acontecer para preparar o uso seguinte.",
+            "sinal-de-conferencia": "Diz o que precisa voltar a acontecer para preparar o uso seguinte."
+          }
+        },
+        "a-versao-precisa-estar-aprovada-e-acessivel-a-quem-vai-separar": {
+          "expectedCategoryId": "condicao-de-execucao",
+          "feedback": {
+            "acao-recorrente": "Sem a versão certa, repetir a tarefa no dia combinado não garante que ela cumpra sua função.",
+            "condicao-de-execucao": "Sem a versão certa, repetir a tarefa no dia combinado não garante que ela cumpra sua função.",
+            "sinal-de-conferencia": "Sem a versão certa, repetir a tarefa no dia combinado não garante que ela cumpra sua função."
+          }
+        },
+        "antes-de-comecar-uma-pessoa-nova-consegue-achar-a-primeira-pagina": {
+          "expectedCategoryId": "sinal-de-conferencia",
+          "feedback": {
+            "acao-recorrente": "Mostra algo que permite verificar se a preparação realmente ajudou.",
+            "condicao-de-execucao": "Mostra algo que permite verificar se a preparação realmente ajudou.",
+            "sinal-de-conferencia": "Mostra algo que permite verificar se a preparação realmente ajudou."
+          }
+        }
+      }
+    },
+    "08-a-rotina-precisa-funcionar-no-dia-menor": {
+      "expectedOptionId": "separar-a-carta-e-a-pergunta-avisar-qual-formato-sera-usado-e-deixar-a-montagem-do-painel-fora-desta-rodada",
+      "feedback": {
+        "adiar-toda-a-preparacao-ate-ter-tempo-de-montar-o-painel": "O painel pode esperar, mas o material essencial ainda pode estar disponível para a roda.",
+        "prometer-o-painel-inteiro-e-contar-com-alguem-para-terminar-o-que-faltar-sem-combinar": "A promessa transfere o risco da falta de tempo sem assegurar que alguém possa assumir.",
+        "separar-a-carta-e-a-pergunta-avisar-qual-formato-sera-usado-e-deixar-a-montagem-do-painel-fora-desta-rodada": "A rotina conserva seu propósito, e quem depende dela sabe o que encontrará."
+      }
+    }
+  }
+}

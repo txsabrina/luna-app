@@ -1,0 +1,475 @@
+{
+  "lesson": {
+    "id": "world-closing-without-perfection",
+    "contentVersion": 1,
+    "title": "O Mundo: fechar um ciclo sem exigir perfeição",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir um recorte concluído de um resultado perfeito.",
+      "Reconhecer quando partes diferentes formam um percurso utilizável.",
+      "Nomear o que demonstra conclusão e o que pertence a uma expansão.",
+      "Reunir leituras de diferentes arcanos sem impor uma sequência universal."
+    ],
+    "steps": [
+      {
+        "id": "01-terminar-nao-e-esgotar-todas-as-possibilidades",
+        "title": "Terminar não é esgotar todas as possibilidades",
+        "type": "study",
+        "paragraphs": [
+          "O Mundo pode ajudar a reconhecer quando partes diferentes formam um conjunto que atende ao propósito escolhido. Um percurso concluído ainda pode abrir outros. Para reconhecer o fechamento, precisamos saber o que este percurso pedia — e o que nunca fez parte dele.",
+          "Pense numa coisa que já pode ser usada, mesmo que você consiga imaginar uma versão maior. O que faz a versão atual bastar?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma história pode ter um final mesmo que você ainda saiba inventar outras cenas. Nem toda boa ideia precisa entrar antes do ponto."
+        }
+      },
+      {
+        "id": "02-o-que-o-contorno-reune",
+        "title": "O que o contorno reúne?",
+        "type": "study",
+        "paragraphs": [
+          "Procure algo que enquadre ou reúna partes da cena. Se não houver um contorno evidente, observe a relação entre o centro e as bordas. Diga o que o olhar encontra no centro e o que ainda participa da composição ao redor."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘A figura está enquadrada por uma guirlanda’ é uma observação da versão clássica. ‘Dentro do círculo tudo está perfeito’ já atribui um resultado que o contorno não demonstra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-21-world",
+        "imageAlt": "O Mundo, baralho autoral do Luna. Uma figura com faixa violeta e duas hastes está dentro de uma guirlanda oval, com quatro figuras nos cantos."
+      },
+      {
+        "id": "03-concluido-perfeito-ou-em-expansao",
+        "title": "Concluído, perfeito ou em expansão?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo prepara uma pequena exposição. Classifique o que cada frase diz sobre o trabalho.",
+        "items": [
+          {
+            "id": "as-obras-e-legendas-escolhidas-estao-montadas-e-uma-visitante-de-teste-conseguiu-percorrer-a-exposicao",
+            "label": "As obras e legendas escolhidas estão montadas, e uma visitante de teste conseguiu percorrer a exposição."
+          },
+          {
+            "id": "so-podemos-abrir-quando-nao-restar-absolutamente-nada-que-possa-ser-melhorado",
+            "label": "Só podemos abrir quando não restar absolutamente nada que possa ser melhorado."
+          },
+          {
+            "id": "uma-proxima-exposicao-pode-dedicar-uma-sala-aos-rascunhos",
+            "label": "Uma próxima exposição pode dedicar uma sala aos rascunhos."
+          }
+        ],
+        "categories": [
+          {
+            "id": "conclusao-no-recorte",
+            "label": "Conclusão no recorte"
+          },
+          {
+            "id": "exigencia-de-perfeicao",
+            "label": "Exigência de perfeição"
+          },
+          {
+            "id": "expansao",
+            "label": "Expansão"
+          }
+        ]
+      },
+      {
+        "id": "04-o-louco-e-o-mundo-fazem-perguntas-diferentes",
+        "title": "O Louco e O Mundo fazem perguntas diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa começa um caderno de estudos. Algumas semanas depois, reúne uma pequena seleção para mostrar o que praticou."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta de O Louco",
+            "paragraphs": [
+              "Que experiência posso iniciar sem saber onde a coleção vai chegar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta de O Mundo",
+            "paragraphs": [
+              "O que já reuni num conjunto que pode ser visto e entendido? Qual recorte consigo encerrar, mesmo tendo vontade de continuar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Terminar um recorte não apaga o primeiro passo. Começar outro também não torna incompleto o que já foi encerrado."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-guirlanda-nao-precisa-conter-tudo",
+        "title": "A guirlanda não precisa conter tudo",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, uma guirlanda enquadra a figura central. Podemos usá-la como imagem de um recorte: as partes reunidas têm uma relação, e outras coisas podem legitimamente ficar fora.",
+          "Escolha na carta do Luna uma pista de composição que ajude a pensar em dentro e fora. Imagine uma mostra sobre três técnicas de desenho. Que material deveria entrar para que o tema possa ser entendido? Que material interessante ficaria para outra mostra?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-21-world",
+        "imageAlt": "O Mundo, baralho autoral do Luna. Uma figura com faixa violeta e duas hastes está dentro de uma guirlanda oval, com quatro figuras nos cantos."
+      },
+      {
+        "id": "06-movimento-dentro-do-fechamento",
+        "title": "Movimento dentro do fechamento",
+        "type": "study",
+        "paragraphs": [
+          "A postura da figura central clássica pode lembrar uma dança. O contorno da cena não elimina o movimento. Uma leitura possível é que concluir a preparação abre espaço para usar o que foi preparado.",
+          "Uma oficina finalizou um conjunto de cartões para estudos. Nem todas as perguntas futuras foram escritas, mas o grupo já pode usar os cartões para praticar.",
+          "O que terminou, e o que pode começar justamente porque essa parte está pronta?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Terminou a preparação do conjunto escolhido. Começa seu uso como material de estudo. Criar outros cartões pode ser uma nova entrega; não precisa adiar a primeira prática."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-olhar-o-conjunto-por-mais-de-um-canto",
+        "title": "Olhar o conjunto por mais de um canto",
+        "type": "study",
+        "paragraphs": [
+          "Na composição clássica, quatro figuras ocupam os cantos. Sem atribuir uma correspondência obrigatória a cada uma, podemos usar a disposição para lembrar que um conjunto pode ser examinado de perspectivas diferentes.",
+          "Uma exposição parece bonita na foto, mas ninguém tentou lê-la andando pelo espaço.",
+          "Diga o que a foto permite avaliar e o que só uma visita de teste mostraria."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "A foto ajuda a ver a relação entre as obras. Uma visita revela se as legendas estão legíveis do ponto de passagem e se o percurso é compreensível. Aparência e uso não respondem à mesma pergunta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-fechar-o-recorte-que-foi-combinado",
+        "title": "Fechar o recorte que foi combinado",
+        "paragraphs": [
+          "Uma exposição abre amanhã. As obras previstas, as legendas e o trajeto foram conferidos. Alguém propõe acrescentar uma sala de esboços, que não faz parte do tema combinado."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão reconhece o que está pronto sem descartar a nova ideia?",
+        "options": [
+          {
+            "id": "adiar-a-abertura-ate-montar-a-nova-sala-para-o-publico-receber-tudo-de-uma-vez",
+            "label": "Adiar a abertura até montar a nova sala para o público receber tudo de uma vez."
+          },
+          {
+            "id": "abrir-o-recorte-conferido-e-guardar-a-sala-de-esbocos-como-proposta-para-outra-entrega",
+            "label": "Abrir o recorte conferido e guardar a sala de esboços como proposta para outra entrega."
+          },
+          {
+            "id": "acrescentar-a-sala-sem-conferir-suas-legendas-porque-o-resto-da-exposicao-ja-foi-validado",
+            "label": "Acrescentar a sala sem conferir suas legendas, porque o resto da exposição já foi validado."
+          }
+        ]
+      },
+      {
+        "id": "09-integrar-nao-e-empilhar",
+        "title": "Integrar não é empilhar",
+        "type": "study",
+        "paragraphs": [
+          "Uma aula tem uma imagem, uma explicação e um exercício. A explicação fala de contraste, mas o exercício pede apenas recordar o nome da carta.",
+          "Diga o que falta para as três partes formarem um percurso. Proponha uma ligação entre o que se observa e o que se pratica."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma ligação possível",
+            "paragraphs": [
+              "Peço que a pessoa encontre um contraste na imagem e explique como ele sustenta duas leituras diferentes. O exercício retoma o que a explicação preparou, em vez de testar apenas o título."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-um-criterio-de-encerramento-que-alguem-pode-experimentar",
+        "title": "Um critério de encerramento que alguém pode experimentar",
+        "type": "study",
+        "paragraphs": [
+          "Você montou uma seleção curta de histórias para uma leitura em grupo.",
+          "Complete: ‘Este recorte está pronto quando…’. Escolha um critério ligado ao uso e um detalhe que pode ficar para uma próxima versão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um critério",
+            "paragraphs": [
+              "Está pronto quando uma pessoa consegue encontrar a ordem dos textos, ler as indicações e chegar à última história no tempo combinado. O acabamento da capa pode melhorar depois sem impedir a leitura."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-percorrer-nao-e-dominar",
+        "title": "Percorrer não é dominar",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Posso afirmar sobre o percurso",
+            "paragraphs": [
+              "‘Passei por todas as atividades e já consigo explicar de onde veio uma associação numa leitura minha.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Ainda não posso afirmar só por ter terminado",
+            "paragraphs": [
+              "‘Domino qualquer interpretação e não preciso voltar a praticar.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Que parte da primeira frase fala de conclusão, e que parte descreve uma habilidade que você consegue demonstrar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "É possível reconhecer um marco sem fingir que ele encerra toda a aprendizagem."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-o-que-vale-levar-o-que-pode-ficar-aqui",
+        "title": "O que vale levar; o que pode ficar aqui",
+        "type": "study",
+        "paragraphs": [
+          "Se terminou, leve tudo do mesmo jeito para a próxima vez.",
+          "Reescreva para alguém que acabou uma primeira experiência de estudo. Escolha uma prática a conservar e uma a deixar para trás porque já não ajuda."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "Quero conservar a observação antes da interpretação. Posso deixar de anotar toda associação que me ocorre e registrar só a que consigo ligar à pergunta. Encerrar uma prática também permite escolher o que vale repetir."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-reconstrua-o-contorno-antes-de-olhar",
+        "title": "Reconstrua o contorno antes de olhar",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista do centro e uma pista da borda na versão clássica. Diga como cada uma ajuda a pensar no que faz parte de um conjunto."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o que aparece nesta arte. Você pode escolher outras pistas. A ideia não é reproduzir todos os detalhes: é perceber a relação entre uma figura central e a composição que a reúne com outras partes."
+        ],
+        "cardId": "major-21-world",
+        "imageAlt": "O Mundo, baralho autoral do Luna. Uma figura com faixa violeta e duas hastes está dentro de uma guirlanda oval, com quatro figuras nos cantos."
+      },
+      {
+        "id": "14-tres-cartas-um-percurso-um-criterio-de-fechamento",
+        "title": "Três cartas, um percurso, um critério de fechamento",
+        "type": "study",
+        "paragraphs": [
+          "Você quer preparar uma leitura curta para mostrar a uma amiga como uma mesma carta pode responder a duas perguntas diferentes. O objetivo é fazer uma demonstração, não montar um curso inteiro.",
+          "Escolha três cartas que estudou; O Mundo é uma delas. Para cada carta, escolha uma pista de que se lembra e formule uma pergunta útil ao mesmo cenário. Use O Mundo para definir o que será suficiente para encerrar a demonstração e o que ficará para outra ocasião. Não precisa usar as cartas em ordem numérica nem sair desta aula para consultar outras imagens."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma síntese possível",
+            "paragraphs": [
+              "Com O Louco, a figura em movimento me leva a perguntar: ‘Qual primeira experiência posso fazer sem preparar o curso todo?’ Escolho uma carta e duas perguntas.",
+              "Com A Justiça, a balança clássica me leva a perguntar: ‘Que critério usarei para comparar as duas leituras?’ Em ambas, vou mostrar a pista da imagem e explicar por que ela é pertinente à pergunta.",
+              "Com O Mundo, a guirlanda clássica me leva a delimitar a entrega: ‘A demonstração termina quando minha amiga consegue apontar o que mudou de uma leitura para a outra.’ Praticar com três cartas ao mesmo tempo pode ficar para outro encontro."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Se trocar A Justiça por O Sol, o que mudaria no seu foco? Você poderia passar de ‘qual critério serve para comparar?’ para ‘como vou tornar a diferença visível para minha amiga?’"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-21-world",
+        "imageAlt": "O Mundo, baralho autoral do Luna. Uma figura com faixa violeta e duas hastes está dentro de uma guirlanda oval, com quatro figuras nos cantos."
+      },
+      {
+        "id": "15-ficha-do-mundo",
+        "title": "Ficha do Mundo",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Integrar partes num conjunto e reconhecer a conclusão do recorte que ele atende."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Valorizar o que está pronto sem exigir perfeição nem transformar toda possibilidade de expansão em pendência."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Guirlanda: contorno do conjunto. Figura em movimento: uso e continuidade dentro de um fechamento. Quatro figuras nos cantos: mais de um ponto para observar a composição."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que estas partes formam juntas? Que propósito foi atendido? Como posso verificar? O que fica para outro ciclo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Tudo está resolvido”, “Concluir é dominar” e “Se ainda há boas ideias, a entrega não está pronta.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Fechar um ciclo é reconhecer o que você reuniu. Não é provar que nunca mais vai precisar aprender."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-terminar-nao-e-esgotar-todas-as-possibilidades",
+          "02-o-que-o-contorno-reune",
+          "03-concluido-perfeito-ou-em-expansao",
+          "04-o-louco-e-o-mundo-fazem-perguntas-diferentes"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-guirlanda-nao-precisa-conter-tudo",
+          "06-movimento-dentro-do-fechamento",
+          "07-olhar-o-conjunto-por-mais-de-um-canto",
+          "08-fechar-o-recorte-que-foi-combinado"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-integrar-nao-e-empilhar",
+          "10-um-criterio-de-encerramento-que-alguem-pode-experimentar",
+          "11-percorrer-nao-e-dominar",
+          "12-o-que-vale-levar-o-que-pode-ficar-aqui"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-reconstrua-o-contorno-antes-de-olhar",
+          "14-tres-cartas-um-percurso-um-criterio-de-fechamento",
+          "15-ficha-do-mundo"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reunir leituras, reconhecer o fim de um recorte e escolher o que vale levar para a próxima jornada.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-concluido-perfeito-ou-em-expansao": {
+      "items": {
+        "as-obras-e-legendas-escolhidas-estao-montadas-e-uma-visitante-de-teste-conseguiu-percorrer-a-exposicao": {
+          "expectedCategoryId": "conclusao-no-recorte",
+          "feedback": {
+            "conclusao-no-recorte": "A frase nomeia o que estava previsto e inclui um sinal observado de uso.",
+            "exigencia-de-perfeicao": "A frase nomeia o que estava previsto e inclui um sinal observado de uso.",
+            "expansao": "A frase nomeia o que estava previsto e inclui um sinal observado de uso."
+          }
+        },
+        "so-podemos-abrir-quando-nao-restar-absolutamente-nada-que-possa-ser-melhorado": {
+          "expectedCategoryId": "exigencia-de-perfeicao",
+          "feedback": {
+            "conclusao-no-recorte": "A abertura fica condicionada a eliminar toda possibilidade de melhoria, não a atender ao propósito combinado.",
+            "exigencia-de-perfeicao": "A abertura fica condicionada a eliminar toda possibilidade de melhoria, não a atender ao propósito combinado.",
+            "expansao": "A abertura fica condicionada a eliminar toda possibilidade de melhoria, não a atender ao propósito combinado."
+          }
+        },
+        "uma-proxima-exposicao-pode-dedicar-uma-sala-aos-rascunhos": {
+          "expectedCategoryId": "expansao",
+          "feedback": {
+            "conclusao-no-recorte": "É uma possibilidade futura. Não demonstra que falte algo à exposição planejada agora.",
+            "exigencia-de-perfeicao": "É uma possibilidade futura. Não demonstra que falte algo à exposição planejada agora.",
+            "expansao": "É uma possibilidade futura. Não demonstra que falte algo à exposição planejada agora."
+          }
+        }
+      }
+    },
+    "08-fechar-o-recorte-que-foi-combinado": {
+      "expectedOptionId": "abrir-o-recorte-conferido-e-guardar-a-sala-de-esbocos-como-proposta-para-outra-entrega",
+      "feedback": {
+        "adiar-a-abertura-ate-montar-a-nova-sala-para-o-publico-receber-tudo-de-uma-vez": "A sala pode ter valor, mas isso não mostra que ela seja necessária para o propósito da exposição atual.",
+        "abrir-o-recorte-conferido-e-guardar-a-sala-de-esbocos-como-proposta-para-outra-entrega": "Você preserva a ideia e distingue uma expansão daquilo que já foi preparado para uso.",
+        "acrescentar-a-sala-sem-conferir-suas-legendas-porque-o-resto-da-exposicao-ja-foi-validado": "A conferência anterior vale para o recorte anterior. Incluir uma sala muda o conjunto que o público vai usar."
+      }
+    }
+  }
+}

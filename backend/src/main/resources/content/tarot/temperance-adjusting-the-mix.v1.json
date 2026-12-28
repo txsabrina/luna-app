@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "temperance-adjusting-the-mix",
+    "contentVersion": 1,
+    "title": "A Temperança: ajustar a mistura sem apagar as diferenças",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir integração, divisão automática e eliminação de uma parte.",
+      "Associar as pistas da carta a passagem, apoio e ajuste.",
+      "Escolher o que variar numa combinação e o que manter para comparar.",
+      "Reconhecer quando não há motivo para buscar um meio-termo."
+    ],
+    "steps": [
+      {
+        "id": "01-nem-sempre-metade-de-cada",
+        "title": "Nem sempre metade de cada",
+        "type": "study",
+        "paragraphs": [
+          "A Temperança pode falar de combinar partes que cumprem funções diferentes. Uma explicação prepara uma tentativa; a tentativa mostra onde a explicação precisa de ajuste. A medida útil depende do momento. Equilíbrio, aqui, não significa dividir o tempo ao meio.",
+          "Pense em algo que você aprendeu fazendo. Em que momento uma explicação ajudou? Em que momento ela teria ocupado o lugar da prática?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a massa já está líquida demais, acrescentar a mesma quantidade de tudo não vai torná-la uma mistura melhor."
+        }
+      },
+      {
+        "id": "02-onde-a-imagem-mostra-uma-passagem",
+        "title": "Onde a imagem mostra uma passagem?",
+        "type": "study",
+        "paragraphs": [
+          "Procure um gesto, um traço ou uma relação que ligue dois elementos. Se não vir uma ligação, escolha dois elementos e descreva como estão posicionados um em relação ao outro."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Um recipiente está inclinado na direção do outro’ descreve uma posição. ‘A mistura ficou na medida certa’ afirma um resultado que a posição não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-14-temperance",
+        "imageAlt": "A Temperança, baralho autoral do Luna. Figura alada verte água entre duas taças, junto à margem de um riacho."
+      },
+      {
+        "id": "03-integrar-dividir-ou-eliminar",
+        "title": "Integrar, dividir ou eliminar?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma oficina combina explicação e tentativa. Classifique o que cada proposta faz com essas duas partes.",
+        "items": [
+          {
+            "id": "explicar-o-primeiro-gesto-deixar-o-grupo-tentar-e-voltar-a-explicacao-quando-surgir-uma-duvida-concreta",
+            "label": "Explicar o primeiro gesto, deixar o grupo tentar e voltar à explicação quando surgir uma dúvida concreta."
+          },
+          {
+            "id": "dar-quinze-minutos-para-cada-parte-independentemente-do-que-o-grupo-ja-entendeu-ou-ainda-precisa-experimentar",
+            "label": "Dar quinze minutos para cada parte, independentemente do que o grupo já entendeu ou ainda precisa experimentar."
+          },
+          {
+            "id": "retirar-toda-demonstracao-porque-um-exemplo-anterior-foi-confuso",
+            "label": "Retirar toda demonstração porque um exemplo anterior foi confuso."
+          }
+        ],
+        "categories": [
+          {
+            "id": "integracao",
+            "label": "Integração"
+          },
+          {
+            "id": "divisao-automatica",
+            "label": "Divisão automática"
+          },
+          {
+            "id": "eliminacao",
+            "label": "Eliminação"
+          }
+        ]
+      },
+      {
+        "id": "04-calibrar-um-gesto-e-combinar-dois-ritmos",
+        "title": "Calibrar um gesto e combinar dois ritmos",
+        "type": "study",
+        "paragraphs": [
+          "Num ensaio, as correções interrompem a cena, mas deixar todos os comentários para o fim faz o grupo esquecer pontos importantes."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta da Força",
+            "paragraphs": [
+              "Qual intervenção é suficiente para corrigir o que não pode esperar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pergunta da Temperança",
+            "paragraphs": [
+              "Como combinar trechos de ensaio contínuo e momentos de comentário, de modo que um ajude o outro?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma leitura calibra a intensidade da intervenção. A outra organiza a participação de duas práticas no mesmo trabalho."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-entre-dois-recipientes",
+        "title": "Entre dois recipientes",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica Waite–Smith, o líquido passa entre duas taças. A cena dá destaque à passagem, não a um produto pronto. Uma associação possível é pensar no que muda quando algo passa de uma forma de trabalho para outra.",
+          "Na carta do Luna, procure uma pista de passagem ou relação. Depois imagine levar uma ideia de uma conversa para um desenho. O que o desenho consegue mostrar que a conversa não mostrou? O que talvez precise continuar em palavras?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-14-temperance",
+        "imageAlt": "A Temperança, baralho autoral do Luna. Figura alada verte água entre duas taças, junto à margem de um riacho."
+      },
+      {
+        "id": "06-apoiar-se-em-dois-lugares",
+        "title": "Apoiar-se em dois lugares",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica, a figura apoia um pé na água e outro em terra. Podemos usar essa diferença para pensar em experimentar algo novo sem remover todo apoio familiar de uma vez.",
+          "Uma pessoa gosta de estudar lendo e quer praticar explicar o que aprendeu sem consultar o texto.",
+          "Que parte familiar pode ajudar sem ocupar a tarefa nova?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma combinação",
+            "paragraphs": [
+              "Leia um trecho curto, feche o texto e tente explicar uma ideia. A leitura fornece matéria-prima; a tentativa mostra o que você consegue reconstruir sem olhar. Reler antes de cada frase faria uma parte tomar o lugar da outra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-ajustar-a-medida-ou-trocar-o-objetivo",
+        "title": "Ajustar a medida ou trocar o objetivo?",
+        "type": "study",
+        "paragraphs": [
+          "Uma aula quer ensinar a reconhecer texturas pelo toque. A preparação dos materiais ocupa tanto tempo que quase não há comparação entre eles.",
+          "Escolha o que reduzir sem perder a experiência central. Diga o que deixaria a aula mais rápida, mas já mudaria o objetivo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Deixar três materiais prontos reduz a preparação. Trocar o toque por uma lista de nomes pode ganhar tempo, mas já não permite comparar as texturas pelo toque."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-distribuir-tempo-conforme-a-necessidade",
+        "title": "Distribuir tempo conforme a necessidade",
+        "paragraphs": [
+          "O grupo já consegue explicar as instruções da oficina, mas quase ninguém teve tempo de tentar o exercício com apoio."
+        ],
+        "type": "single-choice",
+        "question": "Qual ajuste trata a dificuldade observada?",
+        "options": [
+          {
+            "id": "manter-o-mesmo-tempo-de-explicacao-e-acrescentar-mais-exemplos-falados-para-reforcar-o-procedimento",
+            "label": "Manter o mesmo tempo de explicação e acrescentar mais exemplos falados para reforçar o procedimento."
+          },
+          {
+            "id": "reservar-metade-da-sessao-para-cada-parte-sem-observar-o-que-acontece-durante-a-pratica",
+            "label": "Reservar metade da sessão para cada parte, sem observar o que acontece durante a prática."
+          },
+          {
+            "id": "encurtar-a-exposicao-manter-um-exemplo-de-referencia-e-usar-o-tempo-liberado-para-tentativas-com-apoio",
+            "label": "Encurtar a exposição, manter um exemplo de referência e usar o tempo liberado para tentativas com apoio."
+          }
+        ]
+      },
+      {
+        "id": "09-mude-uma-coisa-que-voce-consiga-observar",
+        "title": "Mude uma coisa que você consiga observar",
+        "type": "study",
+        "paragraphs": [
+          "Um grupo alterna preparo individual e conversa. As pessoas começam a falar antes de conseguir formular o que pensam.",
+          "Proponha um ajuste e diga o que deixaria igual para você poder observar sua contribuição."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um teste",
+            "paragraphs": [
+              "Dou dois minutos a mais para o preparo individual e mantenho a mesma pergunta e o mesmo formato de conversa. Observo se entram contribuições que antes não apareciam. Um encontro dá um indício; não prova sozinho que o tempo foi a única causa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-integrar-sem-obrigar-todo-mundo-a-fazer-igual",
+        "title": "Integrar sem obrigar todo mundo a fazer igual",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Uniformizar",
+            "paragraphs": [
+              "Todas as pessoas precisam escrever a resposta inteira antes de falar, mesmo quando escrever não é o objetivo do exercício."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Combinar funções",
+            "paragraphs": [
+              "Dar um momento para pensar, permitir rascunho opcional e abrir uma conversa em que seja possível participar sem entregar o rascunho."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Como a segunda proposta preserva maneiras diferentes de preparar uma contribuição sem perder a conversa comum?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Integrar é fazer as partes trabalharem juntas. Não exige tornar iguais os ritmos de todas as pessoas."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-nem-tudo-precisa-entrar-na-mistura",
+        "title": "Nem tudo precisa entrar na mistura",
+        "type": "study",
+        "paragraphs": [
+          "Uma revisão de texto trouxe sugestões úteis e comentários que atacam a pessoa em vez de tratar do rascunho.",
+          "Proponha o que manter e o que excluir. Não procure uma dose aceitável de ataque pessoal só para preservar os dois lados."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "Mantenho a observação de que a segunda cena está difícil de acompanhar. Peço que a crítica trate do texto e retiro o comentário sobre quem o escreveu. A função da revisão permanece sem precisar acomodar o ataque."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-equilibre-tudo",
+        "title": "Reformular “equilibre tudo”",
+        "type": "study",
+        "paragraphs": [
+          "A Temperança manda equilibrar todas as áreas da vida.",
+          "Reescreva para alguém que passa tanto tempo preparando uma leitura que quase nunca consegue praticá-la. Proponha um ajuste observável, não uma obrigação de equilibrar tudo ao mesmo tempo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "A carta pode convidar a reduzir uma parte do preparo e reservar tempo para ler uma carta sem consultar a ficha. Depois, use a ficha apenas para entender onde a leitura ficou vaga."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-o-que-passa-e-o-que-da-apoio",
+        "title": "O que passa e o que dá apoio?",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de passagem e outra de apoio. Associe cada uma a algo que você faz quando está aprendendo."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Localize suas pistas ou escolha outras desta arte. Uma pode lembrar o que muda de forma; a outra, o que sustenta a tentativa. Não é preciso encontrar todos os detalhes clássicos para reconstruir a diferença."
+        ],
+        "cardId": "major-14-temperance",
+        "imageAlt": "A Temperança, baralho autoral do Luna. Figura alada verte água entre duas taças, junto à margem de um riacho."
+      },
+      {
+        "id": "14-uma-mistura-em-versao-de-teste",
+        "title": "Uma mistura em versão de teste",
+        "type": "study",
+        "paragraphs": [
+          "Você quer aprender a interpretar sem decorar frases, mas ainda usa as fichas para encontrar vocabulário.",
+          "Use uma pista da carta e complete: ‘A primeira prática serve para… A segunda serve para… Vou experimentar esta medida… Se eu notar…, ajusto…’. Diga o que pretende manter igual durante o teste."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma prática possível",
+            "paragraphs": [
+              "As taças clássicas me lembram de passar da ficha à leitura e voltar com uma dúvida mais precisa. Leio uma pista, fecho a ficha e tento uma interpretação em voz alta. Uso a mesma pergunta nas duas tentativas. Se estiver apenas repetindo o texto, diminuo a leitura inicial. Se faltar uma palavra, consulto só aquele trecho."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-14-temperance",
+        "imageAlt": "A Temperança, baralho autoral do Luna. Figura alada verte água entre duas taças, junto à margem de um riacho."
+      },
+      {
+        "id": "15-ficha-da-temperanca",
+        "title": "Ficha da Temperança",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Integrar partes com funções diferentes e ajustar a medida conforme o objetivo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Combinar sem dissolver diferenças; moderar sem aceitar qualquer coisa em nome do meio-termo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Taças e passagem do líquido: transferência e ajuste. Apoios em água e terra: condições diferentes podem sustentar o mesmo gesto."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Para que serve cada parte? O que posso ajustar? O que mantenho para comparar? Que sinal me orienta?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Tudo deve ser dividido ao meio” e “Toda diferença pede conciliação.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Não procure a medida perfeita. Escolha um ajuste e veja o que ele faz."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-nem-sempre-metade-de-cada",
+          "02-onde-a-imagem-mostra-uma-passagem",
+          "03-integrar-dividir-ou-eliminar",
+          "04-calibrar-um-gesto-e-combinar-dois-ritmos"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-entre-dois-recipientes",
+          "06-apoiar-se-em-dois-lugares",
+          "07-ajustar-a-medida-ou-trocar-o-objetivo",
+          "08-distribuir-tempo-conforme-a-necessidade"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-mude-uma-coisa-que-voce-consiga-observar",
+          "10-integrar-sem-obrigar-todo-mundo-a-fazer-igual",
+          "11-nem-tudo-precisa-entrar-na-mistura",
+          "12-reformular-equilibre-tudo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-o-que-passa-e-o-que-da-apoio",
+          "14-uma-mistura-em-versao-de-teste",
+          "15-ficha-da-temperanca"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou combinar duas formas de agir, testar uma medida e decidir quando ajustá-la.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-integrar-dividir-ou-eliminar": {
+      "items": {
+        "explicar-o-primeiro-gesto-deixar-o-grupo-tentar-e-voltar-a-explicacao-quando-surgir-uma-duvida-concreta": {
+          "expectedCategoryId": "integracao",
+          "feedback": {
+            "integracao": "As duas partes têm funções diferentes e cada uma informa o uso da outra.",
+            "divisao-automatica": "As duas partes têm funções diferentes e cada uma informa o uso da outra.",
+            "eliminacao": "As duas partes têm funções diferentes e cada uma informa o uso da outra."
+          }
+        },
+        "dar-quinze-minutos-para-cada-parte-independentemente-do-que-o-grupo-ja-entendeu-ou-ainda-precisa-experimentar": {
+          "expectedCategoryId": "divisao-automatica",
+          "feedback": {
+            "integracao": "A igualdade de tempo virou o critério, mesmo que não ajude a atingir o objetivo.",
+            "divisao-automatica": "A igualdade de tempo virou o critério, mesmo que não ajude a atingir o objetivo.",
+            "eliminacao": "A igualdade de tempo virou o critério, mesmo que não ajude a atingir o objetivo."
+          }
+        },
+        "retirar-toda-demonstracao-porque-um-exemplo-anterior-foi-confuso": {
+          "expectedCategoryId": "eliminacao",
+          "feedback": {
+            "integracao": "A proposta descarta uma parte sem conferir qual aspecto dela ainda poderia ajudar.",
+            "divisao-automatica": "A proposta descarta uma parte sem conferir qual aspecto dela ainda poderia ajudar.",
+            "eliminacao": "A proposta descarta uma parte sem conferir qual aspecto dela ainda poderia ajudar."
+          }
+        }
+      }
+    },
+    "08-distribuir-tempo-conforme-a-necessidade": {
+      "expectedOptionId": "encurtar-a-exposicao-manter-um-exemplo-de-referencia-e-usar-o-tempo-liberado-para-tentativas-com-apoio",
+      "feedback": {
+        "manter-o-mesmo-tempo-de-explicacao-e-acrescentar-mais-exemplos-falados-para-reforcar-o-procedimento": "Mais exemplos podem ajudar quando falta compreensão. Aqui, o grupo já entende e precisa experimentar.",
+        "reservar-metade-da-sessao-para-cada-parte-sem-observar-o-que-acontece-durante-a-pratica": "A divisão é fácil de organizar, mas não diz se o tempo acompanha a necessidade do grupo.",
+        "encurtar-a-exposicao-manter-um-exemplo-de-referencia-e-usar-o-tempo-liberado-para-tentativas-com-apoio": "A explicação conserva sua função sem tomar o tempo da prática. O resultado pode orientar o próximo ajuste."
+      }
+    }
+  }
+}

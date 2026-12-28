@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "wands-seven-defending-a-criterion",
+    "contentVersion": 1,
+    "title": "Sete de Paus — Defender um critério sem transformar toda objeção em ameaça",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir pressão, objeção relevante e evidência para reconsiderar.",
+      "Usar a posição da figura como pergunta sobre sustentação, não como prova de inocência, superioridade ou perseguição.",
+      "Separar um ponto que precisa ser defendido dos meios negociáveis.",
+      "Responder a uma contestação explicando quando manteria ou mudaria de posição."
+    ],
+    "steps": [
+      {
+        "id": "01-por-que-ainda-sustento-esta-escolha",
+        "title": "Por que ainda sustento esta escolha?",
+        "type": "study",
+        "paragraphs": [
+          "O Sete de Paus pode destacar o esforço de sustentar uma posição quando chegam contestações. A pergunta útil não é ‘Como venço todas?’, mas ‘Que razão continua válida, e qual objeção realmente põe essa razão à prova?’.",
+          "Imagine defender que uma aula tenha tempo de prática. O que você precisa preservar: a aprendizagem pela tentativa ou exatamente o número de minutos do primeiro plano?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se três pessoas pedem para mudar uma decisão, você não precisa ceder por contagem. Também não precisa se agarrar à decisão só porque foi sua."
+        }
+      },
+      {
+        "id": "02-altura-e-posicao-nao-razao",
+        "title": "Altura é posição, não razão",
+        "type": "study",
+        "paragraphs": [
+          "Localize a figura em relação ao que está mais acima, mais abaixo ou mais perto dela. Se a altura não estiver clara, observe a orientação da figura e a direção de uma forma próxima."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura ocupa uma posição mais alta’ descreve a composição clássica. ‘Ela está certa porque está acima’ converte posição visual em julgamento sem apresentar uma razão."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-seven",
+        "imageAlt": "Sete de Paus, baralho autoral do Luna. No alto de uma rocha, uma figura segura um bastão em diagonal, enquanto outros bastões sobem das bordas da cena."
+      },
+      {
+        "id": "03-pressao-objecao-ou-evidencia",
+        "title": "Pressão, objeção ou evidência?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo decidiu reservar dez minutos de prática. Classifique o papel que cada fala tem na revisão dessa decisão.",
+        "items": [
+          {
+            "id": "todo-mundo-prefere-terminar-logo-muda-isso-de-uma-vez",
+            "label": "Todo mundo prefere terminar logo; muda isso de uma vez."
+          },
+          {
+            "id": "se-houver-um-unico-conjunto-de-materiais-dez-minutos-talvez-nao-permitam-que-todas-as-pessoas-tentem",
+            "label": "Se houver um único conjunto de materiais, dez minutos talvez não permitam que todas as pessoas tentem."
+          },
+          {
+            "id": "na-rodada-de-teste-apenas-duas-de-seis-pessoas-conseguiram-usar-o-material-antes-de-acabar-o-tempo",
+            "label": "Na rodada de teste, apenas duas de seis pessoas conseguiram usar o material antes de acabar o tempo."
+          }
+        ],
+        "categories": [
+          {
+            "id": "pressao",
+            "label": "Pressão"
+          },
+          {
+            "id": "objecao-relevante",
+            "label": "Objeção relevante"
+          },
+          {
+            "id": "evidencia-para-reconsiderar",
+            "label": "Evidência para reconsiderar"
+          }
+        ]
+      },
+      {
+        "id": "04-o-que-nao-negocio-e-o-que-posso-mudar",
+        "title": "O que não negocio e o que posso mudar?",
+        "type": "study",
+        "paragraphs": [
+          "Você defende que todas as pessoas possam tentar o exercício. Propôs uma mesa única, mas o grupo sugere trabalhar em duplas."
+        ],
+        "blocks": [
+          {
+            "label": "Ponto a preservar",
+            "paragraphs": [
+              "Cada participante precisa ter uma tentativa real, não só assistir."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Meio que pode mudar",
+            "paragraphs": [
+              "Usar uma mesa, trabalhar em duplas ou organizar turnos são formas de distribuir o material. Nenhuma é o objetivo em si."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Defender o objetivo pode exigir abandonar a primeira forma que você escolheu para realizá-lo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-um-bastao-sustentado-outros-que-vem-de-baixo",
+        "title": "Um bastão sustentado, outros que vêm de baixo",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura segura um bastão atravessado diante do corpo; outros seis sobem da parte inferior da cena. Nem todas as pessoas ou fontes dessas direções são mostradas. A imagem pode sugerir pressão sobre uma posição sem dizer que todas as objeções têm a mesma origem.",
+          "Escolha na carta do Luna uma relação entre posição e direção, ou entre a figura e o que ocupa seu entorno. Pense em duas objeções a uma proposta. Que diferença entre elas você perderia se as tratasse como um ataque único?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-seven",
+        "imageAlt": "Sete de Paus, baralho autoral do Luna. No alto de uma rocha, uma figura segura um bastão em diagonal, enquanto outros bastões sobem das bordas da cena."
+      },
+      {
+        "id": "06-o-que-a-posicao-ajuda-e-o-que-dificulta",
+        "title": "O que a posição ajuda — e o que dificulta?",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica, a figura ocupa terreno mais alto. Essa posição pode evocar uma vantagem para sustentar o gesto ou um lugar estreito em que mudar de posição é difícil.",
+          "Quando a vantagem de conhecer o projeto ajuda a defender uma decisão? Quando dificulta perceber uma falha?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Conhecer o projeto ajuda a explicar por que certa condição importa. Também pode fazer você esquecer o que uma pessoa nova não sabe. A posição de quem conhece bem o plano é um recurso, não a medida de toda objeção."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-objecoes-nao-precisam-receber-a-mesma-resposta",
+        "title": "Objeções não precisam receber a mesma resposta",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega diz que a cor da capa não é sua preferida. Outra mostra que o título se mistura ao fundo e fica difícil de ler na distância prevista.",
+          "Separe o que pede consideração de gosto e o que pede um teste de leitura. Diga a que objetivo cada resposta serviria."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "Posso ouvir a preferência de cor sem refazer o trabalho por obrigação. A dificuldade de ler o título testa uma condição que já assumimos. Vale conferir o contraste antes de defender a capa."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-defender-o-proposito-sob-contestacao",
+        "title": "Defender o propósito sob contestação",
+        "paragraphs": [
+          "A atividade foi aprovada para que todas as pessoas tentem um gesto. Uma colega pede que a prática inteira vire demonstração para acabar mais cedo. Outra mostrou que os turnos atuais deixam metade da turma sem material."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta sustenta o objetivo e responde à objeção que trouxe evidência?",
+        "options": [
+          {
+            "id": "manter-o-plano-original-inteiro-porque-abrir-uma-excecao-enfraqueceria-a-decisao",
+            "label": "Manter o plano original inteiro, porque abrir uma exceção enfraqueceria a decisão."
+          },
+          {
+            "id": "manter-a-tentativa-de-cada-pessoa-como-criterio-e-testar-duplas-ou-turnos-menores-para-repartir-o-material",
+            "label": "Manter a tentativa de cada pessoa como critério e testar duplas ou turnos menores para repartir o material."
+          },
+          {
+            "id": "trocar-tudo-por-demonstracao-para-encerrar-a-discussao",
+            "label": "Trocar tudo por demonstração para encerrar a discussão."
+          }
+        ]
+      },
+      {
+        "id": "09-responder-ao-criterio-nao-a-cada-provocacao",
+        "title": "Responder ao critério, não a cada provocação",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa diz que sua atividade é ‘complicada demais’. Seu objetivo é descobrir se a primeira instrução permite começar.",
+          "Formule uma pergunta que localize a objeção sem responder com uma crítica à pessoa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Em que ponto você deixou de saber o que fazer: na escolha do material ou no primeiro movimento?’ A resposta pode indicar um problema no formato. Discutir se a palavra ‘complicada’ foi justa não resolve a instrução."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-declare-antes-o-que-faria-voce-mudar",
+        "title": "Declare antes o que faria você mudar",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma decisão simples. Complete: ‘Sustento esta escolha porque… Se eu observar…, vou reconsiderar…’. A condição precisa poder acontecer e ser reconhecida."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um critério de revisão",
+            "paragraphs": [
+              "Mantenho uma instrução escrita para que as pessoas possam reler. Se uma pessoa de teste não conseguir localizar o primeiro gesto sem ajuda, vou mudar a ordem ou acrescentar uma demonstração. Não preciso esperar que todo o material seja rejeitado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-continuar-defendendo-tambem-tem-custo",
+        "title": "Continuar defendendo também tem custo",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas pedem mudança de cor no cartaz. A cor passa no teste de legibilidade, ninguém combinou uma paleta fixa e comparar mais versões consumiria o tempo de conferir a informação principal."
+        ],
+        "blocks": [
+          {
+            "label": "Sustentar o que importa",
+            "paragraphs": [
+              "Conferimos se o título é legível e os dados estão corretos. A cor pode mudar se não prejudicar essas condições."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Transformar toda preferência em confronto",
+            "paragraphs": [
+              "Defender a cor como se trocar o tom colocasse todo o projeto em risco."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O esforço de defender vale melhor quando existe algo importante a proteger. Negociar um detalhe não precisa ser derrota."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-todo-mundo-esta-contra-voce",
+        "title": "Reformular “todo mundo está contra você”",
+        "type": "study",
+        "paragraphs": [
+          "O Sete de Paus mostra que todo mundo está contra você; não ceda em nada.",
+          "Seu grupo questiona duas partes de uma proposta: o horário interfere na participação e o nome não agrada a todos.",
+          "Reescreva separando as objeções. Nomeie uma condição relevante e um detalhe que pode ser negociado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘As objeções não dizem a mesma coisa. Vale conferir quais horários permitem participação e manter esse critério. O nome pode ser ajustado sem mudar o objetivo do encontro.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-posicao-e-uma-direcao",
+        "title": "Lembre a posição e uma direção",
+        "type": "study",
+        "paragraphs": [
+          "Lembre como a figura está colocada na cena clássica e de onde parecem vir os outros bastões. Diga uma coisa que você ainda não sabe sobre essas direções."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua lembrança ou escolha outra relação visível. A figura pode estar sob pressão sem que todas as demandas sejam iguais. Antes de responder, descubra qual delas afeta a razão da sua escolha."
+        ],
+        "cardId": "wands-seven",
+        "imageAlt": "Sete de Paus, baralho autoral do Luna. No alto de uma rocha, uma figura segura um bastão em diagonal, enquanto outros bastões sobem das bordas da cena."
+      },
+      {
+        "id": "14-o-que-defendo-o-que-negocio-e-o-que-me-faria-mudar",
+        "title": "O que defendo, o que negocio e o que me faria mudar",
+        "type": "study",
+        "paragraphs": [
+          "Seu grupo decidiu que as legendas de uma mostra devem ser legíveis sem que a visitante precise se aproximar muito. Uma pessoa quer usar uma fonte mais decorativa. Outra mostra que a impressão atual fica difícil de ler sob a luz da sala.",
+          "Escolha uma pista visual e complete: ‘Sustento… A razão é… Posso negociar… A objeção que merece teste é… Se o teste mostrar…, vou rever…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "O bastão diante da figura clássica me lembra de dizer o que estou sustentando. Defendo a leitura à distância, não uma fonte específica. Posso experimentar outra letra. Testo as duas impressões na luz da sala. Se a fonte atual não puder ser lida, mudo a impressão ou a tipografia para preservar o objetivo."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-seven",
+        "imageAlt": "Sete de Paus, baralho autoral do Luna. No alto de uma rocha, uma figura segura um bastão em diagonal, enquanto outros bastões sobem das bordas da cena."
+      },
+      {
+        "id": "15-ficha-do-sete-de-paus",
+        "title": "Ficha do Sete de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Sustentar uma posição justificável diante de contestações."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Defender um critério sem tratar toda objeção como ataque nem transformar sua primeira escolha em algo intocável."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Postura e bastão diante do corpo: esforço de sustentação. Bastões vindos de baixo: pressões de origem não inteiramente visível. Terreno elevado: posição, não prova de mérito."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que vale defender e por quê? O que posso negociar? Qual objeção testa o critério? Que evidência faria mudar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Preciso vencer todas as objeções” e “A carta confirmou que estou sendo perseguida.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Mudar de posição por uma boa razão é diferente de largar a razão só para sair da pressão."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-por-que-ainda-sustento-esta-escolha",
+          "02-altura-e-posicao-nao-razao",
+          "03-pressao-objecao-ou-evidencia",
+          "04-o-que-nao-negocio-e-o-que-posso-mudar"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-um-bastao-sustentado-outros-que-vem-de-baixo",
+          "06-o-que-a-posicao-ajuda-e-o-que-dificulta",
+          "07-objecoes-nao-precisam-receber-a-mesma-resposta",
+          "08-defender-o-proposito-sob-contestacao"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-responder-ao-criterio-nao-a-cada-provocacao",
+          "10-declare-antes-o-que-faria-voce-mudar",
+          "11-continuar-defendendo-tambem-tem-custo",
+          "12-reformular-todo-mundo-esta-contra-voce"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-posicao-e-uma-direcao",
+          "14-o-que-defendo-o-que-negocio-e-o-que-me-faria-mudar",
+          "15-ficha-do-sete-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou defender o que importa, ajustar o que é negociável e reconhecer uma razão para mudar de posição.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-pressao-objecao-ou-evidencia": {
+      "items": {
+        "todo-mundo-prefere-terminar-logo-muda-isso-de-uma-vez": {
+          "expectedCategoryId": "pressao",
+          "feedback": {
+            "pressao": "A fala pede que a mudança aconteça. Não mostra como terminar mais cedo preservaria a finalidade da prática.",
+            "objecao-relevante": "A fala pede que a mudança aconteça. Não mostra como terminar mais cedo preservaria a finalidade da prática.",
+            "evidencia-para-reconsiderar": "A fala pede que a mudança aconteça. Não mostra como terminar mais cedo preservaria a finalidade da prática."
+          }
+        },
+        "se-houver-um-unico-conjunto-de-materiais-dez-minutos-talvez-nao-permitam-que-todas-as-pessoas-tentem": {
+          "expectedCategoryId": "objecao-relevante",
+          "feedback": {
+            "pressao": "Aponta uma condição ligada ao objetivo, mas ainda pede conferir material, turnos e duração.",
+            "objecao-relevante": "Aponta uma condição ligada ao objetivo, mas ainda pede conferir material, turnos e duração.",
+            "evidencia-para-reconsiderar": "Aponta uma condição ligada ao objetivo, mas ainda pede conferir material, turnos e duração."
+          }
+        },
+        "na-rodada-de-teste-apenas-duas-de-seis-pessoas-conseguiram-usar-o-material-antes-de-acabar-o-tempo": {
+          "expectedCategoryId": "evidencia-para-reconsiderar",
+          "feedback": {
+            "pressao": "É um resultado observado que desafia o plano atual. Ele não diz que a prática deve acabar; indica que a forma escolhida não deu oportunidade a todo o grupo.",
+            "objecao-relevante": "É um resultado observado que desafia o plano atual. Ele não diz que a prática deve acabar; indica que a forma escolhida não deu oportunidade a todo o grupo.",
+            "evidencia-para-reconsiderar": "É um resultado observado que desafia o plano atual. Ele não diz que a prática deve acabar; indica que a forma escolhida não deu oportunidade a todo o grupo."
+          }
+        }
+      }
+    },
+    "08-defender-o-proposito-sob-contestacao": {
+      "expectedOptionId": "manter-a-tentativa-de-cada-pessoa-como-criterio-e-testar-duplas-ou-turnos-menores-para-repartir-o-material",
+      "feedback": {
+        "manter-o-plano-original-inteiro-porque-abrir-uma-excecao-enfraqueceria-a-decisao": "Você protege a forma escolhida, mas deixa sem resposta o dado de que parte da turma não pôde tentar.",
+        "manter-a-tentativa-de-cada-pessoa-como-criterio-e-testar-duplas-ou-turnos-menores-para-repartir-o-material": "Preserva o propósito e muda o meio que não o cumpriu. A próxima rodada permite conferir se o ajuste ajudou.",
+        "trocar-tudo-por-demonstracao-para-encerrar-a-discussao": "O formato seria mais curto, mas já não atenderia ao objetivo aprovado de cada pessoa fazer uma tentativa."
+      }
+    }
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "lesson": {
+    "id": "cups-nine-naming-what-satisfied",
+    "contentVersion": 1,
+    "title": "Nove de Copas — O que me satisfez, exatamente?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir desejo, satisfação observada e expectativa de perfeição.",
+      "Usar a composição da carta para pensar no que alguém já tem à disposição.",
+      "Nomear o que foi suficiente para uma experiência sem negar suas limitações.",
+      "Reconhecer um critério próprio, sem usar aprovação alheia como substituto."
+    ],
+    "steps": [
+      {
+        "id": "01-suficiente-para-que",
+        "title": "Suficiente para quê?",
+        "type": "study",
+        "paragraphs": [
+          "O Nove de Copas pode chamar atenção para uma satisfação concreta. Se você queria conversar com calma e conseguiu, pode reconhecer isso mesmo que o encontro tenha começado atrasado. Estar satisfeita com uma parte não obriga a aprovar o conjunto nem a querer sempre a mesma coisa.",
+          "Imagine um encontro que não saiu como planejado, mas atendeu ao que você mais queria dele. Qual parte vale nomear?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode gostar do jantar mesmo que a sobremesa tenha virado uma experiência de arqueologia."
+        }
+      },
+      {
+        "id": "02-o-que-esta-reunido-ao-redor-da-figura",
+        "title": "O que está reunido ao redor da figura?",
+        "type": "study",
+        "paragraphs": [
+          "Localize a figura e um conjunto de elementos perto dela. Se as taças não estiverem nítidas, descreva uma repetição de formas, o enquadramento ou a distância entre a figura e o fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Há uma fileira de taças atrás da figura’ descreve a prancha clássica. ‘Ela conseguiu tudo o que queria’ acrescenta uma história que a fileira não conta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-nine",
+        "imageAlt": "Nove de Copas, baralho autoral do Luna. Uma figura está sentada num banco com os braços cruzados, diante de um tecido azul com nove taças douradas dispostas em arco."
+      },
+      {
+        "id": "03-desejo-satisfacao-ou-exigencia-de-perfeicao",
+        "title": "Desejo, satisfação ou exigência de perfeição?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa participou de uma roda de leitura. Classifique o que cada frase informa.",
+        "items": [
+          {
+            "id": "eu-queria-conseguir-ler-um-trecho-meu-sem-me-apressar",
+            "label": "Eu queria conseguir ler um trecho meu sem me apressar."
+          },
+          {
+            "id": "consegui-ler-no-meu-ritmo-foi-isso-que-me-deixou-contente",
+            "label": "Consegui ler no meu ritmo. Foi isso que me deixou contente."
+          },
+          {
+            "id": "so-vai-valer-se-eu-nao-tiver-nenhuma-duvida-sobre-a-minha-leitura",
+            "label": "Só vai valer se eu não tiver nenhuma dúvida sobre a minha leitura."
+          }
+        ],
+        "categories": [
+          {
+            "id": "desejo",
+            "label": "Desejo"
+          },
+          {
+            "id": "satisfacao-reconhecida",
+            "label": "Satisfação reconhecida"
+          },
+          {
+            "id": "exigencia-de-perfeicao",
+            "label": "Exigência de perfeição"
+          }
+        ]
+      },
+      {
+        "id": "04-estar-contente-nao-e-ter-sido-aplaudida",
+        "title": "Estar contente não é ter sido aplaudida",
+        "type": "study",
+        "paragraphs": [
+          "Depois de ler um texto em voz alta, você gostou de ter mantido as pausas que ensaiou. Uma ouvinte elogiou a escolha do texto."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Nove de Copas",
+            "paragraphs": [
+              "O que me satisfez, segundo o que eu queria praticar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Seis de Paus",
+            "paragraphs": [
+              "O que outra pessoa reconheceu e até onde vai esse reconhecimento?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Seu critério era o ritmo. O elogio foi sobre a escolha do texto. As duas informações têm valor e não precisam confirmar uma à outra."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-nove-tacas-a-vista",
+        "title": "Nove taças à vista",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, nove taças aparecem dispostas atrás de uma figura sentada. O arranjo pode sugerir algo reunido e disponível para ser apreciado. A imagem não informa o que há nas taças, como chegaram ali ou se bastam à figura.",
+          "Escolha na arte do Luna uma pista de agrupamento ou destaque. Use-a para perguntar o que já está presente numa experiência, antes de listar o que ainda deveria ser acrescentado."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-nine",
+        "imageAlt": "Nove de Copas, baralho autoral do Luna. Uma figura está sentada num banco com os braços cruzados, diante de um tecido azul com nove taças douradas dispostas em arco."
+      },
+      {
+        "id": "06-a-postura-nao-responde-pela-pessoa",
+        "title": "A postura não responde pela pessoa",
+        "type": "study",
+        "paragraphs": [
+          "Os braços cruzados e a posição sentada da figura clássica podem sugerir contentamento, reserva ou simplesmente uma pose.",
+          "O que muda entre ‘A figura aparece instalada diante de um conjunto organizado’ e ‘Ela está plenamente realizada’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase pode ser examinada na imagem. A segunda exigiria conhecer a experiência da figura, não apenas sua postura."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-quando-o-que-se-queria-muda-durante-a-experiencia",
+        "title": "Quando o que se queria muda durante a experiência",
+        "type": "study",
+        "paragraphs": [
+          "Você foi à oficina para terminar um desenho. Não terminou, mas descobriu uma maneira de misturar cores que quer voltar a testar.",
+          "Nomeie o objetivo não atendido e a descoberta que lhe deu satisfação. Não use um para apagar a outra."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma formulação",
+            "paragraphs": [
+              "Não terminei o desenho. Gostei de descobrir uma combinação de cores. Posso querer outra sessão para concluir o desenho e ainda valorizar o que aconteceu nesta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-reconhecer-a-satisfacao-sem-completar-a-historia",
+        "title": "Reconhecer a satisfação sem completar a história",
+        "paragraphs": [
+          "Você queria voltar a desenhar por prazer. Fez um esboço, gostou da sessão e não ficou satisfeita com o acabamento."
+        ],
+        "type": "single-choice",
+        "question": "Qual relato respeita os dois dados?",
+        "options": [
+          {
+            "id": "a-tentativa-nao-contou-porque-eu-nao-gostei-do-acabamento",
+            "label": "A tentativa não contou, porque eu não gostei do acabamento."
+          },
+          {
+            "id": "a-sessao-me-deu-o-prazer-que-eu-queria-recuperar-o-esboco-ainda-pode-mudar-se-eu-quiser-trabalha-lo",
+            "label": "A sessão me deu o prazer que eu queria recuperar. O esboço ainda pode mudar, se eu quiser trabalhá-lo."
+          },
+          {
+            "id": "como-gostei-de-fazer-o-desenho-deve-estar-bom-para-todo-mundo",
+            "label": "Como gostei de fazer, o desenho deve estar bom para todo mundo."
+          }
+        ]
+      },
+      {
+        "id": "09-qual-parte-vale-repetir",
+        "title": "Qual parte vale repetir?",
+        "type": "study",
+        "paragraphs": [
+          "Você gostou de uma sessão de leitura, mas não sabe se foi a duração curta, o texto escolhido ou o silêncio antes da conversa.",
+          "Escolha uma condição que queira experimentar novamente. Diga o que observaria sem decidir que encontrou a única causa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma tentativa",
+            "paragraphs": [
+              "Deixo um minuto de silêncio antes da conversa e observo se consigo formular melhor minha pergunta. Uma boa sessão não prova que essa pausa funcionará para todas as pessoas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-desfrutar-sem-transformar-em-tarefa",
+        "title": "Desfrutar sem transformar em tarefa",
+        "type": "study",
+        "paragraphs": [
+          "Você gostou de fazer uma colagem pequena. Alguém sugeriu que faça uma série toda semana, mas isso não é o que você quer agora.",
+          "Nomeie o que quer conservar e o compromisso que não precisa assumir."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "‘Quero guardar o prazer de montar esta imagem. Talvez faça outra quando tiver vontade; não quero transformar isso numa série semanal.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-nove-e-dez-quem-pode-responder-pela-experiencia",
+        "title": "Nove e Dez: quem pode responder pela experiência?",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Pergunta do Nove de Copas",
+            "paragraphs": [
+              "O que me satisfez nesta roda, mesmo que alguém tenha vivido a experiência de outro modo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dez de Copas",
+            "paragraphs": [
+              "Que condições ajudaram pessoas diferentes a participar? O que precisamos ouvir antes de dizer que funcionou para o grupo?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma satisfação pessoal pode ser nomeada em primeira pessoa. Uma avaliação compartilhada exige mais de uma voz."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-seu-desejo-vai-se-realizar",
+        "title": "Reformular “seu desejo vai se realizar”",
+        "type": "study",
+        "paragraphs": [
+          "O Nove de Copas garante que você vai conseguir o que deseja.",
+          "Reescreva para alguém que acabou de experimentar uma oficina. Troque a previsão por uma pergunta que ajude a reconhecer o que já foi satisfatório."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘O que você esperava poder fazer e conseguiu experimentar hoje? Você pode valorar esse resultado sem concluir que a oficina sempre vai atender ao que procura.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-arranjo-depois-confira-seu-alcance",
+        "title": "Lembre o arranjo, depois confira seu alcance",
+        "type": "study",
+        "paragraphs": [
+          "Lembre onde as taças aparecem em relação à figura clássica. Diga uma coisa que o arranjo mostra e outra que ele não permite concluir."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a posição ou escolha outro detalhe desta arte. Um conjunto visível pode lembrar o que já está presente. Para dizer se foi suficiente, ainda precisamos saber o que alguém procurava."
+        ],
+        "cardId": "cups-nine",
+        "imageAlt": "Nove de Copas, baralho autoral do Luna. Uma figura está sentada num banco com os braços cruzados, diante de um tecido azul com nove taças douradas dispostas em arco."
+      },
+      {
+        "id": "14-uma-satisfacao-com-nome-e-contorno",
+        "title": "Uma satisfação com nome e contorno",
+        "type": "study",
+        "paragraphs": [
+          "Você queria apresentar uma leitura de Tarô sem recitar significados. Conseguiu explicar uma associação com suas palavras. Tropeçou no fechamento e ainda quer praticá-lo.",
+          "Escolha uma pista visual e complete: ‘Eu queria… Consegui… Isso me satisfez porque… Ainda quero trabalhar… Uma coisa não anula a outra porque…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "As taças reunidas na prancha clássica me lembram de olhar para o que está disponível. Eu queria sustentar uma associação própria; consegui ligar o detalhe à pergunta. Quero treinar a última frase. Ela não precisa já estar boa para que eu reconheça o que consegui fazer."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-nine",
+        "imageAlt": "Nove de Copas, baralho autoral do Luna. Uma figura está sentada num banco com os braços cruzados, diante de um tecido azul com nove taças douradas dispostas em arco."
+      },
+      {
+        "id": "15-ficha-do-nove-de-copas",
+        "title": "Ficha do Nove de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer uma satisfação a partir do que de fato importava."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Apreciar o que aconteceu sem exigir perfeição nem declarar o desejo de outra pessoa atendido."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Taças dispostas em conjunto: algo reunido e visível. Figura sentada: uma postura que admite leitura, não prova de realização."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que eu queria? O que aconteceu? O que me satisfez? Que parte ainda quero mudar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Meu desejo está garantido” e “Se faltou algo, não valeu.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Dizer ‘isso me bastou hoje’ não é desistir de melhorar amanhã."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-suficiente-para-que",
+          "02-o-que-esta-reunido-ao-redor-da-figura",
+          "03-desejo-satisfacao-ou-exigencia-de-perfeicao",
+          "04-estar-contente-nao-e-ter-sido-aplaudida"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-nove-tacas-a-vista",
+          "06-a-postura-nao-responde-pela-pessoa",
+          "07-quando-o-que-se-queria-muda-durante-a-experiencia",
+          "08-reconhecer-a-satisfacao-sem-completar-a-historia"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-qual-parte-vale-repetir",
+          "10-desfrutar-sem-transformar-em-tarefa",
+          "11-nove-e-dez-quem-pode-responder-pela-experiencia",
+          "12-reformular-seu-desejo-vai-se-realizar"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-arranjo-depois-confira-seu-alcance",
+          "14-uma-satisfacao-com-nome-e-contorno",
+          "15-ficha-do-nove-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer uma satisfação concreta sem pedir que ela resolvesse toda a experiência.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-desejo-satisfacao-ou-exigencia-de-perfeicao": {
+      "items": {
+        "eu-queria-conseguir-ler-um-trecho-meu-sem-me-apressar": {
+          "expectedCategoryId": "desejo",
+          "feedback": {
+            "desejo": "Você sabe o que importava para a pessoa; ainda não sabe como foi a leitura.",
+            "satisfacao-reconhecida": "Você sabe o que importava para a pessoa; ainda não sabe como foi a leitura.",
+            "exigencia-de-perfeicao": "Você sabe o que importava para a pessoa; ainda não sabe como foi a leitura."
+          }
+        },
+        "consegui-ler-no-meu-ritmo-foi-isso-que-me-deixou-contente": {
+          "expectedCategoryId": "satisfacao-reconhecida",
+          "feedback": {
+            "desejo": "A pessoa identifica o que aconteceu e por que isso atendeu ao que desejava.",
+            "satisfacao-reconhecida": "A pessoa identifica o que aconteceu e por que isso atendeu ao que desejava.",
+            "exigencia-de-perfeicao": "A pessoa identifica o que aconteceu e por que isso atendeu ao que desejava."
+          }
+        },
+        "so-vai-valer-se-eu-nao-tiver-nenhuma-duvida-sobre-a-minha-leitura": {
+          "expectedCategoryId": "exigencia-de-perfeicao",
+          "feedback": {
+            "desejo": "A frase troca um objetivo concreto por uma condição absoluta que pode excluir uma experiência já satisfatória.",
+            "satisfacao-reconhecida": "A frase troca um objetivo concreto por uma condição absoluta que pode excluir uma experiência já satisfatória.",
+            "exigencia-de-perfeicao": "A frase troca um objetivo concreto por uma condição absoluta que pode excluir uma experiência já satisfatória."
+          }
+        }
+      }
+    },
+    "08-reconhecer-a-satisfacao-sem-completar-a-historia": {
+      "expectedOptionId": "a-sessao-me-deu-o-prazer-que-eu-queria-recuperar-o-esboco-ainda-pode-mudar-se-eu-quiser-trabalha-lo",
+      "feedback": {
+        "a-tentativa-nao-contou-porque-eu-nao-gostei-do-acabamento": "O acabamento continua em aberto. Isso não responde pela experiência de ter voltado a desenhar.",
+        "a-sessao-me-deu-o-prazer-que-eu-queria-recuperar-o-esboco-ainda-pode-mudar-se-eu-quiser-trabalha-lo": "A resposta reconhece a satisfação pelo critério escolhido sem declarar o desenho pronto.",
+        "como-gostei-de-fazer-o-desenho-deve-estar-bom-para-todo-mundo": "O prazer em fazer não informa como outras pessoas avaliariam o resultado."
+      }
+    }
+  }
+}

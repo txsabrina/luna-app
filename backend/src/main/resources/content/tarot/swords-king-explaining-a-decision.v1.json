@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "swords-king-explaining-a-decision",
+    "contentVersion": 1,
+    "title": "Rei de Espadas — Uma decisão que outras pessoas podem examinar",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir critério, evidência relevante e decisão.",
+      "Aplicar a mesma medida a casos diferentes, incluindo o caso que você prefere.",
+      "Explicar um resultado sem esconder o custo ou fingir neutralidade perfeita.",
+      "Indicar que evidência justificaria reconsiderar a aplicação do critério."
+    ],
+    "steps": [
+      {
+        "id": "01-eu-decidi-nao-explica-a-decisao",
+        "title": "“Eu decidi” não explica a decisão",
+        "type": "study",
+        "paragraphs": [
+          "O Rei de Espadas pode evocar a responsabilidade de decidir e tornar examinável o caminho até a decisão. Isso exige dizer qual é o critério, quais dados ele usa e como foi aplicado. Quem discorda ainda pode entender o que foi feito, apontar um erro ou propor rever uma condição.",
+          "Imagine escolher um texto para uma leitura curta. Que critério você conseguiria declarar antes de saber quem escreveu?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma regra não fica mais clara porque foi pronunciada de um trono."
+        }
+      },
+      {
+        "id": "02-autoridade-desenhada-nao-comprova-justica",
+        "title": "Autoridade desenhada não comprova justiça",
+        "type": "study",
+        "paragraphs": [
+          "Escolha uma pista de centralidade, posição ou direção. Se a espada estiver visível, descreva sua relação com a figura. Se não, observe como o assento, o fundo ou a escala organizam o olhar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura sustenta uma espada diante de si’ descreve uma relação na cena clássica. ‘Ela decide de forma imparcial’ exigiria conhecer o critério e sua aplicação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-king",
+        "imageAlt": "Rei de Espadas, baralho autoral do Luna. Uma figura coroada está sentada de frente num trono e segura uma espada erguida. Há árvores, pássaros e nuvens ao fundo."
+      },
+      {
+        "id": "03-criterio-evidencia-ou-decisao",
+        "title": "Critério, evidência ou decisão?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma equipe seleciona exemplos para uma prática de Tarô. Classifique a função de cada frase.",
+        "items": [
+          {
+            "id": "o-exemplo-precisa-mostrar-uma-pista-da-carta-e-liga-la-a-pergunta",
+            "label": "O exemplo precisa mostrar uma pista da carta e ligá-la à pergunta."
+          },
+          {
+            "id": "no-exemplo-da-abertura-a-autora-localiza-a-trouxa-mas-nao-diz-como-ela-responde-a-pergunta",
+            "label": "No exemplo da abertura, a autora localiza a trouxa, mas não diz como ela responde à pergunta."
+          },
+          {
+            "id": "nao-usamos-a-abertura-nesta-rodada-porque-a-ligacao-com-a-pergunta-ainda-nao-esta-explicita",
+            "label": "Não usamos a abertura nesta rodada porque a ligação com a pergunta ainda não está explícita."
+          }
+        ],
+        "categories": [
+          {
+            "id": "criterio-anunciado",
+            "label": "Critério anunciado"
+          },
+          {
+            "id": "evidencia-relevante",
+            "label": "Evidência relevante"
+          },
+          {
+            "id": "decisao-explicada",
+            "label": "Decisão explicada"
+          }
+        ]
+      },
+      {
+        "id": "04-definir-uma-direcao-e-sustentar-um-julgamento",
+        "title": "Definir uma direção e sustentar um julgamento",
+        "type": "study",
+        "paragraphs": [
+          "Uma equipe quer ensinar observação de cartas. Há vários exemplos prontos; só dois cabem no encontro."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Rei de Paus",
+            "paragraphs": [
+              "Qual é a direção da aula e que escolhas posso delegar a quem prepara os exemplos?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei de Espadas",
+            "paragraphs": [
+              "Quando for necessário escolher entre os exemplos, que condição vai valer para todos e que evidência sustenta o resultado?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A direção permite que pessoas diferentes trabalhem para um fim comum. O critério sustenta uma decisão quando as opções precisam ser comparadas."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-posicao-frontal-e-a-espada",
+        "title": "A posição frontal e a espada",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, a figura sentada volta-se para quem observa e segura uma espada erguida. A composição pode evocar um ato de decisão exposto ao exame. Não demonstra que quem ocupa a posição conhece todos os fatos.",
+          "Escolha uma pista de direção ou destaque na carta do Luna. Use-a para imaginar uma decisão que pode ser explicada por um critério escrito, mesmo na ausência de quem a tomou."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-king",
+        "imageAlt": "Rei de Espadas, baralho autoral do Luna. Uma figura coroada está sentada de frente num trono e segura uma espada erguida. Há árvores, pássaros e nuvens ao fundo."
+      },
+      {
+        "id": "06-um-dado-impressionante-pode-ser-irrelevante",
+        "title": "Um dado impressionante pode ser irrelevante",
+        "type": "study",
+        "paragraphs": [
+          "Duas propostas competem por um espaço curto. O objetivo é permitir que iniciantes façam uma observação após a demonstração. Uma proposta tem mais ilustrações elegantes; a outra mostra um gesto e reserva tempo para tentar.",
+          "Que dado responde ao propósito? Que característica ainda pode ser apreciada sem decidir este caso?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A possibilidade de ver e repetir o gesto responde ao objetivo. A elegância pode importar em outra seleção, mas não substitui uma chance real de praticar neste encontro."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-criterio-anunciado-ou-regra-criada-para-este-resultado",
+        "title": "Critério anunciado ou regra criada para este resultado?",
+        "type": "study",
+        "paragraphs": [
+          "O grupo aprovou até cinco minutos por leitura. Depois de medir os textos, alguém quer contar o tempo de modo diferente para incluir sua autora favorita.",
+          "Diga a diferença entre corrigir uma medição e criar uma exceção depois de conhecer o resultado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "Se a medição usou a versão errada, aplico a mesma regra ao texto certo. Se decidirmos excluir o tempo de apresentação do título, precisamos explicar o motivo e medir todas as propostas da mesma maneira."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-uma-decisao-que-continua-valendo-se-os-nomes-mudarem",
+        "title": "Uma decisão que continua valendo se os nomes mudarem",
+        "paragraphs": [
+          "Uma atividade cabe em quatro minutos; outra, em oito. O critério publicado é até cinco minutos e uma tentativa real por participante. A atividade de quatro minutos atende às duas condições. A de oito é a sua favorita."
+        ],
+        "type": "single-choice",
+        "question": "Qual decisão aplica a medida anunciada?",
+        "options": [
+          {
+            "id": "escolher-a-de-oito-minutos-e-justificar-pela-qualidade-que-voce-atribui-a-ela",
+            "label": "Escolher a de oito minutos e justificar pela qualidade que você atribui a ela."
+          },
+          {
+            "id": "escolher-a-de-quatro-explicar-as-duas-condicoes-e-deixar-a-atividade-de-oito-para-um-recorte-em-que-ela-caiba",
+            "label": "Escolher a de quatro, explicar as duas condições e deixar a atividade de oito para um recorte em que ela caiba."
+          },
+          {
+            "id": "escolher-a-de-quatro-sem-explicar-pois-o-grupo-ja-sabe-quem-tem-autoridade-para-decidir",
+            "label": "Escolher a de quatro sem explicar, pois o grupo já sabe quem tem autoridade para decidir."
+          }
+        ]
+      },
+      {
+        "id": "09-o-criterio-tambem-pode-precisar-de-revisao",
+        "title": "O critério também pode precisar de revisão",
+        "type": "study",
+        "paragraphs": [
+          "A regra de até cinco minutos foi aplicada igualmente. Uma proposta curta ocupa três minutos só com montagem; outra usa todo o tempo para a prática. A regra não distinguia essas partes.",
+          "Mostre por que a aplicação pode ter sido coerente e, ainda assim, o critério pode não proteger o objetivo. Proponha como revisar sem trocar a regra só para um caso."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma revisão",
+            "paragraphs": [
+              "Todos foram medidos pelo tempo total, como combinado. Se a meta é garantir prática, explicito quanto tempo precisa sobrar para ela. Aplico essa revisão aos casos relevantes com a mudança declarada."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-de-uma-razao-nao-uma-nota-sobre-a-pessoa",
+        "title": "Dê uma razão, não uma nota sobre a pessoa",
+        "type": "study",
+        "paragraphs": [
+          "Uma proposta não foi escolhida. A autora pergunta se o grupo achou a atividade ruim.",
+          "Explique a decisão de um jeito que ela possa contestar com um dado, sem transformar a seleção numa avaliação geral."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma explicação",
+            "paragraphs": [
+              "‘Nesta edição, precisávamos de uma atividade que usasse apenas os materiais já disponíveis. Sua proposta pede duas coisas que ainda não temos. Se você mostrar que há uma versão equivalente com o material atual, podemos reavaliar pelo mesmo critério.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-ouvir-o-impacto-e-responder-pelo-criterio",
+        "title": "Ouvir o impacto e responder pelo critério",
+        "type": "study",
+        "paragraphs": [
+          "Uma decisão desagradou parte do grupo. Uma pessoa relata um efeito que a coordenação não tinha previsto."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Rei de Copas",
+            "paragraphs": [
+              "Quem foi afetado e o que o relato revela sobre o custo da decisão?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Rei de Espadas",
+            "paragraphs": [
+              "O relato traz evidência de que aplicamos mal a medida, ou mostra que a própria medida deixou algo importante de fora?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Considerar o impacto ajuda a julgar melhor. Explicar o critério ajuda a dizer com precisão o que merece ser revisto."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-razao-exige-ignorar-quem-se-afeta",
+        "title": "Reformular “a razão exige ignorar quem se afeta”",
+        "type": "study",
+        "paragraphs": [
+          "O Rei de Espadas manda decidir com lógica e ignorar o que as pessoas sentem ou relatam.",
+          "Reescreva para uma equipe que escolhe um formato de oficina. Inclua um critério, um relato relevante e uma condição para rever a decisão."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Escolha o formato pelo número de pessoas que de fato conseguem tentar. Ouça quem não conseguiu começar. Se o teste mostrar que o formato escolhido deixou parte da turma sem uma tentativa real, revise a decisão ou a forma de aplicar o critério.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-espada-e-o-lugar-de-onde-ela-e-vista",
+        "title": "Lembre a espada e o lugar de onde ela é vista",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica de decisão representada. Que informação seria necessária para avaliar uma decisão real?"
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua pista ou escolha outra. Uma espada e um assento podem representar autoridade. Para examinar seu uso, ainda são necessários o critério, o dado e a forma como eles se ligam."
+        ],
+        "cardId": "swords-king",
+        "imageAlt": "Rei de Espadas, baralho autoral do Luna. Uma figura coroada está sentada de frente num trono e segura uma espada erguida. Há árvores, pássaros e nuvens ao fundo."
+      },
+      {
+        "id": "14-uma-medida-dois-casos-uma-condicao-de-revisao",
+        "title": "Uma medida, dois casos, uma condição de revisão",
+        "type": "study",
+        "paragraphs": [
+          "Você seleciona uma atividade para ensinar a diferença entre observação e associação. O critério anunciado é: caber em cinco minutos e permitir que cada iniciante formule uma frase própria. A atividade A dura quatro minutos, mas só pede repetir frases prontas. A B tem prática própria, mas dura seis minutos. A autora de B diz que o minuto extra é de apresentação e pode ser cortado sem retirar a tentativa.",
+          "Escolha uma pista visual e complete: ‘O critério é… Com o que foi mostrado, A… e B… Antes de fechar, verifico… Se essa verificação mostrar…, decido… Se houver a mesma hipótese em outro caso…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma decisão possível",
+            "paragraphs": [
+              "A espada clássica me lembra de manter as duas condições separadas. A cabe no tempo, mas não oferece formulação própria. B permite a tentativa, mas ainda excede o tempo. Testo a versão curta de B com a mesma medida. Se couber e preservar a tentativa, ela passa. Se qualquer outra proposta trouxer uma versão revisada no mesmo momento, aplico a mesma verificação. Se nenhuma atender, não declaro uma vencedora só para encerrar a reunião."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-king",
+        "imageAlt": "Rei de Espadas, baralho autoral do Luna. Uma figura coroada está sentada de frente num trono e segura uma espada erguida. Há árvores, pássaros e nuvens ao fundo."
+      },
+      {
+        "id": "15-ficha-do-rei-de-espadas",
+        "title": "Ficha do Rei de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Declarar a medida, aplicá-la a evidências pertinentes e responder pela conclusão."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Decidir sem esconder preferências, congelar critérios ineficazes ou confundir autoridade com prova."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Espada erguida: distinção e decisão possíveis. Posição frontal e trono: autoridade representada, não competência ou imparcialidade comprovadas."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Qual medida vale? Que dado conta? Como ela se aplica a outro caso? O que faria rever a decisão ou o próprio critério?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Quem tem autoridade sempre tem razão” e “Para decidir, preciso fingir que ninguém será afetado”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma decisão vira explicável quando outras pessoas conseguem ver o caminho que levou até ela."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-eu-decidi-nao-explica-a-decisao",
+          "02-autoridade-desenhada-nao-comprova-justica",
+          "03-criterio-evidencia-ou-decisao",
+          "04-definir-uma-direcao-e-sustentar-um-julgamento"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-posicao-frontal-e-a-espada",
+          "06-um-dado-impressionante-pode-ser-irrelevante",
+          "07-criterio-anunciado-ou-regra-criada-para-este-resultado",
+          "08-uma-decisao-que-continua-valendo-se-os-nomes-mudarem"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-o-criterio-tambem-pode-precisar-de-revisao",
+          "10-de-uma-razao-nao-uma-nota-sobre-a-pessoa",
+          "11-ouvir-o-impacto-e-responder-pelo-criterio",
+          "12-reformular-a-razao-exige-ignorar-quem-se-afeta"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-espada-e-o-lugar-de-onde-ela-e-vista",
+          "14-uma-medida-dois-casos-uma-condicao-de-revisao",
+          "15-ficha-do-rei-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou aplicar uma medida a casos diferentes, explicar a decisão e dizer que evidência faria você revê-la.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-criterio-evidencia-ou-decisao": {
+      "items": {
+        "o-exemplo-precisa-mostrar-uma-pista-da-carta-e-liga-la-a-pergunta": {
+          "expectedCategoryId": "criterio-anunciado",
+          "feedback": {
+            "criterio-anunciado": "Diz o que um exemplo precisa fazer para entrar.",
+            "evidencia-relevante": "Diz o que um exemplo precisa fazer para entrar.",
+            "decisao-explicada": "Diz o que um exemplo precisa fazer para entrar."
+          }
+        },
+        "no-exemplo-da-abertura-a-autora-localiza-a-trouxa-mas-nao-diz-como-ela-responde-a-pergunta": {
+          "expectedCategoryId": "evidencia-relevante",
+          "feedback": {
+            "criterio-anunciado": "Localiza uma parte do exemplo que pode ser examinada contra o critério.",
+            "evidencia-relevante": "Localiza uma parte do exemplo que pode ser examinada contra o critério.",
+            "decisao-explicada": "Localiza uma parte do exemplo que pode ser examinada contra o critério."
+          }
+        },
+        "nao-usamos-a-abertura-nesta-rodada-porque-a-ligacao-com-a-pergunta-ainda-nao-esta-explicita": {
+          "expectedCategoryId": "decisao-explicada",
+          "feedback": {
+            "criterio-anunciado": "Aplica a medida ao que foi observado e explica o resultado.",
+            "evidencia-relevante": "Aplica a medida ao que foi observado e explica o resultado.",
+            "decisao-explicada": "Aplica a medida ao que foi observado e explica o resultado."
+          }
+        }
+      }
+    },
+    "08-uma-decisao-que-continua-valendo-se-os-nomes-mudarem": {
+      "expectedOptionId": "escolher-a-de-quatro-explicar-as-duas-condicoes-e-deixar-a-atividade-de-oito-para-um-recorte-em-que-ela-caiba",
+      "feedback": {
+        "escolher-a-de-oito-minutos-e-justificar-pela-qualidade-que-voce-atribui-a-ela": "A qualidade percebida não substitui a condição de tempo já usada para comparar propostas.",
+        "escolher-a-de-quatro-explicar-as-duas-condicoes-e-deixar-a-atividade-de-oito-para-um-recorte-em-que-ela-caiba": "A decisão aplica a mesma medida e não precisa declarar a outra atividade inferior em qualquer contexto.",
+        "escolher-a-de-quatro-sem-explicar-pois-o-grupo-ja-sabe-quem-tem-autoridade-para-decidir": "O resultado pode coincidir com o critério, mas a autoridade não permite que as pessoas examinem sua aplicação."
+      }
+    }
+  }
+}

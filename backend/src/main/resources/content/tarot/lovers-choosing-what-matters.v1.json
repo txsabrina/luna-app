@@ -1,0 +1,502 @@
+{
+  "lesson": {
+    "id": "lovers-choosing-what-matters",
+    "contentVersion": 1,
+    "title": "Os Enamorados: escolher sem apagar o que importa",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir atração, valor, consentimento e compromisso.",
+      "Usar a imagem para pensar relações sem adivinhar sentimentos.",
+      "Formular uma leitura que reconheça o custo de uma escolha.",
+      "Separar o que posso decidir do que precisa de acordo."
+    ],
+    "steps": [
+      {
+        "id": "01-o-que-uma-escolha-torna-real",
+        "title": "O que uma escolha torna real",
+        "type": "study",
+        "paragraphs": [
+          "Os Enamorados podem falar de vínculos e daquilo que escolhemos assumir. Ter vontade de participar de um projeto não é o mesmo que valorizar seu objetivo, e nenhuma das duas coisas equivale a prometer uma entrega. Nesta aula, vamos separar essas camadas.",
+          "Imagine receber dois convites interessantes para a mesma noite. O que você quer em cada um? O que mudaria se aceitasse?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Duas possibilidades podem entusiasmar você. O calendário costuma ser menos impressionável."
+        }
+      },
+      {
+        "id": "02-observe-relacoes-nao-romances",
+        "title": "Observe relações, não romances",
+        "type": "study",
+        "paragraphs": [
+          "Escolha duas figuras ou dois elementos da cena. Descreva a distância, a direção ou a posição entre eles. Se não conseguir distinguir um olhar, descreva onde cada elemento está."
+        ],
+        "blocks": [
+          {
+            "label": "Ver a diferença",
+            "paragraphs": [
+              "‘As figuras ocupam lados diferentes da cena’ pode ser conferido. ‘Uma delas está esperando ser escolhida’ atribui uma vontade que a posição, sozinha, não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-06-lovers",
+        "imageAlt": "Os Enamorados, baralho autoral do Luna. Duas pessoas em pé entre árvores, sob uma figura de asas vermelhas."
+      },
+      {
+        "id": "03-desejo-valor-compromisso-ou-consentimento",
+        "title": "Desejo, valor, compromisso ou consentimento?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Quatro frases aparecem durante o convite para um trabalho em dupla. Classifique o que cada frase expressa em primeiro plano.",
+        "items": [
+          {
+            "id": "tenho-vontade-de-criar-com-voce",
+            "label": "Tenho vontade de criar com você."
+          },
+          {
+            "id": "para-mim-e-importante-que-as-duas-pessoas-possam-decidir",
+            "label": "Para mim, é importante que as duas pessoas possam decidir."
+          },
+          {
+            "id": "combinamos-que-eu-entrego-o-rascunho-na-terca",
+            "label": "Combinamos que eu entrego o rascunho na terça."
+          },
+          {
+            "id": "entendi-como-voce-quer-usar-meu-desenho-e-concordo-com-esse-uso",
+            "label": "Entendi como você quer usar meu desenho e concordo com esse uso."
+          }
+        ],
+        "categories": [
+          {
+            "id": "desejo",
+            "label": "Desejo"
+          },
+          {
+            "id": "valor",
+            "label": "Valor"
+          },
+          {
+            "id": "compromisso",
+            "label": "Compromisso"
+          },
+          {
+            "id": "consentimento",
+            "label": "Consentimento"
+          }
+        ]
+      },
+      {
+        "id": "04-um-convite-ainda-e-uma-pergunta",
+        "title": "Um convite ainda é uma pergunta",
+        "type": "study",
+        "paragraphs": [
+          "Uma amiga convida você para ilustrar um conto. Você adora a história, mas ainda não sabe como serão divididas as decisões."
+        ],
+        "blocks": [
+          {
+            "label": "Tenho vontade",
+            "paragraphs": [
+              "O interesse é real. Você já pode dizer que gostou da ideia."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Aceito a proposta",
+            "paragraphs": [
+              "Antes de assumir o trabalho, você pode perguntar quem decide a versão final e combinar o que cada pessoa vai entregar."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "O convite abre uma conversa. O entusiasmo não precisa responder por tudo o que ainda está em aberto."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-tres-figuras-mais-de-um-foco",
+        "title": "Três figuras, mais de um foco",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica Waite–Smith, duas figuras humanas aparecem sob uma figura alada. A composição permite olhar para o encontro e também para algo que o enquadra. Uma leitura possível é perguntar quais valores orientam o vínculo, além da atração imediata.",
+          "Na carta do Luna, encontre uma relação entre elementos mais próximos e mais afastados ou entre o alto e a parte inferior. O que muda quando você desloca a atenção de uma figura para a cena como um todo?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-06-lovers",
+        "imageAlt": "Os Enamorados, baralho autoral do Luna. Duas pessoas em pé entre árvores, sob uma figura de asas vermelhas."
+      },
+      {
+        "id": "06-duas-arvores-nao-distribuem-culpa",
+        "title": "Duas árvores não distribuem culpa",
+        "type": "study",
+        "paragraphs": [
+          "Na versão clássica, as árvores atrás das figuras não têm os mesmos elementos. Uma delas traz uma serpente. A diferença pode ser usada para falar de perspectivas distintas, sem atribuir virtude, culpa ou um destino a cada figura.",
+          "Duas pessoas querem criar juntas. Uma valoriza autonomia; a outra, decisões em comum. Como descrever essa diferença sem transformar uma preferência em defeito?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma descrição",
+            "paragraphs": [
+              "‘Elas dão pesos diferentes à hora de decidir.’ Isso descreve uma diferença a negociar, não diz que uma delas é egoísta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-a-montanha-que-o-encontro-nao-elimina",
+        "title": "A montanha que o encontro não elimina",
+        "type": "study",
+        "paragraphs": [
+          "Há uma montanha no fundo da versão clássica. Nesta leitura, ela ajuda a lembrar que afinidade e dificuldade podem coexistir. Gostar da mesma ideia não torna iguais os recursos de cada pessoa.",
+          "Duas pessoas querem ensaiar uma música. Só uma consegue praticar nos fins de semana.",
+          "Nomeie o que já é compartilhado e o que ainda precisa ser combinado. Não trate a diferença de horário como indiferença."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "A música é um objetivo comum. O horário ainda é um problema de coordenação. Antes de interpretar o desencontro como falta de vontade, vale perguntar que frequência cabe para as duas."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-posso-perguntar-em-vez-de-adivinhar",
+        "title": "O que posso perguntar, em vez de adivinhar?",
+        "paragraphs": [
+          "Você mostrou o início de um projeto a uma amiga. Ela gostou do material. Você quer saber se ela toparia colaborar."
+        ],
+        "type": "single-choice",
+        "question": "Qual leitura usa Os Enamorados sem falar pela sua amiga?",
+        "options": [
+          {
+            "id": "ela-elogiou-o-comeco-entao-posso-tratar-a-colaboracao-como-aceita",
+            "label": "Ela elogiou o começo, então posso tratar a colaboração como aceita."
+          },
+          {
+            "id": "posso-dizer-o-que-gostaria-de-criar-juntas-e-perguntar-se-esse-formato-faz-sentido-para-ela",
+            "label": "Posso dizer o que gostaria de criar juntas e perguntar se esse formato faz sentido para ela."
+          },
+          {
+            "id": "posso-inferir-pelos-proximos-elogios-ate-onde-ela-se-comprometeria",
+            "label": "Posso inferir pelos próximos elogios até onde ela se comprometeria."
+          }
+        ]
+      },
+      {
+        "id": "09-dois-valores-podem-pedir-escolhas-diferentes",
+        "title": "Dois valores podem pedir escolhas diferentes",
+        "type": "study",
+        "paragraphs": [
+          "Você gosta de aprender em grupo e de ter uma noite livre para trabalhar sem agenda. Um encontro ocuparia essa noite.",
+          "Nomeie o que cada escolha preserva e o que ela custa. Não tente provar que uma das preferências não importa."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Ir ao encontro preserva a troca e custa uma noite de trabalho solo. Ficar preserva a concentração e adia o contato com o grupo. A leitura ajuda a tornar a escolha visível; não escolhe por você."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-experimentar-nao-e-prometer-a-temporada",
+        "title": "Experimentar não é prometer a temporada",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Experimentar",
+            "paragraphs": [
+              "‘Posso ir ao primeiro ensaio e depois dizer se quero continuar.’ O acordo tem duração e condição de retorno."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Assumir",
+            "paragraphs": [
+              "‘Posso participar dos ensaios de terça até a apresentação.’ O grupo pode organizar o trabalho contando com essa presença."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Que problema surge se uma pessoa entender o primeiro acordo e a outra contar com o segundo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma escolha pode ser revisável e ainda ser real, desde que as pessoas saibam o que foi assumido e por quanto tempo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-conversa-com-a-sua-propria-escolha",
+        "title": "Uma conversa com a sua própria escolha",
+        "type": "study",
+        "paragraphs": [
+          "Para uma colaboração fictícia, complete mentalmente: ‘Eu quero… Para mim importa… Posso assumir… Preciso combinar…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta possível",
+            "paragraphs": [
+              "Quero ilustrar o conto. Para mim, importa decidir como meu desenho será usado. Posso entregar um esboço. Preciso combinar com a autora quem aprova o desenho final."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Os quatro começos de frase não dizem a mesma coisa. Separá-los ajuda a transformar afinidade em um acordo que se entende."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-com-qual-projeto-eu-me-comprometo",
+        "title": "Com qual projeto eu me comprometo?",
+        "paragraphs": [
+          "Duas propostas atraem você. Uma pede encontros fixos e a chance de decidir em grupo. A outra pede uma contribuição individual e deixa o horário livre. Você quer preservar uma noite sem compromisso fixo e só consegue assumir uma proposta."
+        ],
+        "type": "single-choice",
+        "question": "Qual raciocínio respeita o critério que você declarou?",
+        "options": [
+          {
+            "id": "aceito-a-contribuicao-individual-se-a-tarefa-couber-no-meu-tempo-e-combino-com-clareza-o-que-consigo-entregar",
+            "label": "Aceito a contribuição individual se a tarefa couber no meu tempo e combino com clareza o que consigo entregar."
+          },
+          {
+            "id": "aceito-a-proposta-em-grupo-porque-gostar-de-decidir-junto-faz-o-conflito-de-horario-deixar-de-importar",
+            "label": "Aceito a proposta em grupo porque gostar de decidir junto faz o conflito de horário deixar de importar."
+          },
+          {
+            "id": "aceito-as-duas-e-aviso-depois-quando-descobrir-qual-ficou-mais-facil",
+            "label": "Aceito as duas e aviso depois, quando descobrir qual ficou mais fácil."
+          }
+        ]
+      },
+      {
+        "id": "13-lembre-uma-relacao-revele-uma-pista",
+        "title": "Lembre uma relação, revele uma pista",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma relação visível na cena clássica. Diga uma coisa que ela mostra e outra que ela não permite saber."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Agora escolha uma relação que aparece nesta arte. Você pode trocar a pista lembrada. Uma posição ou distância pode sustentar uma leitura sobre vínculo; não confirma o que alguém deseja."
+        ],
+        "cardId": "major-06-lovers",
+        "imageAlt": "Os Enamorados, baralho autoral do Luna. Duas pessoas em pé entre árvores, sob uma figura de asas vermelhas."
+      },
+      {
+        "id": "14-uma-escolha-com-valor-custo-e-conversa",
+        "title": "Uma escolha com valor, custo e conversa",
+        "type": "study",
+        "paragraphs": [
+          "Você quer participar de um projeto em dupla, mas tem tempo para contribuir só com a abertura, não com a obra inteira.",
+          "Escolha uma pista da carta. Complete: ‘Essa pista me ajuda a perguntar o que valorizo. O que consigo assumir é… O custo ou limite é… Antes de fechar, quero combinar…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "Na cena clássica, as figuras dividem um espaço sem ocupar o mesmo lugar. Isso me faz pensar numa colaboração em que as contribuições não precisam ser iguais. Posso assumir a abertura, não o restante. Preciso saber se a outra pessoa aceita essa divisão."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "major-06-lovers",
+        "imageAlt": "Os Enamorados, baralho autoral do Luna. Duas pessoas em pé entre árvores, sob uma figura de asas vermelhas."
+      },
+      {
+        "id": "15-ficha-dos-enamorados",
+        "title": "Ficha dos Enamorados",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Vínculo e escolhas que tornam visível o que importa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Desejar não é consentir; consentir não é prometer além do combinado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas",
+            "paragraphs": [
+              "Figuras e espaço entre elas: relação. Presença alada: um contexto mais amplo para o encontro. Árvores distintas: diferenças que coexistem. Montanha: dificuldade que a afinidade não elimina."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que quero? O que importa? Qual custo assumo? O que só a outra pessoa pode responder?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta revela quem ama você ou decide com quem deve ficar."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Uma escolha sua não precisa vir com uma certeza sobre a outra pessoa."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-o-que-uma-escolha-torna-real",
+          "02-observe-relacoes-nao-romances",
+          "03-desejo-valor-compromisso-ou-consentimento",
+          "04-um-convite-ainda-e-uma-pergunta"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-tres-figuras-mais-de-um-foco",
+          "06-duas-arvores-nao-distribuem-culpa",
+          "07-a-montanha-que-o-encontro-nao-elimina",
+          "08-o-que-posso-perguntar-em-vez-de-adivinhar"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-dois-valores-podem-pedir-escolhas-diferentes",
+          "10-experimentar-nao-e-prometer-a-temporada",
+          "11-uma-conversa-com-a-sua-propria-escolha",
+          "12-com-qual-projeto-eu-me-comprometo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-uma-relacao-revele-uma-pista",
+          "14-uma-escolha-com-valor-custo-e-conversa",
+          "15-ficha-dos-enamorados"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou fazer uma escolha que nomeia um valor e um custo, sem decidir no lugar de outra pessoa.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-desejo-valor-compromisso-ou-consentimento": {
+      "items": {
+        "tenho-vontade-de-criar-com-voce": {
+          "expectedCategoryId": "desejo",
+          "feedback": {
+            "desejo": "Expressa interesse, sem combinar uma entrega nem indicar que a proposta já foi aceita.",
+            "valor": "Expressa interesse, sem combinar uma entrega nem indicar que a proposta já foi aceita.",
+            "compromisso": "Expressa interesse, sem combinar uma entrega nem indicar que a proposta já foi aceita.",
+            "consentimento": "Expressa interesse, sem combinar uma entrega nem indicar que a proposta já foi aceita."
+          }
+        },
+        "para-mim-e-importante-que-as-duas-pessoas-possam-decidir": {
+          "expectedCategoryId": "valor",
+          "feedback": {
+            "desejo": "Expressa o critério que pode orientar a escolha, não uma tarefa já assumida.",
+            "valor": "Expressa o critério que pode orientar a escolha, não uma tarefa já assumida.",
+            "compromisso": "Expressa o critério que pode orientar a escolha, não uma tarefa já assumida.",
+            "consentimento": "Expressa o critério que pode orientar a escolha, não uma tarefa já assumida."
+          }
+        },
+        "combinamos-que-eu-entrego-o-rascunho-na-terca": {
+          "expectedCategoryId": "compromisso",
+          "feedback": {
+            "desejo": "Indica o que foi assumido e quando a outra pessoa pode contar com isso.",
+            "valor": "Indica o que foi assumido e quando a outra pessoa pode contar com isso.",
+            "compromisso": "Indica o que foi assumido e quando a outra pessoa pode contar com isso.",
+            "consentimento": "Indica o que foi assumido e quando a outra pessoa pode contar com isso."
+          }
+        },
+        "entendi-como-voce-quer-usar-meu-desenho-e-concordo-com-esse-uso": {
+          "expectedCategoryId": "consentimento",
+          "feedback": {
+            "desejo": "Autoriza um uso específico. Não autoriza outros usos nem cria uma obrigação além do combinado.",
+            "valor": "Autoriza um uso específico. Não autoriza outros usos nem cria uma obrigação além do combinado.",
+            "compromisso": "Autoriza um uso específico. Não autoriza outros usos nem cria uma obrigação além do combinado.",
+            "consentimento": "Autoriza um uso específico. Não autoriza outros usos nem cria uma obrigação além do combinado."
+          }
+        }
+      }
+    },
+    "08-o-que-posso-perguntar-em-vez-de-adivinhar": {
+      "expectedOptionId": "posso-dizer-o-que-gostaria-de-criar-juntas-e-perguntar-se-esse-formato-faz-sentido-para-ela",
+      "feedback": {
+        "ela-elogiou-o-comeco-entao-posso-tratar-a-colaboracao-como-aceita": "O elogio é informação sobre o que ela viu. Não é uma resposta a uma proposta de trabalho.",
+        "posso-dizer-o-que-gostaria-de-criar-juntas-e-perguntar-se-esse-formato-faz-sentido-para-ela": "A leitura põe o vínculo e a escolha em conversa, sem atribuir à outra pessoa uma vontade que ela não expressou.",
+        "posso-inferir-pelos-proximos-elogios-ate-onde-ela-se-comprometeria": "Observar reações pode orientar uma conversa, mas não substitui perguntar o que ela quer e pode assumir."
+      }
+    },
+    "12-com-qual-projeto-eu-me-comprometo": {
+      "expectedOptionId": "aceito-a-contribuicao-individual-se-a-tarefa-couber-no-meu-tempo-e-combino-com-clareza-o-que-consigo-entregar",
+      "feedback": {
+        "aceito-a-contribuicao-individual-se-a-tarefa-couber-no-meu-tempo-e-combino-com-clareza-o-que-consigo-entregar": "A escolha considera o valor declarado e ainda reconhece que trabalho flexível também tem custo e compromisso.",
+        "aceito-a-proposta-em-grupo-porque-gostar-de-decidir-junto-faz-o-conflito-de-horario-deixar-de-importar": "Decidir junto é um valor possível, mas a escolha omite a condição de horário em vez de negociá-la.",
+        "aceito-as-duas-e-aviso-depois-quando-descobrir-qual-ficou-mais-facil": "Você preserva as opções por um tempo, mas deixa outras pessoas contando com dois compromissos que não pode sustentar."
+      }
+    }
+  }
+}

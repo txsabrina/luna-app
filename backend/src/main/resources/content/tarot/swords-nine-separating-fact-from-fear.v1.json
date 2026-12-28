@@ -1,0 +1,457 @@
+{
+  "lesson": {
+    "id": "swords-nine-separating-fact-from-fear",
+    "contentVersion": 1,
+    "title": "Nove de Espadas — O que aconteceu e o que ainda temo?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Separar fato conhecido, desfecho temido e dúvida verificável.",
+      "Descrever a cena sem inventar a causa da preocupação.",
+      "Identificar uma pergunta que ajude a preparar o próximo passo.",
+      "Reconhecer o que ainda não pode ser resolvido, sem desqualificar a preocupação."
+    ],
+    "steps": [
+      {
+        "id": "01-uma-preocupacao-nao-precisa-virar-noticia",
+        "title": "Uma preocupação não precisa virar notícia",
+        "type": "study",
+        "paragraphs": [
+          "O Nove de Espadas pode pôr em foco o que acontece quando uma possibilidade difícil começa a ocupar nossa atenção. A preocupação é uma experiência real. O desfecho que ela imagina não se torna um fato por parecer vívido. Nesta aula, vamos dar nome às duas coisas.",
+          "Uma leitora ainda não respondeu ao seu texto. Qual é a informação que você tem? Qual frase começaria com ‘Tenho receio de que…’?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Seu pensamento pode ensaiar o pior final. Isso não significa que a história já chegou lá."
+        }
+      },
+      {
+        "id": "02-descreva-a-postura-sem-escrever-a-noticia",
+        "title": "Descreva a postura sem escrever a notícia",
+        "type": "study",
+        "paragraphs": [
+          "Localize a figura e um detalhe que a enquadre. Se a posição das mãos não estiver clara, descreva a direção do corpo ou o contraste entre a figura e o fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura cobre o rosto com as mãos’ descreve a cena clássica. ‘Ela acabou de receber uma notícia terrível’ atribui uma causa que não aparece na imagem."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-nine",
+        "imageAlt": "Nove de Espadas, baralho autoral do Luna. Uma figura sentada na cama cobre o rosto com as mãos. Atrás dela há uma fileira de espadas na horizontal, e a colcha tem rosas e símbolos."
+      },
+      {
+        "id": "03-fato-receio-ou-pergunta",
+        "title": "Fato, receio ou pergunta?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa enviou um texto para uma leitura coletiva. Classifique o que cada frase expressa.",
+        "items": [
+          {
+            "id": "enviei-o-texto-na-terca-e-ainda-nao-recebi-resposta",
+            "label": "Enviei o texto na terça e ainda não recebi resposta."
+          },
+          {
+            "id": "tenho-receio-de-que-ninguem-queira-ler-o-que-escrevi",
+            "label": "Tenho receio de que ninguém queira ler o que escrevi."
+          },
+          {
+            "id": "a-organizacao-ja-divulgou-a-data-em-que-vai-responder",
+            "label": "A organização já divulgou a data em que vai responder?"
+          }
+        ],
+        "categories": [
+          {
+            "id": "fato-conhecido",
+            "label": "Fato conhecido"
+          },
+          {
+            "id": "desfecho-temido",
+            "label": "Desfecho temido"
+          },
+          {
+            "id": "duvida-verificavel",
+            "label": "Dúvida verificável"
+          }
+        ]
+      },
+      {
+        "id": "04-o-pior-ainda-nao-aconteceu-ou-essa-tentativa-terminou",
+        "title": "O pior ainda não aconteceu, ou essa tentativa terminou?",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas prepararam uma leitura. Uma aguarda a lista de selecionadas. A outra já recebeu o aviso de que o encontro foi cancelado."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Nove de Espadas",
+            "paragraphs": [
+              "Que parte do que estou antecipando ainda não aconteceu? O que posso conferir sem presumir o resultado?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Dez de Espadas",
+            "paragraphs": [
+              "Com o cancelamento confirmado, o que não será mais entregue neste encontro? Quem precisa saber?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Levar um receio a sério não é agir como se ele já tivesse se tornado fato. Um encerramento confirmado pede outra resposta."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-cama-a-figura-e-a-fileira-de-espadas",
+        "title": "A cama, a figura e a fileira de espadas",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura está sentada na cama, com o rosto coberto pelas mãos. Nove espadas aparecem alinhadas ao fundo. A composição pode sugerir uma preocupação que ocupa a atenção. Ela não identifica o pensamento da figura nem diagnostica o que está vivendo.",
+          "Escolha na arte do Luna um elemento em repetição ou uma diferença de escala e posição. Que parte da cena recebe mais atenção? Dê um exemplo de uma coisa tomar muito espaço na atenção sem se tornar mais provável por isso."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-nine",
+        "imageAlt": "Nove de Espadas, baralho autoral do Luna. Uma figura sentada na cama cobre o rosto com as mãos. Atrás dela há uma fileira de espadas na horizontal, e a colcha tem rosas e símbolos."
+      },
+      {
+        "id": "06-repetir-a-pergunta-produz-informacao-nova",
+        "title": "Repetir a pergunta produz informação nova?",
+        "type": "study",
+        "paragraphs": [
+          "A organização informou que a lista sai sexta. Na quarta, você já releu várias vezes a mensagem de confirmação do envio.",
+          "O que a mensagem consegue confirmar? O que ela não pode dizer, por mais vezes que você a releia?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Ela confirma que o texto chegou. Não contém a decisão. Se não houver outra informação disponível agora, reler não é um novo teste."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-cuidar-do-possivel-sem-ensaiar-todos-os-finais",
+        "title": "Cuidar do possível sem ensaiar todos os finais",
+        "type": "study",
+        "paragraphs": [
+          "Você vai apresentar amanhã e não sabe se haverá projeção. A equipe ainda não confirmou o equipamento.",
+          "Separe uma verificação, uma preparação que ajuda nos dois cenários e um resultado que você não pode confirmar hoje."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma preparação possível",
+            "paragraphs": [
+              "Pergunto sobre o equipamento e deixo a primeira explicação legível no papel. Isso ajuda com ou sem projeção. Ainda não sei se a turma vai entender a demonstração: só poderei observar durante a prática."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-merece-uma-pergunta-agora",
+        "title": "O que merece uma pergunta agora?",
+        "paragraphs": [
+          "Seu texto foi recebido. O resultado da seleção ainda não saiu. Você teme que o arquivo esteja incompleto porque o enviou às pressas. A organização disse que, se houver problema no arquivo, aceita correções até quinta."
+        ],
+        "type": "single-choice",
+        "question": "Que ação responde à dúvida que pode fazer diferença agora?",
+        "options": [
+          {
+            "id": "conferir-a-copia-enviada-e-confirmar-o-recebimento-das-paginas-se-houver-uma-duvida-concreta",
+            "label": "Conferir a cópia enviada e confirmar o recebimento das páginas se houver uma dúvida concreta."
+          },
+          {
+            "id": "reescrever-o-texto-inteiro-enquanto-imagino-as-criticas-da-selecao",
+            "label": "Reescrever o texto inteiro enquanto imagino as críticas da seleção."
+          },
+          {
+            "id": "assumir-que-a-confirmacao-de-recebimento-garante-a-selecao",
+            "label": "Assumir que a confirmação de recebimento garante a seleção."
+          }
+        ]
+      },
+      {
+        "id": "09-uma-hipotese-pode-ter-mais-de-uma-vizinha",
+        "title": "Uma hipótese pode ter mais de uma vizinha",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega escreveu ‘Precisamos conversar sobre a abertura’.",
+          "Formule duas razões possíveis e uma pergunta que não presuma que qualquer uma delas é verdadeira."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "Talvez ela não tenha entendido a entrada da personagem. Talvez queira propor que a abertura seja lida em outra ocasião. Posso perguntar: ‘Qual parte da abertura você gostaria de conversar?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-adiar-a-investigacao-nao-e-negar-a-preocupacao",
+        "title": "Adiar a investigação não é negar a preocupação",
+        "type": "study",
+        "paragraphs": [
+          "Você só poderá confirmar amanhã qual versão foi impressa. O arquivo correto está separado e ninguém está trabalhando na montagem agora.",
+          "Diga como guardar a dúvida para o momento em que a resposta estará disponível, sem exigir que você deixe de se importar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma formulação",
+            "paragraphs": [
+              "‘Amanhã, confiro a primeira página da cópia impressa com o arquivo. Por enquanto, não sei qual foi usada.’ Ter um ponto de retorno não resolve a dúvida; distingue quando ela pode ser examinada."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-prever-a-reacao-e-preparar-uma-resposta-sao-coisas-diferentes",
+        "title": "Prever a reação e preparar uma resposta são coisas diferentes",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Prever",
+            "paragraphs": [
+              "Vão achar a explicação ruim, então preciso imaginar cada crítica possível antes de mostrar qualquer coisa."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Preparar",
+            "paragraphs": [
+              "Vou pedir a uma pessoa que indique em qual passagem deixou de acompanhar. Com essa resposta, decido onde vale revisar."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Preparar uma pergunta torna possível aprender algo. Não exige reviver antecipadamente todas as reações que você teme."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-se-eu-temo-deve-ser-verdade",
+        "title": "Reformular “se eu temo, deve ser verdade”",
+        "type": "study",
+        "paragraphs": [
+          "O Nove de Espadas confirma que minha preocupação está certa.",
+          "Reescreva para alguém que aguarda uma resposta sobre um rascunho. Preserve a preocupação e identifique uma pergunta verificável."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Estou preocupada porque ainda não sei como o texto foi recebido. Posso conferir quando haverá devolutiva. A reação das leitoras continua em aberto.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-cena-nao-uma-causa",
+        "title": "Lembre a cena, não uma causa",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica da postura e outra do fundo. Diga o que a relação entre elas pode evocar e o que não permite confirmar."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira suas pistas ou escolha outras. Uma cena pode dar forma à preocupação sem informar o que lhe deu origem ou o que virá depois."
+        ],
+        "cardId": "swords-nine",
+        "imageAlt": "Nove de Espadas, baralho autoral do Luna. Uma figura sentada na cama cobre o rosto com as mãos. Atrás dela há uma fileira de espadas na horizontal, e a colcha tem rosas e símbolos."
+      },
+      {
+        "id": "14-o-que-sei-o-que-temo-o-que-posso-conferir",
+        "title": "O que sei, o que temo, o que posso conferir",
+        "type": "study",
+        "paragraphs": [
+          "Você viu que a ordem da leitura de amanhã mudou. Seu nome não aparece na primeira parte. A lista ainda não está completa. Você teme que seu trecho tenha sido retirado.",
+          "Escolha uma pista visual e complete: ‘O que sei é… O que temo é… Posso conferir… Se a resposta não estiver disponível, deixo em aberto…’. Diga qual preparação ainda seria útil."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "A fileira de espadas da cena clássica me lembra de separar pensamentos que chegaram juntos. Sei que meu nome não está na primeira parte de uma lista incompleta. Temo que o trecho tenha sido retirado. Pergunto se a lista já está fechada. Enquanto não sei, guardo o trecho e preparo uma leitura curta, sem anunciar nem minha presença nem minha saída."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-nine",
+        "imageAlt": "Nove de Espadas, baralho autoral do Luna. Uma figura sentada na cama cobre o rosto com as mãos. Atrás dela há uma fileira de espadas na horizontal, e a colcha tem rosas e símbolos."
+      },
+      {
+        "id": "15-ficha-do-nove-de-espadas",
+        "title": "Ficha do Nove de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Distinguir o que se sabe do que se teme e localizar uma dúvida que realmente pode ser conferida."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Reconhecer a preocupação sem convertê-la em certeza ou culpa."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figura na cama e mãos no rosto: postura que pode evocar aflição. Espadas alinhadas: repetição visual, não contagem de problemas ou previsão."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que aconteceu? O que estou antecipando? Que dado posso obter? O que ainda precisa ficar em aberto?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Se me preocupa, é porque vai acontecer” e “É só parar de pensar”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Você pode levar a preocupação a sério sem pedir que ela testemunhe sobre o futuro."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-uma-preocupacao-nao-precisa-virar-noticia",
+          "02-descreva-a-postura-sem-escrever-a-noticia",
+          "03-fato-receio-ou-pergunta",
+          "04-o-pior-ainda-nao-aconteceu-ou-essa-tentativa-terminou"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-cama-a-figura-e-a-fileira-de-espadas",
+          "06-repetir-a-pergunta-produz-informacao-nova",
+          "07-cuidar-do-possivel-sem-ensaiar-todos-os-finais",
+          "08-o-que-merece-uma-pergunta-agora"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-uma-hipotese-pode-ter-mais-de-uma-vizinha",
+          "10-adiar-a-investigacao-nao-e-negar-a-preocupacao",
+          "11-prever-a-reacao-e-preparar-uma-resposta-sao-coisas-diferentes",
+          "12-reformular-se-eu-temo-deve-ser-verdade"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-cena-nao-uma-causa",
+          "14-o-que-sei-o-que-temo-o-que-posso-conferir",
+          "15-ficha-do-nove-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou reconhecer uma preocupação, verificar o que era possível e deixar sem resposta aquilo que ainda não podia ser conhecido.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-fato-receio-ou-pergunta": {
+      "items": {
+        "enviei-o-texto-na-terca-e-ainda-nao-recebi-resposta": {
+          "expectedCategoryId": "fato-conhecido",
+          "feedback": {
+            "fato-conhecido": "A frase registra envio e ausência de resposta até agora. Não transforma o silêncio em decisão.",
+            "desfecho-temido": "A frase registra envio e ausência de resposta até agora. Não transforma o silêncio em decisão.",
+            "duvida-verificavel": "A frase registra envio e ausência de resposta até agora. Não transforma o silêncio em decisão."
+          }
+        },
+        "tenho-receio-de-que-ninguem-queira-ler-o-que-escrevi": {
+          "expectedCategoryId": "desfecho-temido",
+          "feedback": {
+            "fato-conhecido": "A frase nomeia uma possibilidade que preocupa a pessoa, sem dizer que ela já se confirmou.",
+            "desfecho-temido": "A frase nomeia uma possibilidade que preocupa a pessoa, sem dizer que ela já se confirmou.",
+            "duvida-verificavel": "A frase nomeia uma possibilidade que preocupa a pessoa, sem dizer que ela já se confirmou."
+          }
+        },
+        "a-organizacao-ja-divulgou-a-data-em-que-vai-responder": {
+          "expectedCategoryId": "duvida-verificavel",
+          "feedback": {
+            "fato-conhecido": "É possível consultar o aviso ou perguntar à organização. Saber a data ainda não diz qual será a resposta.",
+            "desfecho-temido": "É possível consultar o aviso ou perguntar à organização. Saber a data ainda não diz qual será a resposta.",
+            "duvida-verificavel": "É possível consultar o aviso ou perguntar à organização. Saber a data ainda não diz qual será a resposta."
+          }
+        }
+      }
+    },
+    "08-o-que-merece-uma-pergunta-agora": {
+      "expectedOptionId": "conferir-a-copia-enviada-e-confirmar-o-recebimento-das-paginas-se-houver-uma-duvida-concreta",
+      "feedback": {
+        "conferir-a-copia-enviada-e-confirmar-o-recebimento-das-paginas-se-houver-uma-duvida-concreta": "A ação verifica uma condição que ainda pode ser corrigida. Não tenta adivinhar o resultado da seleção.",
+        "reescrever-o-texto-inteiro-enquanto-imagino-as-criticas-da-selecao": "A reescrita não esclarece se o arquivo chegou completo. Ela responde a uma avaliação que ainda não ocorreu.",
+        "assumir-que-a-confirmacao-de-recebimento-garante-a-selecao": "O recebimento é um dado útil, mas não informa a avaliação."
+      }
+    }
+  }
+}

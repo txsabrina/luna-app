@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "wands-five-comparing-proposals",
+    "contentVersion": 1,
+    "title": "Cinco de Paus — Fazer o desacordo trabalhar a favor da pergunta",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir diversidade de propostas, desacordo produtivo e disputa que impede o trabalho.",
+      "Descrever uma cena movimentada sem presumir agressão ou intenção.",
+      "Construir um teste comparável para ideias que competem entre si.",
+      "Reconhecer quando o problema não está nas propostas, mas no modo como as pessoas conseguem participar."
+    ],
+    "steps": [
+      {
+        "id": "01-nem-todo-atrito-e-o-mesmo-problema",
+        "title": "Nem todo atrito é o mesmo problema",
+        "type": "study",
+        "paragraphs": [
+          "O Cinco de Paus pode pôr em foco esforços que se cruzam. Às vezes, a diferença entre propostas ajuda o grupo a pensar. Em outras situações, interrupções e falta de um critério comum impedem até saber em que as propostas diferem. Antes de pedir que todos concordem, vale descobrir onde o trabalho travou.",
+          "Imagine duas pessoas querendo montar uma exposição de maneiras diferentes. O que seria mais útil descobrir primeiro: qual delas fala com mais convicção ou que problema cada proposta resolve?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Cinco pessoas podem ter cinco boas ideias. Se todas explicarem ao mesmo tempo, o grupo talvez não consiga usar nenhuma."
+        }
+      },
+      {
+        "id": "02-bastoes-que-se-cruzam-intencoes-que-nao-aparecem",
+        "title": "Bastões que se cruzam, intenções que não aparecem",
+        "type": "study",
+        "paragraphs": [
+          "Descreva onde duas linhas ou dois elementos se aproximam, se cruzam ou disputam espaço no seu campo de visão. Se não distinguir os bastões, observe a orientação de duas figuras ou de duas formas."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Dois bastões se cruzam na composição’ descreve uma relação visível. ‘Uma pessoa quer ferir a outra’ atribui uma intenção. A relação entre os bastões não basta para decidir o que as pessoas querem."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-five",
+        "imageAlt": "Cinco de Paus, baralho autoral do Luna. Cinco figuras erguem bastões que se cruzam, com montanhas e torres ao fundo."
+      },
+      {
+        "id": "03-propostas-diferentes-teste-comum-ou-disputa-que-trava",
+        "title": "Propostas diferentes, teste comum ou disputa que trava?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Um grupo está escolhendo como organizar uma mostra. Classifique o que acontece em cada situação.",
+        "items": [
+          {
+            "id": "uma-pessoa-sugere-reunir-os-trabalhos-por-tema-outra-por-data-as-duas-ainda-estao-apresentando-suas-ideias",
+            "label": "Uma pessoa sugere reunir os trabalhos por tema; outra, por data. As duas ainda estão apresentando suas ideias."
+          },
+          {
+            "id": "o-grupo-monta-uma-sequencia-de-cada-tipo-e-pede-a-uma-visitante-de-teste-que-diga-o-que-conseguiu-entender-em-cada-uma",
+            "label": "O grupo monta uma sequência de cada tipo e pede a uma visitante de teste que diga o que conseguiu entender em cada uma."
+          },
+          {
+            "id": "cada-pessoa-interrompe-as-demais-para-defender-sua-ordem-e-nenhuma-consegue-explicar-como-sua-sequencia-funcionaria",
+            "label": "Cada pessoa interrompe as demais para defender sua ordem, e nenhuma consegue explicar como sua sequência funcionaria."
+          }
+        ],
+        "categories": [
+          {
+            "id": "diversidade-de-propostas",
+            "label": "Diversidade de propostas"
+          },
+          {
+            "id": "desacordo-produtivo",
+            "label": "Desacordo produtivo"
+          },
+          {
+            "id": "disputa-que-trava",
+            "label": "Disputa que trava"
+          }
+        ]
+      },
+      {
+        "id": "04-discordar-das-ideias-ou-disputar-a-vez-de-falar",
+        "title": "Discordar das ideias ou disputar a vez de falar?",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas discordam sobre a ordem das imagens. Uma delas fala por cima da outra sempre que ouve a palavra ‘tema’."
+        ],
+        "blocks": [
+          {
+            "label": "Diferença entre propostas",
+            "paragraphs": [
+              "Organizar por tema ou por data pode mudar o que a visitante percebe primeiro. Essa diferença merece ser examinada."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Problema de participação",
+            "paragraphs": [
+              "Se uma proposta não pode ser explicada até o fim, o grupo não tem material suficiente para compará-la."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Resolver a vez de falar não encerra o desacordo. Torna possível descobrir sobre o que, exatamente, se discorda."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-cena-de-treino-disputa-ou-brincadeira",
+        "title": "Uma cena de treino, disputa ou brincadeira?",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, cinco figuras erguem bastões em direções diferentes. A cena pode lembrar treino, competição ou atrito. O desenho não nos dá a fala de ninguém, nem estabelece por si só em que tipo de disputa estamos olhando.",
+          "Na carta do Luna, escolha duas posições ou direções. Formule duas leituras que caberiam na relação que você descreveu. Depois diga que informação separaria uma da outra."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Bastões erguidos em direções diferentes podem lembrar um exercício coletivo mal coordenado ou uma competição. Saber se existe uma regra combinada ajudaria a distinguir os cenários."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-five",
+        "imageAlt": "Cinco de Paus, baralho autoral do Luna. Cinco figuras erguem bastões que se cruzam, com montanhas e torres ao fundo."
+      },
+      {
+        "id": "06-competir-pelo-que",
+        "title": "Competir pelo quê?",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa quer que a mostra seja fácil de percorrer. Outra quer destacar como os desenhos mudaram ao longo do ano. As duas chamam sua proposta de ‘a mais clara’.",
+          "Diga o que ‘clara’ quer dizer para cada pessoa. Que pergunta o grupo precisa responder antes de comparar as montagens?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "Queremos que a visitante encontre rapidamente os temas ou que reconheça a mudança entre o começo e o fim do ano? O mesmo adjetivo pode estar escondendo dois objetivos diferentes."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-regra-que-permita-comparar",
+        "title": "Uma regra que permita comparar",
+        "type": "study",
+        "paragraphs": [
+          "Proponha uma regra curta para que duas ideias recebam a mesma oportunidade de ser entendidas e testadas. A regra deve organizar a comparação, não obrigar o grupo a concordar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma regra",
+            "paragraphs": [
+              "Cada pessoa monta a ordem de três imagens e explica o que quer que a visitante perceba. Ninguém interrompe a explicação. Depois, fazemos a mesma pergunta a quem viu as duas sequências."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-destrava-este-desacordo",
+        "title": "O que destrava este desacordo?",
+        "paragraphs": [
+          "O grupo tem dez minutos e duas propostas de capa. O objetivo já foi combinado: a leitora precisa reconhecer o tema sem ler a legenda. As duas propostas já existem como rascunho."
+        ],
+        "type": "single-choice",
+        "question": "Qual ação ajuda a decidir pelo objetivo, em vez de repetir a disputa?",
+        "options": [
+          {
+            "id": "votar-imediatamente-na-capa-de-que-cada-pessoa-mais-gosta",
+            "label": "Votar imediatamente na capa de que cada pessoa mais gosta."
+          },
+          {
+            "id": "fazer-uma-terceira-capa-com-metade-de-cada-rascunho",
+            "label": "Fazer uma terceira capa com metade de cada rascunho."
+          },
+          {
+            "id": "mostrar-os-dois-rascunhos-sem-legenda-e-perguntar-a-uma-leitora-de-teste-qual-tema-ela-identifica-em-cada-um",
+            "label": "Mostrar os dois rascunhos sem legenda e perguntar a uma leitora de teste qual tema ela identifica em cada um."
+          }
+        ]
+      },
+      {
+        "id": "09-a-proposta-mais-dificil-de-explicar-tambem-merece-espaco",
+        "title": "A proposta mais difícil de explicar também merece espaço",
+        "type": "study",
+        "paragraphs": [
+          "Uma ideia foi apresentada com um desenho pronto. A outra só foi descrita em voz alta. O grupo diz que a primeira é melhor porque conseguiu imaginá-la.",
+          "Diga o que já foi comparado e o que falta comparar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "O grupo já sabe que um desenho comunica a proposta com mais facilidade naquele momento. Ainda não sabe se a outra ideia funcionaria tão bem quando demonstrada com um rascunho equivalente."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-quando-o-teste-nao-escolhe-uma-vencedora",
+        "title": "Quando o teste não escolhe uma vencedora",
+        "type": "study",
+        "paragraphs": [
+          "As visitantes encontram os temas na primeira sequência e percebem melhor a evolução dos desenhos na segunda. Nenhum resultado resolve as duas perguntas ao mesmo tempo.",
+          "Formule uma decisão possível sem dizer que o teste foi inútil. O que o grupo agora precisa priorizar?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma decisão",
+            "paragraphs": [
+              "O teste mostrou uma diferença real. Antes de escolher a ordem, o grupo precisa decidir se quer destacar temas ou transformação. Também pode testar um subtítulo cronológico sem trocar toda a montagem."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-cinco-e-sete-abrir-a-comparacao-ou-sustentar-a-decisao",
+        "title": "Cinco e Sete: abrir a comparação ou sustentar a decisão?",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Pergunta do Cinco de Paus",
+            "paragraphs": [
+              "Estamos comparando propostas pela mesma pergunta? Todas puderam ser apresentadas e testadas?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Sete de Paus",
+            "paragraphs": [
+              "Se já escolhemos um critério e alguém quer abandoná-lo, qual razão ainda o sustenta? Que objeção merece que o revisemos?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "No Cinco, o procedimento de comparação ainda precisa funcionar. No Sete, já existe uma posição cuja sustentação pode ser examinada."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-alguem-tem-de-vencer",
+        "title": "Reformular “alguém tem de vencer”",
+        "type": "study",
+        "paragraphs": [
+          "O Cinco de Paus diz que você precisa derrotar quem discordar de você.",
+          "Duas pessoas querem formatos diferentes para uma oficina. O grupo ainda não deixou claro o que pretende ensinar.",
+          "Reescreva a leitura com uma pergunta para alinhar o objetivo e uma forma de comparar os formatos sem julgar quem os propôs."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Antes de defender um formato, vamos dizer o que as pessoas precisam conseguir fazer no fim. Depois comparamos como cada proposta permite praticar essa habilidade.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-a-relacao-nao-a-intencao",
+        "title": "Lembre a relação, não a intenção",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre como os bastões se relacionam na cena clássica. Diga uma coisa que essa relação mostra e outra que não pode confirmar sobre as figuras."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua lembrança ou escolha outra relação nesta arte. O cruzamento de direções pode ajudar a pensar em esforços que se encontram. A imagem não decide se eles vão cooperar ou competir."
+        ],
+        "cardId": "wands-five",
+        "imageAlt": "Cinco de Paus, baralho autoral do Luna. Cinco figuras erguem bastões que se cruzam, com montanhas e torres ao fundo."
+      },
+      {
+        "id": "14-duas-ideias-uma-forma-justa-de-experimentar",
+        "title": "Duas ideias, uma forma justa de experimentar",
+        "type": "study",
+        "paragraphs": [
+          "Duas pessoas discordam sobre a abertura de uma oficina. Uma quer explicar o material antes de mostrar o gesto; a outra quer demonstrar primeiro. A conversa ficou rápida, e as duas começaram a responder antes de ouvir a proposta inteira.",
+          "Use uma pista da carta e complete: ‘As propostas diferem em… O objetivo comum é… Antes de testar, vamos combinar… Nas duas tentativas, vamos observar…’. Diga o que fará se cada proposta funcionar melhor numa parte diferente."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma prática possível",
+            "paragraphs": [
+              "Os bastões que se cruzam na cena clássica me lembram de separar a disputa de fala da diferença entre as propostas. Para que o grupo consiga começar sozinho, cada pessoa mostra sua abertura sem interrupção. Nas duas, observamos se alguém consegue escolher o material e repetir o gesto. Se uma ajudar na escolha e outra no movimento, testamos uma terceira sequência que use essa diferença."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-five",
+        "imageAlt": "Cinco de Paus, baralho autoral do Luna. Cinco figuras erguem bastões que se cruzam, com montanhas e torres ao fundo."
+      },
+      {
+        "id": "15-ficha-do-cinco-de-paus",
+        "title": "Ficha do Cinco de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Tornar comparáveis esforços ou propostas que se cruzam."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "O atrito pode revelar alternativas ou impedir que elas sejam ouvidas. Nem toda discordância merece o mesmo tipo de resposta."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figuras e bastões em direções diferentes: esforços simultâneos, sem intenção ou resultado confirmado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Discordamos de quê? Qual objetivo compartilhamos? Como cada proposta será ouvida? Que teste vale para as duas?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta prova que alguém é meu adversário” e “Só há progresso quando uma pessoa vence.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "O objetivo não é sair sem discordância. É sair sabendo o que a diferença ajudou a perceber."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-nem-todo-atrito-e-o-mesmo-problema",
+          "02-bastoes-que-se-cruzam-intencoes-que-nao-aparecem",
+          "03-propostas-diferentes-teste-comum-ou-disputa-que-trava",
+          "04-discordar-das-ideias-ou-disputar-a-vez-de-falar"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-cena-de-treino-disputa-ou-brincadeira",
+          "06-competir-pelo-que",
+          "07-uma-regra-que-permita-comparar",
+          "08-o-que-destrava-este-desacordo"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-a-proposta-mais-dificil-de-explicar-tambem-merece-espaco",
+          "10-quando-o-teste-nao-escolhe-uma-vencedora",
+          "11-cinco-e-sete-abrir-a-comparacao-ou-sustentar-a-decisao",
+          "12-reformular-alguem-tem-de-vencer"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-a-relacao-nao-a-intencao",
+          "14-duas-ideias-uma-forma-justa-de-experimentar",
+          "15-ficha-do-cinco-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou transformar um desacordo em uma comparação que o grupo consegue realizar e examinar.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-propostas-diferentes-teste-comum-ou-disputa-que-trava": {
+      "items": {
+        "uma-pessoa-sugere-reunir-os-trabalhos-por-tema-outra-por-data-as-duas-ainda-estao-apresentando-suas-ideias": {
+          "expectedCategoryId": "diversidade-de-propostas",
+          "feedback": {
+            "diversidade-de-propostas": "As opções diferem. Isso ainda não diz se o grupo vai conseguir compará-las.",
+            "desacordo-produtivo": "As opções diferem. Isso ainda não diz se o grupo vai conseguir compará-las.",
+            "disputa-que-trava": "As opções diferem. Isso ainda não diz se o grupo vai conseguir compará-las."
+          }
+        },
+        "o-grupo-monta-uma-sequencia-de-cada-tipo-e-pede-a-uma-visitante-de-teste-que-diga-o-que-conseguiu-entender-em-cada-uma": {
+          "expectedCategoryId": "desacordo-produtivo",
+          "feedback": {
+            "diversidade-de-propostas": "As pessoas discordam, mas aceitam examinar as propostas pela mesma pergunta.",
+            "desacordo-produtivo": "As pessoas discordam, mas aceitam examinar as propostas pela mesma pergunta.",
+            "disputa-que-trava": "As pessoas discordam, mas aceitam examinar as propostas pela mesma pergunta."
+          }
+        },
+        "cada-pessoa-interrompe-as-demais-para-defender-sua-ordem-e-nenhuma-consegue-explicar-como-sua-sequencia-funcionaria": {
+          "expectedCategoryId": "disputa-que-trava",
+          "feedback": {
+            "diversidade-de-propostas": "O formato da discussão impede que as propostas cheguem inteiras à comparação.",
+            "desacordo-produtivo": "O formato da discussão impede que as propostas cheguem inteiras à comparação.",
+            "disputa-que-trava": "O formato da discussão impede que as propostas cheguem inteiras à comparação."
+          }
+        }
+      }
+    },
+    "08-o-que-destrava-este-desacordo": {
+      "expectedOptionId": "mostrar-os-dois-rascunhos-sem-legenda-e-perguntar-a-uma-leitora-de-teste-qual-tema-ela-identifica-em-cada-um",
+      "feedback": {
+        "votar-imediatamente-na-capa-de-que-cada-pessoa-mais-gosta": "A votação mede preferência. Ainda não informa qual rascunho comunica o tema sem a legenda.",
+        "fazer-uma-terceira-capa-com-metade-de-cada-rascunho": "Uma combinação pode valer como outro teste, mas misturar as propostas não demonstra que o tema ficará mais claro.",
+        "mostrar-os-dois-rascunhos-sem-legenda-e-perguntar-a-uma-leitora-de-teste-qual-tema-ela-identifica-em-cada-um": "As propostas recebem a mesma pergunta. A resposta dá ao grupo evidência ligada ao objetivo que ele já escolheu."
+      }
+    }
+  }
+}

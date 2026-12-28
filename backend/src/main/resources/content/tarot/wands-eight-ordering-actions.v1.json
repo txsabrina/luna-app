@@ -1,0 +1,464 @@
+{
+  "lesson": {
+    "id": "wands-eight-ordering-actions",
+    "contentVersion": 1,
+    "title": "Oito de Paus — Quando muita coisa chega, o que vai primeiro?",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir atualização recebida, mudança confirmada e ação liberada.",
+      "Ler direção e movimento sem tirar da imagem um prazo ou uma notícia futura.",
+      "Ordenar ações por dependência e consequência, não pela ordem das mensagens.",
+      "Enviar uma atualização curta que separe o que mudou do que segue em aberto."
+    ],
+    "steps": [
+      {
+        "id": "01-a-velocidade-do-fluxo-nao-escolhe-a-prioridade",
+        "title": "A velocidade do fluxo não escolhe a prioridade",
+        "type": "study",
+        "paragraphs": [
+          "O Oito de Paus pode ajudar a pensar em movimento concentrado: várias coisas chegam ou avançam em pouco tempo. O desafio já não é apenas notar um sinal. É separar o que mudou, o que está confirmado e que ação precisa vir antes de outra.",
+          "Imagine receber, enquanto organiza uma oficina, uma confirmação de sala e uma ideia de cor para o convite. Qual das duas pode mudar o que as pessoas precisam saber agora?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se três mensagens chegam juntas, a última ganha o topo da tela. Isso não quer dizer que ela ganhou a sua prioridade."
+        }
+      },
+      {
+        "id": "02-a-direcao-parece-comum-e-o-ponto-de-chegada",
+        "title": "A direção parece comum. E o ponto de chegada?",
+        "type": "study",
+        "paragraphs": [
+          "Observe a orientação de dois elementos. Se parecem seguir na mesma direção, descreva o alinhamento. Se não houver um alinhamento evidente, compare como os elementos atravessam ou ocupam o espaço da cena."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Os bastões atravessam a imagem em diagonal’ descreve a cena clássica. ‘Vão chegar todos hoje ao mesmo lugar’ acrescenta tempo e destino que a imagem não mostra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-eight",
+        "imageAlt": "Oito de Paus, baralho autoral do Luna. Oito bastões atravessam em diagonal o céu azul e a paisagem de colinas e rio."
+      },
+      {
+        "id": "03-informacao-recebida-confirmacao-ou-acao-liberada",
+        "title": "Informação recebida, confirmação ou ação liberada?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma roda de leitura talvez precise mudar de sala. Classifique o que cada frase autoriza afirmar ou fazer.",
+        "items": [
+          {
+            "id": "uma-pessoa-escreveu-que-ouviu-falar-em-trocar-de-sala",
+            "label": "Uma pessoa escreveu que ouviu falar em trocar de sala."
+          },
+          {
+            "id": "a-equipe-responsavel-confirmou-o-encontro-sera-na-sala-2",
+            "label": "A equipe responsável confirmou: o encontro será na sala 2."
+          },
+          {
+            "id": "com-a-sala-confirmada-a-organizacao-pode-enviar-o-endereco-correto-para-quem-vai-participar",
+            "label": "Com a sala confirmada, a organização pode enviar o endereço correto para quem vai participar."
+          }
+        ],
+        "categories": [
+          {
+            "id": "atualizacao-recebida",
+            "label": "Atualização recebida"
+          },
+          {
+            "id": "mudanca-confirmada",
+            "label": "Mudança confirmada"
+          },
+          {
+            "id": "acao-agora-possivel",
+            "label": "Ação agora possível"
+          }
+        ]
+      },
+      {
+        "id": "04-acompanhar-um-sinal-ou-ordenar-varios",
+        "title": "Acompanhar um sinal ou ordenar vários?",
+        "type": "study",
+        "paragraphs": [
+          "Você enviou um convite. Num primeiro momento, chega uma pergunta sobre o material. Mais tarde, quase juntas, chegam a confirmação da sala, uma mudança na lista de materiais e uma sugestão de imagem para o convite."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Três de Paus",
+            "paragraphs": [
+              "O que a primeira resposta informa sobre a proposta já enviada? O que ainda vale esperar ou perguntar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Oito de Paus",
+            "paragraphs": [
+              "Com várias atualizações disponíveis, o que depende de verificação? O que muda o aviso ao grupo? O que pode esperar?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "No Três, estudamos a qualidade do sinal que volta. No Oito, estudamos a ordem das ações quando os sinais se acumulam."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-oito-direcoes-visiveis-nenhuma-instrucao-escrita",
+        "title": "Oito direções visíveis, nenhuma instrução escrita",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica Waite–Smith, oito bastões atravessam a cena em diagonais, sobre uma paisagem. Não há figura humana visível conduzindo o movimento. A composição pode sugerir fluxo ou rapidez, sem dizer quem começou a ação nem quem deve recebê-la.",
+          "Na carta do Luna, escolha uma pista que dê sensação de movimento. Se ela não surgir da direção dos bastões, use a distribuição das formas no espaço. Diga o que gera essa impressão, sem inventar uma origem ou um destino."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-eight",
+        "imageAlt": "Oito de Paus, baralho autoral do Luna. Oito bastões atravessam em diagonal o céu azul e a paisagem de colinas e rio."
+      },
+      {
+        "id": "06-juntas-na-tela-diferentes-na-funcao",
+        "title": "Juntas na tela, diferentes na função",
+        "type": "study",
+        "paragraphs": [
+          "Você recebe três mensagens: uma confirma que a roda mudou de sala; outra pergunta se é preciso levar texto impresso; a última propõe outro nome para o encontro.",
+          "Que mensagem muda uma instrução já dada? Qual pede resposta? Qual pode ser guardada sem travar o encontro?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma ordenação",
+            "paragraphs": [
+              "A confirmação da sala atualiza o deslocamento das pessoas. A pergunta sobre impressão pede uma orientação ou uma verificação. A sugestão de nome não bloqueia nenhuma dessas ações."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-desenhe-uma-dependencia-em-palavras",
+        "title": "Desenhe uma dependência em palavras",
+        "type": "study",
+        "paragraphs": [
+          "Escolha duas ações de uma tarefa e complete: ‘Só posso fazer… depois de confirmar…’. Depois nomeie uma ação que pode avançar em paralelo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um exemplo",
+            "paragraphs": [
+              "Só posso enviar o endereço definitivo depois de confirmar a sala. Enquanto isso, posso separar os textos aprovados. Preparar material não exige adivinhar onde será usado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-vem-primeiro-quando-a-informacao-nao-chega-em-ordem",
+        "title": "O que vem primeiro quando a informação não chega em ordem?",
+        "paragraphs": [
+          "A oficina começa em meia hora. A sala antiga está indisponível. Uma mensagem sugere a sala 3, mas ela não foi confirmada. Uma participante já está a caminho."
+        ],
+        "type": "single-choice",
+        "question": "Qual sequência responde à urgência sem divulgar uma localização incerta como definitiva?",
+        "options": [
+          {
+            "id": "enviar-a-sala-3-como-endereco-e-corrigir-depois-se-mudar",
+            "label": "Enviar a sala 3 como endereço e corrigir depois se mudar."
+          },
+          {
+            "id": "esperar-em-silencio-ate-confirmar-a-sala-substituta",
+            "label": "Esperar em silêncio até confirmar a sala substituta."
+          },
+          {
+            "id": "avisar-que-a-sala-antiga-nao-sera-usada-dizer-que-o-novo-endereco-esta-em-confirmacao-e-envia-lo-assim-que-estiver-definido",
+            "label": "Avisar que a sala antiga não será usada, dizer que o novo endereço está em confirmação e enviá-lo assim que estiver definido."
+          }
+        ]
+      },
+      {
+        "id": "09-um-aviso-precisa-dizer-o-que-continua-igual",
+        "title": "Um aviso precisa dizer o que continua igual",
+        "type": "study",
+        "paragraphs": [
+          "O grupo confirmou a sala 2 para a roda. O horário e a lista de materiais não mudaram.",
+          "Escreva mentalmente um aviso que separe a mudança do que permanece. Inclua a ação que as pessoas precisam tomar."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um aviso",
+            "paragraphs": [
+              "‘Mudança de sala: a roda será na sala 2. Horário e materiais continuam os mesmos. Ao chegar, sigam para a sala 2.’ A mensagem não exige que alguém procure a instrução em conversas anteriores."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-duas-versoes-circulando-nao-sao-duas-ordens-validas",
+        "title": "Duas versões circulando não são duas ordens válidas",
+        "type": "study",
+        "paragraphs": [
+          "Circulam duas listas de materiais. Uma foi enviada ontem. Outra chegou agora, sem dizer se substitui a primeira.",
+          "Diga o que conferir antes de repassar a lista nova e como informar o grupo depois que a versão certa for confirmada."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta",
+            "paragraphs": [
+              "Pergunto se a lista nova substitui a anterior ou se é apenas uma sugestão. Quando a confirmação chega, envio a lista válida e indico qual deixou de valer. Ser a mensagem mais recente não basta para ser a versão decidida."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-uma-pausa-curta-pode-evitar-trabalho-dobrado",
+        "title": "Uma pausa curta pode evitar trabalho dobrado",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Responder em pedaços",
+            "paragraphs": [
+              "Mandar o horário numa mensagem, uma sala provisória em outra e uma correção sem dizer o que substitui."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Agrupar o que já está confirmado",
+            "paragraphs": [
+              "Enviar um aviso curto com a decisão atual e indicar separadamente o ponto que ainda está em confirmação."
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Quando esperar alguns instantes para reunir informações ajuda? Quando é melhor avisar já o que se sabe?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Se a espera pode levar alguém a agir pelo combinado antigo, vale avisar a mudança confirmada já. Se nada muda para quem recebe até a confirmação, um aviso consolidado pode evitar retrabalho."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-noticia-vai-chegar-logo",
+        "title": "Reformular “a notícia vai chegar logo”",
+        "type": "study",
+        "paragraphs": [
+          "O Oito de Paus garante que você vai receber uma resposta ainda hoje.",
+          "Um grupo espera a confirmação de um local. Já tem a lista de participantes e sabe que o material está pronto.",
+          "Reescreva para distinguir o que já pode avançar do que ainda depende da resposta, sem prever prazo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A lista e o material já estão prontos. Podemos organizar sua distribuição em paralelo. O endereço só deve ser enviado quando o local for confirmado.’ A carta não informa quando a resposta chega."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-alinhamento-sem-inventar-a-chegada",
+        "title": "Lembre o alinhamento sem inventar a chegada",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre como os bastões aparecem distribuídos na cena clássica. Diga o que ajuda a pensar em movimento e o que você não saberia afirmar sobre a chegada."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira o alinhamento ou escolha outra pista desta arte. Várias coisas podem parecer em curso na mesma cena. Isso não informa qual precisa de atenção primeiro na situação que você lê."
+        ],
+        "cardId": "wands-eight",
+        "imageAlt": "Oito de Paus, baralho autoral do Luna. Oito bastões atravessam em diagonal o céu azul e a paisagem de colinas e rio."
+      },
+      {
+        "id": "14-tres-mensagens-uma-dependencia-um-aviso-util",
+        "title": "Três mensagens, uma dependência, um aviso útil",
+        "type": "study",
+        "paragraphs": [
+          "Você vai conduzir uma roda de leitura. Chegam três mensagens quase juntas: a sala foi confirmada no segundo andar; alguém diz que talvez o elevador não esteja funcionando; outra pessoa pergunta se pode trazer um texto extra. Uma participante avisou que precisa do elevador para chegar ao segundo andar.",
+          "Escolha uma pista da carta e complete: ‘Já está confirmado… Ainda preciso verificar… A instrução que depende disso é… Enquanto verifico, posso dizer… A outra pergunta pode ser tratada…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma resposta possível",
+            "paragraphs": [
+              "As diagonais do Oito clássico me lembram que receber tudo junto não torna tudo equivalente. A sala foi confirmada, mas o acesso pelo elevador ainda não. Confirmo o funcionamento antes de orientar o deslocamento. Enquanto isso, aviso que estou verificando o acesso e que o horário permanece. Se o elevador não funcionar, busco uma sala acessível em vez de tratar a chegada como resolvida. O texto extra pode ser combinado separadamente."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-eight",
+        "imageAlt": "Oito de Paus, baralho autoral do Luna. Oito bastões atravessam em diagonal o céu azul e a paisagem de colinas e rio."
+      },
+      {
+        "id": "15-ficha-do-oito-de-paus",
+        "title": "Ficha do Oito de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Organizar ações quando várias informações ou mudanças chegam em pouco tempo."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Responder sem atraso desnecessário, mas sem fazer da pressa uma desculpa para divulgar o que não está confirmado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Bastões em diagonais: movimento concentrado e direção visível, sem prazo ou destino garantido. Paisagem: o movimento tem um contexto, mesmo sem mostrar toda a situação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que chegou? O que foi confirmado? Que ação depende disso? Quem precisa ser avisado antes de agir pelo combinado antigo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta promete notícias hoje” e “Se tudo se move rápido, preciso responder a tudo ao mesmo tempo.”"
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Agir rápido ajuda. Agir na ordem que as coisas pedem ajuda mais."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-a-velocidade-do-fluxo-nao-escolhe-a-prioridade",
+          "02-a-direcao-parece-comum-e-o-ponto-de-chegada",
+          "03-informacao-recebida-confirmacao-ou-acao-liberada",
+          "04-acompanhar-um-sinal-ou-ordenar-varios"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-oito-direcoes-visiveis-nenhuma-instrucao-escrita",
+          "06-juntas-na-tela-diferentes-na-funcao",
+          "07-desenhe-uma-dependencia-em-palavras",
+          "08-o-que-vem-primeiro-quando-a-informacao-nao-chega-em-ordem"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-um-aviso-precisa-dizer-o-que-continua-igual",
+          "10-duas-versoes-circulando-nao-sao-duas-ordens-validas",
+          "11-uma-pausa-curta-pode-evitar-trabalho-dobrado",
+          "12-reformular-a-noticia-vai-chegar-logo"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-alinhamento-sem-inventar-a-chegada",
+          "14-tres-mensagens-uma-dependencia-um-aviso-util",
+          "15-ficha-do-oito-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou ordenar ações e comunicar o que mudou sem transformar uma atualização em certeza antes da hora.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-informacao-recebida-confirmacao-ou-acao-liberada": {
+      "items": {
+        "uma-pessoa-escreveu-que-ouviu-falar-em-trocar-de-sala": {
+          "expectedCategoryId": "atualizacao-recebida",
+          "feedback": {
+            "atualizacao-recebida": "Chegou uma informação sobre uma possibilidade. Ela ainda não muda o endereço que foi combinado.",
+            "mudanca-confirmada": "Chegou uma informação sobre uma possibilidade. Ela ainda não muda o endereço que foi combinado.",
+            "acao-agora-possivel": "Chegou uma informação sobre uma possibilidade. Ela ainda não muda o endereço que foi combinado."
+          }
+        },
+        "a-equipe-responsavel-confirmou-o-encontro-sera-na-sala-2": {
+          "expectedCategoryId": "mudanca-confirmada",
+          "feedback": {
+            "atualizacao-recebida": "A localização foi definida por quem organiza o espaço. Já podemos distinguir proposta de decisão.",
+            "mudanca-confirmada": "A localização foi definida por quem organiza o espaço. Já podemos distinguir proposta de decisão.",
+            "acao-agora-possivel": "A localização foi definida por quem organiza o espaço. Já podemos distinguir proposta de decisão."
+          }
+        },
+        "com-a-sala-confirmada-a-organizacao-pode-enviar-o-endereco-correto-para-quem-vai-participar": {
+          "expectedCategoryId": "acao-agora-possivel",
+          "feedback": {
+            "atualizacao-recebida": "A confirmação libera uma ação que antes arriscava divulgar um endereço ainda incerto.",
+            "mudanca-confirmada": "A confirmação libera uma ação que antes arriscava divulgar um endereço ainda incerto.",
+            "acao-agora-possivel": "A confirmação libera uma ação que antes arriscava divulgar um endereço ainda incerto."
+          }
+        }
+      }
+    },
+    "08-o-que-vem-primeiro-quando-a-informacao-nao-chega-em-ordem": {
+      "expectedOptionId": "avisar-que-a-sala-antiga-nao-sera-usada-dizer-que-o-novo-endereco-esta-em-confirmacao-e-envia-lo-assim-que-estiver-definido",
+      "feedback": {
+        "enviar-a-sala-3-como-endereco-e-corrigir-depois-se-mudar": "A mensagem sairia rápido, mas pessoas podem se deslocar para uma sala que ainda não está disponível.",
+        "esperar-em-silencio-ate-confirmar-a-sala-substituta": "Você não anuncia informação incerta, mas deixa quem está a caminho contando com o endereço antigo.",
+        "avisar-que-a-sala-antiga-nao-sera-usada-dizer-que-o-novo-endereco-esta-em-confirmacao-e-envia-lo-assim-que-estiver-definido": "Avisa imediatamente o que já mudou e reserva a instrução definitiva para quando houver confirmação."
+      }
+    }
+  }
+}

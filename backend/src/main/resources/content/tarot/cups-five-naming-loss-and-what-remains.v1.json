@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "cups-five-naming-loss-and-what-remains",
+    "contentVersion": 1,
+    "title": "Cinco de Copas — O que faz falta e o que ainda está aqui",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Nomear uma perda concreta sem reduzir toda a experiência a ela.",
+      "Descrever a distribuição das taças sem presumir o que a figura deveria sentir.",
+      "Reconhecer o que permanece sem usá-lo para compensar o que foi perdido.",
+      "Formular um gesto de cuidado que não exija mudar de sentimento."
+    ],
+    "steps": [
+      {
+        "id": "01-uma-coisa-fazer-falta-ja-diz-alguma-coisa",
+        "title": "Uma coisa fazer falta já diz alguma coisa",
+        "type": "study",
+        "paragraphs": [
+          "O Cinco de Copas pode pôr em foco aquilo que se perdeu ou já não pode acontecer do mesmo modo. A perda pode ocupar muito espaço na atenção sem ser a única coisa presente. Reconhecer o que resta não exige dizer que o que faltou era pequeno, substituível ou necessário.",
+          "Imagine que uma roda de leitura terminou antes do último texto. O que exatamente se perdeu: o texto, a oportunidade de ouvi-lo naquele encontro ou todo o trabalho da roda?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Você não precisa listar três coisas boas antes de poder dizer que uma coisa fez falta."
+        }
+      },
+      {
+        "id": "02-para-onde-a-cena-leva-seu-olhar",
+        "title": "Para onde a cena leva seu olhar?",
+        "type": "study",
+        "paragraphs": [
+          "Escolha um detalhe em primeiro plano e outro que percebeu depois. Se houver objetos em posições diferentes, descreva a diferença. Se não, compare o que está perto da figura com o que está ao fundo."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Algumas taças estão caídas e outras estão de pé’ descreve a prancha clássica. ‘A figura está olhando para o lado errado’ já julga sua atenção."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-five",
+        "imageAlt": "Cinco de Copas, baralho autoral do Luna. Uma figura de manto escuro baixa a cabeça junto a taças tombadas; duas taças estão de pé atrás dela. Ao fundo há um rio, uma ponte e um castelo."
+      },
+      {
+        "id": "03-o-que-faltou-o-que-permaneceu-e-o-que-nao-sei",
+        "title": "O que faltou, o que permaneceu e o que não sei?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "A última leitura de uma roda foi cancelada. Classifique cada frase pelo que ela permite afirmar.",
+        "items": [
+          {
+            "id": "o-ultimo-texto-nao-pode-ser-lido-em-voz-alta-naquele-encontro",
+            "label": "O último texto não pôde ser lido em voz alta naquele encontro."
+          },
+          {
+            "id": "o-texto-completo-continua-com-a-autora",
+            "label": "O texto completo continua com a autora."
+          },
+          {
+            "id": "a-autora-certamente-nao-vai-querer-ler-em-nenhum-outro-dia",
+            "label": "A autora certamente não vai querer ler em nenhum outro dia."
+          }
+        ],
+        "categories": [
+          {
+            "id": "perda-identificada",
+            "label": "Perda identificada"
+          },
+          {
+            "id": "recurso-que-permanece",
+            "label": "Recurso que permanece"
+          },
+          {
+            "id": "suposicao",
+            "label": "Suposição"
+          }
+        ]
+      },
+      {
+        "id": "04-o-que-aconteceu-e-o-que-ainda-pode-ser-escolhido",
+        "title": "O que aconteceu e o que ainda pode ser escolhido",
+        "type": "study",
+        "paragraphs": [
+          "Uma oficina perdeu a sala que usava. Quem participa também está pensando se quer continuar no formato oferecido em outro local."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Cinco de Copas",
+            "paragraphs": [
+              "O que a perda da sala já mudou na experiência? Que parte do encontro faz falta, mesmo que ainda seja possível se reunir?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Oito de Copas",
+            "paragraphs": [
+              "Diante do formato disponível agora, quero continuar, mudar minha participação ou deixar de ir?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A perda já aconteceu. A decisão sobre como participar daqui em diante ainda não está tomada. Uma pergunta não responde pela outra."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-caidas-nao-quer-dizer-que-todas-cairam",
+        "title": "Caídas não quer dizer que todas caíram",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, três taças estão caídas diante de uma figura, e duas permanecem de pé atrás dela. A composição permite notar perda e permanência ao mesmo tempo. Ela não manda trocar a atenção de lugar.",
+          "Encontre na carta do Luna dois elementos em estados ou posições diferentes. Se não encontrar taças distintas, descreva duas áreas da cena. Use a relação para construir duas frases que possam ser verdadeiras juntas: ‘Faz falta…’ e ‘Ainda existe…’."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-five",
+        "imageAlt": "Cinco de Copas, baralho autoral do Luna. Uma figura de manto escuro baixa a cabeça junto a taças tombadas; duas taças estão de pé atrás dela. Ao fundo há um rio, uma ponte e um castelo."
+      },
+      {
+        "id": "06-o-que-a-postura-deixa-em-aberto",
+        "title": "O que a postura deixa em aberto?",
+        "type": "study",
+        "paragraphs": [
+          "O manto e a postura da figura clássica podem evocar recolhimento. Não estabelecem se ela sente tristeza, arrependimento, cansaço ou outra coisa.",
+          "Qual é a diferença entre ‘A pessoa lamentou o cancelamento’ e ‘A pessoa acha que todo o encontro foi um fracasso’?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "A primeira frase pode retomar algo que ela disse. A segunda atribui uma avaliação do conjunto. Uma reação a uma parte não permite concluir o que ela pensa sobre todas as outras."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-uma-ponte-nao-e-uma-instrucao",
+        "title": "Uma ponte não é uma instrução",
+        "type": "study",
+        "paragraphs": [
+          "No fundo da cena clássica, uma ponte atravessa a água. Podemos associá-la a uma passagem possível, sem supor que a figura vai atravessá-la ou que deva fazer isso imediatamente.",
+          "Imagine que parte de um trabalho ainda possa ser guardada. Proponha um gesto possível que não obrigue a decidir hoje se ele será retomado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um gesto",
+            "paragraphs": [
+              "Guardar o roteiro com a data do encontro preserva algo que existe. Marcar outra apresentação é uma decisão diferente. Não precisa acontecer só porque o roteiro foi guardado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-reconhecer-os-dois-lados-sem-fazer-uma-conta",
+        "title": "Reconhecer os dois lados sem fazer uma conta",
+        "paragraphs": [
+          "Você esperava ouvir uma colega ler um texto. Ela não pôde comparecer. O grupo leu outros textos, e ela enviou o dela depois. Você quer comentar o encontro sem minimizar o que fez falta."
+        ],
+        "type": "single-choice",
+        "question": "Qual relato distingue melhor o que se perdeu do que permaneceu?",
+        "options": [
+          {
+            "id": "senti-falta-de-ouvir-a-leitura-dela-naquele-dia-ter-o-texto-agora-me-permite-le-lo-mas-nao-repoe-aquele-momento",
+            "label": "Senti falta de ouvir a leitura dela naquele dia. Ter o texto agora me permite lê-lo, mas não repõe aquele momento."
+          },
+          {
+            "id": "como-o-texto-chegou-depois-nao-houve-perda-so-mudou-o-formato",
+            "label": "Como o texto chegou depois, não houve perda; só mudou o formato."
+          },
+          {
+            "id": "como-faltou-a-leitura-que-eu-esperava-nao-vale-contar-o-que-aconteceu-no-restante-da-roda",
+            "label": "Como faltou a leitura que eu esperava, não vale contar o que aconteceu no restante da roda."
+          }
+        ]
+      },
+      {
+        "id": "09-de-a-falta-o-tamanho-certo",
+        "title": "Dê à falta o tamanho certo",
+        "type": "study",
+        "paragraphs": [
+          "Uma apresentação terminou antes da conversa com o público. Você diz: ‘Perdemos a apresentação’.",
+          "Faça duas versões da frase: uma que nomeie com precisão o que não aconteceu e outra que diga o que ainda pôde ser realizado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma formulação",
+            "paragraphs": [
+              "‘Apresentamos o trabalho, mas perdemos a ocasião de ouvir perguntas naquele encontro.’ A conversa fazia parte do que se queria fazer. Não precisa desaparecer da descrição nem apagar a apresentação."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-guardar-nao-e-substituir",
+        "title": "Guardar não é substituir",
+        "type": "study",
+        "paragraphs": [
+          "O ateliê que recebia seu grupo encerrou as atividades. Restaram fotografias e anotações de algumas sessões.",
+          "Nomeie uma coisa que os registros preservam e outra que não podem restituir. Escolha o que vale fazer com eles hoje, mesmo que não exista plano para outro espaço."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma possibilidade",
+            "paragraphs": [
+              "As fotografias ajudam a recordar os exercícios da turma. Não substituem a convivência no ateliê. Posso identificar os trabalhos e guardar os registros sem anunciar a volta das sessões."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-cinco-e-seis-o-que-a-lembranca-pode-fazer",
+        "title": "Cinco e Seis: o que a lembrança pode fazer?",
+        "type": "study",
+        "paragraphs": [
+          "Uma roda que não se reúne mais tinha um momento em que as pessoas podiam ouvir antes de decidir se queriam ler."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Cinco de Copas",
+            "paragraphs": [
+              "O que faz falta desde que a roda terminou? O que dela ainda existe?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Seis de Copas",
+            "paragraphs": [
+              "O que essa lembrança mostra sobre o tipo de convite de que eu gosto? Como esse cuidado poderia aparecer em outro encontro?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Lembrar um cuidado pode orientar outra prática. Isso não transforma a prática nova numa reposição do que foi perdido."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-olhe-so-para-o-que-sobrou",
+        "title": "Reformular “olhe só para o que sobrou”",
+        "type": "study",
+        "paragraphs": [
+          "O Cinco de Copas diz que você deveria parar de lamentar e prestar atenção ao lado bom.",
+          "Reescreva para alguém cuja exposição terminou sem a visita que esperava. Não diga como a pessoa deveria se sentir. Dê lugar ao que aconteceu e ao que ainda pode ser cuidado."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘A visita que você esperava não aconteceu, e isso pode fazer falta. As obras e as legendas ainda estão disponíveis. Se quiser, você pode guardá-las e decidir depois se vale mostrá-las de outro modo.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-duas-posicoes-nao-uma-ordem",
+        "title": "Lembre duas posições, não uma ordem",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma taça caída e uma de pé na cena clássica. Diga o que a diferença entre elas ajuda a perceber. Diga também o que ela não permite exigir da figura."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua lembrança ou escolha duas pistas desta arte. O exercício é reconhecer que partes diferentes podem coexistir. A composição não diz quanto tempo alguém deve olhar para cada uma."
+        ],
+        "cardId": "cups-five",
+        "imageAlt": "Cinco de Copas, baralho autoral do Luna. Uma figura de manto escuro baixa a cabeça junto a taças tombadas; duas taças estão de pé atrás dela. Ao fundo há um rio, uma ponte e um castelo."
+      },
+      {
+        "id": "14-duas-frases-que-nao-se-anulam",
+        "title": "Duas frases que não se anulam",
+        "type": "study",
+        "paragraphs": [
+          "Uma leitura coletiva aconteceu, mas a gravação falhou. As pessoas presentes ouviram o texto. A autora queria usar o áudio para escutar depois como a abertura soou.",
+          "Escolha uma pista da carta e complete: ‘O que faz falta é… O que ainda existe é… Uma coisa não substitui a outra porque… Se eu quiser cuidar de algo agora, posso…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "As taças em posições diferentes na prancha clássica me ajudam a sustentar duas frases. Não temos o áudio daquela leitura. O encontro aconteceu e ainda temos o roteiro marcado. As marcas não reproduzem o que se ouviu. Podemos guardá-las e pedir, se alguém quiser, uma lembrança específica sobre a abertura."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "cups-five",
+        "imageAlt": "Cinco de Copas, baralho autoral do Luna. Uma figura de manto escuro baixa a cabeça junto a taças tombadas; duas taças estão de pé atrás dela. Ao fundo há um rio, uma ponte e um castelo."
+      },
+      {
+        "id": "15-ficha-do-cinco-de-copas",
+        "title": "Ficha do Cinco de Copas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Reconhecer uma perda concreta sem deixar que ela dê nome a toda a situação."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Olhar para o que permanece sem usar isso para diminuir a falta."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Taças caídas e em pé: estados diferentes na mesma cena. Figura de manto: atenção que pode ser lida de mais de uma forma. Ponte ao fundo: passagem possível, não instrução para seguir."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que se perdeu? O que permanece? O que ainda não sei? Existe um gesto de cuidado que não exija resolver tudo?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“Você deveria agradecer pelo que sobrou” e “Tudo está perdido”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "O que permanece não precisa competir com o que faz falta."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-uma-coisa-fazer-falta-ja-diz-alguma-coisa",
+          "02-para-onde-a-cena-leva-seu-olhar",
+          "03-o-que-faltou-o-que-permaneceu-e-o-que-nao-sei",
+          "04-o-que-aconteceu-e-o-que-ainda-pode-ser-escolhido"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-caidas-nao-quer-dizer-que-todas-cairam",
+          "06-o-que-a-postura-deixa-em-aberto",
+          "07-uma-ponte-nao-e-uma-instrucao",
+          "08-reconhecer-os-dois-lados-sem-fazer-uma-conta"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-de-a-falta-o-tamanho-certo",
+          "10-guardar-nao-e-substituir",
+          "11-cinco-e-seis-o-que-a-lembranca-pode-fazer",
+          "12-reformular-olhe-so-para-o-que-sobrou"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-duas-posicoes-nao-uma-ordem",
+          "14-duas-frases-que-nao-se-anulam",
+          "15-ficha-do-cinco-de-copas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou nomear o que faz falta e o que permanece, sem pedir que uma coisa apague a outra.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-o-que-faltou-o-que-permaneceu-e-o-que-nao-sei": {
+      "items": {
+        "o-ultimo-texto-nao-pode-ser-lido-em-voz-alta-naquele-encontro": {
+          "expectedCategoryId": "perda-identificada",
+          "feedback": {
+            "perda-identificada": "A oportunidade de escuta naquele momento se perdeu. Isso não significa que o texto deixou de existir.",
+            "recurso-que-permanece": "A oportunidade de escuta naquele momento se perdeu. Isso não significa que o texto deixou de existir.",
+            "suposicao": "A oportunidade de escuta naquele momento se perdeu. Isso não significa que o texto deixou de existir."
+          }
+        },
+        "o-texto-completo-continua-com-a-autora": {
+          "expectedCategoryId": "recurso-que-permanece",
+          "feedback": {
+            "perda-identificada": "O texto pode ser preservado ou consultado, sem que isso reproduza a experiência que não aconteceu.",
+            "recurso-que-permanece": "O texto pode ser preservado ou consultado, sem que isso reproduza a experiência que não aconteceu.",
+            "suposicao": "O texto pode ser preservado ou consultado, sem que isso reproduza a experiência que não aconteceu."
+          }
+        },
+        "a-autora-certamente-nao-vai-querer-ler-em-nenhum-outro-dia": {
+          "expectedCategoryId": "suposicao",
+          "feedback": {
+            "perda-identificada": "O cancelamento informa o que não aconteceu. Não responde pela escolha da autora em outra ocasião.",
+            "recurso-que-permanece": "O cancelamento informa o que não aconteceu. Não responde pela escolha da autora em outra ocasião.",
+            "suposicao": "O cancelamento informa o que não aconteceu. Não responde pela escolha da autora em outra ocasião."
+          }
+        }
+      }
+    },
+    "08-reconhecer-os-dois-lados-sem-fazer-uma-conta": {
+      "expectedOptionId": "senti-falta-de-ouvir-a-leitura-dela-naquele-dia-ter-o-texto-agora-me-permite-le-lo-mas-nao-repoe-aquele-momento",
+      "feedback": {
+        "senti-falta-de-ouvir-a-leitura-dela-naquele-dia-ter-o-texto-agora-me-permite-le-lo-mas-nao-repoe-aquele-momento": "A resposta reconhece a falta e o valor do que ainda existe, sem pedir que um anule o outro.",
+        "como-o-texto-chegou-depois-nao-houve-perda-so-mudou-o-formato": "O texto foi preservado. A escuta coletiva, naquele encontro, não aconteceu.",
+        "como-faltou-a-leitura-que-eu-esperava-nao-vale-contar-o-que-aconteceu-no-restante-da-roda": "A falta pode ser importante sem decidir o valor de cada outra parte da experiência."
+      }
+    }
+  }
+}

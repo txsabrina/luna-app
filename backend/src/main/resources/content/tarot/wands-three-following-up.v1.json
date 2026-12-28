@@ -1,0 +1,459 @@
+{
+  "lesson": {
+    "id": "wands-three-following-up",
+    "contentVersion": 1,
+    "title": "Três de Paus — O que observar depois de colocar algo em movimento",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir ação realizada, sinal recebido e resultado confirmado.",
+      "Formular um acompanhamento útil sem tentar controlar a resposta.",
+      "Reconhecer quando esperar, perguntar ou ajustar faz sentido.",
+      "Comparar o horizonte do Dois com a situação já em curso no Três."
+    ],
+    "steps": [
+      {
+        "id": "01-voce-ja-fez-algo-o-que-sabe-a-partir-disso",
+        "title": "Você já fez algo. O que sabe a partir disso?",
+        "type": "study",
+        "paragraphs": [
+          "O Três de Paus pode destacar o momento depois de um gesto que colocou algo em curso. Há uma diferença entre o que você já fez, o que consegue observar a partir daí e o resultado que ainda depende de outras condições. A leitura ajuda a cuidar desse intervalo.",
+          "Imagine que você enviou um rascunho ontem. O que já pode afirmar? O que ainda depende de quem o recebeu?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Enviar um convite é uma ação. Abrir a caixa de entrada doze vezes não transforma silêncio em resposta."
+        }
+      },
+      {
+        "id": "02-horizonte-nao-e-destino",
+        "title": "Horizonte não é destino",
+        "type": "study",
+        "paragraphs": [
+          "Localize uma pista que leve o olhar do primeiro plano até mais longe. Se não houver água ou embarcações visíveis, compare a figura com outro elemento distante."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘Há embarcações ao longe’ descreve a cena clássica. ‘Os barcos da figura estão voltando com bons resultados’ inventa relação, direção e desfecho."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-three",
+        "imageAlt": "Três de Paus, baralho autoral do Luna. Uma figura de costas segura um dos três bastões junto à borda da terra e olha para os barcos na água."
+      },
+      {
+        "id": "03-acao-sinal-ou-resultado",
+        "title": "Ação, sinal ou resultado?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "Uma pessoa convidou colegas a participar de uma leitura.",
+        "items": [
+          {
+            "id": "enviei-o-convite-com-data-e-proposta",
+            "label": "Enviei o convite com data e proposta."
+          },
+          {
+            "id": "uma-colega-perguntou-se-podia-levar-outro-texto",
+            "label": "Uma colega perguntou se podia levar outro texto."
+          },
+          {
+            "id": "a-leitura-aconteceu-e-quatro-pessoas-apresentaram-textos",
+            "label": "A leitura aconteceu e quatro pessoas apresentaram textos."
+          }
+        ],
+        "categories": [
+          {
+            "id": "acao-realizada",
+            "label": "Ação realizada"
+          },
+          {
+            "id": "sinal-recebido",
+            "label": "Sinal recebido"
+          },
+          {
+            "id": "resultado-confirmado",
+            "label": "Resultado confirmado"
+          }
+        ]
+      },
+      {
+        "id": "04-dois-horizontes-duas-perguntas",
+        "title": "Dois horizontes, duas perguntas",
+        "type": "study",
+        "paragraphs": [
+          "Uma pessoa tem duas datas possíveis para uma leitura. Outra já definiu a data, enviou os convites e aguarda respostas."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Dois de Paus",
+            "paragraphs": [
+              "Qual data atende melhor ao objetivo e que disponibilidade preciso conferir antes de assumir uma?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Três de Paus",
+            "paragraphs": [
+              "Depois do envio, que resposta permite dimensionar a leitura? Quando vale verificar o que ainda está indefinido?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "No Dois, o dado ajuda a escolher o rumo. No Três, ele ajuda a acompanhar ou ajustar o rumo que já começou."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-uma-figura-de-costas-e-um-campo-aberto",
+        "title": "Uma figura de costas e um campo aberto",
+        "type": "study",
+        "paragraphs": [
+          "Na imagem clássica Waite–Smith, uma figura vista de costas olha uma paisagem ampla com embarcações. A posição pode sugerir atenção ao que acontece à distância. Não informa de onde os barcos vieram, para onde vão ou a quem pertencem.",
+          "Descreva como a carta do Luna aproxima ou separa figura e horizonte. Use essa relação para pensar numa ação cujos efeitos não estão todos ao alcance de quem a iniciou."
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-three",
+        "imageAlt": "Três de Paus, baralho autoral do Luna. Uma figura de costas segura um dos três bastões junto à borda da terra e olha para os barcos na água."
+      },
+      {
+        "id": "06-ter-apoio-enquanto-algo-esta-em-curso",
+        "title": "Ter apoio enquanto algo está em curso",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica, a figura tem os bastões junto de si enquanto olha para longe. Podemos associar essa disposição a um apoio no presente, mesmo quando parte da atenção está no que virá.",
+          "Você enviou uma proposta e ainda não sabe se ela será aceita.",
+          "Que trabalho você pode fazer sem depender dessa resposta? Qual tarefa faria sentido deixar em espera?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Organizar o material que serve em qualquer cenário pode ajudar. Confirmar reservas ou anunciar a atividade ainda depende da resposta. Acompanhar não é deixar toda a sua atenção presa ao resultado."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-o-sinal-responde-a-qual-pergunta",
+        "title": "O sinal responde a qual pergunta?",
+        "type": "study",
+        "paragraphs": [
+          "Você publicou a primeira parte de uma história. Algumas pessoas curtiram a postagem. Você quer saber se entenderam o conflito.",
+          "Diga o que as curtidas permitem observar e que informação seria mais adequada à sua dúvida."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "Posso dizer que houve reações. Para saber o que ficou claro, peço a uma leitora que conte o que a personagem está tentando resolver. A medida precisa corresponder à pergunta."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-acompanhar-sem-decidir-cedo-demais",
+        "title": "Acompanhar sem decidir cedo demais",
+        "paragraphs": [
+          "Você enviou um convite na segunda. As confirmações ficaram para quinta. Na terça, uma pessoa pediu detalhes e as outras ainda não responderam."
+        ],
+        "type": "single-choice",
+        "question": "Que reação usa os sinais disponíveis sem presumir o resultado?",
+        "options": [
+          {
+            "id": "contar-a-pergunta-como-confirmacao-e-fechar-o-tamanho-do-grupo",
+            "label": "Contar a pergunta como confirmação e fechar o tamanho do grupo."
+          },
+          {
+            "id": "trocar-o-formato-hoje-porque-a-falta-de-respostas-indica-pouca-adesao",
+            "label": "Trocar o formato hoje porque a falta de respostas indica pouca adesão."
+          },
+          {
+            "id": "responder-a-duvida-e-conferir-as-confirmacoes-no-dia-combinado",
+            "label": "Responder à dúvida e conferir as confirmações no dia combinado."
+          }
+        ]
+      },
+      {
+        "id": "09-esperar-pode-ter-condicao",
+        "title": "Esperar pode ter condição",
+        "type": "study",
+        "paragraphs": [
+          "Complete: ‘Até… observo… Se até lá faltar… vou…’. Use o prazo ou a informação exigida pela decisão, não um prazo inventado a partir da carta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver um plano",
+            "paragraphs": [
+              "Até quinta à tarde, acompanho confirmações. Se ainda não houver gente suficiente para a roda, ofereço o encontro em grupo menor ou combino outro dia. A espera tem uma função e uma saída."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-quando-perguntar-muda-alguma-coisa",
+        "title": "Quando perguntar muda alguma coisa",
+        "type": "study",
+        "paragraphs": [
+          "Uma amiga recebeu o seu texto. Você precisa saber até sexta se ela conseguiu lê-lo, porque a versão final sai no sábado.",
+          "Formule uma pergunta que informe o prazo e deixe espaço para a pessoa dizer que não conseguiu ler."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma mensagem",
+            "paragraphs": [
+              "‘Você conseguiu olhar a abertura? Vou fechar a versão na sexta. Se não der tempo, está tudo bem; só preciso saber para decidir como fazer a última leitura.’ A mensagem busca informação, não exige uma reação favorável."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-um-indicio-nao-fala-pelo-conjunto",
+        "title": "Um indício não fala pelo conjunto",
+        "type": "study",
+        "paragraphs": [
+          "Uma participante conseguiu usar seu roteiro sem ajuda. Você ainda não viu como as demais se saíram."
+        ],
+        "blocks": [
+          {
+            "label": "Leitura proporcional",
+            "paragraphs": [
+              "‘O roteiro funcionou nessa tentativa. Vale descobrir em que condições ele ajudou.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Conclusão apressada",
+            "paragraphs": [
+              "‘O roteiro já não precisa de revisão, porque alguém conseguiu usá-lo.’"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Um sinal pode justificar a próxima observação sem provar que o trabalho está completo."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-agora-e-so-esperar-o-sucesso",
+        "title": "Reformular “agora é só esperar o sucesso”",
+        "type": "study",
+        "paragraphs": [
+          "O Três de Paus mostra que aquilo que você enviou vai voltar com bons resultados.",
+          "Reescreva para alguém que mostrou um trabalho e ainda não recebeu comentários. Nomeie uma ação feita e uma forma de acompanhar sem prever a resposta."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Você já compartilhou o trabalho. Agora vale combinar de que comentário precisa e até quando ele pode ajudar nesta versão.’ O retorno ainda está em aberto."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-o-que-esta-ao-longe",
+        "title": "Lembre o que está ao longe",
+        "type": "study",
+        "paragraphs": [
+          "Lembre uma pista clássica do horizonte. Diga o que pode descrever e uma história que não pode confirmar sobre ela."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira sua lembrança ou escolha outro elemento distante. O horizonte permite falar do campo de observação. Não revela a origem, o destino ou as intenções do que você vê."
+        ],
+        "cardId": "wands-three",
+        "imageAlt": "Três de Paus, baralho autoral do Luna. Uma figura de costas segura um dos três bastões junto à borda da terra e olha para os barcos na água."
+      },
+      {
+        "id": "14-o-que-ja-saiu-que-sinal-importa-quando-ajusto",
+        "title": "O que já saiu, que sinal importa, quando ajusto",
+        "type": "study",
+        "paragraphs": [
+          "Você enviou duas versões da abertura de um conto. Quer decidir até sexta qual consegue apresentar melhor a personagem. Uma pessoa respondeu ‘Gostei!’ sem dizer qual versão leu.",
+          "Use uma pista da carta e complete: ‘Minha ação foi… O sinal recebido diz… Ainda preciso saber… Se eu não souber até…, vou…’"
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma leitura possível",
+            "paragraphs": [
+              "As embarcações ao longe na versão clássica me lembram de observar sem inventar a chegada. Enviei duas aberturas. O elogio mostra uma reação, mas não identifica a versão nem o que a leitora entendeu. Pergunto qual leu e como descreveria a personagem. Se não houver resposta até sexta, comparo as duas pelo mesmo critério numa leitura em voz alta e trato a decisão como provisória."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "wands-three",
+        "imageAlt": "Três de Paus, baralho autoral do Luna. Uma figura de costas segura um dos três bastões junto à borda da terra e olha para os barcos na água."
+      },
+      {
+        "id": "15-ficha-do-tres-de-paus",
+        "title": "Ficha do Três de Paus",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Acompanhar o que já foi posto em curso."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Dar atenção aos sinais sem confundir movimento, resposta parcial e resultado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Figura voltada para a paisagem: atenção além do primeiro plano. Embarcações: atividade visível à distância, sem destino confirmado. Bastões próximos: apoio no presente."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "O que já fiz? O que esse sinal realmente informa? Quando e com que dado vale ajustar?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "A carta garante retorno, expansão ou recompensa."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "O que foi enviado merece acompanhamento, não uma história pronta sobre o que vai voltar."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-voce-ja-fez-algo-o-que-sabe-a-partir-disso",
+          "02-horizonte-nao-e-destino",
+          "03-acao-sinal-ou-resultado",
+          "04-dois-horizontes-duas-perguntas"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-uma-figura-de-costas-e-um-campo-aberto",
+          "06-ter-apoio-enquanto-algo-esta-em-curso",
+          "07-o-sinal-responde-a-qual-pergunta",
+          "08-acompanhar-sem-decidir-cedo-demais"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-esperar-pode-ter-condicao",
+          "10-quando-perguntar-muda-alguma-coisa",
+          "11-um-indicio-nao-fala-pelo-conjunto",
+          "12-reformular-agora-e-so-esperar-o-sucesso"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-o-que-esta-ao-longe",
+          "14-o-que-ja-saiu-que-sinal-importa-quando-ajusto",
+          "15-ficha-do-tres-de-paus"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou acompanhar uma ação em curso sem fabricar um resultado a partir do primeiro sinal.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-acao-sinal-ou-resultado": {
+      "items": {
+        "enviei-o-convite-com-data-e-proposta": {
+          "expectedCategoryId": "acao-realizada",
+          "feedback": {
+            "acao-realizada": "Diz o que a pessoa fez. Ainda não informa como o convite será recebido.",
+            "sinal-recebido": "Diz o que a pessoa fez. Ainda não informa como o convite será recebido.",
+            "resultado-confirmado": "Diz o que a pessoa fez. Ainda não informa como o convite será recebido."
+          }
+        },
+        "uma-colega-perguntou-se-podia-levar-outro-texto": {
+          "expectedCategoryId": "sinal-recebido",
+          "feedback": {
+            "acao-realizada": "Houve uma resposta à proposta. A pergunta não é confirmação de presença.",
+            "sinal-recebido": "Houve uma resposta à proposta. A pergunta não é confirmação de presença.",
+            "resultado-confirmado": "Houve uma resposta à proposta. A pergunta não é confirmação de presença."
+          }
+        },
+        "a-leitura-aconteceu-e-quatro-pessoas-apresentaram-textos": {
+          "expectedCategoryId": "resultado-confirmado",
+          "feedback": {
+            "acao-realizada": "Já há um relato verificável de que a atividade aconteceu e de como participou o grupo.",
+            "sinal-recebido": "Já há um relato verificável de que a atividade aconteceu e de como participou o grupo.",
+            "resultado-confirmado": "Já há um relato verificável de que a atividade aconteceu e de como participou o grupo."
+          }
+        }
+      }
+    },
+    "08-acompanhar-sem-decidir-cedo-demais": {
+      "expectedOptionId": "responder-a-duvida-e-conferir-as-confirmacoes-no-dia-combinado",
+      "feedback": {
+        "contar-a-pergunta-como-confirmacao-e-fechar-o-tamanho-do-grupo": "O pedido de detalhes mostra contato, não presença.",
+        "trocar-o-formato-hoje-porque-a-falta-de-respostas-indica-pouca-adesao": "O prazo ainda não terminou. O silêncio não distingue recusa de uma resposta que ainda não chegou.",
+        "responder-a-duvida-e-conferir-as-confirmacoes-no-dia-combinado": "Você age sobre o que apareceu e preserva um momento para decidir com os dados de que precisa."
+      }
+    }
+  }
+}
