@@ -1,0 +1,457 @@
+{
+  "lesson": {
+    "id": "swords-page-checking-the-source",
+    "contentVersion": 1,
+    "title": "Pajem de Espadas — Antes de repetir, volte à fonte",
+    "status": "AVAILABLE",
+    "objectives": [
+      "Distinguir afirmação original, paráfrase e inferência.",
+      "Formular uma pergunta que procure informação, não um culpado.",
+      "Verificar se uma fonte realmente sustenta a afirmação repetida.",
+      "Comunicar o que encontrou sem esconder o que continua incerto."
+    ],
+    "steps": [
+      {
+        "id": "01-de-onde-veio-essa-frase",
+        "title": "De onde veio essa frase?",
+        "type": "study",
+        "paragraphs": [
+          "O Pajem de Espadas pode representar a disposição para investigar o que foi dito antes de agir como se estivesse confirmado. Às vezes, a frase circula com um sentido que não estava na mensagem original. Localizar a fonte não serve para humilhar quem repetiu: serve para descobrir o que a informação realmente apoia.",
+          "Imagine ouvir ‘Mudaram a atividade’. Que pergunta você faria antes de avisar outras pessoas?"
+        ],
+        "blocks": [],
+        "cardMode": "none",
+        "cta": "Continuar",
+        "lume": {
+          "mood": "curious",
+          "message": "Se a fonte é ‘eu ouvi de alguém que leu’, já temos um bom motivo para voltar uma etapa."
+        }
+      },
+      {
+        "id": "02-uma-figura-atenta-nao-e-uma-pessoa-desconfiada",
+        "title": "Uma figura atenta não é uma pessoa desconfiada",
+        "type": "study",
+        "paragraphs": [
+          "Descreva a postura da figura e a direção de um elemento próximo. Se não distinguir o rosto ou a espada, use o contraste entre linhas da figura e do entorno."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma distinção",
+            "paragraphs": [
+              "‘A figura segura a espada erguida’ descreve a prancha clássica. ‘Ela sabe que alguém está mentindo’ atribui um conhecimento que a postura não demonstra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-page",
+        "imageAlt": "Pajem de Espadas, baralho autoral do Luna. Uma figura em pé segura uma espada erguida com as duas mãos e olha para o lado. Há montanhas, nuvens e pássaros ao fundo."
+      },
+      {
+        "id": "03-fonte-parafrase-ou-inferencia",
+        "title": "Fonte, paráfrase ou inferência?",
+        "paragraphs": [],
+        "type": "classification",
+        "instruction": "O aviso original diz: ‘A conversa começa às 19h. A sala será confirmada amanhã’. Classifique as três maneiras de retomar o aviso.",
+        "items": [
+          {
+            "id": "a-sala-sera-confirmada-amanha",
+            "label": "‘A sala será confirmada amanhã.’"
+          },
+          {
+            "id": "o-horario-foi-informado-mas-ainda-nao-sabemos-qual-sera-a-sala",
+            "label": "O horário foi informado, mas ainda não sabemos qual será a sala."
+          },
+          {
+            "id": "devem-ter-perdido-a-sala-original",
+            "label": "Devem ter perdido a sala original."
+          }
+        ],
+        "categories": [
+          {
+            "id": "citacao-da-fonte",
+            "label": "Citação da fonte"
+          },
+          {
+            "id": "parafrase-fiel",
+            "label": "Paráfrase fiel"
+          },
+          {
+            "id": "inferencia-nao-confirmada",
+            "label": "Inferência não confirmada"
+          }
+        ]
+      },
+      {
+        "id": "04-uma-pergunta-sobre-a-tecnica-e-uma-pergunta-sobre-a-informacao",
+        "title": "Uma pergunta sobre a técnica e uma pergunta sobre a informação",
+        "type": "study",
+        "paragraphs": [
+          "Uma colega diz que um tipo de papel sempre deixa a impressão mais nítida. Você quer saber se pode contar com essa afirmação."
+        ],
+        "blocks": [
+          {
+            "label": "Pergunta do Pajem de Paus",
+            "paragraphs": [
+              "Que diferença consigo testar usando a mesma tinta em dois papéis?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Pergunta do Pajem de Espadas",
+            "paragraphs": [
+              "Quem fez a afirmação? Ela descreve um teste em condições específicas ou alguém acrescentou o ‘sempre’ ao repeti-la?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "Uma pergunta investiga o efeito; a outra investiga o alcance da informação que chegou até você. As duas podem ser úteis."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "05-a-espada-erguida-e-o-ceu-em-movimento",
+        "title": "A espada erguida e o céu em movimento",
+        "type": "study",
+        "paragraphs": [
+          "Na prancha clássica Waite–Smith, uma figura empunha uma espada erguida num terreno aberto; nuvens e vegetação compõem o entorno. A cena pode evocar atenção ao que muda, sem provar que exista perigo ou uma notícia escondida.",
+          "Escolha uma pista de atenção ou direção na arte do Luna. Depois diferencie: o que outras pessoas podem conferir olhando a imagem e que associação você está propondo a partir disso?"
+        ],
+        "blocks": [],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-page",
+        "imageAlt": "Pajem de Espadas, baralho autoral do Luna. Uma figura em pé segura uma espada erguida com as duas mãos e olha para o lado. Há montanhas, nuvens e pássaros ao fundo."
+      },
+      {
+        "id": "06-uma-fonte-pode-responder-so-a-parte-da-pergunta",
+        "title": "Uma fonte pode responder só a parte da pergunta",
+        "type": "study",
+        "paragraphs": [
+          "Um calendário informa que há roda na quinta. Você quer saber se a roda aceita participantes novos sem inscrição.",
+          "O calendário é uma fonte útil para quê? Que informação continua faltando?"
+        ],
+        "blocks": [
+          {
+            "label": "Ver comentário",
+            "paragraphs": [
+              "Ele informa a data. A regra de entrada precisa aparecer em outro aviso ou ser confirmada por quem organiza. Uma fonte boa para uma pergunta não responde automaticamente a outra."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "07-duas-versoes-nao-provam-duas-intencoes",
+        "title": "Duas versões não provam duas intenções",
+        "type": "study",
+        "paragraphs": [
+          "Uma captura diz que o prazo termina quinta; o formulário mostra sexta. A captura não tem data.",
+          "Diga qual diferença já é constatável e formule uma pergunta que localize a versão vigente sem acusar alguém de mudar as regras."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘O formulário indica sexta, mas circula um aviso com quinta. Qual é o prazo válido para esta edição? O formulário substituiu o aviso anterior?’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "08-o-que-deve-viajar-junto-com-a-informacao",
+        "title": "O que deve viajar junto com a informação?",
+        "paragraphs": [
+          "Uma participante escreveu: ‘Ouvi dizer que a última etapa vai ser obrigatória’. Você encontrou apenas a instrução ‘Haverá uma prática final’, sem referência a obrigação."
+        ],
+        "type": "single-choice",
+        "question": "Qual resposta preserva o que já foi confirmado?",
+        "options": [
+          {
+            "id": "repassar-que-a-pratica-e-obrigatoria-e-acrescentar-que-talvez-isso-mude",
+            "label": "Repassar que a prática é obrigatória e acrescentar que talvez isso mude."
+          },
+          {
+            "id": "compartilhar-o-trecho-do-aviso-dizer-que-ele-nao-esclarece-se-a-pratica-e-obrigatoria-e-pedir-a-regra-a-quem-organiza",
+            "label": "Compartilhar o trecho do aviso, dizer que ele não esclarece se a prática é obrigatória e pedir a regra a quem organiza."
+          },
+          {
+            "id": "dizer-que-a-pratica-e-opcional-porque-o-aviso-nao-usa-a-palavra-obrigatoria",
+            "label": "Dizer que a prática é opcional porque o aviso não usa a palavra ‘obrigatória’."
+          }
+        ]
+      },
+      {
+        "id": "09-faca-uma-pergunta-que-possa-corrigir-sua-leitura",
+        "title": "Faça uma pergunta que possa corrigir sua leitura",
+        "type": "study",
+        "paragraphs": [
+          "Você entendeu que a equipe não aceita textos já publicados. O aviso diz apenas ‘queremos textos inéditos nesta roda’.",
+          "Formule duas interpretações do aviso e uma pergunta que permita distinguir qual delas vale."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma pergunta",
+            "paragraphs": [
+              "‘Inédito nesta roda’ quer dizer nunca publicado ou apenas não apresentado a este grupo? Assim consigo confirmar o alcance da regra sem acrescentar uma proibição não escrita."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "10-corrigir-o-que-voce-ja-repassou",
+        "title": "Corrigir o que você já repassou",
+        "type": "study",
+        "paragraphs": [
+          "Você disse a duas pessoas que a oficina era de manhã. Depois encontrou a confirmação de que o horário mudou para a tarde.",
+          "Escreva mentalmente uma correção que diga a quem recebeu o primeiro aviso qual informação deve usar agora."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma correção",
+            "paragraphs": [
+              "‘Corrigindo o que enviei: o aviso atualizado confirma a oficina às 15h. A informação de que seria de manhã não vale mais.’ A correção precisa alcançar quem pode agir pelo aviso anterior."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "11-procurar-a-fonte-nao-e-procurar-alguem-para-culpar",
+        "title": "Procurar a fonte não é procurar alguém para culpar",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Investigar informação",
+            "paragraphs": [
+              "Onde apareceu a exigência? Ela vale para esta turma ou veio de uma orientação anterior?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": "Investigar caráter",
+            "paragraphs": [
+              "Quem começou a espalhar isso e por que quis confundir a gente?"
+            ],
+            "collapsible": true
+          },
+          {
+            "label": null,
+            "paragraphs": [
+              "A primeira abordagem pode corrigir o combinado mesmo quando a origem da divergência foi um mal-entendido. A segunda já presume um motivo antes da verificação."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "12-reformular-a-carta-anuncia-uma-noticia",
+        "title": "Reformular “a carta anuncia uma notícia”",
+        "type": "study",
+        "paragraphs": [
+          "O Pajem de Espadas confirma que uma notícia importante está chegando.",
+          "Reescreva para quem recebeu um aviso incompleto sobre a mudança de um encontro. Troque a previsão por uma pergunta útil."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma reformulação",
+            "paragraphs": [
+              "‘Já chegou uma informação sobre a mudança, mas faltam horário e local. Procure o aviso oficial ou pergunte a quem organiza. Não trate o próximo comunicado como se já tivesse chegado.’"
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Continuar"
+      },
+      {
+        "id": "13-lembre-de-onde-veio-a-pista",
+        "title": "Lembre de onde veio a pista",
+        "type": "study",
+        "paragraphs": [
+          "Sem olhar, lembre uma posição da espada ou da figura clássica. Diga se recorda a imagem ou uma descrição que leu sobre ela."
+        ],
+        "blocks": [],
+        "cardMode": "reveal",
+        "cta": "Continuar",
+        "afterReveal": [
+          "Confira a pista ou escolha outra. Uma lembrança pode levar você à fonte, mas pode trazer junto palavras que a imagem nunca mostrou."
+        ],
+        "cardId": "swords-page",
+        "imageAlt": "Pajem de Espadas, baralho autoral do Luna. Uma figura em pé segura uma espada erguida com as duas mãos e olha para o lado. Há montanhas, nuvens e pássaros ao fundo."
+      },
+      {
+        "id": "14-siga-a-frase-ate-onde-a-fonte-sustenta",
+        "title": "Siga a frase até onde a fonte sustenta",
+        "type": "study",
+        "paragraphs": [
+          "Alguém lhe diz que só será possível participar da roda com baralho físico. O aviso original diz: ‘Se tiver um baralho, traga’. Você quer praticar, mas só tem a carta disponível no app.",
+          "Escolha uma pista. Complete: ‘A fonte diz… O que me repassaram acrescenta… A pergunta que farei é… Até receber resposta, posso afirmar apenas…’."
+        ],
+        "blocks": [
+          {
+            "label": "Ver uma investigação possível",
+            "paragraphs": [
+              "A posição atenta da figura clássica me lembra de voltar à frase. O aviso convida quem tem baralho a trazê-lo; a informação repassada transformou isso em requisito. Pergunto: ‘Posso praticar com a carta no app?’. Até responderem, afirmo que o aviso pede que leve o baralho se tiver um, não que a entrada sem ele esteja garantida ou proibida."
+            ],
+            "collapsible": true
+          }
+        ],
+        "cardMode": "visible",
+        "cta": "Continuar",
+        "cardId": "swords-page",
+        "imageAlt": "Pajem de Espadas, baralho autoral do Luna. Uma figura em pé segura uma espada erguida com as duas mãos e olha para o lado. Há montanhas, nuvens e pássaros ao fundo."
+      },
+      {
+        "id": "15-ficha-do-pajem-de-espadas",
+        "title": "Ficha do Pajem de Espadas",
+        "type": "study",
+        "paragraphs": [],
+        "blocks": [
+          {
+            "label": "Núcleo",
+            "paragraphs": [
+              "Investigar afirmações e distinguir o que a fonte diz do que foi acrescentado."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Tensão",
+            "paragraphs": [
+              "Perguntar com precisão sem transformar curiosidade em suspeita."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Pistas clássicas (Waite–Smith)",
+            "paragraphs": [
+              "Espada erguida e postura alerta: atenção possível. Terreno e céu: contexto da cena, não confirmação de ameaça ou notícia."
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Perguntas",
+            "paragraphs": [
+              "Quem disse? Onde está o trecho? O que estou inferindo? O que a fonte não responde?"
+            ],
+            "collapsible": false
+          },
+          {
+            "label": "Evitar",
+            "paragraphs": [
+              "“A carta identifica quem mente” e “Uma informação repetida muitas vezes passa a ser confirmada”."
+            ],
+            "collapsible": false
+          }
+        ],
+        "cardMode": "none",
+        "cta": "Encerrar a aula",
+        "lume": {
+          "mood": "curious",
+          "message": "Voltar à fonte pode mudar uma única palavra. Às vezes é ela que estava decidindo a conversa inteira."
+        }
+      }
+    ],
+    "paths": [
+      {
+        "id": "conhecer",
+        "title": "Conhecer",
+        "stepIds": [
+          "01-de-onde-veio-essa-frase",
+          "02-uma-figura-atenta-nao-e-uma-pessoa-desconfiada",
+          "03-fonte-parafrase-ou-inferencia",
+          "04-uma-pergunta-sobre-a-tecnica-e-uma-pergunta-sobre-a-informacao"
+        ]
+      },
+      {
+        "id": "investigar",
+        "title": "Investigar",
+        "stepIds": [
+          "05-a-espada-erguida-e-o-ceu-em-movimento",
+          "06-uma-fonte-pode-responder-so-a-parte-da-pergunta",
+          "07-duas-versoes-nao-provam-duas-intencoes",
+          "08-o-que-deve-viajar-junto-com-a-informacao"
+        ]
+      },
+      {
+        "id": "interpretar",
+        "title": "Interpretar",
+        "stepIds": [
+          "09-faca-uma-pergunta-que-possa-corrigir-sua-leitura",
+          "10-corrigir-o-que-voce-ja-repassou",
+          "11-procurar-a-fonte-nao-e-procurar-alguem-para-culpar",
+          "12-reformular-a-carta-anuncia-uma-noticia"
+        ]
+      },
+      {
+        "id": "praticar-e-consolidar",
+        "title": "Praticar e consolidar",
+        "stepIds": [
+          "13-lembre-de-onde-veio-a-pista",
+          "14-siga-a-frase-ate-onde-a-fonte-sustenta",
+          "15-ficha-do-pajem-de-espadas"
+        ]
+      }
+    ],
+    "completionMessage": "Você praticou localizar uma fonte, delimitar o que ela sustenta e formular a pergunta seguinte.",
+    "partialCompletionMessage": "Você chegou ao encerramento. Ainda há etapas que pode explorar pelo mapa."
+  },
+  "assessments": {
+    "03-fonte-parafrase-ou-inferencia": {
+      "items": {
+        "a-sala-sera-confirmada-amanha": {
+          "expectedCategoryId": "citacao-da-fonte",
+          "feedback": {
+            "citacao-da-fonte": "Repete o trecho como está no aviso.",
+            "parafrase-fiel": "Repete o trecho como está no aviso.",
+            "inferencia-nao-confirmada": "Repete o trecho como está no aviso."
+          }
+        },
+        "o-horario-foi-informado-mas-ainda-nao-sabemos-qual-sera-a-sala": {
+          "expectedCategoryId": "parafrase-fiel",
+          "feedback": {
+            "citacao-da-fonte": "Usa outras palavras e mantém a diferença entre o que foi definido e o que continua em aberto.",
+            "parafrase-fiel": "Usa outras palavras e mantém a diferença entre o que foi definido e o que continua em aberto.",
+            "inferencia-nao-confirmada": "Usa outras palavras e mantém a diferença entre o que foi definido e o que continua em aberto."
+          }
+        },
+        "devem-ter-perdido-a-sala-original": {
+          "expectedCategoryId": "inferencia-nao-confirmada",
+          "feedback": {
+            "citacao-da-fonte": "Sugere uma causa. O aviso não diz que já havia uma sala definida nem por que a confirmação ficou para amanhã.",
+            "parafrase-fiel": "Sugere uma causa. O aviso não diz que já havia uma sala definida nem por que a confirmação ficou para amanhã.",
+            "inferencia-nao-confirmada": "Sugere uma causa. O aviso não diz que já havia uma sala definida nem por que a confirmação ficou para amanhã."
+          }
+        }
+      }
+    },
+    "08-o-que-deve-viajar-junto-com-a-informacao": {
+      "expectedOptionId": "compartilhar-o-trecho-do-aviso-dizer-que-ele-nao-esclarece-se-a-pratica-e-obrigatoria-e-pedir-a-regra-a-quem-organiza",
+      "feedback": {
+        "repassar-que-a-pratica-e-obrigatoria-e-acrescentar-que-talvez-isso-mude": "O aviso dá existência à prática, não confirma a obrigação. O ‘talvez’ não corrige uma afirmação já ampliada.",
+        "compartilhar-o-trecho-do-aviso-dizer-que-ele-nao-esclarece-se-a-pratica-e-obrigatoria-e-pedir-a-regra-a-quem-organiza": "Você distingue fonte de inferência, e ainda localiza quem pode responder à dúvida.",
+        "dizer-que-a-pratica-e-opcional-porque-o-aviso-nao-usa-a-palavra-obrigatoria": "A ausência da palavra não estabelece a regra oposta. A informação continua em aberto."
+      }
+    }
+  }
+}

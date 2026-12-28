@@ -155,6 +155,9 @@ const swordsLessons = {
   'swords-six': { id: 'swords-six-organizing-a-transition', version: 1, steps: 15 },
   'swords-seven': { id: 'swords-seven-sharing-what-affects-an-agreement', version: 1, steps: 15 },
   'swords-eight': { id: 'swords-eight-checking-a-possible-barrier', version: 1, steps: 15 },
+  'swords-nine': { id: 'swords-nine-separating-fact-from-fear', version: 1, steps: 15 },
+  'swords-ten': { id: 'swords-ten-closing-an-attempt', version: 1, steps: 15 },
+  'swords-page': { id: 'swords-page-checking-the-source', version: 1, steps: 15 },
 };
 
 const lessonCatalog = {
