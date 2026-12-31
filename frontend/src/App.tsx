@@ -71,23 +71,35 @@ function QuietMode({ className, quiet, setQuiet }: {
   </label>;
 }
 
+const legacyPreviewPrefix = /^\/preview(?=\/|$)/;
+
+function currentPath() {
+  return window.location.pathname.replace(legacyPreviewPrefix, '').replace(/\/$/, '') || '/';
+}
+
 export default function App() {
   const [catalog, setCatalog] = useState<Catalog>({ kind: 'loading' });
   const [attempt, setAttempt] = useState(0);
   const [quiet, setQuiet] = useState(false);
   const [portraitAvailable, setPortraitAvailable] = useState(true);
-  const [path, setPath] = useState(() => window.location.pathname.replace(/\/$/, '') || '/');
+  const [path, setPath] = useState(currentPath);
   const [reviewLesson, setReviewLesson] = useState<Lesson>();
   useEffect(() => {
     function updatePath() {
-      const current = window.location.pathname.replace(/\/$/, '') || '/';
+      const current = currentPath();
+      const url = new URL(window.location.href);
+      if (legacyPreviewPrefix.test(url.pathname)) {
+        url.pathname = current;
+        window.history.replaceState(window.history.state, '', url);
+      }
       if (current !== foolReviewPath) setReviewLesson(undefined);
       setPath(current);
     }
+    updatePath();
     window.addEventListener('popstate', updatePath);
     return () => window.removeEventListener('popstate', updatePath);
   }, []);
-  const showCatalog = path === '/';
+  const showCatalog = path === '/desenvolvimento' && import.meta.env.DEV;
 
   useEffect(() => {
     if (!showCatalog) return;
@@ -122,10 +134,10 @@ export default function App() {
     return <GuidedTarot key={path} path={path} />;
   }
 
-  if (path === '/preview' || path === '/preview/trilhas' || path === '/preview/biblioteca' || path === '/preview/perfil' ||
-      path === '/preview/taro' || path === '/preview/taro/cartas-e-fundamentos' ||
-      path.startsWith('/preview/taro/cartas-e-fundamentos/modulos/') || path.startsWith('/preview/taro/cartas/') ||
-      path.startsWith('/preview/biblioteca/modulos/') || path.startsWith('/preview/biblioteca/cartas/')) {
+  if (path === '/' || path === '/trilhas' || path === '/biblioteca' || path === '/perfil' ||
+      path === '/taro' || path === '/taro/cartas-e-fundamentos' ||
+      path.startsWith('/taro/cartas-e-fundamentos/modulos/') || path.startsWith('/taro/cartas/') ||
+      path.startsWith('/biblioteca/modulos/') || path.startsWith('/biblioteca/cartas/')) {
     return <PreviewPage path={path as PreviewPath} />;
   }
 
@@ -166,15 +178,15 @@ export default function App() {
   }
 
   if (!showCatalog) {
-    const fromLibrary = path.startsWith('/preview/biblioteca/');
-    const fromTarot = path.startsWith('/preview/taro/');
-    const destination = fromLibrary ? '/preview/biblioteca' : fromTarot ? modulesHref : '/preview';
+    const fromLibrary = path.startsWith('/biblioteca/');
+    const fromTarot = path.startsWith('/taro/');
+    const destination = fromLibrary ? '/biblioteca' : fromTarot ? modulesHref : '/';
     return <ContentShell preview directory active={fromLibrary ? 'library' : fromTarot ? 'trails' : null}>
       <section className="entry-recovery" aria-labelledby="missing-page">
         <h1 id="missing-page">Página não encontrada</h1>
         <p>Este endereço pode ter mudado. Escolha por onde continuar.</p>
         <a className="lp-action" href={destination}>{fromLibrary ? 'Voltar à biblioteca' : fromTarot ? 'Voltar a Cartas e fundamentos' : 'Voltar ao início'}</a>
-        <a className="lp-action entry-secondary" href="/preview/trilhas">Ver trilhas</a>
+        <a className="lp-action entry-secondary" href="/trilhas">Ver trilhas</a>
       </section>
     </ContentShell>;
   }
@@ -196,7 +208,7 @@ export default function App() {
             Observe, experimente e conecte ideias.
             Uma descoberta de cada vez.
           </p>
-          <a className="primary-action development-entry" href="/preview">Ir para o Início do Luna</a>
+          <a className="primary-action development-entry" href="/">Ir para o Início do Luna</a>
 
           <aside className="lume-panel" aria-label="Mensagem da Lume">
             {portraitAvailable && (

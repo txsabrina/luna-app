@@ -10,24 +10,24 @@ import { ProfilePage } from './ProfilePage';
 import './preview.css';
 import './library-profile.css';
 
-export type PreviewPath = '/preview' | '/preview/trilhas' | '/preview/biblioteca' | '/preview/perfil' | '/preview/taro' | '/preview/taro/cartas-e-fundamentos' | `/preview/taro/cartas-e-fundamentos/modulos/${string}` | `/preview/taro/cartas/${string}` | `/preview/biblioteca/${'modulos' | 'cartas'}/${string}`;
+export type PreviewPath = '/' | '/trilhas' | '/biblioteca' | '/perfil' | '/taro' | '/taro/cartas-e-fundamentos' | `/taro/cartas-e-fundamentos/modulos/${string}` | `/taro/cartas/${string}` | `/biblioteca/${'modulos' | 'cartas'}/${string}`;
 
 export function PreviewPage({ path }: { path: PreviewPath }) {
-  if (path === '/preview') return <BoardHome />;
+  if (path === '/') return <BoardHome />;
   if (path === libraryPath) return <LibraryPage />;
-  if (path === '/preview/perfil') return <ProfilePage />;
-  const tarotPage = path === '/preview/taro' || path === '/preview/taro/cartas-e-fundamentos';
+  if (path === '/perfil') return <ProfilePage />;
+  const tarotPage = path === '/taro' || path === '/taro/cartas-e-fundamentos';
   const inLibrary = path.startsWith(`${libraryPath}/`);
-  const catalogPrefix = inLibrary ? `${libraryPath}/modulos/` : '/preview/taro/cartas-e-fundamentos/modulos/';
-  const cardPrefix = inLibrary ? `${libraryPath}/cartas/` : '/preview/taro/cartas/';
+  const catalogPrefix = inLibrary ? `${libraryPath}/modulos/` : '/taro/cartas-e-fundamentos/modulos/';
+  const cardPrefix = inLibrary ? `${libraryPath}/cartas/` : '/taro/cartas/';
   const catalogPage = path.startsWith(catalogPrefix);
   const cardPage = path.startsWith(cardPrefix);
   const libraryHref = inLibrary ? libraryPath : undefined;
-   return <ContentShell preview directory={tarotPage || catalogPage || cardPage || path === '/preview/trilhas'} active={inLibrary ? 'library' : 'trails'}>
+   return <ContentShell preview directory={tarotPage || catalogPage || cardPage || path === '/trilhas'} active={inLibrary ? 'library' : 'trails'}>
        {catalogPage ? <CardCatalogPage key={path} groupId={path.slice(catalogPrefix.length)}
           libraryHref={libraryHref} cardLink={inLibrary ? id => `${cardPrefix}${id}` : cardHref} /> :
           cardPage ? <CardPresentationPage key={path} cardId={path.slice(cardPrefix.length)}
-            libraryHref={libraryHref} backLink={inLibrary ? id => `${catalogPrefix}${id}` : groupHref} /> : tarotPage ? <TarotPages modulesPage={path === '/preview/taro/cartas-e-fundamentos'} /> : <>
+            libraryHref={libraryHref} backLink={inLibrary ? id => `${catalogPrefix}${id}` : groupHref} /> : tarotPage ? <TarotPages modulesPage={path === '/taro/cartas-e-fundamentos'} /> : <>
         <header className="lp-intro">
             <h1>Trilhas</h1>
             <p>Escolha um assunto para explorar.</p>

@@ -67,7 +67,7 @@ function FoolReviewActivities({ summary, imageAlt }: { summary: Study; imageAlt:
             <details className="study-support"><summary>Ver um exemplo</summary><p>{readingExample}</p></details>
             <div className="lesson-actions fool-panel-actions">
               <button type="button" onClick={() => setConsulting(true)}>Consultar a ficha de O Louco</button>
-              <a href="/preview">Voltar ao início</a>
+              <a href="/">Voltar ao início</a>
             </div>
           </>}
         </div>
@@ -117,12 +117,12 @@ export function FoolReview({ sessionLesson }: { sessionLesson?: Lesson }) {
            <p role="alert">{!lesson && access.kind === 'error' ? access.message : 'Não foi possível carregar a revisão.'}</p>
           <div className="lesson-actions fool-panel-actions">
             {!lesson && <button type="button" onClick={() => { setAccess({ kind: 'loading' }); setAttempt(previous => previous + 1); }}>Tentar novamente</button>}
-            <a href="/preview">Voltar ao início</a>
+            <a href="/">Voltar ao início</a>
           </div>
         </> : <>
           <h2>Revisão após a conclusão</h2>
           <p>Conclua a aula de O Louco para abrir a revisão.</p>
-          <div className="lesson-actions fool-panel-actions"><a href="/preview">Voltar ao início</a></div>
+          <div className="lesson-actions fool-panel-actions"><a href="/">Voltar ao início</a></div>
         </>}
       </section>}
   </article></section>;

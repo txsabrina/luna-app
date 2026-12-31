@@ -21,10 +21,10 @@ export function ContentShell({ children, preview = false, study = false, review 
  <div className="content-app">
  <a className="content-skip" href="#preview-content">Ir para o conteúdo</a>
        <header className="content-header">
-        {study ? <BackLink href={review ? '/preview' : moduleLink?.href ?? '/modules/major-arcana'}
+        {study ? <BackLink href={review ? '/' : moduleLink?.href ?? '/modules/major-arcana'}
           label={review ? 'Voltar ao início' : moduleLink?.label ?? 'Arcanos Maiores'} /> :
           <div className="content-stars"><Star small /><Star /></div>}
-        <a className="content-brand" href="/preview" aria-label="Luna — Início">
+        <a className="content-brand" href="/" aria-label="Luna — Início">
           <svg className="content-moon" viewBox="0 0 48 56" aria-hidden="true" focusable="false">
             <path d="M38 3C4-7-9 46 26 53c9 2 17-2 21-9C9 57 8 7 38 3Z" fill="currentColor" />
           </svg>

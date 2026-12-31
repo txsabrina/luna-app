@@ -1,5 +1,5 @@
 const endpoint = '/api/v1/guided/tarot';
-export const guidedPath = '/preview/taro/percurso';
+export const guidedPath = '/taro/percurso';
 export const questionCount = { observar: 3, interpretar: 2, 'ler-em-contexto': 2 } as const;
 export type Transition = keyof typeof questionCount;
 const alternateCard = { observar: 'cups-page', interpretar: 'major-02-high-priestess', 'ler-em-contexto': 'major-00-fool' };

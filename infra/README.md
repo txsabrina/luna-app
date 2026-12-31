@@ -35,4 +35,4 @@ Em desenvolvimento, o proxy do Vite continua encaminhando `/api` ao Quarkus.
    | `LUNA_LOGIN_HASH` | Hash gerado no passo 2 |
 
    Confirme a instância **Free** e mantenha a conta sem meio de pagamento. O serviço usa `/q/health/live` para o check do Render; as páginas e a API exigem autenticação. O deploy automático está desativado para que novas versões sejam publicadas manualmente.
-4. Abra `https://<serviço>.onrender.com/preview` no Safari, autentique-se e abra O Louco. Verifique a retomada depois de fechar e reabrir a aula. Use **Compartilhar → Adicionar à Tela de Início**. O progresso do endereço local não é transferido automaticamente.
+4. Abra `https://<serviço>.onrender.com/` no Safari, autentique-se e abra O Louco. Verifique a retomada depois de fechar e reabrir a aula. Use **Compartilhar → Adicionar à Tela de Início**. O progresso do endereço local não é transferido automaticamente.

@@ -23,29 +23,29 @@ afterEach(() => {
 });
 
 describe('Cursos e módulos locais de Tarô', () => {
-  it.each(['/preview/taro', '/preview/taro/cartas-e-fundamentos'])('mantém a navegação local em %s sem API', path => {
+  it.each(['/taro', '/taro/cartas-e-fundamentos'])('mantém a navegação local em %s sem API', path => {
     const fetch = vi.fn().mockRejectedValue(new Error('Offline'));
     vi.stubGlobal('fetch', fetch);
     open(path);
-    if (path === '/preview/taro') {
+    if (path === '/taro') {
       expect(fetch).toHaveBeenCalledExactlyOnceWith('/api/v1/guided/tarot/observar', expect.any(Object));
       expect(screen.getByRole('link', { name: 'Ver módulos' })).toBeTruthy();
     } else expect(fetch).not.toHaveBeenCalled();
-    expect(screen.getByRole('link', { name: 'Luna — Início' }).getAttribute('href')).toBe('/preview');
+    expect(screen.getByRole('link', { name: 'Luna — Início' }).getAttribute('href')).toBe('/');
     const nav = screen.getByRole('navigation');
     expect(within(nav).getByRole('link', { name: 'Trilhas' }).getAttribute('aria-current')).toBe('page');
     expect(within(nav).getByRole('link', { name: 'Início' }).getAttribute('aria-current')).toBeNull();
   });
 
   it('apresenta quatro cursos, somente fundamentos com destino local', () => {
-    open('/preview/taro');
+    open('/taro');
     const planned = within(screen.getByRole('region', { name: 'Cursos em preparação' }));
     expect(planned.getAllByRole('listitem')).toHaveLength(3);
     for (const name of ['Cartas e fundamentos', 'Inversões', 'Combinações', 'Correspondências']) {
       expect(screen.getByRole('heading', { name })).toBeTruthy();
     }
     expect(screen.getByRole('link', { name: 'Ver módulos' }).getAttribute('href'))
-      .toBe('/preview/taro/cartas-e-fundamentos');
+      .toBe('/taro/cartas-e-fundamentos');
     expect(planned.getAllByText('Em preparação')).toHaveLength(3);
     expect(planned.queryByRole('link')).toBeNull();
     expect(screen.getByText('4 cursos planejados')).toBeTruthy();
@@ -53,7 +53,7 @@ describe('Cursos e módulos locais de Tarô', () => {
   });
 
   it('apresenta seis módulos e contagens de cartas, sem aulas fictícias', () => {
-    open('/preview/taro/cartas-e-fundamentos');
+    open('/taro/cartas-e-fundamentos');
     expect(screen.getAllByRole('listitem')).toHaveLength(6);
     for (const name of ['Paus', 'Copas', 'Espadas', 'Ouros']) {
       expect(screen.getByRole('link', { name: `${name} 14 cartas` })).toBeTruthy();
@@ -67,23 +67,23 @@ describe('Cursos e módulos locais de Tarô', () => {
   });
 
   it('liga Trilhas, cursos e módulos e oferece retornos explícitos', () => {
-    let page = open('/preview/trilhas');
+    let page = open('/trilhas');
     const destination = screen.getByRole('link', { name: 'Explorar os cursos' }).getAttribute('href');
-    expect(destination).toBe('/preview/taro');
+    expect(destination).toBe('/taro');
     expect(screen.getByRole('link', { name: 'Explorar a aula' }).getAttribute('href'))
       .toBe('/lessons/fool-first-step');
     page.unmount();
     page = open(destination!);
-    expect(screen.getByRole('link', { name: 'Voltar às trilhas' }).getAttribute('href')).toBe('/preview/trilhas');
+    expect(screen.getByRole('link', { name: 'Voltar às trilhas' }).getAttribute('href')).toBe('/trilhas');
     const modules = screen.getByRole('link', { name: 'Ver módulos' }).getAttribute('href');
     page.unmount();
     open(modules!);
-    expect(screen.getByRole('link', { name: 'Voltar aos cursos de Tarô' }).getAttribute('href')).toBe('/preview/taro');
+    expect(screen.getByRole('link', { name: 'Voltar aos cursos de Tarô' }).getAttribute('href')).toBe('/taro');
   });
 
   it('mantém imagens, fallback e links acessíveis por teclado', async () => {
     const user = userEvent.setup();
-    const { container } = open('/preview/taro');
+    const { container } = open('/taro');
     const images = container.querySelectorAll('.content-thumbnail img');
     expect(images).toHaveLength(6);
     for (const image of images) {
@@ -107,7 +107,7 @@ describe('Cursos e módulos locais de Tarô', () => {
       .mockResolvedValueOnce(response(disabledPractice))
       .mockResolvedValueOnce(response({ ...guidedContent, enabled: true }));
     vi.stubGlobal('fetch', fetch);
-    open('/preview/taro');
+    open('/taro');
     const catalog = screen.getByRole('link', { name: 'Ver módulos' });
     expect(screen.getByText('Verificando disponibilidade do percurso…')).toBeTruthy();
     expect(await screen.findByText('Não foi possível verificar o percurso.')).toBeTruthy();
@@ -115,7 +115,7 @@ describe('Cursos e módulos locais de Tarô', () => {
     expect(await screen.findByText('Percurso desativado no momento.')).toBeTruthy();
     expect(screen.queryByRole('link', { name: 'Abrir percurso guiado' })).toBeNull();
     fireEvent(window, new Event('focus'));
-    expect((await screen.findByRole('link', { name: 'Abrir percurso guiado' })).getAttribute('href')).toBe('/preview/taro/percurso');
+    expect((await screen.findByRole('link', { name: 'Abrir percurso guiado' })).getAttribute('href')).toBe('/taro/percurso');
     expect(screen.getByRole('link', { name: 'Ver módulos' })).toBe(catalog);
   });
 
@@ -129,6 +129,6 @@ describe('Cursos e módulos locais de Tarô', () => {
     expect(await screen.findByRole('alert')).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }));
     expect(await screen.findByText('Nenhuma aula nesta lista no momento.')).toBeTruthy();
-    expect(screen.getByRole('link', { name: 'Voltar ao curso' }).getAttribute('href')).toBe('/preview/taro/cartas-e-fundamentos');
+    expect(screen.getByRole('link', { name: 'Voltar ao curso' }).getAttribute('href')).toBe('/taro/cartas-e-fundamentos');
   });
 });

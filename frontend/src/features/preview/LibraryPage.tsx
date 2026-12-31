@@ -4,7 +4,7 @@ import { catalogCards } from './cards';
 import { getCardGroup } from './cardSelectors';
 import { foundationsModules } from './data';
 
-export const libraryPath = '/preview/biblioteca';
+export const libraryPath = '/biblioteca';
 const groups = foundationsModules.filter(group => group.cardCount);
 const featuredCards = catalogCards.filter(card => card.id === 'major-00-fool' || card.id === 'major-01-magician');
 

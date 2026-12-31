@@ -23,7 +23,7 @@ it('não consulta a aula nem o armazenamento se o percurso estiver desativado', 
   const open = vi.fn();
   const fetch = openInterpret({ ...practice, enabled: false, variants: [] }, open);
   expect(await screen.findByText('Percurso indisponível.')).toBeTruthy();
-  expect(screen.getByRole('link', { name: /Voltar à trilha de Tarô/ }).getAttribute('href')).toBe('/preview/taro');
+  expect(screen.getByRole('link', { name: /Voltar à trilha de Tarô/ }).getAttribute('href')).toBe('/taro');
   expect(open).not.toHaveBeenCalled();
   expect(fetch).toHaveBeenCalledTimes(1);
 });

@@ -8,7 +8,7 @@ import jakarta.ws.rs.core.MediaType;
 
 import java.io.InputStream;
 
-@Path("/{route: (preview|lessons|trails|courses|modules)(/.*)?}")
+@Path("/{route: (preview|trilhas|taro|biblioteca|perfil|lessons|trails|courses|modules)(/.*)?}")
 public class FrontendResource {
 
     @GET

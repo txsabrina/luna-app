@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import App from './App';
@@ -13,12 +13,13 @@ function response(data: unknown, status = 200) {
 }
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); window.history.replaceState({}, '', '/'); });
 
-describe('Home como entrada de aprendizagem', () => {
+describe('Prévia técnica local', () => {
+  beforeEach(() => window.history.replaceState({}, '', '/desenvolvimento'));
   it('oferece a rota real da prévia sem disponibilizar toda a trilha', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response(trails)));
     render(<App />);
     const action = await screen.findByRole('link', { name: 'Conhecer O Louco' });
-    expect(screen.getByRole('link', { name: 'Ir para o Início do Luna' }).getAttribute('href')).toBe('/preview');
+    expect(screen.getByRole('link', { name: 'Ir para o Início do Luna' }).getAttribute('href')).toBe('/');
     expect(action.getAttribute('href')).toBe('/lessons/fool-first-step');
     expect(action.getAttribute('aria-describedby')).toBe('fool-preview-description');
     expect(screen.getByText('Aula disponível · 20 etapas')).toBeTruthy();
@@ -92,6 +93,7 @@ describe('Home como entrada de aprendizagem', () => {
 
 it.each([[401, 'Acesso requerido'], [403, 'Acesso recusado']])('distingue HTTP %s de falha do serviço', async (status, message) => {
   vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response({}, status)));
+  window.history.replaceState({}, '', '/desenvolvimento');
   render(<App />);
   const alert = await screen.findByRole('alert');
   expect(alert.textContent).toContain(message);
@@ -100,9 +102,9 @@ it.each([[401, 'Acesso requerido'], [403, 'Acesso recusado']])('distingue HTTP %
 });
 
 it.each([
-  ['/endereco-invalido', 'Voltar ao início', '/preview'],
-  ['/preview/taro/endereco-invalido', 'Voltar a Cartas e fundamentos', '/preview/taro/cartas-e-fundamentos'],
-  ['/preview/biblioteca/endereco-invalido', 'Voltar à biblioteca', '/preview/biblioteca'],
+  ['/endereco-invalido', 'Voltar ao início', '/'],
+  ['/taro/endereco-invalido', 'Voltar a Cartas e fundamentos', '/taro/cartas-e-fundamentos'],
+  ['/biblioteca/endereco-invalido', 'Voltar à biblioteca', '/biblioteca'],
 ])('oferece uma saída coerente para %s', (path, label, href) => {
   const fetch = vi.fn();
   vi.stubGlobal('fetch', fetch);
@@ -111,4 +113,14 @@ it.each([
   expect(screen.getByRole('heading', { name: 'Página não encontrada' })).toBeTruthy();
   expect(screen.getByRole('link', { name: label }).getAttribute('href')).toBe(href);
   expect(fetch).not.toHaveBeenCalled();
+});
+
+it.each([
+  ['/preview/', '/', 'Conhecer O Louco'],
+  ['/preview/taro?origem=favorito#catalogo', '/taro?origem=favorito#catalogo', 'Luna — Início'],
+])('abre o link antigo %s no endereço principal', (legacy, canonical, link) => {
+  window.history.replaceState({}, '', legacy);
+  render(<App />);
+  expect(screen.getByRole('link', { name: link })).toBeTruthy();
+  expect(window.location.href).toBe(new URL(canonical, window.location.origin).href);
 });

@@ -55,8 +55,8 @@ describe('Catálogo local', () => {
   it.each([
     [groupHref('wands') + 'bad', 'Grupo não encontrado', 'Voltar aos módulos', modulesHref],
     [cardHref('missing'), 'Carta não encontrada', 'Voltar aos módulos', modulesHref],
-    ['/preview/biblioteca/modulos/missing', 'Grupo não encontrado', 'Voltar à biblioteca', '/preview/biblioteca'],
-    ['/preview/biblioteca/cartas/missing', 'Carta não encontrada', 'Voltar à biblioteca', '/preview/biblioteca'],
+    ['/biblioteca/modulos/missing', 'Grupo não encontrado', 'Voltar à biblioteca', '/biblioteca'],
+    ['/biblioteca/cartas/missing', 'Carta não encontrada', 'Voltar à biblioteca', '/biblioteca'],
   ])('oferece saída pela origem em %s', (path, title, label, href) => {
     open(path);
     expect(screen.getByRole('heading', { name: title })).toBeTruthy();
@@ -82,10 +82,10 @@ describe('Catálogo local', () => {
   });
   it('mostra em preparação apenas quando a API confirma ausência da aula', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404, json: async () => ({ code: 'LESSON_NOT_FOUND' }) }));
-    open('/preview/biblioteca/cartas/major-00-fool');
+    open('/biblioteca/cartas/major-00-fool');
     expect(await screen.findByText('A aula desta carta está em preparação.')).toBeTruthy();
     expect(screen.queryByRole('link', { name: 'Abrir aula' })).toBeNull();
-    expect(screen.getByRole('link', { name: 'Voltar a Arcanos Maiores' }).getAttribute('href')).toBe('/preview/biblioteca/modulos/major-arcana');
+    expect(screen.getByRole('link', { name: 'Voltar a Arcanos Maiores' }).getAttribute('href')).toBe('/biblioteca/modulos/major-arcana');
   });
   it('amplia e fecha pelo botão e cancelamento, devolvendo foco (API de dialog simulada)', () => {
     const { container } = open(cardHref('cups-ace'));

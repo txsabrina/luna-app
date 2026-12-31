@@ -16,7 +16,7 @@ export function LearningPage({ path, onReview }: { path: string; onReview?: (les
   const [, section, id] = path.split('/');
   const isTrail = section === 'trails' && id === 'tarot';
   const firstSteps = path === firstStepsModulePath;
-  const courseHref = firstSteps ? '/preview/taro/cartas-e-fundamentos' : '/courses/tarot-cards-foundations';
+  const courseHref = firstSteps ? '/taro/cartas-e-fundamentos' : '/courses/tarot-cards-foundations';
   const isContentNavigation = isTrail || section === 'courses' || section === 'modules';
   useEffect(() => {
     if (isTrail) return;

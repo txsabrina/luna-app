@@ -48,7 +48,7 @@ export function BoardHome() {
       <a className="bh-skip" href="#home-content">Ir para o conteúdo</a>
       <header className="bh-header">
         <div className="bh-stars"><Star small /><Star /></div>
-        <a className="bh-brand" href="/preview" aria-label="Luna — Início">
+        <a className="bh-brand" href="/" aria-label="Luna — Início">
           <svg className="bh-moon" viewBox="0 0 48 56" aria-hidden="true" focusable="false">
             <path d="M38 3C4-7-9 46 26 53c9 2 17-2 21-9C9 57 8 7 38 3Z" fill="currentColor" />
           </svg>
@@ -77,7 +77,7 @@ export function BoardHome() {
 
         <nav className="bh-trails" aria-label="Trilhas de conhecimento">
           <ul>{previewTrails.map(trail => <li key={trail.id}>
-            <a href={trail.coursesHref ?? `/preview/trilhas#${trail.id}`}>
+            <a href={trail.coursesHref ?? `/trilhas#${trail.id}`}>
               <PreviewImage src={trail.asset} size={trail.imageSize} label={trail.name} className={`bh-medallion bh-art-${trail.id}`} />
               <span>{trail.homeLabel}</span>
             </a>

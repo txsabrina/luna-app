@@ -39,20 +39,20 @@ afterEach(() => {
 });
 
 it('mantém Conhecer e Retomar sem revisão e oferece as duas ações independentes após conclusão válida', async () => {
-  const first = open('/preview');
+  const first = open('/');
   expect(screen.getByRole('link', { name: 'Conhecer O Louco' })).toBeTruthy();
   expect(screen.queryByRole('link', { name: 'Revisar O Louco' })).toBeNull();
   first.unmount();
 
   writeStudyProgress({ ...completedProgress(), ending: 'partial' });
-  const partial = open('/preview');
+  const partial = open('/');
   expect(await screen.findByText('Etapa 9 de 20 · Investigar')).toBeTruthy();
   expect(screen.getByRole('link', { name: 'Retomar O Louco' })).toBeTruthy();
   expect(screen.queryByRole('link', { name: 'Revisar O Louco' })).toBeNull();
   partial.unmount();
 
   writeStudyProgress(completedProgress());
-  open('/preview');
+  open('/');
   const review = await screen.findByRole('link', { name: 'Revisar O Louco' });
   const revisit = screen.getByRole('link', { name: 'Revisitar O Louco' });
   expect(review.getAttribute('href')).toBe(foolReviewPath);
@@ -63,7 +63,7 @@ it('mantém Conhecer e Retomar sem revisão e oferece as duas ações independen
 it('nega acesso direto e não cria progresso nem carrega a aula sem conclusão', () => {
   open(foolReviewPath);
   expect(screen.getByText('Conclua a aula de O Louco para abrir a revisão.')).toBeTruthy();
-  expect(screen.getAllByRole('link', { name: 'Voltar ao início' }).every(link => link.getAttribute('href') === '/preview')).toBe(true);
+  expect(screen.getAllByRole('link', { name: 'Voltar ao início' }).every(link => link.getAttribute('href') === '/')).toBe(true);
   expect(localStorage.getItem(key)).toBeNull();
   expect(fetch).not.toHaveBeenCalled();
 });
@@ -120,7 +120,7 @@ it.each(['A figura em movimento', 'A trouxa'])('permite continuar com %s e consu
   fireEvent.click(button('Voltar à atividade'));
   expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Construir uma leitura sua' }));
   view.unmount();
-  const home = open('/preview');
+  const home = open('/');
   await screen.findByRole('link', { name: 'Revisar O Louco' });
   expect(localStorage.getItem(key)).toBe(before);
   home.unmount();

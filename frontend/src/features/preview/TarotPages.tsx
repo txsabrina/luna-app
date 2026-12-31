@@ -12,7 +12,7 @@ const tarot = previewTrails.find(trail => trail.id === 'tarot')!;
 export function TarotPages({ modulesPage }: { modulesPage: boolean }) {
   return <>
     <header className="lp-intro">
-      <BackLink href={modulesPage ? '/preview/taro' : '/preview/trilhas'}
+      <BackLink href={modulesPage ? '/taro' : '/trilhas'}
         label={modulesPage ? 'Voltar aos cursos de Tarô' : 'Voltar às trilhas'} />
       {modulesPage ? <><h1>Cartas e fundamentos</h1><p>Explore os módulos na ordem que preferir.</p></> :
         <div className="directory-hero">

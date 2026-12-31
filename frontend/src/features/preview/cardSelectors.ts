@@ -1,9 +1,9 @@
 import { catalogCards, type CardGroupId } from './cards';
 import { foundationsModules } from './data';
 
-export const modulesHref = '/preview/taro/cartas-e-fundamentos';
+export const modulesHref = '/taro/cartas-e-fundamentos';
 export const groupHref = (id: CardGroupId) => `${modulesHref}/modulos/${id}`;
-export const cardHref = (id: string) => `/preview/taro/cartas/${id}`;
+export const cardHref = (id: string) => `/taro/cartas/${id}`;
 
 export function getCardGroup(id: string) {
   return foundationsModules.find(module => module.id === id && module.cardCount !== undefined);

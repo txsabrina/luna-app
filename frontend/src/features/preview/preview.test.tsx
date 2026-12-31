@@ -26,11 +26,11 @@ describe('Biblioteca e Perfil', () => {
   it('oferece cinco grupos e atalhos públicos para cartas sem consultar aulas', () => {
     const fetch = vi.fn();
     vi.stubGlobal('fetch', fetch);
-    open('/preview/biblioteca');
+    open('/biblioteca');
     expect(within(screen.getByRole('region', { name: 'Grupos de cartas' })).getAllByRole('link')).toHaveLength(5);
     const cards = within(screen.getByRole('region', { name: 'Atalhos para cartas' }));
-    expect(cards.getByRole('link', { name: /O Louco/ }).getAttribute('href')).toBe('/preview/biblioteca/cartas/major-00-fool');
-    expect(cards.getByRole('link', { name: /O Mago/ }).getAttribute('href')).toBe('/preview/biblioteca/cartas/major-01-magician');
+    expect(cards.getByRole('link', { name: /O Louco/ }).getAttribute('href')).toBe('/biblioteca/cartas/major-00-fool');
+    expect(cards.getByRole('link', { name: /O Mago/ }).getAttribute('href')).toBe('/biblioteca/cartas/major-01-magician');
     expect(fetch).not.toHaveBeenCalled();
   });
 
@@ -42,7 +42,7 @@ describe('Biblioteca e Perfil', () => {
     const fetch = vi.fn();
     vi.stubGlobal('fetch', fetch);
     if (raw !== null) localStorage.setItem(progressKey, raw);
-    open('/preview/perfil');
+    open('/perfil');
     expect(screen.getByRole('status').textContent).toBe('Nenhum progresso confirmado neste navegador.');
     expect(screen.getByRole('link', { name: action }).getAttribute('href')).toBe('/lessons/fool-first-step');
     expect(localStorage.getItem(progressKey)).toBe(raw);
@@ -58,7 +58,7 @@ describe('Biblioteca e Perfil', () => {
     vi.stubGlobal('fetch', fetch);
     const raw = JSON.stringify(progress);
     localStorage.setItem(progressKey, raw);
-    open('/preview/perfil');
+    open('/perfil');
     expect(screen.getByRole('status').textContent).toBe('Conferindo o progresso…');
     expect(await screen.findByText(message)).toBeTruthy();
     expect(screen.getByRole('link', { name: action }).getAttribute('href')).toBe('/lessons/fool-first-step');
@@ -71,7 +71,7 @@ describe('Biblioteca e Perfil', () => {
     const fetch = vi.fn().mockRejectedValueOnce(new Error('API indisponível'))
       .mockResolvedValue({ ok: true, json: async () => foolLesson });
     vi.stubGlobal('fetch', fetch);
-    open('/preview/perfil');
+    open('/perfil');
     expect(await screen.findByText('Não foi possível conferir o progresso agora.')).toBeTruthy();
     expect(screen.queryByRole('link', { name: 'Retomar O Louco' })).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }));
@@ -81,20 +81,20 @@ describe('Biblioteca e Perfil', () => {
 });
 
 describe('Preview local isolada', () => {
-  it.each(['/preview', '/preview/trilhas'])('abre %s sem chamar API', path => {
+  it.each(['/', '/trilhas'])('abre %s sem chamar API', path => {
     const fetch = vi.fn();
     vi.stubGlobal('fetch', fetch);
     open(path);
     expect(screen.getByRole('main')).toBeTruthy();
     expect(fetch).not.toHaveBeenCalled();
     expect(screen.queryByText('Carregando as trilhas…')).toBeNull();
-    expect(screen.getByRole('link', { name: path === '/preview' ? 'Conhecer O Louco' : 'Explorar a aula' }).getAttribute('href'))
+    expect(screen.getByRole('link', { name: path === '/' ? 'Conhecer O Louco' : 'Explorar a aula' }).getAttribute('href'))
       .toBe('/lessons/fool-first-step');
     expect(screen.queryByText('A aula precisa da API em execução.')).toBeNull();
   });
 
   it('home segue a tela 04 com os assets aprovados e estados verdadeiros', () => {
-    const { container } = open('/preview');
+    const { container } = open('/');
     expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Uma descoberta de cada vez.');
     expect(screen.getByText('Aula disponível')).toBeTruthy();
     const sources = Array.from(container.querySelectorAll('img')).map(image => image.getAttribute('src'));
@@ -106,9 +106,9 @@ describe('Preview local isolada', () => {
       expect(container.querySelector(`.bh-trails img[src="/assets/preview/${name}-medallion.png"]`)).toBeTruthy();
     }
     expect(screen.queryByText(/Retomar|Exemplo|conquistas/i)).toBeNull();
-    expect(screen.getByRole('link', { name: 'Tarô' }).getAttribute('href')).toBe('/preview/taro');
+    expect(screen.getByRole('link', { name: 'Tarô' }).getAttribute('href')).toBe('/taro');
     expect(screen.getByRole('link', { name: 'Padrões' }).getAttribute('href'))
-      .toBe('/preview/trilhas#patterns');
+      .toBe('/trilhas#patterns');
     expect(screen.queryByText('Lume, sua companheira de estudos.')).toBeNull();
     const main = screen.getByRole('main');
     const greeting = screen.getByRole('region', { name: 'Mensagem da Lume' });
@@ -121,12 +121,12 @@ describe('Preview local isolada', () => {
     expect(within(destinations).getAllByRole('link')).toHaveLength(1);
     expect(within(destinations).getByRole('group', { name: /Numerologia: 6 cursos planejados, em preparação/ })).toBeTruthy();
     expect(within(destinations).getByRole('group', { name: /Padrões: 14 cursos planejados, em preparação/ })).toBeTruthy();
-    expect(within(destinations).getByRole('link', { name: /Tarô: 4 cursos planejados/ }).getAttribute('href')).toBe('/preview/taro');
+    expect(within(destinations).getByRole('link', { name: /Tarô: 4 cursos planejados/ }).getAttribute('href')).toBe('/taro');
     expect(screen.queryByRole('button', { name: /notifica/i })).toBeNull();
   });
 
   it('trilhas distinguem planejamento e disponibilidade somente da prévia', () => {
-    open('/preview/trilhas');
+    open('/trilhas');
     const cards = screen.getAllByRole('article');
     expect(cards).toHaveLength(3);
     expect(within(cards[2]).getByRole('heading', { name: 'Padrões e autoconhecimento' })).toBeTruthy();
@@ -139,7 +139,7 @@ describe('Preview local isolada', () => {
   });
 
   it('links entre Início e Trilhas correspondem às rotas e indicam página ativa', () => {
-    const home = open('/preview');
+    const home = open('/');
     const nav = screen.getByRole('navigation', { name: 'Navegação principal' });
     expect(within(nav).getByRole('link', { name: 'Início' }).getAttribute('aria-current')).toBe('page');
     const destination = within(nav).getByRole('link', { name: 'Trilhas' }).getAttribute('href');
@@ -148,12 +148,12 @@ describe('Preview local isolada', () => {
     expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Trilhas');
     const nextNav = screen.getByRole('navigation', { name: 'Navegação principal' });
     expect(within(nextNav).getByRole('link', { name: 'Trilhas' }).getAttribute('aria-current')).toBe('page');
-    expect(within(nextNav).getByRole('link', { name: 'Início' }).getAttribute('href')).toBe('/preview');
+    expect(within(nextNav).getByRole('link', { name: 'Início' }).getAttribute('href')).toBe('/');
     const libraryHref = within(nextNav).getByRole('link', { name: 'Biblioteca' }).getAttribute('href')!;
     const profileHref = within(nextNav).getByRole('link', { name: 'Perfil' }).getAttribute('href')!;
     trails.unmount();
     const library = open(libraryHref);
-    expect(screen.getByRole('link', { name: 'Arcanos Maiores 22 cartas' }).getAttribute('href')).toBe('/preview/biblioteca/modulos/major-arcana');
+    expect(screen.getByRole('link', { name: 'Arcanos Maiores 22 cartas' }).getAttribute('href')).toBe('/biblioteca/modulos/major-arcana');
     expect(screen.getByRole('link', { name: 'Biblioteca' }).getAttribute('aria-current')).toBe('page');
     library.unmount();
     open(profileHref);
@@ -162,7 +162,7 @@ describe('Preview local isolada', () => {
   });
 
   it('falha de ilustração mantém fallback e ações', () => {
-    const { container } = open('/preview');
+    const { container } = open('/');
     for (const image of container.querySelectorAll('img')) fireEvent.error(image);
     expect(screen.getByText('Ilustração de Lume indisponível.')).toBeTruthy();
     expect(screen.getByText('Imagem de O Louco indisponível.')).toBeTruthy();
@@ -172,7 +172,7 @@ describe('Preview local isolada', () => {
   });
 
   it('oferece acesso por teclado e navegação sem ações vazias', async () => {
-    open('/preview');
+    open('/');
     await userEvent.tab();
     expect(document.activeElement).toBe(screen.getByRole('link', { name: 'Ir para o conteúdo' }));
     await userEvent.tab();
@@ -186,8 +186,8 @@ describe('Preview local isolada', () => {
     expect(nav.querySelectorAll('[aria-current="page"]')).toHaveLength(1);
   });
 
-  it.each(['/preview/trilhas', '/preview/taro', '/preview/taro/cartas-e-fundamentos',
-    '/preview/taro/cartas-e-fundamentos/modulos/major-arcana', '/preview/taro/cartas/major-00-fool'])(
+  it.each(['/trilhas', '/taro', '/taro/cartas-e-fundamentos',
+    '/taro/cartas-e-fundamentos/modulos/major-arcana', '/taro/cartas/major-00-fool'])(
     'usa o shell compartilhado em %s', path => {
       const { container } = open(path);
       expect(container.querySelector('.board-home')).toBeNull();

@@ -24,7 +24,7 @@ export const previewTrails: readonly PreviewTrail[] = [
     description: 'Observe cartas, conecte símbolos e construa interpretações.',
     asset: '/assets/preview/tarot-medallion.png', destinationAsset: '/assets/destinations/tarot-approved.png', imageSize: 1024,
     plannedCourseCount: 4, status: 'Cursos em preparação', previewAvailable: true,
-    coursesHref: '/preview/taro',
+    coursesHref: '/taro',
   },
   {
     id: 'numerology', name: 'Numerologia', homeLabel: 'Numerologia',
@@ -63,7 +63,7 @@ export const tarotCourses: readonly PreviewCourse[] = [
     id: 'tarot-cards-foundations', name: 'Cartas e fundamentos',
     description: 'Conheça o baralho, observe símbolos e construa interpretações.',
     status: 'Estrutura em exploração', previewAvailable: true,
-    modulesHref: '/preview/taro/cartas-e-fundamentos',
+    modulesHref: '/taro/cartas-e-fundamentos',
   },
   {
     id: 'tarot-reversals', name: 'Inversões',
