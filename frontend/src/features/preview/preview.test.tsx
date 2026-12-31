@@ -2,6 +2,14 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import App from '../../App';
 import userEvent from '@testing-library/user-event';
+import lessonDocument from '../../../../backend/src/main/resources/content/tarot/fool-first-step.v1.json';
+
+const foolLesson = lessonDocument.lesson;
+const progressKey = `luna:study-progress:${foolLesson.id}`;
+const foolProgress = {
+  storageVersion: 1, lessonId: foolLesson.id, contentVersion: foolLesson.contentVersion,
+  stepId: foolLesson.steps[4].id, traversed: foolLesson.steps.slice(0, 4).map(step => step.id), ending: 'open',
+};
 
 function open(path: string) {
   window.history.replaceState({}, '', path);
@@ -9,8 +17,67 @@ function open(path: string) {
 }
 afterEach(() => {
   cleanup();
+  localStorage.removeItem(progressKey);
   vi.unstubAllGlobals();
   window.history.replaceState({}, '', '/');
+});
+
+describe('Biblioteca e Perfil', () => {
+  it('oferece cinco grupos e atalhos públicos para cartas sem consultar aulas', () => {
+    const fetch = vi.fn();
+    vi.stubGlobal('fetch', fetch);
+    open('/preview/biblioteca');
+    expect(within(screen.getByRole('region', { name: 'Grupos de cartas' })).getAllByRole('link')).toHaveLength(5);
+    const cards = within(screen.getByRole('region', { name: 'Atalhos para cartas' }));
+    expect(cards.getByRole('link', { name: /O Louco/ }).getAttribute('href')).toBe('/preview/biblioteca/cartas/major-00-fool');
+    expect(cards.getByRole('link', { name: /O Mago/ }).getAttribute('href')).toBe('/preview/biblioteca/cartas/major-01-magician');
+    expect(fetch).not.toHaveBeenCalled();
+  });
+
+  it.each([
+    [null, 'Conhecer O Louco'],
+    ['{', 'Conhecer O Louco'],
+    [JSON.stringify({ ...foolProgress, ending: 'completed', contentVersion: 1 }), 'Abrir O Louco'],
+  ])('não atribui progresso a dados ausentes ou incompatíveis (%s)', (raw, action) => {
+    const fetch = vi.fn();
+    vi.stubGlobal('fetch', fetch);
+    if (raw !== null) localStorage.setItem(progressKey, raw);
+    open('/preview/perfil');
+    expect(screen.getByRole('status').textContent).toBe('Nenhum progresso confirmado neste navegador.');
+    expect(screen.getByRole('link', { name: action }).getAttribute('href')).toBe('/lessons/fool-first-step');
+    expect(localStorage.getItem(progressKey)).toBe(raw);
+    expect(fetch).not.toHaveBeenCalled();
+  });
+
+  it.each([
+    [foolProgress, 'Etapa 5 de 20 · Investigar', 'Retomar O Louco'],
+    [{ ...foolProgress, stepId: 'ignorada', ending: 'completed' }, 'Há etapas percorridas, mas não foi possível confirmar onde você parou.', 'Retomar O Louco'],
+    [{ ...foolProgress, traversed: foolLesson.steps.map(step => step.id), ending: 'completed' }, 'Aula concluída neste navegador.', 'Revisitar O Louco'],
+  ])('mostra somente o que a aula valida no registro', async (progress, message, action) => {
+    const fetch = vi.fn().mockResolvedValue({ ok: true, json: async () => foolLesson });
+    vi.stubGlobal('fetch', fetch);
+    const raw = JSON.stringify(progress);
+    localStorage.setItem(progressKey, raw);
+    open('/preview/perfil');
+    expect(screen.getByRole('status').textContent).toBe('Conferindo o progresso…');
+    expect(await screen.findByText(message)).toBeTruthy();
+    expect(screen.getByRole('link', { name: action }).getAttribute('href')).toBe('/lessons/fool-first-step');
+    expect(localStorage.getItem(progressKey)).toBe(raw);
+  });
+
+  it('oculta avanço se a consulta falhar e permite verificar de novo', async () => {
+    const raw = JSON.stringify(foolProgress);
+    localStorage.setItem(progressKey, raw);
+    const fetch = vi.fn().mockRejectedValueOnce(new Error('API indisponível'))
+      .mockResolvedValue({ ok: true, json: async () => foolLesson });
+    vi.stubGlobal('fetch', fetch);
+    open('/preview/perfil');
+    expect(await screen.findByText('Não foi possível conferir o progresso agora.')).toBeTruthy();
+    expect(screen.queryByRole('link', { name: 'Retomar O Louco' })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }));
+    expect(await screen.findByRole('link', { name: 'Retomar O Louco' })).toBeTruthy();
+    expect(localStorage.getItem(progressKey)).toBe(raw);
+  });
 });
 
 describe('Preview local isolada', () => {
@@ -23,7 +90,7 @@ describe('Preview local isolada', () => {
     expect(screen.queryByText('Carregando as trilhas…')).toBeNull();
     expect(screen.getByRole('link', { name: path === '/preview' ? 'Conhecer O Louco' : 'Explorar a aula' }).getAttribute('href'))
       .toBe('/lessons/fool-first-step');
-    expect(screen.getByText('A aula precisa da API em execução.')).toBeTruthy();
+    expect(screen.queryByText('A aula precisa da API em execução.')).toBeNull();
   });
 
   it('home segue a tela 04 com os assets aprovados e estados verdadeiros', () => {
@@ -63,9 +130,8 @@ describe('Preview local isolada', () => {
     const cards = screen.getAllByRole('article');
     expect(cards).toHaveLength(3);
     expect(within(cards[2]).getByRole('heading', { name: 'Padrões e autoconhecimento' })).toBeTruthy();
-    for (const count of [4, 6, 14]) expect(screen.getByText(`${count} cursos planejados`)).toBeTruthy();
-    expect(within(cards[0]).getByText('Cursos em preparação')).toBeTruthy();
-    expect(within(cards[0]).getByText('Aula de O Louco disponível')).toBeTruthy();
+    expect(within(cards[0]).getByRole('link', { name: 'Explorar os cursos' })).toBeTruthy();
+    expect(within(cards[0]).getByRole('link', { name: 'Explorar a aula' })).toBeTruthy();
     for (const card of cards.slice(1)) {
       expect(within(card).getByText('Em preparação')).toBeTruthy();
       expect(within(card).queryByRole('link')).toBeNull();
@@ -74,17 +140,25 @@ describe('Preview local isolada', () => {
 
   it('links entre Início e Trilhas correspondem às rotas e indicam página ativa', () => {
     const home = open('/preview');
-    const nav = screen.getByRole('navigation', { name: 'Navegação da prévia visual' });
+    const nav = screen.getByRole('navigation', { name: 'Navegação principal' });
     expect(within(nav).getByRole('link', { name: 'Início' }).getAttribute('aria-current')).toBe('page');
     const destination = within(nav).getByRole('link', { name: 'Trilhas' }).getAttribute('href');
     home.unmount();
-    open(destination!);
-    expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Nossas trilhas de conhecimento');
-    const nextNav = screen.getByRole('navigation', { name: 'Navegação da prévia visual' });
+    const trails = open(destination!);
+    expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Trilhas');
+    const nextNav = screen.getByRole('navigation', { name: 'Navegação principal' });
     expect(within(nextNav).getByRole('link', { name: 'Trilhas' }).getAttribute('aria-current')).toBe('page');
     expect(within(nextNav).getByRole('link', { name: 'Início' }).getAttribute('href')).toBe('/preview');
-    expect(within(nextNav).queryByRole('link', { name: /Biblioteca|Meu espaço/ })).toBeNull();
-    expect(within(nextNav).getAllByText('Em preparação')).toHaveLength(2);
+    const libraryHref = within(nextNav).getByRole('link', { name: 'Biblioteca' }).getAttribute('href')!;
+    const profileHref = within(nextNav).getByRole('link', { name: 'Perfil' }).getAttribute('href')!;
+    trails.unmount();
+    const library = open(libraryHref);
+    expect(screen.getByRole('link', { name: 'Arcanos Maiores 22 cartas' }).getAttribute('href')).toBe('/preview/biblioteca/modulos/major-arcana');
+    expect(screen.getByRole('link', { name: 'Biblioteca' }).getAttribute('aria-current')).toBe('page');
+    library.unmount();
+    open(profileHref);
+    expect(screen.getByRole('heading', { name: 'Meu estudo' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Perfil' }).getAttribute('aria-current')).toBe('page');
   });
 
   it('falha de ilustração mantém fallback e ações', () => {
@@ -105,11 +179,9 @@ describe('Preview local isolada', () => {
     expect(document.activeElement).toBe(screen.getByRole('link', { name: 'Luna — Início' }));
     await userEvent.tab();
     expect(document.activeElement).toBe(screen.getByRole('link', { name: 'Conhecer O Louco' }));
-    expect(document.activeElement?.getAttribute('aria-describedby')).toBe('home-api-note');
-    const nav = screen.getByRole('navigation', { name: 'Navegação da prévia visual' });
-    expect(within(nav).getAllByRole('link')).toHaveLength(2);
-    expect(within(nav).getAllByText('Em preparação')).toHaveLength(2);
-    expect(nav.querySelectorAll('[aria-disabled="true"]')).toHaveLength(2);
+    expect(document.activeElement?.getAttribute('aria-describedby')).toBeNull();
+    const nav = screen.getByRole('navigation', { name: 'Navegação principal' });
+    expect(within(nav).getAllByRole('link')).toHaveLength(4);
     expect(nav.querySelectorAll('svg[aria-hidden="true"]')).toHaveLength(4);
     expect(nav.querySelectorAll('[aria-current="page"]')).toHaveLength(1);
   });
@@ -120,7 +192,7 @@ describe('Preview local isolada', () => {
       const { container } = open(path);
       expect(container.querySelector('.board-home')).toBeNull();
       expect(container.querySelector('.content-shell')).toBeTruthy();
-      expect(screen.getByRole('navigation', { name: 'Navegação da prévia visual' })).toBeTruthy();
+      expect(screen.getByRole('navigation', { name: 'Navegação principal' })).toBeTruthy();
     });
 
   it('acesso remoto continua usando API e mostra erro sem simulação', async () => {
@@ -148,7 +220,7 @@ describe('Navegação remota no shell compartilhado', () => {
     expect(screen.getByRole('link',{name:childTitle}).getAttribute('href')).toBe('/'+next+'/'+childId);
     expect(fetch).toHaveBeenCalledWith('/api/v1/'+section+'/'+id,expect.objectContaining({method:'GET'}));
     expect(container.querySelector('.content-shell')).toBeTruthy();
-    expect(container.querySelector('.content-navigation')).toBeNull();
+    expect(screen.getByRole('navigation', { name: 'Navegação principal' })).toBeTruthy();
     const quiet=screen.getByRole('checkbox');
     await userEvent.click(quiet);
     expect(quiet).toHaveProperty('checked',true);

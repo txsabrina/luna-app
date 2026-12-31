@@ -105,7 +105,7 @@ it('percurso sequencial reconhece quatro caminhos e preserva a conclusão na rev
   fireEvent.click(screen.getByRole('button', {name: 'Encerrar a aula'}));
   fireEvent.click(screen.getByRole('button', {name: 'Revisitar a aula'}));
   expect(readStudyProgress()).toMatchObject({ stepId: lesson.steps[0].id, ending: 'completed' });
-  fireEvent.click(screen.getByRole('button', {name: 'Abrir mapa das etapas'}));
+  fireEvent.click(screen.getByRole('button', {name: 'Mapa da aula'}));
   fireEvent.click(window.document.querySelectorAll<HTMLButtonElement>('.lesson-step-button')[19]);
   fireEvent.click(screen.getByRole('button', {name: 'Encerrar a aula'}));
   expect(screen.getByText('Você percorreu os quatro caminhos de O Louco.')).toBeTruthy();

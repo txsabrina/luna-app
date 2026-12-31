@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { BoardHome } from '../preview/BoardHome';
 import { LearningPage } from './LearningPage';
 import { LessonPlayer } from './LessonPlayer';
@@ -20,7 +20,7 @@ function clickButton(name: string) {
 }
 
 function jump(index: number) {
-  clickButton('Abrir mapa das etapas');
+  clickButton('Mapa da aula');
   fireEvent.click(screen.getByRole('button', { name: lesson.steps[index].title }));
 }
 
@@ -72,7 +72,7 @@ it('retoma o exercício sem resposta, mapa aberto ou rolagem e mantém o percurs
   expect(screen.getByRole('heading', { name: lesson.steps[3].title })).toBeTruthy();
   expect(screen.queryAllByRole('radio', { checked: true })).toHaveLength(0);
   expect(screen.getByRole('button', { name: 'Conferir' })).toHaveProperty('disabled', true);
-  expect(screen.getByRole('button', { name: 'Abrir mapa das etapas' }).getAttribute('aria-expanded')).toBe('false');
+  expect(screen.getByRole('button', { name: 'Mapa da aula' }).getAttribute('aria-expanded')).toBe('false');
   expect(HTMLElement.prototype.scrollIntoView).not.toHaveBeenCalled();
   clickButton('Etapa anterior');
   expect(readStudyProgress()?.stepId).toBe(lesson.steps[2].id);
@@ -143,7 +143,9 @@ it('não altera o progresso quando o carregamento falha e só migra IDs válidos
   expect(readStudyProgress()).toEqual(saved);
   clickButton('Tentar novamente');
   expect(await screen.findByText('Etapa 6 de 20 · Investigar')).toBeTruthy();
-  expect(readStudyProgress()).toMatchObject({ contentVersion: 4, stepId, ending: 'open', traversed: [lesson.steps[0].id] });
+  await waitFor(() => expect(readStudyProgress()).toMatchObject({
+    contentVersion: 4, stepId, ending: 'open', traversed: [lesson.steps[0].id],
+  }));
   expect(resolveStudyProgress(lesson, { ...readStudyProgress()!, stepId: 'etapa-removida' }).stepId).toBe(lesson.steps[0].id);
 });
 

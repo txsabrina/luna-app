@@ -11,13 +11,14 @@ const trails = [
 function response(data: unknown, status = 200) {
   return { ok: status >= 200 && status < 300, status, json: async () => data } as Response;
 }
-afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); window.history.replaceState({}, '', '/'); });
 
 describe('Home como entrada de aprendizagem', () => {
   it('oferece a rota real da prévia sem disponibilizar toda a trilha', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response(trails)));
     render(<App />);
     const action = await screen.findByRole('link', { name: 'Conhecer O Louco' });
+    expect(screen.getByRole('link', { name: 'Ir para o Início do Luna' }).getAttribute('href')).toBe('/preview');
     expect(action.getAttribute('href')).toBe('/lessons/fool-first-step');
     expect(action.getAttribute('aria-describedby')).toBe('fool-preview-description');
     expect(screen.getByText('Aula disponível · 20 etapas')).toBeTruthy();
@@ -64,13 +65,13 @@ describe('Home como entrada de aprendizagem', () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response(trails)));
     const user = userEvent.setup();
     const { container, unmount } = render(<App />);
-    const checkbox = screen.getByRole('checkbox', { name: /Modo tranquilo: sem animações/ });
+    const checkbox = screen.getByRole('checkbox', { name: 'Modo tranquilo' });
     expect(checkbox).toHaveProperty('checked', false);
     checkbox.focus();
     await user.keyboard(' ');
     expect(checkbox).toHaveProperty('checked', true);
     expect(container.querySelector('.universe.quiet')).not.toBeNull();
-    expect(screen.getByText('Ativado nesta sessão')).toBeTruthy();
+    expect(screen.getByText(/A preferência de movimento reduzido do dispositivo sempre vale/)).toBeTruthy();
     await user.keyboard(' ');
     expect(checkbox).toHaveProperty('checked', false);
     await user.keyboard(' ');
@@ -87,4 +88,27 @@ describe('Home como entrada de aprendizagem', () => {
     expect(screen.getByText('Retrato da personagem ainda não adicionado.')).toBeTruthy();
     expect(screen.getByText(/Nosso primeiro encontro é com O Louco/)).toBeTruthy();
   });
+});
+
+it.each([[401, 'Acesso requerido'], [403, 'Acesso recusado']])('distingue HTTP %s de falha do serviço', async (status, message) => {
+  vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response({}, status)));
+  render(<App />);
+  const alert = await screen.findByRole('alert');
+  expect(alert.textContent).toContain(message);
+  expect(alert.textContent).not.toContain('Quarkus');
+  expect(within(alert).getByRole('button', { name: 'Tentar novamente' })).toBeTruthy();
+});
+
+it.each([
+  ['/endereco-invalido', 'Voltar ao início', '/preview'],
+  ['/preview/taro/endereco-invalido', 'Voltar a Cartas e fundamentos', '/preview/taro/cartas-e-fundamentos'],
+  ['/preview/biblioteca/endereco-invalido', 'Voltar à biblioteca', '/preview/biblioteca'],
+])('oferece uma saída coerente para %s', (path, label, href) => {
+  const fetch = vi.fn();
+  vi.stubGlobal('fetch', fetch);
+  window.history.replaceState({}, '', path);
+  render(<App />);
+  expect(screen.getByRole('heading', { name: 'Página não encontrada' })).toBeTruthy();
+  expect(screen.getByRole('link', { name: label }).getAttribute('href')).toBe(href);
+  expect(fetch).not.toHaveBeenCalled();
 });

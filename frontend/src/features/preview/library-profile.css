@@ -1,0 +1,26 @@
+.library-profile { max-width: 800px; margin-inline: auto; }
+.library-profile .lp-intro p { max-width: 50ch; }
+.library-profile-columns { display: grid; align-items: start; gap: 16px; }
+.library-profile .directory-list { margin-block: 8px 0; }
+.library-profile .directory-list .lp-tile-link { text-decoration: none; }
+.library-profile .directory-list .lp-card-image { width: 32px; }
+.library-profile .directory-list small { color: var(--lp-muted); }
+.library-profile :is(a, button) { scroll-margin-block-end: calc(var(--app-nav-height) + 12px); }
+
+.profile-panel {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--lp-border);
+  border-radius: var(--content-radius);
+}
+.profile-study { background: var(--lp-lavender); }
+.profile-browser { background: #fffdf9; }
+.profile-study-detail { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; gap: 12px; }
+.local-preview .profile-study-detail h3 { font-size: 1rem; }
+.profile-actions { display: grid; gap: 8px; }
+.content-shell.local-preview .profile-actions button { background: #fffdf9; border-color: var(--lp-border); }
+
+@media (min-width: 720px) {
+  .library-profile-columns { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px; }
+}

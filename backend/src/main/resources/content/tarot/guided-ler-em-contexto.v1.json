@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "instructions": "Leia a cena e a pergunta. Primeiro, escolha uma leitura em que as duas cartas ajudem a decidir o que fazer. Depois, imagine a leitura sem a segunda carta. A cena e a pergunta continuam iguais.",
+  "variants": [
+    {
+      "id": "major-01-magician",
+      "title": "Ensaio de placas",
+      "alt": "O Mago",
+      "description": "Uma figura ergue um bastão com uma mão e aponta para baixo com a outra. À sua frente, sobre uma mesa, há uma taça, um disco com uma estrela, uma espada e um bastão. Acima da cabeça da figura há um símbolo de infinito.",
+      "scene": "Sua equipe vai preparar placas para orientar quem chega a um evento. Vocês têm cartolina, fita e um modelo de placa. Hoje querem fazer um ensaio antes de produzir o conjunto.",
+      "contextQuestion": "Que ensaio vale fazer hoje?",
+      "secondCard": {
+        "id": "major-02-high-priestess",
+        "title": "A Sacerdotisa",
+        "description": "Uma figura de manto azul está sentada entre uma coluna escura com a letra J e uma coluna clara com a letra B. Um tecido estampado com frutos e folhas ocupa o espaço atrás dela, entre as colunas. A figura segura um rolo no colo; há uma lua crescente junto à barra do manto."
+      },
+      "success": "Você reconheceu como a segunda carta muda o ensaio e o que ainda faz sentido com a primeira.",
+      "questions": [
+        {
+          "id": "P1",
+          "prompt": "Qual leitura usa as duas cartas para decidir como fazer o ensaio?",
+          "options": [
+            { "id": "A", "label": "A mesa sugere montar uma placa com o material que temos. O tecido sugere perguntar a alguém de fora o que essa pessoa já sabe sobre o local." },
+            { "id": "B", "label": "A mesa sugere montar uma placa com o material disponível. Pelo tecido, eu mostraria a placa sem explicar o trajeto e perguntaria para onde a pessoa iria." },
+            { "id": "C", "label": "A mesa sugere separar o material para mais tarde. O tecido lembra o que quem chega ainda não sabe: eu narraria o trajeto a alguém de fora e perguntaria onde essa pessoa pediria ajuda." }
+          ],
+          "expected": "B",
+          "feedback": {
+            "A": "Montar uma placa e ouvir alguém de fora podem ajudar. Aqui, a conversa ocorre à parte: a leitura ainda precisa dizer como o que essa pessoa sabe muda o teste da placa.",
+            "B": "A mesa dá um ponto de partida para montar a placa. O tecido inspira a condição do ensaio: sem a explicação da equipe, a resposta da pessoa ajuda a ver o que a própria placa comunica.",
+            "C": "Uma conversa sobre o trajeto pode apontar dúvidas. Como os materiais ficam reservados para depois, o ensaio de hoje não mostra o que uma placa feita com eles já consegue comunicar."
+          }
+        },
+        {
+          "id": "P2",
+          "prompt": "Imagine a leitura só com O Mago. A cena e a pergunta são as mesmas. O que ainda tem apoio na imagem e o que perde a pista que o sustentava?",
+          "options": [
+            { "id": "A", "label": "Ainda faz sentido testar o material disponível. Perde-se a pista para observar o que a pessoa entende da placa antes de ouvir a explicação da equipe." },
+            { "id": "B", "label": "Ainda faz sentido evitar explicar o trajeto a quem vê a placa. Perde-se a pista para escolher o material com que montar o protótipo." },
+            { "id": "C", "label": "Ainda fazem sentido o mesmo protótipo e a mesma forma de testá-lo. Os objetos da mesa dão apoio tanto ao uso do material quanto à decisão de não explicar o trajeto." }
+          ],
+          "expected": "A",
+          "feedback": {
+            "A": "Os objetos da mesa continuam sugerindo um ensaio com o que já está à mão. Era o tecido que inspirava a diferença entre o que a placa mostra e o que a equipe pode explicar.",
+            "B": "A mesa continua visível e oferece a pista para usar os materiais disponíveis. Nesta leitura, a ideia de separar o que se vê do que precisa de explicação vinha do tecido.",
+            "C": "A mesa ajuda a pensar no material, mas os objetos reunidos não dizem o que a equipe deve contar à pessoa durante o teste. A forma de conduzir o ensaio vinha da leitura do tecido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major-00-fool",
+      "title": "Ensaio de canto",
+      "alt": "O Louco",
+      "description": "Uma figura dá um passo perto da borda de um penhasco. Segura uma rosa branca e carrega um bastão com uma trouxa presa à ponta. Um cachorro está junto à sua perna; ao fundo há montanhas.",
+      "scene": "Você está aprendendo uma música. Nos ensaios, percebe que às vezes a voz aperta e que nem sempre você entra junto com a batida. Hoje vai ensaiar de novo.",
+      "contextQuestion": "Que ensaio vale fazer hoje?",
+      "secondCard": {
+        "id": "major-17-star",
+        "title": "A Estrela",
+        "description": "Uma figura se ajoelha junto a uma lagoa, sob um céu estrelado. Segura dois jarros e verte água dos dois: de um para a terra e do outro para a lagoa. Uma estrela maior se destaca acima da figura."
+      },
+      "success": "Você reconheceu como a segunda carta muda o ensaio e o que ainda faz sentido com a primeira.",
+      "questions": [
+        {
+          "id": "C1",
+          "prompt": "Qual leitura usa as duas cartas para decidir como fazer o ensaio?",
+          "options": [
+            { "id": "A", "label": "O passo perto da borda sugere testar um trecho curto. Os dois fluxos de água sugerem listar à parte o que quero observar na voz e o que quero observar na batida." },
+            { "id": "B", "label": "O passo perto da borda sugere começar a cantar hoje. Os dois fluxos de água sugerem cantar a música inteira duas vezes, uma com atenção à voz e outra à entrada na batida." },
+            { "id": "C", "label": "O passo sugere testar um trecho curto. Pelos dois fluxos, eu cantaria esse trecho duas vezes: uma para observar o conforto da voz e outra para conferir a entrada na batida." }
+          ],
+          "expected": "C",
+          "feedback": {
+            "A": "Um trecho curto dá um começo possível e a lista ajuda a lembrar os dois pontos. Falta usar a divisão para mudar a maneira de cantar e observar esse trecho.",
+            "B": "Concentrar-se em um ponto por vez dá função aos dois fluxos. Cantar a música inteira nas duas passagens perde o recorte de um primeiro passo pequeno.",
+            "C": "O passo ajuda a escolher o tamanho do ensaio. Os dois fluxos mudam como usar o trecho: repetir o mesmo recorte com um foco por vez permite observar as duas dificuldades sem tentar acompanhar tudo de uma vez."
+          }
+        },
+        {
+          "id": "C2",
+          "prompt": "Imagine a leitura só com O Louco. A cena e a pergunta são as mesmas. O que ainda tem apoio na imagem e o que perde a pista que o sustentava?",
+          "options": [
+            { "id": "A", "label": "A borda ainda apoia separar as duas passagens: o passo sugere prestar atenção à voz, e a borda, à batida." },
+            { "id": "B", "label": "Ainda faz sentido experimentar um trecho curto. Perde-se a pista para dedicar uma passagem a cada foco, embora as duas dificuldades continuem na cena." },
+            { "id": "C", "label": "Ainda faz sentido observar a voz e a batida em passagens separadas. Perde-se a pista para preferir um trecho à música inteira." }
+          ],
+          "expected": "B",
+          "feedback": {
+            "A": "Passo e borda ajudam a imaginar um começo pequeno. Ligar cada um diretamente a uma dificuldade do canto acrescenta uma correspondência que não foi sustentada pela leitura.",
+            "B": "O passo perto da borda ainda pode sugerir um teste pequeno. Eram os dois fluxos que apoiavam separar a atenção durante o ensaio. A voz e a entrada na batida continuam sendo pontos para observar.",
+            "C": "O passo junto à borda continua visível e foi o que sugeriu começar por um trecho. A forma de dividir a atenção veio dos dois fluxos de A Estrela."
+          }
+        }
+      ]
+    }
+  ]
+}

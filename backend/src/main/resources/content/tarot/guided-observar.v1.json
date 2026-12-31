@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "instructions": "Observe a carta do Luna ou consulte a descrição da cena. Escolha uma resposta em cada pergunta. Primeiro, confira onde estão os detalhes. Depois, separe o sentido que você pode dar a uma pista daquilo que o desenho não permite afirmar. Você não precisa conhecer o significado da carta. Quando terminar, escolha Conferir respostas.",
+  "variants": [
+    {
+      "id": "major-01-magician",
+      "title": "O Mago",
+      "alt": "O Mago, carta do baralho Luna.",
+      "description": "Uma figura de roupa vermelha está atrás de uma mesa, entre flores. À esquerda da imagem, ergue um bastão acima da cabeça. Do outro lado, a mão baixa aponta na direção das flores, perto da mesa. Sobre a mesa, da esquerda para a direita, estão uma taça, um disco dourado, uma espada e outro bastão. Há um símbolo de infinito acima da figura.",
+      "success": "Você localizou uma pista na mesa, reconheceu um sentido possível nos gestos e percebeu o que a cena deixa em aberto. Interpretar está liberada. Quer começar agora ou guardar para depois?",
+      "questions": [
+        {
+          "id": "M1",
+          "prompt": "Qual posição você consegue conferir sobre a mesa?",
+          "options": [
+            {
+              "id": "A",
+              "label": "A espada fica entre a taça e o disco dourado."
+            },
+            {
+              "id": "B",
+              "label": "O disco dourado fica entre a taça e a espada."
+            },
+            {
+              "id": "C",
+              "label": "A taça fica entre o disco dourado e o bastão da mesa."
+            }
+          ],
+          "expected": "B",
+          "feedback": {
+            "A": "A espada está do outro lado do disco em relação à taça. Acompanhe a mesa a partir da taça: você encontra o disco antes da espada.",
+            "C": "A taça está numa ponta desse conjunto. O disco e o bastão da mesa ficam para o mesmo lado em relação a ela.",
+            "B": "A taça está de um lado do disco e a espada do outro. As alternativas usam objetos realmente presentes; só a posição relativa resolve a escolha."
+          }
+        },
+        {
+          "id": "M2",
+          "prompt": "Qual frase usa os dois gestos para propor um sentido à cena?",
+          "options": [
+            {
+              "id": "A",
+              "label": "Uma mão levanta o bastão e a outra aponta para baixo."
+            },
+            {
+              "id": "B",
+              "label": "Os dois gestos voltados para o alto me fazem pensar em concentrar a atenção num ponto só."
+            },
+            {
+              "id": "C",
+              "label": "O contraste entre os gestos me faz pensar em dividir a atenção entre duas direções."
+            }
+          ],
+          "expected": "C",
+          "feedback": {
+            "A": "Você localizou os dois gestos. A frase ainda descreve a postura. A associação acrescenta uma ideia que nasce do contraste entre eles.",
+            "B": "Olhe para as duas mãos: uma ergue o bastão, e a outra aponta para baixo. A ideia de concentrar a atenção num só ponto depende de uma pista que esta imagem não mostra.",
+            "C": "Os gestos seguem direções diferentes; dividir a atenção é uma maneira de ler esse contraste, sem concluir que a figura esteja de fato dividindo sua atenção. A descreve a postura. B propõe um sentido, mas parte de uma relação que a carta não mostra."
+          }
+        },
+        {
+          "id": "M3",
+          "prompt": "Classifique a frase: “A figura colocou a espada sobre a mesa antes de erguer o bastão.”",
+          "options": [
+            {
+              "id": "A",
+              "label": "Descrição conferível na cena."
+            },
+            {
+              "id": "B",
+              "label": "Afirmação além da evidência."
+            },
+            {
+              "id": "C",
+              "label": "Associação possível a partir de uma pista."
+            }
+          ],
+          "expected": "B",
+          "feedback": {
+            "A": "Dá para apontar a espada na mesa e o bastão no alto. O que veio primeiro fica fora do desenho.",
+            "C": "Você pode imaginar essa sequência como história. Aqui, a frase diz que ela aconteceu. A imagem deixa tanto a ordem quanto a autoria da ação em aberto.",
+            "B": "A espada está sobre a mesa e o bastão está erguido. A cena não mostra quem colocou a espada nem a ordem das ações. A frase afirma uma sequência como acontecimento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cups-page",
+      "title": "Pajem de Copas",
+      "alt": "Pajem de Copas, carta do baralho Luna.",
+      "description": "Uma figura está na areia, diante do mar. Na parte esquerda da imagem, segura uma taça dourada. Um peixe sai da taça e está voltado para o rosto da figura, que olha na direção dele. De baixo para cima, aparecem a borda da taça, a cabeça do peixe e a aba do chapéu. Uma pluma se curva acima do chapéu.",
+      "success": "Você localizou o peixe, ligou o olhar da figura a um sentido possível e separou isso de uma história que a cena não confirma. Interpretar está liberada. Quer começar agora ou guardar para depois?",
+      "questions": [
+        {
+          "id": "P1",
+          "prompt": "Na altura do desenho, o que fica entre os outros dois detalhes?",
+          "options": [
+            {
+              "id": "A",
+              "label": "A aba do chapéu fica entre a borda da taça e a cabeça do peixe."
+            },
+            {
+              "id": "B",
+              "label": "A borda da taça fica entre a cabeça do peixe e a aba do chapéu."
+            },
+            {
+              "id": "C",
+              "label": "A cabeça do peixe fica entre a borda da taça e a aba do chapéu."
+            }
+          ],
+          "expected": "C",
+          "feedback": {
+            "A": "A aba está mais alta que a cabeça do peixe. Entre a borda da taça e a aba está o peixe.",
+            "B": "A borda fica abaixo da cabeça do peixe. Acompanhe os três detalhes de baixo para cima: borda, cabeça e aba.",
+            "C": "A cabeça fica acima da borda da taça e abaixo da aba do chapéu. Os três detalhes aparecem na carta; o que muda é a ordem vertical."
+          }
+        },
+        {
+          "id": "P2",
+          "prompt": "Qual frase usa a direção do olhar para propor um sentido à cena?",
+          "options": [
+            {
+              "id": "A",
+              "label": "O olhar voltado para o peixe me faz pensar em como um detalhe próximo prende a atenção."
+            },
+            {
+              "id": "B",
+              "label": "A figura olha na direção da cabeça do peixe que sai da taça."
+            },
+            {
+              "id": "C",
+              "label": "O olhar voltado para o horizonte me faz pensar em prestar atenção ao que está longe."
+            }
+          ],
+          "expected": "A",
+          "feedback": {
+            "B": "Esse é o caminho do olhar no desenho. A associação dá um passo a mais: usa a direção para pensar no que chama a atenção.",
+            "C": "O horizonte aparece na carta, mas o rosto está voltado para o peixe. Para apoiar essa associação, procure o que está na direção do olhar.",
+            "A": "A direção do olhar permite propor a ideia de atenção concentrada num detalhe próximo. B descreve. C também propõe um sentido, mas usa uma direção do olhar que não corresponde à cena."
+          }
+        },
+        {
+          "id": "P3",
+          "prompt": "Classifique a frase: “A figura ergueu a taça depois que o peixe apareceu.”",
+          "options": [
+            {
+              "id": "A",
+              "label": "Associação possível a partir de uma pista."
+            },
+            {
+              "id": "B",
+              "label": "Afirmação além da evidência."
+            },
+            {
+              "id": "C",
+              "label": "Descrição conferível na cena."
+            }
+          ],
+          "expected": "B",
+          "feedback": {
+            "A": "Dá para imaginar essa sequência, mas a frase apresenta essa história como acontecimento. A cena não mostra qual ação veio antes.",
+            "C": "A posição da taça e a do peixe são visíveis. O “depois” exige uma sequência que esta imagem não mostra.",
+            "B": "A taça está na mão da figura e o peixe sai pela abertura. A imagem não mostra se a taça mudou de altura nem em que momento o peixe apareceu."
+          }
+        }
+      ]
+    }
+  ]
+}

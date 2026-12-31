@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { request } from './api';
-import { isClassificationEvaluation } from './contracts';
+import { apiAccessMessage, request } from './api';
+import { foolLessonId, isClassificationEvaluation } from './contracts';
 import type { Classification, ClassificationEvaluation } from './contracts';
 
 export function ClassificationStep({ step, lessonId, version, onNext, active = true, continueLabel = 'Continuar' }: {
@@ -12,9 +12,11 @@ export function ClassificationStep({ step, lessonId, version, onNext, active = t
   const [loading, setLoading] = useState(false);
   const pending = useRef<AbortController | null>(null);
   const firstOption = useRef<HTMLInputElement>(null);
+  const complete = step.items.every(item => selected[item.id]);
+  const isFool = lessonId === foolLessonId;
   useEffect(() => () => { pending.current?.abort(); }, [active]);
   async function confirm() {
-    if (pending.current || !step.items.every(item => selected[item.id])) return;
+    if (pending.current || !complete) return;
     const controller = new AbortController();
     pending.current = controller;
     setLoading(true); setError('');
@@ -29,7 +31,7 @@ export function ClassificationStep({ step, lessonId, version, onNext, active = t
         throw new Error('A avaliação recebida não corresponde à etapa.');
       if (!controller.signal.aborted) setResult(response);
     } catch (cause) {
-      if (!controller.signal.aborted) setError(cause instanceof Error ? cause.message : 'Não foi possível avaliar.');
+      if (!controller.signal.aborted) setError(apiAccessMessage(cause) ?? (cause instanceof Error ? cause.message : 'Não foi possível avaliar.'));
     } finally {
       setLoading(false);
       if (pending.current === controller) pending.current = null;
@@ -37,7 +39,7 @@ export function ClassificationStep({ step, lessonId, version, onNext, active = t
   }
   return <>
     {step.instruction && <p>{step.instruction}</p>}
-    {step.items.map((item, index) => <fieldset key={item.id} disabled={loading || !!result} className="answer-options">
+    {step.items.map((item, index) => <fieldset key={item.id} disabled={loading || !!result} className="answer-options classification-options">
       <legend>{item.label}</legend>
       {step.categories.map((category, categoryIndex) => <label key={category.id}>
         <input ref={index === 0 && categoryIndex === 0 ? firstOption : undefined} type="radio" value={category.id} name={`${step.id}-${item.id}`} checked={selected[item.id] === category.id}
@@ -45,12 +47,16 @@ export function ClassificationStep({ step, lessonId, version, onNext, active = t
         <span>{category.label}</span>
       </label>)}
     </fieldset>)}
-    {!result && <button type="button" disabled={loading || !step.items.every(item => selected[item.id])}
+    {isFool && !complete && <p className="lesson-checking">Escolha um grupo para cada item antes de conferir.</p>}
+    {!result && <button type="button" disabled={loading || !complete}
       onClick={() => void confirm()}>{loading ? 'Avaliando…' : error ? 'Tentar avaliação novamente' : 'Conferir'}</button>}
     <div role="status" aria-live="polite" aria-atomic="true">
-      {loading && <p>Consultando a avaliação…</p>}
-      {error && <p>{error} Suas escolhas foram preservadas.</p>}
-      {result && <section className="lesson-feedback">
+      {loading && <p className="lesson-checking">Consultando a avaliação…</p>}
+      {error && <p className="lesson-check-error">
+        {isFool && <strong>Não foi possível conferir as classificações. </strong>}
+        {error} Suas escolhas foram preservadas.
+      </p>}
+      {result && <section className="lesson-feedback" data-correct={result.correct}>
         <h3>{result.correct ? 'Classificação esperada' : 'Vamos comparar as classificações'}</h3>
         <ul>{result.items.map(item => <li key={item.itemId}>
           <strong>{step.items.find(option => option.id === item.itemId)?.label}</strong>

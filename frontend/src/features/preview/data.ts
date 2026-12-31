@@ -16,7 +16,6 @@ export const remotePreview = {
   href: '/lessons/fool-first-step',
   title: 'Conhecer O Louco',
   description: 'Aula disponível · 20 etapas',
-  apiNotice: 'A aula precisa da API em execução.',
 };
 
 export const previewTrails: readonly PreviewTrail[] = [

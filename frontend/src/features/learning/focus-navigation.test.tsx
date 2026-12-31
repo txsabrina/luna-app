@@ -23,8 +23,9 @@ afterEach(() => {
   else Reflect.deleteProperty(HTMLElement.prototype, 'scrollIntoView');
 });
 async function selectStep(position: number) {
-  await userEvent.click(screen.getByRole('button', { name: 'Abrir mapa das etapas' }));
-  const map = document.getElementById(screen.getByRole('button', { name: 'Fechar mapa das etapas' }).getAttribute('aria-controls')!)!;
+  const toggle = screen.getByRole('button', { name: 'Mapa da aula' });
+  await userEvent.click(toggle);
+  const map = document.getElementById(toggle.getAttribute('aria-controls')!)!;
   await userEvent.click(within(map).getAllByRole('button')[position]);
 }
 it('não foca nem rola na montagem inicial, mesmo em StrictMode; mapa começa fechado', async () => {
@@ -34,7 +35,7 @@ it('não foca nem rola na montagem inicial, mesmo em StrictMode; mapa começa fe
   expect(scroll).not.toHaveBeenCalled();
   focus.mockRestore();
   expect(screen.getByText('Etapa 1 de 20 · Conhecer')).toBeTruthy();
-  const toggle = screen.getByRole('button', { name: 'Abrir mapa das etapas' });
+  const toggle = screen.getByRole('button', { name: 'Mapa da aula' });
   expect(toggle.getAttribute('aria-expanded')).toBe('false');
   expect(screen.queryByRole('navigation')).toBeNull();
   toggle.focus();
@@ -57,14 +58,15 @@ it('salta livremente, fecha mapa e foca/rola o título atualizado; repetir etapa
   const title = screen.getByRole('heading', { name: lesson.steps[7].title });
   expect(document.activeElement).toBe(title);
   expect(screen.getByText('Etapa 8 de 20 · Investigar')).toBeTruthy();
-  expect(screen.getByRole('button', { name: 'Abrir mapa das etapas' }).getAttribute('aria-expanded')).toBe('false');
+  expect(screen.getByRole('button', { name: 'Mapa da aula' }).getAttribute('aria-expanded')).toBe('false');
   expect(screen.queryByRole('navigation')).toBeNull();
   expect(scroll).toHaveBeenLastCalledWith({ behavior: 'instant', block: 'start' });
   expect(scroll.mock.instances.at(-1)).toBe(title);
-  await userEvent.click(screen.getByRole('button', { name: 'Abrir mapa das etapas' }));
+  await userEvent.click(screen.getByRole('button', { name: 'Mapa da aula' }));
   const buttons = document.querySelectorAll<HTMLButtonElement>('.lesson-step-button');
   expect(buttons[7].getAttribute('aria-current')).toBe('step');
   expect([...buttons].filter(button => button.hasAttribute('aria-current'))).toHaveLength(1);
+  expect(screen.queryByText('Percorrida')).toBeNull();
   const calls = scroll.mock.calls.length;
   buttons[7].focus();
   await userEvent.keyboard('{Enter}');
@@ -75,7 +77,7 @@ it('salta livremente, fecha mapa e foca/rola o título atualizado; repetir etapa
   expect(screen.queryByRole('button', { name: 'Continuar' })).toBeNull();
   expect(fetch).not.toHaveBeenCalled();
   await selectStep(0);
-  expect(screen.queryByRole('heading', { name: 'Encerramento da aula' })).toBeNull();
+  expect(screen.queryByRole('heading', { name: 'Encerramento parcial' })).toBeNull();
 });
 it('preserva escolhas e cancela avaliação ao sair pelo mapa sem aplicar resposta obsoleta', async () => {
   let resolve!: (value: Response) => void;

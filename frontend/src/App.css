@@ -114,6 +114,24 @@ h2 { font-size: 31px; }
   font-weight: 600;
 }
 .primary-action:focus-visible { outline-color: #62407b; outline-offset: 3px; }
+.universe .development-entry {
+  max-width: 26rem;
+  margin-block: 12px;
+  border-color: #c8a56c;
+  background: #c8a56c;
+}
+.universe .development-entry:focus-visible { outline-color: var(--color-focus); }
+.universe .notice button { min-height: 44px; margin-top: 8px; }
+.entry-recovery {
+  display: grid;
+  gap: 12px;
+  max-width: 28rem;
+  margin: clamp(16px, 5vw, 56px) auto 0;
+}
+.content-shell.local-preview .entry-recovery .entry-secondary {
+  border-color: var(--lp-border);
+  background: #fffdf9;
+}
 .trail-card .preparation-note { margin-bottom: 0; font-size: 14px; }
 .trail-card footer {
   margin-top: auto;
@@ -155,6 +173,7 @@ h2 { font-size: 31px; }
 .motion-setting span { min-width: 0; }
 .motion-setting small { display: block; margin-top: 4px; font-size: 12px; line-height: 1.5; }
 .motion-setting:has(input:focus-visible) { outline: 3px solid var(--color-focus); outline-offset: 5px; }
+.motion-setting:has(input:checked) { background: #a87bd333; border-color: #c6a7ed; }
 .scope-note {
   margin-block: 24px 0;
   padding-bottom: 50px;

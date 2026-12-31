@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "instructions": "Você vai ler a mesma carta para duas perguntas sobre uma situação. Em cada uma, escolha a leitura que usa um detalhe da carta e ajuda a responder à dúvida. Você pode ampliar a carta ou ler a descrição a qualquer momento.",
+  "variants": [
+    {
+      "id": "major-01-magician",
+      "title": "Mostra de fotos",
+      "alt": "O Mago",
+      "scene": "Você já escolheu a parede e esboçou a disposição de uma pequena mostra de fotos. Hoje quer fazer um teste ali sem comprar nada.",
+      "description": "O Mago. Uma figura atrás de uma mesa ergue um bastão com uma mão e aponta para baixo com a outra. Sobre a mesa há uma taça, um disco com uma estrela, uma espada e um bastão. Acima da cabeça da figura há um símbolo de infinito. A mesa está cercada de flores.",
+      "success": "Quando a pergunta mudou, você escolheu outra pista para sustentar a leitura.",
+      "questions": [
+        {
+          "id": "F1",
+          "prompt": "Com que posso montar o primeiro teste sem comprar material?",
+          "options": [
+            { "id": "A", "label": "O gesto das mãos sugere sair do esboço: eu experimentaria uma posição na parede e olharia de longe." },
+            { "id": "B", "label": "Os objetos na mesa sugerem aproveitar o que já tenho: eu procuraria fotos impressas e suportes que pudesse reaproveitar." },
+            { "id": "C", "label": "Eu começaria com uma única foto: usaria uma impressão de sobra e a apoiaria numa prateleira que já tenho." }
+          ],
+          "expected": "B",
+          "feedback": {
+            "A": "O gesto das mãos pode levar a um teste de posição. Aqui, a dúvida é com que montar esse teste. A leitura ainda não ajuda a identificar o que você tem à mão.",
+            "B": "Os objetos reunidos na mesa podem lembrar recursos à mão. Você usou essa pista para pensar em como montar o teste sem comprar material.",
+            "C": "É um teste possível sem comprar nada. Para sustentar a leitura, falta mostrar qual detalhe da carta levou você a essa escolha."
+          }
+        },
+        {
+          "id": "F2",
+          "prompt": "Como posso testar na parede uma das posições do esboço?",
+          "options": [
+            { "id": "A", "label": "O gesto das mãos sugere levar o esboço a um teste: eu posicionaria uma foto e olharia de longe." },
+            { "id": "B", "label": "Eu marcaria a altura de uma das fotos com fita removível e recuaria para ver como a marca fica." },
+            { "id": "C", "label": "Os objetos na mesa sugerem olhar para o que está à mão: eu separaria as impressões e os suportes disponíveis." }
+          ],
+          "expected": "A",
+          "feedback": {
+            "A": "Uma mão erguida e a outra voltada para baixo podem sugerir passar da ideia a um gesto. Posicionar a foto e recuar permite verificar a posição sem fechar a montagem.",
+            "B": "Marcar e recuar é uma forma de verificar a altura. A proposta responde à dúvida, mas não mostra que detalhe da carta orientou o teste.",
+            "C": "A mesa pode lembrar os materiais disponíveis. Separá-los ajuda na montagem, mas ainda não testa uma posição na parede."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major-02-high-priestess",
+      "title": "Exposição de ilustrações",
+      "alt": "A Sacerdotisa",
+      "scene": "Sua equipe vai expor ilustrações. O saguão e a sala de entrada já estão autorizados. O corredor é outra possibilidade, mas a equipe ainda não sabe em que condições pode usá-lo.",
+      "description": "A Sacerdotisa. Uma figura de manto azul está sentada entre uma coluna escura com a letra J e uma coluna clara com a letra B. Atrás dela, entre as colunas, há um tecido estampado com frutos e folhas. A figura segura um rolo no colo. Há uma lua crescente junto à barra do manto.",
+      "success": "Quando a pergunta mudou, você escolheu outra pista para sustentar a leitura.",
+      "questions": [
+        {
+          "id": "I1",
+          "prompt": "Como posso comparar a visibilidade das ilustrações nos dois locais já autorizados?",
+          "options": [
+            { "id": "A", "label": "O tecido atrás da figura sugere esclarecer limites: eu perguntaria o que a equipe tem autorização para montar no corredor." },
+            { "id": "B", "label": "Eu levaria uma ilustração a cada local e verificaria de onde as pessoas conseguiriam vê-la ao entrar no prédio." },
+            { "id": "C", "label": "O contraste entre as colunas sugere olhar os espaços lado a lado: eu compararia de onde a mesma ilustração fica visível." }
+          ],
+          "expected": "C",
+          "feedback": {
+            "A": "O tecido pode sugerir uma conversa sobre limites de uso. A dúvida aqui é como comparar dois locais que já podem receber a exposição. Perguntar sobre o corredor não compara a visibilidade.",
+            "B": "Observar de onde a ilustração pode ser vista é um teste pertinente. Falta ligar esse modo de comparar a uma pista da carta.",
+            "C": "As colunas oferecem um contraste para pensar em comparação. Usar a mesma ilustração nos dois locais dá um critério comum para observar a visibilidade."
+          }
+        },
+        {
+          "id": "I2",
+          "prompt": "O que preciso confirmar com a administração antes de planejar a montagem no corredor?",
+          "options": [
+            { "id": "A", "label": "Eu confirmaria se o corredor está disponível para a exposição e perguntaria quais suportes a administração permite usar ali." },
+            { "id": "B", "label": "O tecido atrás da figura sugere esclarecer limites: eu perguntaria se o corredor pode receber a exposição e o que podemos instalar ali." },
+            { "id": "C", "label": "O contraste entre as colunas sugere comparar os espaços: eu observaria de onde a mesma ilustração fica visível no saguão e na sala." }
+          ],
+          "expected": "B",
+          "feedback": {
+            "A": "As perguntas ajudam a esclarecer se e como o espaço pode ser usado. A leitura ainda precisa mostrar que detalhe da carta levou você a investigar os limites de uso.",
+            "B": "O tecido pode lembrar que há limites que ainda não conhecemos. Você usou a pista para formular uma pergunta de permissão e montagem, sem presumir a resposta.",
+            "C": "A comparação ajuda a avaliar a visibilidade nos locais autorizados. Ela não esclarece se o corredor pode receber a exposição nem o que pode ser instalado ali."
+          }
+        }
+      ]
+    }
+  ]
+}

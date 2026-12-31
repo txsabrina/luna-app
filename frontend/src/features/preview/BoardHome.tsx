@@ -7,19 +7,8 @@ import { CatalogCardImage } from './CatalogCardImage';
 import { PreviewImage } from './PreviewElements';
 import { catalogCards } from './cards';
 import { previewTrails, remotePreview } from './data';
+import { BottomNavigation } from '../../components/ContentShell/BottomNavigation';
 import './board-home.css';
-
-type NavigationIcon = 'home' | 'trails' | 'library' | 'space';
-
-function NavigationIcon({ kind }: { kind: NavigationIcon }) {
-  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4"
-    strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-    {kind === 'home' && <path d="m3 11 9-8 9 8M5 10v11h5v-7h4v7h5V10" />}
-    {kind === 'trails' && <><path d="M5 18c-5-8 16 2 12-12M7 5l3 3-3 3-3-3Z" /><circle cx="5" cy="19" r="2" /><circle cx="18" cy="4" r="2" /></>}
-    {kind === 'library' && <path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1Zm0 0v15" />}
-    {kind === 'space' && <><circle cx="12" cy="7" r="4" /><path d="M4 21v-2c0-6 16-6 16 0v2Z" /></>}
-  </svg>;
-}
 
 function Star({ small = false }: { small?: boolean }) {
   return <svg className={small ? 'bh-star bh-star-small' : 'bh-star'} viewBox="0 0 20 24"
@@ -43,10 +32,11 @@ export function BoardHome() {
     return () => controller.abort();
   }, [hasProgress]);
 
-  const completed = saved?.ending === 'completed' && (lesson
-    ? resolveStudyProgress(lesson, saved).ending === 'completed'
-    : saved.contentVersion === foolContentVersion && saved.traversed.length === foolStepCount);
-  const activityTitle = completed ? 'Revisitar O Louco' : hasProgress ? 'Retomar O Louco' : remotePreview.title;
+  const restored = lesson && saved ? resolveStudyProgress(lesson, saved) : null;
+  const completed = restored ? restored.ending === 'completed' : saved?.ending === 'completed'
+    && saved.contentVersion === foolContentVersion && saved.traversed.length === foolStepCount;
+  const canResume = saved && (!restored || restored.stepId === saved.stepId || restored.traversed.length > 0);
+  const activityTitle = completed ? 'Revisitar O Louco' : canResume ? 'Retomar O Louco' : remotePreview.title;
   let position: string | undefined;
   if (!completed && lesson && saved?.contentVersion === lesson.contentVersion) {
     const index = lesson.steps.findIndex(step => step.id === saved.stepId);
@@ -75,15 +65,14 @@ export function BoardHome() {
 
         <section className="bh-activity" aria-label="Aula de O Louco">
           <a className="bh-activity-link" href={remotePreview.href} aria-labelledby="home-activity-title"
-            aria-describedby={position ? 'home-activity-position home-api-note' : 'home-api-note'}>
+            aria-describedby={position ? 'home-activity-position' : undefined}>
             <div className="bh-fool"><CatalogCardImage card={fool} decorative sizes="48px" /></div>
             <div><span className="bh-activity-title" id="home-activity-title">{activityTitle}</span>
               {position && <p className="bh-api-note" id="home-activity-position">{position}</p>}
               <span className="bh-badge">Aula disponível</span>
             </div>
           </a>
-          {completed && lesson && <a className="bh-review-link" href={foolReviewPath}>Revisar O Louco</a>}
-          <p className="bh-api-note" id="home-api-note">{remotePreview.apiNotice}</p>
+          {restored?.ending === 'completed' && <a className="bh-review-link" href={foolReviewPath}>Revisar O Louco</a>}
         </section>
 
         <nav className="bh-trails" aria-label="Trilhas de conhecimento">
@@ -112,12 +101,7 @@ export function BoardHome() {
         </section>
       </main>
 
-      <nav className="bh-navigation" aria-label="Navegação da prévia visual">
-        <a href="/preview" aria-current="page"><NavigationIcon kind="home" /><span>Início</span></a>
-        <a href="/preview/trilhas"><NavigationIcon kind="trails" /><span>Trilhas</span></a>
-        <span className="bh-unavailable" aria-disabled="true"><NavigationIcon kind="library" /><span>Biblioteca</span><small>Em preparação</small></span>
-        <span className="bh-unavailable" aria-disabled="true"><NavigationIcon kind="space" /><span>Meu espaço</span><small>Em preparação</small></span>
-      </nav>
+      <BottomNavigation active="home" />
     </div>
   </div>;
 }

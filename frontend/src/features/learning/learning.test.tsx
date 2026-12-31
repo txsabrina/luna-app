@@ -47,14 +47,14 @@ beforeEach(() => {
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); writeStudyProgress(null); window.history.replaceState({}, '', '/'); });
 
 describe('Shell de estudo aprovado', () => {
-  it('apresenta loading e retorno ao módulo no shell marfim sem navegação global', () => {
+  it('apresenta loading, retorno ao módulo e navegação principal no shell marfim', () => {
     vi.stubGlobal('fetch', vi.fn(() => new Promise<Response>(() => {})));
     window.history.replaceState({}, '', '/lessons/fool-first-step');
     const { container } = render(<App />);
     expect(container.querySelector('.study-shell')).toBeTruthy();
     expect(screen.getByRole('status').textContent).toContain('Carregando');
     expect(screen.getByRole('link', { name: 'Arcanos Maiores' }).getAttribute('href')).toBe('/modules/major-arcana');
-    expect(screen.queryByRole('navigation')).toBeNull();
+    expect(screen.getByRole('navigation', { name: 'Navegação principal' })).toBeTruthy();
     expect(container.querySelector('.universe')).toBeNull();
   });
 
@@ -75,7 +75,7 @@ describe('Shell de estudo aprovado', () => {
     await userEvent.click(screen.getByText('Preferências da aula'));
     await userEvent.click(screen.getByRole('checkbox'));
     expect(container.querySelector('.quiet')).toBeTruthy();
-    expect(screen.getByText('Ativado nesta sessão')).toBeTruthy();
+    expect(screen.getByText(/A preferência de movimento reduzido do dispositivo sempre vale/)).toBeTruthy();
     expect(screen.getByRole('img', { name: 'Lume, companheira de estudos' }).getAttribute('src')).toBe('/assets/lume/lume-guide-side.png');
   });
 
@@ -238,18 +238,18 @@ describe('Caminho da prévia', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Conferir' }));
     fireEvent.click(await screen.findByRole('button', { name: 'Continuar para Interpretar' }));
     expect(screen.getByRole('heading', { name: 'O zero e o começo aberto' })).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: 'Abrir mapa das etapas' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Mapa da aula' }));
     fireEvent.click(document.querySelectorAll<HTMLButtonElement>('.lesson-step-button')[19]);
     fireEvent.click(screen.getByRole('button', { name: 'Encerrar a aula' }));
     expect(screen.getByText('Você chegou ao encerramento. Ainda há etapas que você pode explorar pelo mapa.')).toBeTruthy();
-    expect(screen.getByText('Seu progresso fica salvo neste navegador, neste endereço do app.')).toBeTruthy();
+    expect(screen.queryByText(/Seu progresso fica salvo/)).toBeNull();
     await waitFor(() => expect(fetch).toHaveBeenCalledTimes(3));
     expect(screen.getByRole('link', { name: 'Voltar ao módulo' }).getAttribute('href'))
       .toBe('/modules/major-arcana');
     fireEvent.click(screen.getByRole('button', { name: 'Revisitar a aula' }));
     expect(screen.getByRole('heading', { name: 'Abertura' })).toBeTruthy();
     expect(screen.getByRole('heading', { name: 'Abertura' })).toBe(document.activeElement);
-    expect(screen.queryByRole('heading', { name: 'Encerramento da aula' })).toBeNull();
+    expect(screen.queryByRole('heading', { name: 'Encerramento parcial' })).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'Vamos investigar' }));
     expect(screen.queryByRole('button', { name: 'Continuar' })).toBeNull();
     expect(screen.getByRole('button', { name: 'Prefiro continuar observando' })).toHaveProperty('disabled', false);
@@ -260,9 +260,11 @@ describe('Caminho da prévia', () => {
     const fetch = vi.fn();
     vi.stubGlobal('fetch', fetch);
     render(<LessonPlayer lesson={lesson} />);
-    expect(screen.getByText('Aula disponível · 20 etapas')).toBeTruthy();
+    expect(screen.getByText('Etapa 1 de 20 · Conhecer')).toBeTruthy();
+    expect(document.querySelectorAll('.lesson-path-segment')).toHaveLength(4);
+    expect(document.querySelectorAll('.lesson-path-segment.is-current')).toHaveLength(1);
     expect(screen.queryByRole('navigation', { name: 'Caminho 1 — Conhecer' })).toBeNull();
-    await userEvent.click(screen.getByRole('button', { name: 'Abrir mapa das etapas' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Mapa da aula' }));
     expect(screen.getByRole('navigation', { name: 'Caminho 1 — Conhecer' })).toBeTruthy();
     expect(screen.getByRole('navigation', { name: 'Caminho 2 — Investigar' })).toBeTruthy();
     expect(screen.getByRole('img', { name: 'Lume, companheira de estudos' }).getAttribute('src'))

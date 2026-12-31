@@ -2,6 +2,8 @@ package dev.luna.learning;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import dev.luna.learning.application.LearningService.LearningError;
+import dev.luna.learning.infrastructure.rest.GuidedTarotResource;
 import io.quarkus.test.junit.QuarkusTest;
 import io.quarkus.test.common.http.TestHTTPResource;
 import org.junit.jupiter.api.Test;
@@ -32,6 +34,129 @@ class LearningResourceTest {
         return client.send(HttpRequest.newBuilder(base.resolve(path))
                 .header("Content-Type", "application/json").POST(HttpRequest.BodyPublishers.ofString(body)).build(),
                 HttpResponse.BodyHandlers.ofString());
+    }
+
+    @Test
+    void disabledGuidedPracticeHidesContentAndRejectsEvaluation() throws Exception {
+        var guided = new GuidedTarotResource(mapper, false);
+        assertFalse(guided.practice().enabled());
+        assertTrue(guided.practice().variants().isEmpty());
+        assertThrows(LearningError.class, () -> guided.evaluate(null));
+        assertFalse(guided.interpretPractice().enabled());
+        assertThrows(LearningError.class, () -> guided.evaluateInterpret(null));
+        assertFalse(guided.readingPractice().enabled());
+        assertTrue(guided.readingPractice().variants().isEmpty());
+        assertThrows(LearningError.class, () -> guided.evaluateReading(null));
+        assertEquals(200, get("/api/v1/lessons/first-steps-image").statusCode());
+    }
+
+    @Test
+    void guidedPracticeGradesOneCompleteVersionedSubmissionWithoutLeakingAnswers() throws Exception {
+        String root = "/api/v1/guided/tarot";
+        var content = get(root + "/observar");
+        assertEquals(200, content.statusCode());
+        assertTrue(json(content).get("enabled").asBoolean());
+        assertEquals(2, json(content).get("variants").size());
+        assertFalse(content.body().contains("\"expected\""));
+        assertFalse(content.body().contains("\"feedback\""));
+        String endpoint = root + "/attempts/evaluate";
+        String magician = guidedAttempt("major-01-magician", "M", "B", "C", "B");
+        var correct = post(endpoint, magician);
+        assertEquals(200, correct.statusCode());
+        assertEquals(3, json(correct).get("total").asInt());
+        assertEquals(json(correct), json(post(endpoint, magician)));
+        assertEquals(3, json(post(endpoint, guidedAttempt("cups-page", "P", "C", "A", "B"))).get("total").asInt());
+        var partial = json(post(endpoint, guidedAttempt("major-01-magician", "M", "B", "B", "B")));
+        assertEquals(2, partial.get("total").asInt());
+        assertTrue(partial.at("/items/1/feedback").asText().startsWith("Olhe para as duas mãos"));
+        assertEquals(409, post(endpoint, magician.replace("\"version\":1", "\"version\":9")).statusCode());
+        assertEquals(400, post(endpoint, magician.replace("M3", "M2")).statusCode());
+        assertEquals(400, post(endpoint, magician.replace("major-01-magician", "unknown")).statusCode());
+        assertEquals(400, post(endpoint, guidedAttempt("cups-page", "P", "C", "D", "B")).statusCode());
+        assertEquals(400, post(endpoint, """
+                {"id":"empty","version":1,"variant":"cups-page","choices":[]}
+                """).statusCode());
+    }
+
+    private static String guidedAttempt(String variant, String prefix, String first, String second, String third) {
+        return """
+                {"id":"attempt-1","version":1,"variant":"%s","choices":[
+                  {"questionId":"%s1","optionId":"%s"},
+                  {"questionId":"%s2","optionId":"%s"},
+                  {"questionId":"%s3","optionId":"%s"}]}
+                """.formatted(variant, prefix, first, prefix, second, prefix, third);
+    }
+
+    @Test
+    void interpretGradesTwoChoicesIndependentlyOfObserve() throws Exception {
+        String path = "/api/v1/guided/tarot/interpretar";
+        var content = get(path);
+        assertEquals(200, content.statusCode());
+        assertEquals(2, json(content).at("/variants/0/questions").size());
+        assertFalse(json(content).at("/variants/1/scene").asText().isBlank());
+        assertFalse(content.body().contains("\"expected\""));
+        assertFalse(content.body().contains("\"feedback\""));
+
+        String endpoint = path + "/attempts/evaluate";
+        String magician = """
+                {"id":"attempt-1","version":1,"variant":"major-01-magician","choices":[
+                  {"questionId":"F1","optionId":"B"},{"questionId":"F2","optionId":"A"}]}
+                """;
+        String priestess = """
+                {"id":"attempt-2","version":1,"variant":"major-02-high-priestess","choices":[
+                  {"questionId":"I1","optionId":"C"},{"questionId":"I2","optionId":"B"}]}
+                """;
+        for (String submission : new String[] { magician, priestess }) {
+            var response = post(endpoint, submission);
+            assertEquals(200, response.statusCode());
+            assertEquals(2, json(response).get("total").asInt());
+            assertEquals(json(response), json(post(endpoint, submission)));
+        }
+        var partial = json(post(endpoint, magician.replace("\"optionId\":\"A\"", "\"optionId\":\"C\"")));
+        assertEquals(1, partial.get("total").asInt());
+        assertTrue(partial.at("/items/1/feedback").asText().startsWith("A mesa pode lembrar"));
+        assertEquals(409, post(endpoint, magician.replace("\"version\":1", "\"version\":9")).statusCode());
+        assertEquals(400, post(endpoint, magician.replace("F2", "F1")).statusCode());
+        assertEquals(400, post(endpoint, """
+                {"id":"partial","version":1,"variant":"major-01-magician","choices":[{"questionId":"F1","optionId":"B"}]}
+                """).statusCode());
+        assertEquals(400, post("/api/v1/guided/tarot/attempts/evaluate", magician).statusCode());
+        assertEquals(400, post(endpoint, guidedAttempt("major-01-magician", "M", "B", "C", "B")).statusCode());
+    }
+
+    @Test
+    void readingGradesBothItemsForTheSubmittedScene() throws Exception {
+        String path = "/api/v1/guided/tarot/ler-em-contexto";
+        var content = get(path);
+        assertEquals(200, content.statusCode());
+        assertEquals("major-02-high-priestess", json(content).at("/variants/0/secondCard/id").asText());
+        assertEquals("major-17-star", json(content).at("/variants/1/secondCard/id").asText());
+        assertEquals("Que ensaio vale fazer hoje?", json(content).at("/variants/1/contextQuestion").asText());
+        assertFalse(content.body().contains("\"expected\""));
+        assertFalse(content.body().contains("\"feedback\""));
+
+        String endpoint = path + "/attempts/evaluate";
+        String plates = """
+                {"id":"plates","version":1,"variant":"major-01-magician","choices":[
+                  {"questionId":"P1","optionId":"B"},{"questionId":"P2","optionId":"A"}]}
+                """;
+        String singing = """
+                {"id":"singing","version":1,"variant":"major-00-fool","choices":[
+                  {"questionId":"C1","optionId":"C"},{"questionId":"C2","optionId":"B"}]}
+                """;
+        for (String submission : new String[] { plates, singing }) {
+            var response = post(endpoint, submission);
+            assertEquals(200, response.statusCode());
+            assertEquals(2, json(response).get("total").asInt());
+            assertEquals(json(response), json(post(endpoint, submission)));
+        }
+        var partial = json(post(endpoint, plates.replace("\"optionId\":\"A\"", "\"optionId\":\"C\"")));
+        assertEquals(1, partial.get("total").asInt());
+        assertTrue(partial.at("/items/1/feedback").asText().startsWith("A mesa ajuda a pensar no material"));
+        assertEquals(400, post(endpoint, plates.replace("P2", "C2")).statusCode());
+        assertEquals(400, post(endpoint, plates.replace("P2", "P1")).statusCode());
+        assertEquals(409, post(endpoint, plates.replace("\"version\":1", "\"version\":9")).statusCode());
+        assertEquals(400, post("/api/v1/guided/tarot/interpretar/attempts/evaluate", plates).statusCode());
     }
 
     @Test

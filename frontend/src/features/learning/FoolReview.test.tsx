@@ -76,6 +76,18 @@ it('nega acesso se as etapas salvas não comprovarem conclusão', async () => {
   expect(localStorage.getItem(key)).toBe(before);
 });
 
+it('distingue falha de carregamento e recupera a revisão sem gravar progresso', async () => {
+  writeStudyProgress(completedProgress());
+  const before = localStorage.getItem(key);
+  vi.mocked(fetch).mockRejectedValueOnce(new Error('Serviço indisponível'));
+  open(foolReviewPath);
+  expect(screen.getByRole('status').textContent).toBe('Carregando a revisão…');
+  expect((await screen.findByRole('alert')).textContent).toBe('Não foi possível carregar a revisão.');
+  fireEvent.click(button('Tentar novamente'));
+  expect(await screen.findByRole('heading', { name: 'Lembrar antes de olhar' })).toBeTruthy();
+  expect(localStorage.getItem(key)).toBe(before);
+});
+
 it.each(['A figura em movimento', 'A trouxa'])('permite continuar com %s e consultar a ficha sem escrever progresso', async option => {
   writeStudyProgress(completedProgress());
   const before = localStorage.getItem(key);
@@ -136,7 +148,7 @@ it('oferece revisão somente ao encerrar o percurso completo e preserva o regist
     window.history.back();
     await popped;
   });
-  expect(screen.getByRole('heading', { name: 'Encerramento da aula' })).toBeTruthy();
+  expect(screen.getByRole('heading', { name: 'O Louco concluído' })).toBeTruthy();
   expect(write).not.toHaveBeenCalled();
   expect(localStorage.getItem(key)).toBe(before);
 });
@@ -160,6 +172,10 @@ it('não oferece revisão no encerramento parcial', async () => {
   open(foolLessonPath);
   await screen.findByRole('heading', { name: 'Sua ficha de O Louco' });
   fireEvent.click(button('Encerrar a aula'));
-  expect(screen.getByRole('heading', { name: 'Encerramento da aula' })).toBeTruthy();
+  expect(screen.getByRole('heading', { name: 'Encerramento parcial' })).toBeTruthy();
   expect(screen.queryByRole('button', { name: 'Revisar O Louco' })).toBeNull();
+  const before = localStorage.getItem(key);
+  fireEvent.click(button('Voltar ao mapa'));
+  expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Mapa da aula' }));
+  expect(localStorage.getItem(key)).toBe(before);
 });

@@ -5,6 +5,7 @@ import { groupHref, cardHref, modulesHref } from './cardSelectors';
 import { magicianLessonId, magicianLessonPath } from '../learning/contracts';
 import { writeStudyProgress } from '../learning/studyProgress';
 import magician from '../../../../backend/src/main/resources/content/tarot/magician-intention-to-action.v1.json';
+import fool from '../../../../backend/src/main/resources/content/tarot/fool-first-step.v1.json';
 
 function open(path: string) {
   window.history.replaceState({}, '', path);
@@ -22,7 +23,8 @@ describe('Catálogo local', () => {
     const { container } = open(groupHref(group));
     expect(fetch).not.toHaveBeenCalled();
     const total = group === 'major-arcana' ? 22 : 14;
-    expect(container.querySelectorAll('.lp-card-results li')).toHaveLength(total);
+    expect(container.querySelectorAll('.lp-card-results li')).toHaveLength(4);
+    expect(screen.getByRole('status').textContent).toBe(`${total} cartas`);
     expect(Array.from(container.querySelectorAll('img')).every(image => image.getAttribute('loading') === 'lazy')).toBe(true);
     expect(Array.from(container.querySelectorAll('img')).every(image => image.getAttribute('src')?.endsWith('-320.webp'))).toBe(true);
     expect(Array.from(container.querySelectorAll('img')).every(image => image.getAttribute('srcset')?.split(', ').length === 3)).toBe(true);
@@ -34,23 +36,31 @@ describe('Catálogo local', () => {
     const { container } = open(groupHref('major-arcana'));
     fireEvent.click(screen.getByRole('button', { name: 'Lista' }));
     expect(screen.getByRole('button', { name: 'Lista' }).getAttribute('aria-pressed')).toBe('true');
-    expect(container.querySelector('img')?.getAttribute('sizes')).toBe('72px');
+    expect(container.querySelector('img')?.getAttribute('sizes')).toBe('32px');
     expect(container.querySelector('.lp-card-results--list')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Próxima página' }));
+    expect(screen.getByText('2 de 6')).toBeTruthy();
+    expect(screen.queryByRole('heading', { name: 'O Louco' })).toBeNull();
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'A FORCA' } });
     expect(screen.getByRole('heading', { name: 'A Força' })).toBeTruthy();
-    expect(screen.getByText('1 resultados de 22 cartas')).toBeTruthy();
+    expect(screen.getByText('1 carta')).toBeTruthy();
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'inexistente' } });
     expect(screen.getByText('Nenhuma carta encontrada.')).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Limpar busca' }));
     expect(document.activeElement).toBe(screen.getByRole('searchbox'));
-    expect(container.querySelectorAll('.lp-card-results li')).toHaveLength(22);
+    expect(container.querySelectorAll('.lp-card-results li')).toHaveLength(4);
     fireEvent.click(screen.getByRole('button', { name: 'Grade' }));
     expect(container.querySelector('.lp-card-results--grid')).toBeTruthy();
   });
-  it.each([groupHref('wands') + 'bad', cardHref('missing')])('mostra não encontrado em %s', path => {
+  it.each([
+    [groupHref('wands') + 'bad', 'Grupo não encontrado', 'Voltar aos módulos', modulesHref],
+    [cardHref('missing'), 'Carta não encontrada', 'Voltar aos módulos', modulesHref],
+    ['/preview/biblioteca/modulos/missing', 'Grupo não encontrado', 'Voltar à biblioteca', '/preview/biblioteca'],
+    ['/preview/biblioteca/cartas/missing', 'Carta não encontrada', 'Voltar à biblioteca', '/preview/biblioteca'],
+  ])('oferece saída pela origem em %s', (path, title, label, href) => {
     open(path);
-    expect(screen.getByRole('heading', { name: 'Não encontrado' })).toBeTruthy();
-    expect(screen.getByRole('link', { name: 'Voltar aos módulos' }).getAttribute('href')).toBe(modulesHref);
+    expect(screen.getByRole('heading', { name: title })).toBeTruthy();
+    expect(screen.getByRole('link', { name: label }).getAttribute('href')).toBe(href);
   });
   it('mantém nome e destino quando imagem falha', () => {
     const { container } = open(groupHref('cups'));
@@ -58,13 +68,24 @@ describe('Catálogo local', () => {
     expect(screen.getByText('Imagem de Ás de Copas indisponível.')).toBeTruthy();
     expect(screen.getByRole('link', { name: /Ás de Copas/ }).getAttribute('href')).toBe(cardHref('cups-ace'));
   });
-  it('apresenta O Louco e oferece a aula sem consultar a API', () => {
-    const fetch = vi.fn(); vi.stubGlobal('fetch', fetch);
-    open(cardHref('major-00-fool'));
-    expect(fetch).not.toHaveBeenCalled();
+  it('apresenta O Louco enquanto consulta a aula e preserva o link após falha de imagem', async () => {
+    const fetch = vi.fn().mockResolvedValue({ ok: true, json: async () => fool.lesson });
+    vi.stubGlobal('fetch', fetch);
+    const { container } = open(cardHref('major-00-fool'));
+    expect(screen.getByText('Verificando se a aula está disponível…')).toBeTruthy();
+    fireEvent.error(container.querySelector('img')!);
+    expect(screen.getByText('Imagem de O Louco indisponível.')).toBeTruthy();
     expect(screen.getByText('Baralho autoral do Luna, inspirado no Waite–Smith.')).toBeTruthy();
-    expect(screen.getByRole('link', { name: 'Abrir aula' }).getAttribute('href')).toBe('/lessons/fool-first-step');
-    expect(screen.getByText('A aula precisa da API em execução.')).toBeTruthy();
+    expect((await screen.findByRole('link', { name: 'Abrir aula' })).getAttribute('href')).toBe('/lessons/fool-first-step');
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar carregar a imagem' }));
+    expect(screen.getByRole('img')).toBeTruthy();
+  });
+  it('mostra em preparação apenas quando a API confirma ausência da aula', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404, json: async () => ({ code: 'LESSON_NOT_FOUND' }) }));
+    open('/preview/biblioteca/cartas/major-00-fool');
+    expect(await screen.findByText('A aula desta carta está em preparação.')).toBeTruthy();
+    expect(screen.queryByRole('link', { name: 'Abrir aula' })).toBeNull();
+    expect(screen.getByRole('link', { name: 'Voltar a Arcanos Maiores' }).getAttribute('href')).toBe('/preview/biblioteca/modulos/major-arcana');
   });
   it('amplia e fecha pelo botão e cancelamento, devolvendo foco (API de dialog simulada)', () => {
     const { container } = open(cardHref('cups-ace'));
@@ -73,11 +94,10 @@ describe('Catálogo local', () => {
     dialog.close = vi.fn(() => { dialog.removeAttribute('open'); dialog.dispatchEvent(new Event('close')); });
     const trigger = screen.getByRole('button', { name: 'Ampliar carta' });
     expect(container.querySelectorAll('img')).toHaveLength(1);
-    expect(container.querySelector('img')?.getAttribute('sizes')).toContain('340px');
     fireEvent.click(trigger);
     expect(screen.getByRole('dialog', { name: 'Ás de Copas' })).toBeTruthy();
     expect(container.querySelectorAll('img')).toHaveLength(2);
-    expect(within(screen.getByRole('dialog')).getByRole('img').getAttribute('sizes')).toContain('460px');
+    expect(within(screen.getByRole('dialog')).getByRole('img').getAttribute('sizes')).toContain('360px');
     fireEvent.click(screen.getByRole('button', { name: 'Fechar ampliação' }));
     expect(document.activeElement).toBe(trigger);
     fireEvent.click(trigger);
@@ -91,7 +111,7 @@ describe('Catálogo local', () => {
     vi.stubGlobal('fetch', fetch);
     open(cardHref('major-01-magician'));
     expect(screen.queryByRole('link', { name: 'Abrir aula' })).toBeNull();
-    await screen.findByText('A aula está indisponível no momento.');
+    await screen.findByText('Não foi possível verificar a disponibilidade da aula.');
     fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }));
     const link = await screen.findByRole('link', { name: 'Abrir aula' });
     expect(link.getAttribute('href')).toBe(magicianLessonPath);

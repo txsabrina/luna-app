@@ -3,9 +3,12 @@ import './App.css';
 import { LearningPage } from './features/learning/LearningPage';
 import { FoolReview } from './features/learning/FoolReview';
 import { firstStepsModulePath, foolLessonPath, foolReviewPath, isFirstStepsLesson, isStudyLessonPath, minorArcanaLessonGroup } from './features/learning/contracts';
-import { getCardGroup, groupHref } from './features/preview/cardSelectors';
+import { getCardGroup, groupHref, modulesHref } from './features/preview/cardSelectors';
+import { apiAccessMessage, request } from './features/learning/api';
 import type { Lesson } from './features/learning/contracts';
 import { PreviewPage, type PreviewPath } from './features/preview/PreviewPage';
+import { GuidedTarot } from './features/guided/GuidedTarot';
+import { guidedPath } from './features/guided/guidedApi';
 
 import { ContentShell } from './components/ContentShell/ContentShell';
 import { remotePreview } from './features/preview/data';
@@ -24,7 +27,7 @@ type Trail = {
 type Catalog =
   | { kind: 'loading' }
   | { kind: 'success'; trails: Trail[] }
-  | { kind: 'error'; message: string };
+  | { kind: 'error'; message: string; access: boolean };
 
 const labels: Record<Status, string> = {
   PLANNED: 'Em planejamento',
@@ -56,6 +59,18 @@ function isTrail(value: unknown): value is Trail {
   );
 }
 
+function QuietMode({ className, quiet, setQuiet }: {
+  className: string; quiet: boolean; setQuiet: (checked: boolean) => void;
+}) {
+  return <label className={className}>
+    <input type="checkbox" aria-label="Modo tranquilo" aria-describedby="quiet-mode-description"
+      checked={quiet} onChange={event => setQuiet(event.target.checked)} />
+    <span><strong>Modo tranquilo</strong>
+      <small id="quiet-mode-description">Reduz o movimento até recarregar ou abrir outra página. A preferência de movimento reduzido do dispositivo sempre vale.</small>
+    </span>
+  </label>;
+}
+
 export default function App() {
   const [catalog, setCatalog] = useState<Catalog>({ kind: 'loading' });
   const [attempt, setAttempt] = useState(0);
@@ -82,31 +97,18 @@ export default function App() {
       setCatalog({ kind: 'loading' });
 
       try {
-        const response = await fetch('/api/v1/trails', {
-          signal: controller.signal,
-          headers: { Accept: 'application/json' },
-        });
-
-        if (!response.ok) {
-          throw new Error(`A API respondeu com HTTP ${response.status}.`);
-        }
-
-        const data: unknown = await response.json();
-
-        if (!Array.isArray(data) || !data.every(isTrail)) {
-          throw new Error('O catálogo recebido tem um formato inesperado.');
-        }
-
+        const data = await request('/trails', (value): value is Trail[] =>
+          Array.isArray(value) && value.every(isTrail), controller.signal);
         if (!controller.signal.aborted) setCatalog({ kind: 'success', trails: data });
       } catch (error) {
         if (controller.signal.aborted) return;
 
+        const access = apiAccessMessage(error);
         setCatalog({
           kind: 'error',
-          message:
-            error instanceof Error
-              ? error.message
-              : 'Não foi possível carregar o catálogo.',
+          access: Boolean(access),
+          message: access ?? (error instanceof Error && !(error instanceof TypeError)
+            ? error.message : 'Não foi possível conectar à API.'),
         });
       }
     }
@@ -115,9 +117,15 @@ export default function App() {
     return () => controller.abort();
   }, [attempt, showCatalog]);
 
-  if (path === '/preview' || path === '/preview/trilhas' ||
+  if ([guidedPath, `${guidedPath}/observar`, `${guidedPath}/interpretar`, `${guidedPath}/interpretar/verificacao`,
+    `${guidedPath}/ler-em-contexto`, `${guidedPath}/ler-em-contexto/verificacao`, `${guidedPath}/combinar-cartas`].includes(path)) {
+    return <GuidedTarot key={path} path={path} />;
+  }
+
+  if (path === '/preview' || path === '/preview/trilhas' || path === '/preview/biblioteca' || path === '/preview/perfil' ||
       path === '/preview/taro' || path === '/preview/taro/cartas-e-fundamentos' ||
-      path.startsWith('/preview/taro/cartas-e-fundamentos/modulos/') || path.startsWith('/preview/taro/cartas/')) {
+      path.startsWith('/preview/taro/cartas-e-fundamentos/modulos/') || path.startsWith('/preview/taro/cartas/') ||
+      path.startsWith('/preview/biblioteca/modulos/') || path.startsWith('/preview/biblioteca/cartas/')) {
     return <PreviewPage path={path as PreviewPath} />;
   }
 
@@ -139,9 +147,7 @@ export default function App() {
       {(!reviewing || reviewLesson) && <div hidden={reviewing}>
         <LearningPage key={lessonPath} path={lessonPath} onReview={lessonPath === foolLessonPath ? openReview : undefined} />
         <details className="study-preferences"><summary>Preferências da aula</summary>
-          <label className="content-motion"><input type="checkbox" checked={quiet} onChange={event => setQuiet(event.target.checked)} />
-            <span>Modo tranquilo: sem animações<small>{quiet ? 'Ativado nesta sessão' : 'Desativado · respeita a preferência do dispositivo'}</small></span>
-          </label>
+          <QuietMode className="content-motion" quiet={quiet} setQuiet={setQuiet} />
         </details>
       </div>}
       {reviewing && <FoolReview sessionLesson={reviewLesson} />}
@@ -153,12 +159,24 @@ export default function App() {
     return <PreviewPage path={groupHref(suitModule) as PreviewPath} />;
   }
 
-  if (path === '/trails/tarot' || path.startsWith('/courses/') || path.startsWith('/modules/')) {
-    return <ContentShell><div className={quiet ? 'quiet' : ''}><LearningPage path={path} />
-      <label className="content-motion"><input type="checkbox" checked={quiet} onChange={event => setQuiet(event.target.checked)} />
-        <span>Modo tranquilo: sem animações<small>{quiet ? 'Ativado nesta sessão' : 'Desativado · respeita a preferência do dispositivo'}</small></span>
-      </label>
+  if (path === '/trails/tarot' || /^\/(courses|modules)\/[^/]+$/.test(path)) {
+    return <ContentShell directory={path === firstStepsModulePath}><div className={quiet ? 'quiet' : ''}><LearningPage key={path} path={path} />
+      <QuietMode className="content-motion" quiet={quiet} setQuiet={setQuiet} />
     </div></ContentShell>;
+  }
+
+  if (!showCatalog) {
+    const fromLibrary = path.startsWith('/preview/biblioteca/');
+    const fromTarot = path.startsWith('/preview/taro/');
+    const destination = fromLibrary ? '/preview/biblioteca' : fromTarot ? modulesHref : '/preview';
+    return <ContentShell preview directory active={fromLibrary ? 'library' : fromTarot ? 'trails' : null}>
+      <section className="entry-recovery" aria-labelledby="missing-page">
+        <h1 id="missing-page">Página não encontrada</h1>
+        <p>Este endereço pode ter mudado. Escolha por onde continuar.</p>
+        <a className="lp-action" href={destination}>{fromLibrary ? 'Voltar à biblioteca' : fromTarot ? 'Voltar a Cartas e fundamentos' : 'Voltar ao início'}</a>
+        <a className="lp-action entry-secondary" href="/preview/trilhas">Ver trilhas</a>
+      </section>
+    </ContentShell>;
   }
 
   return (
@@ -171,8 +189,6 @@ export default function App() {
       </header>
 
       <main>
-        {!showCatalog && <LearningPage path={path} />}
-        {showCatalog && <>
         <section className="hero" aria-labelledby="hero-title">
           <p className="eyebrow">Conhecimento em fases. No seu ritmo.</p>
           <h1 id="hero-title">Seu universo de estudos.</h1>
@@ -180,6 +196,7 @@ export default function App() {
             Observe, experimente e conecte ideias.
             Uma descoberta de cada vez.
           </p>
+          <a className="primary-action development-entry" href="/preview">Ir para o Início do Luna</a>
 
           <aside className="lume-panel" aria-label="Mensagem da Lume">
             {portraitAvailable && (
@@ -210,9 +227,9 @@ export default function App() {
 
           {catalog.kind === 'error' && (
             <div className="notice error" role="alert">
-              <h3>O catálogo não está acessível.</h3>
+              <h3>{catalog.access ? 'Acesso ao catálogo' : 'Falha ao carregar o catálogo'}</h3>
               <p>{catalog.message}</p>
-              <p>Confira se o Quarkus está rodando na porta 8080.</p>
+              {!catalog.access && <p>Se estiver usando a prévia local, confira se o Quarkus está rodando na porta 8080.</p>}
               <button onClick={() => setAttempt(value => value + 1)}>
                 Tentar novamente
               </button>
@@ -241,17 +258,7 @@ export default function App() {
           )}
         </section>
 
-        </>}
-        <label className="motion-setting">
-          <input
-            type="checkbox"
-            checked={quiet}
-            onChange={event => setQuiet(event.target.checked)}
-          />
-          <span>Modo tranquilo: sem animações
-            <small>{quiet ? 'Ativado nesta sessão' : 'Desativado · respeita a preferência do dispositivo'}</small>
-          </span>
-        </label>
+        <QuietMode className="motion-setting" quiet={quiet} setQuiet={setQuiet} />
 
         <p className="scope-note">
           Catálogo em planejamento. {remotePreview.description}: quatro caminhos.
